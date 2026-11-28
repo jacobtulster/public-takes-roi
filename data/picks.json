@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:16:53.692Z",
+  "updatedAt": "2026-11-28T15:16:57.829Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -18267,9 +18267,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -110,
-      "tixFav": 78,
-      "monFav": 98,
-      "reason": "Tix 78% + $ 98% on fav",
+      "tixFav": 70,
+      "monFav": 97,
+      "reason": "Tix 70% + $ 97% on fav",
       "liqSnap": {
         "combinedTop3": 2409.95,
         "combinedAwayTop3": 997.17,
@@ -18306,9 +18306,9 @@
       "market": "ml",
       "line": 191,
       "price": 191,
-      "tixFav": 78,
-      "monFav": 98,
-      "reason": "Tix 78% + $ 98% on fav",
+      "tixFav": 70,
+      "monFav": 97,
+      "reason": "Tix 70% + $ 97% on fav",
       "liqSnap": {
         "combinedTop3": 4950.13,
         "combinedAwayTop3": 848.09,
@@ -18340,14 +18340,14 @@
       "takeRole": "DOG",
       "takeTeam": "Austin Peay",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 6,
       "price": -104,
-      "tixFav": 80,
-      "monFav": 83,
-      "reason": "Tix 80% + $ 83% on fav",
+      "tixFav": 71,
+      "monFav": 84,
+      "reason": "Tix 71% + $ 84% on fav",
       "liqSnap": {
         "combinedTop3": 5077.47,
         "combinedAwayTop3": 2430.91,
@@ -18362,7 +18362,8 @@
         "novigTop3": 3746.27,
         "snappedAt": "2026-11-28T13:48:12.039053Z",
         "frozen": false
-      }
+      },
+      "leanUpdatedAt": "2026-11-28T15:16:54.400Z"
     },
     {
       "pickKey": "m|725|austin_peay_at_furman|DOG|away|ml",
@@ -18378,14 +18379,14 @@
       "takeRole": "DOG",
       "takeTeam": "Austin Peay",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 221,
       "price": 221,
-      "tixFav": 80,
-      "monFav": 83,
-      "reason": "Tix 80% + $ 83% on fav",
+      "tixFav": 71,
+      "monFav": 84,
+      "reason": "Tix 71% + $ 84% on fav",
       "liqSnap": {
         "combinedTop3": 3623.47,
         "combinedAwayTop3": 551.91,
@@ -18400,7 +18401,8 @@
         "novigTop3": 616.89,
         "snappedAt": "2026-11-28T13:48:12.040511Z",
         "frozen": false
-      }
+      },
+      "leanUpdatedAt": "2026-11-28T15:16:54.400Z"
     },
     {
       "pickKey": "m|733|north_dakota_state_at_drake|FAV|home|spread",
