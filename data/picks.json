@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:42:16.560Z",
+  "updatedAt": "2026-11-28T17:43:16.580Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -19747,6 +19747,52 @@
       "tixFav": 9,
       "monFav": 23,
       "reason": "Tix 9% + $ 23% on fav (<50)"
+    },
+    {
+      "pickKey": "m|683|robert_morris_at_northern_iowa|DOG|away|spread",
+      "matchupId": "683|robert_morris_at_northern_iowa|DOG|away|spread",
+      "loggedAt": "2026-11-28T17:43:13.366Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Robert Morris",
+      "home": "Northern Iowa",
+      "kick": "13:00",
+      "startAt": "2026-11-28T18:00:00.000Z",
+      "gameNumber": 683,
+      "takeRole": "DOG",
+      "takeTeam": "Robert Morris",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 6.5,
+      "price": -113,
+      "tixFav": 71,
+      "monFav": 90,
+      "reason": "Tix 71% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|683|robert_morris_at_northern_iowa|DOG|away|ml",
+      "matchupId": "683|robert_morris_at_northern_iowa|DOG|away|ml",
+      "loggedAt": "2026-11-28T17:43:13.366Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Robert Morris",
+      "home": "Northern Iowa",
+      "kick": "13:00",
+      "startAt": "2026-11-28T18:00:00.000Z",
+      "gameNumber": 683,
+      "takeRole": "DOG",
+      "takeTeam": "Robert Morris",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 218,
+      "price": 218,
+      "tixFav": 71,
+      "monFav": 90,
+      "reason": "Tix 71% + $ 90% on fav"
     }
   ]
 }
