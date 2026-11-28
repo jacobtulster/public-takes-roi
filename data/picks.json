@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:37:13.061Z",
+  "updatedAt": "2026-11-28T21:40:42.758Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -21210,10 +21210,10 @@
       "market": "spread",
       "line": -1.5,
       "price": 192,
-      "tixFav": 44,
+      "tixFav": 42,
       "monFav": 36,
-      "reason": "Tix 44% + $ 36% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:34:55.859Z"
+      "reason": "Tix 42% + $ 36% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T21:40:39.371Z"
     },
     {
       "pickKey": "m|9|washington_at_st_louis|FAV|away|ml",
@@ -21234,10 +21234,10 @@
       "market": "ml",
       "line": -119,
       "price": -119,
-      "tixFav": 44,
+      "tixFav": 42,
       "monFav": 36,
-      "reason": "Tix 44% + $ 36% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:34:55.859Z"
+      "reason": "Tix 42% + $ 36% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T21:40:39.371Z"
     },
     {
       "pickKey": "m|19|utah_at_dallas|FAV|home|spread",
@@ -21399,6 +21399,52 @@
       "tixFav": 71,
       "monFav": 88,
       "reason": "Tix 71% + $ 88% on fav"
+    },
+    {
+      "pickKey": "m|7|toronto_at_pittsburgh|FAV|home|spread",
+      "matchupId": "7|toronto_at_pittsburgh|FAV|home|spread",
+      "loggedAt": "2026-11-28T21:40:39.371Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, November 28th",
+      "away": "Toronto",
+      "home": "Pittsburgh",
+      "kick": "19:07",
+      "startAt": "2026-11-29T00:07:00.000Z",
+      "gameNumber": 7,
+      "takeRole": "FAV",
+      "takeTeam": "Pittsburgh",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": 193,
+      "tixFav": 15,
+      "monFav": 46,
+      "reason": "Tix 15% + $ 46% on fav (<50)"
+    },
+    {
+      "pickKey": "m|7|toronto_at_pittsburgh|FAV|home|ml",
+      "matchupId": "7|toronto_at_pittsburgh|FAV|home|ml",
+      "loggedAt": "2026-11-28T21:40:39.371Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, November 28th",
+      "away": "Toronto",
+      "home": "Pittsburgh",
+      "kick": "19:07",
+      "startAt": "2026-11-29T00:07:00.000Z",
+      "gameNumber": 7,
+      "takeRole": "FAV",
+      "takeTeam": "Pittsburgh",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -123,
+      "price": -123,
+      "tixFav": 15,
+      "monFav": 46,
+      "reason": "Tix 15% + $ 46% on fav (<50)"
     }
   ]
 }
