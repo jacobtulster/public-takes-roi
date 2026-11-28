@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:39:14.554Z",
+  "updatedAt": "2026-11-28T23:39:20.195Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -20752,6 +20752,52 @@
       "monFav": 72,
       "reason": "Tix 70% + $ 72% on fav",
       "leanUpdatedAt": "2026-11-28T23:38:35.005Z"
+    },
+    {
+      "pickKey": "m|747|loyola_marymount_at_uc_san_diego|FAV|home|spread",
+      "matchupId": "747|loyola_marymount_at_uc_san_diego|FAV|home|spread",
+      "loggedAt": "2026-11-28T23:39:17.003Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Loyola Marymount",
+      "home": "UC San Diego",
+      "kick": "22:00",
+      "startAt": "2026-11-29T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "FAV",
+      "takeTeam": "UC San Diego",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -2,
+      "price": -107,
+      "tixFav": 40,
+      "monFav": 28,
+      "reason": "Tix 40% + $ 28% on fav (<50)"
+    },
+    {
+      "pickKey": "m|747|loyola_marymount_at_uc_san_diego|FAV|home|ml",
+      "matchupId": "747|loyola_marymount_at_uc_san_diego|FAV|home|ml",
+      "loggedAt": "2026-11-28T23:39:17.003Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Loyola Marymount",
+      "home": "UC San Diego",
+      "kick": "22:00",
+      "startAt": "2026-11-29T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "FAV",
+      "takeTeam": "UC San Diego",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -129,
+      "price": -129,
+      "tixFav": 40,
+      "monFav": 28,
+      "reason": "Tix 40% + $ 28% on fav (<50)"
     }
   ]
 }
