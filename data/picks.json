@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:38:48.248Z",
+  "updatedAt": "2026-11-28T23:38:52.865Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -18714,7 +18714,16 @@
         "snappedAt": "2026-11-28T13:48:12.039053Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T15:16:54.400Z"
+      "leanUpdatedAt": "2026-11-28T15:16:54.400Z",
+      "result": "W",
+      "profit": 0.9615,
+      "awayScore": 86,
+      "homeScore": 90,
+      "gradedAt": "2026-11-28T23:38:49.063Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917954",
+      "espnAway": "Austin Peay Governors",
+      "espnHome": "Furman Paladins"
     },
     {
       "pickKey": "m|725|austin_peay_at_furman|DOG|away|ml",
@@ -18753,7 +18762,16 @@
         "snappedAt": "2026-11-28T13:48:12.040511Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T15:16:54.400Z"
+      "leanUpdatedAt": "2026-11-28T15:16:54.400Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 86,
+      "homeScore": 90,
+      "gradedAt": "2026-11-28T23:38:49.064Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917954",
+      "espnAway": "Austin Peay Governors",
+      "espnHome": "Furman Paladins"
     },
     {
       "pickKey": "m|733|north_dakota_state_at_drake|FAV|home|spread",
