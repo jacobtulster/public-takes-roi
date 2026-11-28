@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:56:00.465Z",
+  "updatedAt": "2026-11-28T21:56:10.898Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -18204,7 +18204,16 @@
         "snappedAt": "2026-11-28T13:48:12.027954Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T13:54:58.399Z"
+      "leanUpdatedAt": "2026-11-28T13:54:58.399Z",
+      "result": "W",
+      "profit": 0.9091,
+      "awayScore": 72,
+      "homeScore": 68,
+      "gradedAt": "2026-11-28T21:56:07.222Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920917",
+      "espnAway": "Northern Illinois Huskies",
+      "espnHome": "Eastern Illinois Panthers"
     },
     {
       "pickKey": "m|707|northern_illinois_at_eastern_illinois|DOG|home|ml",
@@ -18243,7 +18252,16 @@
         "snappedAt": "2026-11-28T13:48:12.029773Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T13:54:58.399Z"
+      "leanUpdatedAt": "2026-11-28T13:54:58.399Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 72,
+      "homeScore": 68,
+      "gradedAt": "2026-11-28T21:56:07.222Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920917",
+      "espnAway": "Northern Illinois Huskies",
+      "espnHome": "Eastern Illinois Panthers"
     },
     {
       "pickKey": "m|711|buffalo_at_towson|DOG|away|spread",
