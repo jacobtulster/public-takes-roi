@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:21:05.445Z",
+  "updatedAt": "2026-11-28T15:21:11.476Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -19268,6 +19268,52 @@
       "monFav": 77,
       "reason": "Tix 83% + $ 77% on fav",
       "leanUpdatedAt": "2026-11-28T14:55:46.410Z"
+    },
+    {
+      "pickKey": "m|555|philadelphia_at_houston|FAV|home|spread",
+      "matchupId": "555|philadelphia_at_houston|FAV|home|spread",
+      "loggedAt": "2026-11-28T15:21:08.423Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, November 28th",
+      "away": "Philadelphia",
+      "home": "Houston",
+      "kick": "20:40",
+      "startAt": "2026-11-29T01:40:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "FAV",
+      "takeTeam": "Houston",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -12.5,
+      "price": -106,
+      "tixFav": 5,
+      "monFav": 2,
+      "reason": "Tix 5% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|555|philadelphia_at_houston|FAV|home|ml",
+      "matchupId": "555|philadelphia_at_houston|FAV|home|ml",
+      "loggedAt": "2026-11-28T15:21:08.424Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, November 28th",
+      "away": "Philadelphia",
+      "home": "Houston",
+      "kick": "20:40",
+      "startAt": "2026-11-29T01:40:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "FAV",
+      "takeTeam": "Houston",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -486,
+      "price": -486,
+      "tixFav": 5,
+      "monFav": 2,
+      "reason": "Tix 5% + $ 2% on fav (<50)"
     }
   ]
 }
