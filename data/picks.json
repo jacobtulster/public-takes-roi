@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:55:54.585Z",
+  "updatedAt": "2026-11-28T21:56:00.465Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -18883,14 +18883,15 @@
       "takeRole": "FAV",
       "takeTeam": "Louisville",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "spread",
       "line": -4.5,
       "price": -100,
-      "tixFav": 29,
-      "monFav": 9,
-      "reason": "Tix 29% + $ 9% on fav (<50)"
+      "tixFav": 49,
+      "monFav": 38,
+      "reason": "Tix 49% + $ 38% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T21:55:57.377Z"
     },
     {
       "pickKey": "m|749|louisville_at_creighton|FAV|away|ml",
@@ -18906,14 +18907,15 @@
       "takeRole": "FAV",
       "takeTeam": "Louisville",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "ml",
       "line": -174,
       "price": -174,
-      "tixFav": 29,
-      "monFav": 9,
-      "reason": "Tix 29% + $ 9% on fav (<50)"
+      "tixFav": 49,
+      "monFav": 38,
+      "reason": "Tix 49% + $ 38% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T21:55:57.377Z"
     },
     {
       "pickKey": "m|15|winnipeg_at_new_jersey|FAV|home|ml",
