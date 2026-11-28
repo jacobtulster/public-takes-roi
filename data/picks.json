@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:33:07.084Z",
+  "updatedAt": "2026-11-28T16:33:35.822Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -16147,8 +16147,8 @@
       "takeRole": "DOG",
       "takeTeam": "Charlotte",
       "takeSide": "home",
-      "ocLean": "flat",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "spread",
       "line": 16.5,
       "price": -107,
@@ -16170,7 +16170,7 @@
         "snappedAt": "2026-11-28T13:48:11.965741Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T13:46:46.386Z"
+      "leanUpdatedAt": "2026-11-28T16:33:32.016Z"
     },
     {
       "pickKey": "m|149|navy_at_charlotte|DOG|home|ml",
@@ -16186,15 +16186,15 @@
       "takeRole": "DOG",
       "takeTeam": "Charlotte",
       "takeSide": "home",
-      "ocLean": "flat",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "ml",
       "line": 577,
       "price": 577,
       "tixFav": 76,
       "monFav": 93,
       "reason": "Tix 76% + $ 93% on fav",
-      "leanUpdatedAt": "2026-11-28T13:46:46.387Z"
+      "leanUpdatedAt": "2026-11-28T16:33:32.016Z"
     },
     {
       "pickKey": "m|151|ul_lafayette_at_georgia_state|DOG|home|spread",
