@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:45:50.627Z",
+  "updatedAt": "2026-11-28T14:45:55.891Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -19120,6 +19120,52 @@
       "monFav": 33,
       "reason": "Tix 15% + $ 33% on fav (<50)",
       "leanUpdatedAt": "2026-11-28T14:44:36.432Z"
+    },
+    {
+      "pickKey": "m|211|new_mexico_state_at_middle_tennessee_st|DOG|away|spread",
+      "matchupId": "211|new_mexico_state_at_middle_tennessee_st|DOG|away|spread",
+      "loggedAt": "2026-11-28T14:45:52.394Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - Saturday, November 28th",
+      "away": "New Mexico State",
+      "home": "Middle Tennessee St.",
+      "kick": "14:00",
+      "startAt": "2026-11-28T19:00:00.000Z",
+      "gameNumber": 211,
+      "takeRole": "DOG",
+      "takeTeam": "New Mexico State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -101,
+      "tixFav": 90,
+      "monFav": 80,
+      "reason": "Tix 90% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|211|new_mexico_state_at_middle_tennessee_st|DOG|away|ml",
+      "matchupId": "211|new_mexico_state_at_middle_tennessee_st|DOG|away|ml",
+      "loggedAt": "2026-11-28T14:45:52.394Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - Saturday, November 28th",
+      "away": "New Mexico State",
+      "home": "Middle Tennessee St.",
+      "kick": "14:00",
+      "startAt": "2026-11-28T19:00:00.000Z",
+      "gameNumber": 211,
+      "takeRole": "DOG",
+      "takeTeam": "New Mexico State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 139,
+      "price": 139,
+      "tixFav": 90,
+      "monFav": 80,
+      "reason": "Tix 90% + $ 80% on fav"
     }
   ]
 }
