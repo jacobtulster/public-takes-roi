@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:28:57.795Z",
+  "updatedAt": "2026-11-28T22:36:30.086Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -18408,7 +18408,16 @@
         "snappedAt": "2026-11-28T13:48:12.031093Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:48:38.405Z"
+      "leanUpdatedAt": "2026-11-28T14:48:38.405Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 69,
+      "homeScore": 73,
+      "gradedAt": "2026-11-28T22:36:03.496Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911032",
+      "espnAway": "Buffalo Bulls",
+      "espnHome": "Towson Tigers"
     },
     {
       "pickKey": "m|711|buffalo_at_towson|DOG|away|ml",
@@ -18447,7 +18456,16 @@
         "snappedAt": "2026-11-28T13:48:12.032404Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:48:38.405Z"
+      "leanUpdatedAt": "2026-11-28T14:48:38.405Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 69,
+      "homeScore": 73,
+      "gradedAt": "2026-11-28T22:36:03.498Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911032",
+      "espnAway": "Buffalo Bulls",
+      "espnHome": "Towson Tigers"
     },
     {
       "pickKey": "m|713|merrimack_at_hofstra|FAV|home|spread",
@@ -19321,7 +19339,16 @@
       "price": -115,
       "tixFav": 44,
       "monFav": 48,
-      "reason": "Tix 44% + $ 48% on fav (<50)"
+      "reason": "Tix 44% + $ 48% on fav (<50)",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 16,
+      "homeScore": 28,
+      "gradedAt": "2026-11-28T22:36:03.547Z",
+      "gradeSource": "espn",
+      "espnEventId": "401871082",
+      "espnAway": "Sam Houston Bearkats",
+      "espnHome": "Florida International Panthers"
     },
     {
       "pickKey": "m|209|sam_houston_state_at_florida_international|FAV|home|ml",
@@ -19344,7 +19371,16 @@
       "price": -459,
       "tixFav": 44,
       "monFav": 48,
-      "reason": "Tix 44% + $ 48% on fav (<50)"
+      "reason": "Tix 44% + $ 48% on fav (<50)",
+      "result": "W",
+      "profit": 0.2179,
+      "awayScore": 16,
+      "homeScore": 28,
+      "gradedAt": "2026-11-28T22:36:03.548Z",
+      "gradeSource": "espn",
+      "espnEventId": "401871082",
+      "espnAway": "Sam Houston Bearkats",
+      "espnHome": "Florida International Panthers"
     },
     {
       "pickKey": "m|21|anaheim_at_los_angeles|FAV|home|ml",
@@ -20128,7 +20164,16 @@
       "price": 103,
       "tixFav": 71,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav"
+      "reason": "Tix 71% + $ 87% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 16,
+      "homeScore": 28,
+      "gradedAt": "2026-11-28T22:36:21.401Z",
+      "gradeSource": "espn",
+      "espnEventId": "401871082",
+      "espnAway": "Sam Houston Bearkats",
+      "espnHome": "Florida International Panthers"
     },
     {
       "pickKey": "m|209|sam_houston_state_at_florida_international|DOG|away|ml",
@@ -20151,7 +20196,16 @@
       "price": 375,
       "tixFav": 71,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav"
+      "reason": "Tix 71% + $ 87% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 16,
+      "homeScore": 28,
+      "gradedAt": "2026-11-28T22:36:21.402Z",
+      "gradeSource": "espn",
+      "espnEventId": "401871082",
+      "espnAway": "Sam Houston Bearkats",
+      "espnHome": "Florida International Panthers"
     },
     {
       "pickKey": "m|17|ny_islanders_at_philadelphia|FAV|away|ml",
