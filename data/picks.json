@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:08:45.850Z",
+  "updatedAt": "2026-11-28T22:16:16.822Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -16462,8 +16462,8 @@
       "line": 23.5,
       "price": -103,
       "tixFav": 84,
-      "monFav": 93,
-      "reason": "Tix 84% + $ 93% on fav",
+      "monFav": 94,
+      "reason": "Tix 84% + $ 94% on fav",
       "liqSnap": {
         "combinedTop3": 21756.33,
         "combinedAwayTop3": 12322.99,
@@ -16479,7 +16479,7 @@
         "snappedAt": "2026-11-28T13:48:11.974505Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:02:16.214Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.493Z"
     },
     {
       "pickKey": "m|159|purdue_at_indiana|DOG|away|ml",
@@ -16501,9 +16501,9 @@
       "line": 1201,
       "price": 1201,
       "tixFav": 84,
-      "monFav": 93,
-      "reason": "Tix 84% + $ 93% on fav",
-      "leanUpdatedAt": "2026-11-28T22:02:16.214Z"
+      "monFav": 94,
+      "reason": "Tix 84% + $ 94% on fav",
+      "leanUpdatedAt": "2026-11-28T22:14:08.493Z"
     },
     {
       "pickKey": "m|161|duke_at_wake_forest|DOG|away|spread",
@@ -16974,7 +16974,16 @@
         "novigTop3": 20112.18,
         "snappedAt": "2026-11-28T13:48:11.987941Z",
         "frozen": false
-      }
+      },
+      "result": "L",
+      "profit": -1,
+      "awayScore": 10,
+      "homeScore": 66,
+      "gradedAt": "2026-11-28T22:15:40.442Z",
+      "gradeSource": "espn",
+      "espnEventId": "401869947",
+      "espnAway": "Coastal Carolina Chanticleers",
+      "espnHome": "James Madison Dukes"
     },
     {
       "pickKey": "m|181|coastal_carolina_at_james_madison|DOG|away|ml",
@@ -16998,7 +17007,16 @@
       "tixFav": 76,
       "monFav": 76,
       "reason": "Tix 76% + $ 76% on fav",
-      "leanUpdatedAt": "2026-11-28T13:34:40.381Z"
+      "leanUpdatedAt": "2026-11-28T13:34:40.381Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 10,
+      "homeScore": 66,
+      "gradedAt": "2026-11-28T22:15:40.443Z",
+      "gradeSource": "espn",
+      "espnEventId": "401869947",
+      "espnAway": "Coastal Carolina Chanticleers",
+      "espnHome": "James Madison Dukes"
     },
     {
       "pickKey": "m|189|kansas_at_oklahoma_state|DOG|away|spread",
@@ -17019,9 +17037,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -105,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 77,
-      "reason": "Tix 74% + $ 77% on fav",
+      "reason": "Tix 75% + $ 77% on fav",
       "liqSnap": {
         "combinedTop3": 61564.1,
         "combinedAwayTop3": 51533.85,
@@ -17037,7 +17055,7 @@
         "snappedAt": "2026-11-28T13:48:11.989066Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:02:16.214Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.493Z"
     },
     {
       "pickKey": "m|189|kansas_at_oklahoma_state|DOG|away|ml",
@@ -17058,10 +17076,10 @@
       "market": "ml",
       "line": 187,
       "price": 187,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 77,
-      "reason": "Tix 74% + $ 77% on fav",
-      "leanUpdatedAt": "2026-11-28T22:02:16.214Z"
+      "reason": "Tix 75% + $ 77% on fav",
+      "leanUpdatedAt": "2026-11-28T22:14:08.493Z"
     },
     {
       "pickKey": "m|193|kansas_state_at_iowa_state|DOG|away|spread",
@@ -17100,7 +17118,16 @@
         "novigTop3": 22278.28,
         "snappedAt": "2026-11-28T13:48:11.990352Z",
         "frozen": false
-      }
+      },
+      "result": "L",
+      "profit": -1,
+      "awayScore": 20,
+      "homeScore": 38,
+      "gradedAt": "2026-11-28T22:15:40.444Z",
+      "gradeSource": "espn",
+      "espnEventId": "401856878",
+      "espnAway": "Kansas State Wildcats",
+      "espnHome": "Iowa State Cyclones"
     },
     {
       "pickKey": "m|193|kansas_state_at_iowa_state|DOG|away|ml",
@@ -17124,7 +17151,16 @@
       "tixFav": 84,
       "monFav": 91,
       "reason": "Tix 84% + $ 91% on fav",
-      "leanUpdatedAt": "2026-11-28T13:34:40.382Z"
+      "leanUpdatedAt": "2026-11-28T13:34:40.382Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 20,
+      "homeScore": 38,
+      "gradedAt": "2026-11-28T22:15:40.445Z",
+      "gradeSource": "espn",
+      "espnEventId": "401856878",
+      "espnAway": "Kansas State Wildcats",
+      "espnHome": "Iowa State Cyclones"
     },
     {
       "pickKey": "m|199|liberty_at_missouri_state|DOG|home|spread",
@@ -17712,9 +17748,9 @@
       "market": "spread",
       "line": 13.5,
       "price": -104,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 89,
-      "reason": "Tix 74% + $ 89% on fav",
+      "reason": "Tix 75% + $ 89% on fav",
       "liqSnap": {
         "combinedTop3": 14433.62,
         "combinedAwayTop3": 6042.85,
@@ -17730,7 +17766,7 @@
         "snappedAt": "2026-11-28T13:48:12.007751Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:02:22.025Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.494Z"
     },
     {
       "pickKey": "m|239|sacramento_st_at_hawaii|DOG|away|ml",
@@ -17751,10 +17787,10 @@
       "market": "ml",
       "line": 432,
       "price": 432,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 89,
-      "reason": "Tix 74% + $ 89% on fav",
-      "leanUpdatedAt": "2026-11-28T22:02:22.025Z"
+      "reason": "Tix 75% + $ 89% on fav",
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|243|san_diego_state_at_washington_state|DOG|away|spread",
@@ -17853,9 +17889,9 @@
       "market": "spread",
       "line": -7,
       "price": -112,
-      "tixFav": 33,
+      "tixFav": 34,
       "monFav": 7,
-      "reason": "Tix 33% + $ 7% on fav (<50)",
+      "reason": "Tix 34% + $ 7% on fav (<50)",
       "liqSnap": {
         "combinedTop3": 62262.92,
         "combinedAwayTop3": 27095.55,
@@ -17871,7 +17907,7 @@
         "snappedAt": "2026-11-28T13:48:12.010244Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:02:22.026Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|245|texas_state_at_utah_state|FAV|away|ml",
@@ -17892,9 +17928,9 @@
       "market": "ml",
       "line": -278,
       "price": -278,
-      "tixFav": 33,
+      "tixFav": 34,
       "monFav": 7,
-      "reason": "Tix 33% + $ 7% on fav (<50)",
+      "reason": "Tix 34% + $ 7% on fav (<50)",
       "liqSnap": {
         "combinedTop3": 9568.72,
         "combinedAwayTop3": 3002.99,
@@ -17910,7 +17946,7 @@
         "snappedAt": "2026-11-28T13:48:12.010662Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:02:22.026Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|677|st_thomas_mn_at_princeton|FAV|away|spread",
@@ -19533,10 +19569,10 @@
       "market": "spread",
       "line": -12.5,
       "price": -106,
-      "tixFav": 15,
-      "monFav": 30,
-      "reason": "Tix 15% + $ 30% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:53:49.364Z"
+      "tixFav": 16,
+      "monFav": 31,
+      "reason": "Tix 16% + $ 31% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|555|philadelphia_at_houston|FAV|home|ml",
@@ -19557,10 +19593,10 @@
       "market": "ml",
       "line": -486,
       "price": -486,
-      "tixFav": 15,
-      "monFav": 30,
-      "reason": "Tix 15% + $ 30% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:53:49.364Z"
+      "tixFav": 16,
+      "monFav": 31,
+      "reason": "Tix 16% + $ 31% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T22:14:08.496Z"
     },
     {
       "pickKey": "m|689|ball_state_at_southern_indiana|DOG|home|spread",
@@ -21191,9 +21227,9 @@
       "line": -1.5,
       "price": -106,
       "tixFav": 47,
-      "monFav": 12,
-      "reason": "Tix 47% + $ 12% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:00:53.549Z"
+      "monFav": 13,
+      "reason": "Tix 47% + $ 13% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|553|indiana_at_chicago|FAV|away|ml",
@@ -21215,9 +21251,9 @@
       "line": -118,
       "price": -118,
       "tixFav": 47,
-      "monFav": 12,
-      "reason": "Tix 47% + $ 12% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:00:53.549Z"
+      "monFav": 13,
+      "reason": "Tix 47% + $ 13% on fav (<50)",
+      "leanUpdatedAt": "2026-11-28T22:14:08.495Z"
     },
     {
       "pickKey": "m|731|northern_arizona_at_cs_bakersfield|FAV|home|spread",
@@ -21279,15 +21315,15 @@
       "takeRole": "FAV",
       "takeTeam": "Washington",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "spread",
       "line": -1.5,
       "price": 192,
       "tixFav": 41,
       "monFav": 35,
       "reason": "Tix 41% + $ 35% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:01:01.567Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.498Z"
     },
     {
       "pickKey": "m|9|washington_at_st_louis|FAV|away|ml",
@@ -21303,15 +21339,15 @@
       "takeRole": "FAV",
       "takeTeam": "Washington",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "ml",
       "line": -119,
       "price": -119,
       "tixFav": 41,
       "monFav": 35,
       "reason": "Tix 41% + $ 35% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:01:01.567Z"
+      "leanUpdatedAt": "2026-11-28T22:14:08.498Z"
     },
     {
       "pickKey": "m|19|utah_at_dallas|FAV|home|spread",
