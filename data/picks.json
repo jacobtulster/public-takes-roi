@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:16:16.822Z",
+  "updatedAt": "2026-11-28T22:22:06.832Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -16269,7 +16269,16 @@
         "snappedAt": "2026-11-28T13:48:11.967475Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T13:54:00.383Z"
+      "leanUpdatedAt": "2026-11-28T13:54:00.383Z",
+      "result": "W",
+      "profit": 0.8929,
+      "awayScore": 40,
+      "homeScore": 38,
+      "gradedAt": "2026-11-28T22:21:26.408Z",
+      "gradeSource": "espn",
+      "espnEventId": "401869959",
+      "espnAway": "Louisiana Ragin' Cajuns",
+      "espnHome": "Georgia State Panthers"
     },
     {
       "pickKey": "m|151|ul_lafayette_at_georgia_state|DOG|home|ml",
@@ -16293,7 +16302,16 @@
       "tixFav": 72,
       "monFav": 97,
       "reason": "Tix 72% + $ 97% on fav",
-      "leanUpdatedAt": "2026-11-28T13:54:00.383Z"
+      "leanUpdatedAt": "2026-11-28T13:54:00.383Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 40,
+      "homeScore": 38,
+      "gradedAt": "2026-11-28T22:21:26.411Z",
+      "gradeSource": "espn",
+      "espnEventId": "401869959",
+      "espnAway": "Louisiana Ragin' Cajuns",
+      "espnHome": "Georgia State Panthers"
     },
     {
       "pickKey": "m|153|central_michigan_at_ball_state|DOG|home|spread",
