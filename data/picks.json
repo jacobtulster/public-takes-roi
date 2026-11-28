@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:24:23.805Z",
+  "updatedAt": "2026-11-28T15:24:27.524Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -19314,6 +19314,52 @@
       "tixFav": 5,
       "monFav": 2,
       "reason": "Tix 5% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|689|ball_state_at_southern_indiana|DOG|home|spread",
+      "matchupId": "689|ball_state_at_southern_indiana|DOG|home|spread",
+      "loggedAt": "2026-11-28T15:24:24.405Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Ball State",
+      "home": "Southern Indiana",
+      "kick": "14:00",
+      "startAt": "2026-11-28T19:00:00.000Z",
+      "gameNumber": 689,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Indiana",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -113,
+      "tixFav": 83,
+      "monFav": 94,
+      "reason": "Tix 83% + $ 94% on fav"
+    },
+    {
+      "pickKey": "m|689|ball_state_at_southern_indiana|DOG|home|ml",
+      "matchupId": "689|ball_state_at_southern_indiana|DOG|home|ml",
+      "loggedAt": "2026-11-28T15:24:24.405Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "Ball State",
+      "home": "Southern Indiana",
+      "kick": "14:00",
+      "startAt": "2026-11-28T19:00:00.000Z",
+      "gameNumber": 689,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Indiana",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 127,
+      "price": 127,
+      "tixFav": 83,
+      "monFav": 94,
+      "reason": "Tix 83% + $ 94% on fav"
     }
   ]
 }
