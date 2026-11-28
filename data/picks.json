@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:35:34.589Z",
+  "updatedAt": "2026-11-28T21:35:52.967Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -21289,6 +21289,52 @@
       "tixFav": 70,
       "monFav": 97,
       "reason": "Tix 70% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|737|vmi_at_richmond|DOG|away|spread",
+      "matchupId": "737|vmi_at_richmond|DOG|away|spread",
+      "loggedAt": "2026-11-28T21:35:49.363Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "VMI",
+      "home": "Richmond",
+      "kick": "18:00",
+      "startAt": "2026-11-28T23:00:00.000Z",
+      "gameNumber": 737,
+      "takeRole": "DOG",
+      "takeTeam": "VMI",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 15,
+      "price": -115,
+      "tixFav": 97,
+      "monFav": 73,
+      "reason": "Tix 97% + $ 73% on fav"
+    },
+    {
+      "pickKey": "m|737|vmi_at_richmond|DOG|away|ml",
+      "matchupId": "737|vmi_at_richmond|DOG|away|ml",
+      "loggedAt": "2026-11-28T21:35:49.363Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, November 28th",
+      "away": "VMI",
+      "home": "Richmond",
+      "kick": "18:00",
+      "startAt": "2026-11-28T23:00:00.000Z",
+      "gameNumber": 737,
+      "takeRole": "DOG",
+      "takeTeam": "VMI",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 855,
+      "price": 855,
+      "tixFav": 97,
+      "monFav": 73,
+      "reason": "Tix 97% + $ 73% on fav"
     }
   ]
 }
