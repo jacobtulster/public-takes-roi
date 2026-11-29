@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:15:16.587Z",
+  "updatedAt": "2026-11-29T15:18:17.112Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24069,14 +24069,15 @@
       "takeRole": "DOG",
       "takeTeam": "William & Mary",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "spread",
       "line": 7,
       "price": -111,
       "tixFav": 75,
       "monFav": 99,
-      "reason": "Tix 75% + $ 99% on fav"
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T15:18:12.802Z"
     },
     {
       "pickKey": "m|847|william_mary_at_james_madison|DOG|away|ml",
@@ -24092,14 +24093,15 @@
       "takeRole": "DOG",
       "takeTeam": "William & Mary",
       "takeSide": "away",
-      "ocLean": "none",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "ml",
       "line": 237,
       "price": 237,
       "tixFav": 75,
       "monFav": 99,
-      "reason": "Tix 75% + $ 99% on fav"
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T15:18:12.802Z"
     },
     {
       "pickKey": "m|845|utsa_at_siu_edwardsville|FAV|home|spread",
