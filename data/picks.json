@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:38:43.371Z",
+  "updatedAt": "2026-11-29T14:39:48.246Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23914,6 +23914,52 @@
       "tixFav": 20,
       "monFav": 26,
       "reason": "Tix 20% + $ 26% on fav (<50)"
+    },
+    {
+      "pickKey": "m|815|iu_indianapolis_at_tulsa|DOG|away|spread",
+      "matchupId": "815|iu_indianapolis_at_tulsa|DOG|away|spread",
+      "loggedAt": "2026-11-29T14:39:44.801Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "IU Indianapolis",
+      "home": "Tulsa",
+      "kick": "14:00",
+      "startAt": "2026-11-29T19:00:00.000Z",
+      "gameNumber": 815,
+      "takeRole": "DOG",
+      "takeTeam": "IU Indianapolis",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 14,
+      "price": -106,
+      "tixFav": 93,
+      "monFav": 85,
+      "reason": "Tix 93% + $ 85% on fav"
+    },
+    {
+      "pickKey": "m|815|iu_indianapolis_at_tulsa|DOG|away|ml",
+      "matchupId": "815|iu_indianapolis_at_tulsa|DOG|away|ml",
+      "loggedAt": "2026-11-29T14:39:44.802Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "IU Indianapolis",
+      "home": "Tulsa",
+      "kick": "14:00",
+      "startAt": "2026-11-29T19:00:00.000Z",
+      "gameNumber": 815,
+      "takeRole": "DOG",
+      "takeTeam": "IU Indianapolis",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 775,
+      "price": 775,
+      "tixFav": 93,
+      "monFav": 85,
+      "reason": "Tix 93% + $ 85% on fav"
     }
   ]
 }
