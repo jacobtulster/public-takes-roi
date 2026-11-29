@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:43:59.784Z",
+  "updatedAt": "2026-11-29T12:44:27.080Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23309,6 +23309,52 @@
       "tixFav": 89,
       "monFav": 95,
       "reason": "Tix 89% + $ 95% on fav"
+    },
+    {
+      "pickKey": "m|557|boston_at_san_antonio|FAV|home|spread",
+      "matchupId": "557|boston_at_san_antonio|FAV|home|spread",
+      "loggedAt": "2026-11-29T12:44:22.014Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, November 29th",
+      "away": "Boston",
+      "home": "San Antonio",
+      "kick": "21:10",
+      "startAt": "2026-11-29T21:10:00.000Z",
+      "gameNumber": 557,
+      "takeRole": "FAV",
+      "takeTeam": "San Antonio",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -5,
+      "price": -102,
+      "tixFav": 47,
+      "monFav": 49,
+      "reason": "Tix 47% + $ 49% on fav (<50)"
+    },
+    {
+      "pickKey": "m|557|boston_at_san_antonio|FAV|home|ml",
+      "matchupId": "557|boston_at_san_antonio|FAV|home|ml",
+      "loggedAt": "2026-11-29T12:44:22.014Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, November 29th",
+      "away": "Boston",
+      "home": "San Antonio",
+      "kick": "21:10",
+      "startAt": "2026-11-29T21:10:00.000Z",
+      "gameNumber": 557,
+      "takeRole": "FAV",
+      "takeTeam": "San Antonio",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -189,
+      "price": -189,
+      "tixFav": 47,
+      "monFav": 49,
+      "reason": "Tix 47% + $ 49% on fav (<50)"
     }
   ]
 }
