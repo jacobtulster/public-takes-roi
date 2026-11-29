@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:57:52.468Z",
+  "updatedAt": "2026-11-29T13:58:33.072Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23474,10 +23474,10 @@
       "market": "spread",
       "line": 4,
       "price": -100,
-      "tixFav": 73,
+      "tixFav": 75,
       "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav",
-      "leanUpdatedAt": "2026-11-29T13:53:00.801Z"
+      "reason": "Tix 75% + $ 90% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|559|l_a_lakers_at_memphis|DOG|home|ml",
@@ -23498,10 +23498,10 @@
       "market": "ml",
       "line": 171,
       "price": 171,
-      "tixFav": 73,
+      "tixFav": 75,
       "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav",
-      "leanUpdatedAt": "2026-11-29T13:53:00.801Z"
+      "reason": "Tix 75% + $ 90% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|563|denver_at_toronto|DOG|home|spread",
@@ -23522,9 +23522,10 @@
       "market": "spread",
       "line": 3.5,
       "price": -101,
-      "tixFav": 73,
-      "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav"
+      "tixFav": 77,
+      "monFav": 99,
+      "reason": "Tix 77% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|563|denver_at_toronto|DOG|home|ml",
@@ -23545,9 +23546,10 @@
       "market": "ml",
       "line": 146,
       "price": 146,
-      "tixFav": 73,
-      "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav"
+      "tixFav": 77,
+      "monFav": 99,
+      "reason": "Tix 77% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|565|orlando_at_detroit|DOG|away|spread",
@@ -23614,9 +23616,10 @@
       "market": "spread",
       "line": 8.5,
       "price": -103,
-      "tixFav": 75,
-      "monFav": 98,
-      "reason": "Tix 75% + $ 98% on fav"
+      "tixFav": 70,
+      "monFav": 96,
+      "reason": "Tix 70% + $ 96% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|575|minnesota_at_sacramento|DOG|home|ml",
@@ -23637,9 +23640,10 @@
       "market": "ml",
       "line": 280,
       "price": 280,
-      "tixFav": 75,
-      "monFav": 98,
-      "reason": "Tix 75% + $ 98% on fav"
+      "tixFav": 70,
+      "monFav": 96,
+      "reason": "Tix 70% + $ 96% on fav",
+      "leanUpdatedAt": "2026-11-29T13:58:28.794Z"
     },
     {
       "pickKey": "m|813|canisius_at_illinois_chicago|FAV|home|spread",
@@ -23755,6 +23759,52 @@
       "tixFav": 70,
       "monFav": 78,
       "reason": "Tix 70% + $ 78% on fav"
+    },
+    {
+      "pickKey": "m|571|miami_at_cleveland|FAV|away|spread",
+      "matchupId": "571|miami_at_cleveland|FAV|away|spread",
+      "loggedAt": "2026-11-29T13:58:28.794Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, November 29th",
+      "away": "Miami",
+      "home": "Cleveland",
+      "kick": "15:40",
+      "startAt": "2026-11-29T20:40:00.000Z",
+      "gameNumber": 571,
+      "takeRole": "FAV",
+      "takeTeam": "Miami",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1,
+      "price": -103,
+      "tixFav": 44,
+      "monFav": 26,
+      "reason": "Tix 44% + $ 26% on fav (<50)"
+    },
+    {
+      "pickKey": "m|571|miami_at_cleveland|FAV|away|ml",
+      "matchupId": "571|miami_at_cleveland|FAV|away|ml",
+      "loggedAt": "2026-11-29T13:58:28.794Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, November 29th",
+      "away": "Miami",
+      "home": "Cleveland",
+      "kick": "15:40",
+      "startAt": "2026-11-29T20:40:00.000Z",
+      "gameNumber": 571,
+      "takeRole": "FAV",
+      "takeTeam": "Miami",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -108,
+      "price": -108,
+      "tixFav": 44,
+      "monFav": 26,
+      "reason": "Tix 44% + $ 26% on fav (<50)"
     }
   ]
 }
