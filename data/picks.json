@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:49:08.593Z",
+  "updatedAt": "2026-11-29T07:07:50.550706Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -2036,7 +2036,7 @@
       "gradedAt": "2026-11-23T12:48:01.856Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -2069,7 +2069,7 @@
       "gradedAt": "2026-11-23T12:48:01.858Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -4836,7 +4836,7 @@
       "gradedAt": "2026-11-24T08:00:39.162Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -4868,7 +4868,7 @@
       "gradedAt": "2026-11-24T08:00:39.163Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -16515,7 +16515,17 @@
         "snappedAt": "2026-11-28T13:48:11.974505Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 14.0,
+      "homeScore": 41.0,
+      "gradedAt": "2026-11-29T07:07:49.277814Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401858538",
+      "espnAway": "Purdue Boilermakers",
+      "espnHome": "Indiana Hoosiers"
     },
     {
       "pickKey": "m|159|purdue_at_indiana|DOG|away|ml",
@@ -16539,7 +16549,17 @@
       "tixFav": 86,
       "monFav": 93,
       "reason": "Tix 86% + $ 93% on fav",
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 14.0,
+      "homeScore": 41.0,
+      "gradedAt": "2026-11-29T07:07:49.278786Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401858538",
+      "espnAway": "Purdue Boilermakers",
+      "espnHome": "Indiana Hoosiers"
     },
     {
       "pickKey": "m|161|duke_at_wake_forest|DOG|away|spread",
@@ -17145,7 +17165,17 @@
         "snappedAt": "2026-11-28T13:48:11.989066Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "W",
+      "profit": 0.9524,
+      "awayScore": 47.0,
+      "homeScore": 49.0,
+      "gradedAt": "2026-11-29T07:07:49.559195Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final/2OT",
+      "espnEventId": "401856877",
+      "espnAway": "Kansas Jayhawks",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|189|kansas_at_oklahoma_state|DOG|away|ml",
@@ -17169,7 +17199,17 @@
       "tixFav": 76,
       "monFav": 71,
       "reason": "Tix 76% + $ 71% on fav",
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 47.0,
+      "homeScore": 49.0,
+      "gradedAt": "2026-11-29T07:07:49.561596Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final/2OT",
+      "espnEventId": "401856877",
+      "espnAway": "Kansas Jayhawks",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|193|kansas_state_at_iowa_state|DOG|away|spread",
@@ -17694,7 +17734,17 @@
         "snappedAt": "2026-11-28T13:48:12.000842Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T13:34:56.603Z"
+      "leanUpdatedAt": "2026-11-28T13:34:56.603Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 30.0,
+      "homeScore": 23.0,
+      "gradedAt": "2026-11-29T07:07:49.561791Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856757",
+      "espnAway": "Auburn Tigers",
+      "espnHome": "Alabama Crimson Tide"
     },
     {
       "pickKey": "m|225|auburn_at_alabama|FAV|home|ml",
@@ -17718,7 +17768,17 @@
       "tixFav": 40,
       "monFav": 38,
       "reason": "Tix 40% + $ 38% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T13:34:56.603Z"
+      "leanUpdatedAt": "2026-11-28T13:34:56.603Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 30.0,
+      "homeScore": 23.0,
+      "gradedAt": "2026-11-29T07:07:49.561979Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856757",
+      "espnAway": "Auburn Tigers",
+      "espnHome": "Alabama Crimson Tide"
     },
     {
       "pickKey": "m|231|jacksonville_state_at_delaware|DOG|away|spread",
@@ -17919,7 +17979,17 @@
         "snappedAt": "2026-11-28T13:48:12.005622Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 26.0,
+      "homeScore": 12.0,
+      "gradedAt": "2026-11-29T07:07:49.562119Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856765",
+      "espnAway": "Tennessee Volunteers",
+      "espnHome": "Vanderbilt Commodores"
     },
     {
       "pickKey": "m|235|tennessee_at_vanderbilt|DOG|home|ml",
@@ -17943,7 +18013,17 @@
       "tixFav": 83,
       "monFav": 87,
       "reason": "Tix 83% + $ 87% on fav",
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 26.0,
+      "homeScore": 12.0,
+      "gradedAt": "2026-11-29T07:07:49.562255Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856765",
+      "espnAway": "Tennessee Volunteers",
+      "espnHome": "Vanderbilt Commodores"
     },
     {
       "pickKey": "m|239|sacramento_st_at_hawaii|DOG|away|spread",
@@ -18045,7 +18125,17 @@
         "snappedAt": "2026-11-28T13:48:12.009270Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.892Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.892Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 14.0,
+      "homeScore": 20.0,
+      "gradedAt": "2026-11-29T07:07:50.056082Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401860929",
+      "espnAway": "San Diego State Aztecs",
+      "espnHome": "Washington State Cougars"
     },
     {
       "pickKey": "m|243|san_diego_state_at_washington_state|DOG|away|ml",
@@ -18084,7 +18174,17 @@
         "snappedAt": "2026-11-28T13:48:12.009836Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 14.0,
+      "homeScore": 20.0,
+      "gradedAt": "2026-11-29T07:07:50.058810Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401860929",
+      "espnAway": "San Diego State Aztecs",
+      "espnHome": "Washington State Cougars"
     },
     {
       "pickKey": "m|245|texas_state_at_utah_state|FAV|away|spread",
@@ -18123,7 +18223,17 @@
         "snappedAt": "2026-11-28T13:48:12.010244Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 31.0,
+      "homeScore": 37.0,
+      "gradedAt": "2026-11-29T07:07:50.060905Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401860928",
+      "espnAway": "Texas State Bobcats",
+      "espnHome": "Utah State Aggies"
     },
     {
       "pickKey": "m|245|texas_state_at_utah_state|FAV|away|ml",
@@ -18162,7 +18272,17 @@
         "snappedAt": "2026-11-28T13:48:12.010662Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 31.0,
+      "homeScore": 37.0,
+      "gradedAt": "2026-11-29T07:07:50.062973Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401860928",
+      "espnAway": "Texas State Bobcats",
+      "espnHome": "Utah State Aggies"
     },
     {
       "pickKey": "m|677|st_thomas_mn_at_princeton|FAV|away|spread",
@@ -18788,7 +18908,7 @@
       "gradedAt": "2026-11-28T23:00:29.048Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -18836,7 +18956,7 @@
       "gradedAt": "2026-11-28T23:00:29.050Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -18972,7 +19092,17 @@
         "snappedAt": "2026-11-28T13:48:12.043021Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:03:35.588Z"
+      "leanUpdatedAt": "2026-11-28T22:03:35.588Z",
+      "result": "W",
+      "profit": 0.9524,
+      "awayScore": 70.0,
+      "homeScore": 82.0,
+      "gradedAt": "2026-11-29T07:07:50.068182Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401927367",
+      "espnAway": "North Dakota State Bison",
+      "espnHome": "Drake Bulldogs"
     },
     {
       "pickKey": "m|733|north_dakota_state_at_drake|FAV|home|ml",
@@ -19011,7 +19141,17 @@
         "snappedAt": "2026-11-28T13:48:12.045499Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:03:35.588Z"
+      "leanUpdatedAt": "2026-11-28T22:03:35.588Z",
+      "result": "W",
+      "profit": 0.4695,
+      "awayScore": 70.0,
+      "homeScore": 82.0,
+      "gradedAt": "2026-11-29T07:07:50.073331Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401927367",
+      "espnAway": "North Dakota State Bison",
+      "espnHome": "Drake Bulldogs"
     },
     {
       "pickKey": "m|735|south_alabama_at_south_dakota_state|FAV|home|spread",
@@ -19050,7 +19190,17 @@
         "snappedAt": "2026-11-28T13:48:12.046884Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:18:10.402Z"
+      "leanUpdatedAt": "2026-11-28T14:18:10.402Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 82.0,
+      "homeScore": 72.0,
+      "gradedAt": "2026-11-29T07:07:50.078090Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401929413",
+      "espnAway": "South Alabama Jaguars",
+      "espnHome": "South Dakota State Jackrabbits"
     },
     {
       "pickKey": "m|735|south_alabama_at_south_dakota_state|FAV|home|ml",
@@ -19089,7 +19239,17 @@
         "snappedAt": "2026-11-28T13:48:12.048226Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:18:10.403Z"
+      "leanUpdatedAt": "2026-11-28T14:18:10.403Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 82.0,
+      "homeScore": 72.0,
+      "gradedAt": "2026-11-29T07:07:50.082905Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401929413",
+      "espnAway": "South Alabama Jaguars",
+      "espnHome": "South Dakota State Jackrabbits"
     },
     {
       "pickKey": "m|741|portland_state_at_southern_illinois|DOG|away|spread",
@@ -19128,7 +19288,17 @@
         "snappedAt": "2026-11-28T13:48:12.050298Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:09:10.416Z"
+      "leanUpdatedAt": "2026-11-28T14:09:10.416Z",
+      "result": "W",
+      "profit": 0.9174,
+      "awayScore": 85.0,
+      "homeScore": 80.0,
+      "gradedAt": "2026-11-29T07:07:50.085758Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920954",
+      "espnAway": "Portland State Vikings",
+      "espnHome": "Southern Illinois Salukis"
     },
     {
       "pickKey": "m|741|portland_state_at_southern_illinois|DOG|away|ml",
@@ -19167,7 +19337,17 @@
         "snappedAt": "2026-11-28T13:48:12.052376Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T14:09:10.417Z"
+      "leanUpdatedAt": "2026-11-28T14:09:10.417Z",
+      "result": "W",
+      "profit": 2.46,
+      "awayScore": 85.0,
+      "homeScore": 80.0,
+      "gradedAt": "2026-11-29T07:07:50.088570Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920954",
+      "espnAway": "Portland State Vikings",
+      "espnHome": "Southern Illinois Salukis"
     },
     {
       "pickKey": "m|745|california_at_minnesota|DOG|away|spread",
@@ -19206,7 +19386,17 @@
         "snappedAt": "2026-11-28T13:48:12.053978Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.894Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.894Z",
+      "result": "W",
+      "profit": 0.9709,
+      "awayScore": 66.0,
+      "homeScore": 54.0,
+      "gradedAt": "2026-11-29T07:07:50.091467Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401916308",
+      "espnAway": "California Golden Bears",
+      "espnHome": "Minnesota Golden Gophers"
     },
     {
       "pickKey": "m|745|california_at_minnesota|DOG|away|ml",
@@ -19245,7 +19435,17 @@
         "snappedAt": "2026-11-28T13:48:12.055559Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T22:41:13.894Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.894Z",
+      "result": "W",
+      "profit": 2.51,
+      "awayScore": 66.0,
+      "homeScore": 54.0,
+      "gradedAt": "2026-11-29T07:07:50.094344Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401916308",
+      "espnAway": "California Golden Bears",
+      "espnHome": "Minnesota Golden Gophers"
     },
     {
       "pickKey": "m|749|louisville_at_creighton|FAV|away|spread",
@@ -19269,7 +19469,17 @@
       "tixFav": 49,
       "monFav": 42,
       "reason": "Tix 49% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:55:57.377Z"
+      "leanUpdatedAt": "2026-11-28T21:55:57.377Z",
+      "result": "W",
+      "profit": 1.0,
+      "awayScore": 96.0,
+      "homeScore": 69.0,
+      "gradedAt": "2026-11-29T07:07:50.094405Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920536",
+      "espnAway": "Louisville Cardinals",
+      "espnHome": "Creighton Bluejays"
     },
     {
       "pickKey": "m|749|louisville_at_creighton|FAV|away|ml",
@@ -19293,7 +19503,17 @@
       "tixFav": 49,
       "monFav": 42,
       "reason": "Tix 49% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T21:55:57.377Z"
+      "leanUpdatedAt": "2026-11-28T21:55:57.377Z",
+      "result": "W",
+      "profit": 0.5747,
+      "awayScore": 96.0,
+      "homeScore": 69.0,
+      "gradedAt": "2026-11-29T07:07:50.094460Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920536",
+      "espnAway": "Louisville Cardinals",
+      "espnHome": "Creighton Bluejays"
     },
     {
       "pickKey": "m|15|winnipeg_at_new_jersey|FAV|home|ml",
@@ -19317,7 +19537,17 @@
       "tixFav": 16,
       "monFav": 33,
       "reason": "Tix 16% + $ 33% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T14:00:22.405Z"
+      "leanUpdatedAt": "2026-11-28T14:00:22.405Z",
+      "result": "W",
+      "profit": 0.5,
+      "awayScore": 1.0,
+      "homeScore": 2.0,
+      "gradedAt": "2026-11-29T07:07:50.327958Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892813",
+      "espnAway": "Winnipeg Jets",
+      "espnHome": "New Jersey Devils"
     },
     {
       "pickKey": "m|19|utah_at_dallas|FAV|home|ml",
@@ -19341,7 +19571,17 @@
       "tixFav": 20,
       "monFav": 41,
       "reason": "Tix 20% + $ 41% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T14:00:22.406Z"
+      "leanUpdatedAt": "2026-11-28T14:00:22.406Z",
+      "result": "W",
+      "profit": 0.6993,
+      "awayScore": 4.0,
+      "homeScore": 7.0,
+      "gradedAt": "2026-11-29T07:07:50.328414Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892819",
+      "espnAway": "Utah Mammoth",
+      "espnHome": "Dallas Stars"
     },
     {
       "pickKey": "m|23|san_jose_at_colorado|FAV|home|ml",
@@ -19364,7 +19604,17 @@
       "price": -234,
       "tixFav": 20,
       "monFav": 7,
-      "reason": "Tix 20% + $ 7% on fav (<50)"
+      "reason": "Tix 20% + $ 7% on fav (<50)",
+      "result": "W",
+      "profit": 0.4274,
+      "awayScore": 3.0,
+      "homeScore": 6.0,
+      "gradedAt": "2026-11-29T07:07:50.328891Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892820",
+      "espnAway": "San Jose Sharks",
+      "espnHome": "Colorado Avalanche"
     },
     {
       "pickKey": "m|739|st_joseph_s_at_monmouth|DOG|home|spread",
@@ -19403,7 +19653,17 @@
         "snappedAt": "2026-11-28T13:48:12.067002Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T21:35:59.362Z"
+      "leanUpdatedAt": "2026-11-28T21:35:59.362Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 79.0,
+      "homeScore": 68.0,
+      "gradedAt": "2026-11-29T07:07:50.331739Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920197",
+      "espnAway": "Saint Joseph's Hawks",
+      "espnHome": "Monmouth Hawks"
     },
     {
       "pickKey": "m|739|st_joseph_s_at_monmouth|DOG|home|ml",
@@ -19442,7 +19702,17 @@
         "snappedAt": "2026-11-28T13:48:12.068500Z",
         "frozen": false
       },
-      "leanUpdatedAt": "2026-11-28T21:35:59.362Z"
+      "leanUpdatedAt": "2026-11-28T21:35:59.362Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 79.0,
+      "homeScore": 68.0,
+      "gradedAt": "2026-11-29T07:07:50.334522Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920197",
+      "espnAway": "Saint Joseph's Hawks",
+      "espnHome": "Monmouth Hawks"
     },
     {
       "pickKey": "m|197|lsu_at_arkansas|FAV|away|spread",
@@ -19532,7 +19802,17 @@
       "tixFav": 22,
       "monFav": 49,
       "reason": "Tix 22% + $ 49% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T14:08:26.455Z"
+      "leanUpdatedAt": "2026-11-28T14:08:26.455Z",
+      "result": "W",
+      "profit": 0.5814,
+      "awayScore": 0.0,
+      "homeScore": 1.0,
+      "gradedAt": "2026-11-29T07:07:50.334738Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892814",
+      "espnAway": "Calgary Flames",
+      "espnHome": "New York Rangers"
     },
     {
       "pickKey": "m|209|sam_houston_state_at_florida_international|FAV|home|spread",
@@ -19620,7 +19900,17 @@
       "tixFav": 20,
       "monFav": 40,
       "reason": "Tix 20% + $ 40% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T14:44:44.408Z"
+      "leanUpdatedAt": "2026-11-28T14:44:44.408Z",
+      "result": "W",
+      "profit": 0.7143,
+      "awayScore": 4.0,
+      "homeScore": 5.0,
+      "gradedAt": "2026-11-29T07:07:50.335201Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892821",
+      "espnAway": "Anaheim Ducks",
+      "espnHome": "Los Angeles Kings"
     },
     {
       "pickKey": "m|547|orlando_at_washington|FAV|away|spread",
@@ -19710,7 +20000,17 @@
       "tixFav": 81,
       "monFav": 73,
       "reason": "Tix 81% + $ 73% on fav",
-      "leanUpdatedAt": "2026-11-28T22:41:13.895Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.895Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 2.0,
+      "gradedAt": "2026-11-29T07:07:50.335335Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892812",
+      "espnAway": "Nashville Predators",
+      "espnHome": "Detroit Red Wings"
     },
     {
       "pickKey": "m|211|new_mexico_state_at_middle_tennessee_st|DOG|away|spread",
@@ -19932,7 +20232,17 @@
       "tixFav": 22,
       "monFav": 41,
       "reason": "Tix 22% + $ 41% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 93.0,
+      "homeScore": 131.0,
+      "gradedAt": "2026-11-29T07:07:50.526187Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910050",
+      "espnAway": "Philadelphia 76ers",
+      "espnHome": "Houston Rockets"
     },
     {
       "pickKey": "m|555|philadelphia_at_houston|FAV|home|ml",
@@ -19956,7 +20266,17 @@
       "tixFav": 22,
       "monFav": 41,
       "reason": "Tix 22% + $ 41% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "W",
+      "profit": 0.2058,
+      "awayScore": 93.0,
+      "homeScore": 131.0,
+      "gradedAt": "2026-11-29T07:07:50.526459Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910050",
+      "espnAway": "Philadelphia 76ers",
+      "espnHome": "Houston Rockets"
     },
     {
       "pickKey": "m|689|ball_state_at_southern_indiana|DOG|home|spread",
@@ -20258,7 +20578,17 @@
       "tixFav": 14,
       "monFav": 25,
       "reason": "Tix 14% + $ 25% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.895Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.895Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 2.0,
+      "gradedAt": "2026-11-29T07:07:50.526611Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892812",
+      "espnAway": "Nashville Predators",
+      "espnHome": "Detroit Red Wings"
     },
     {
       "pickKey": "m|21|anaheim_at_los_angeles|FAV|home|spread",
@@ -20281,7 +20611,17 @@
       "price": 180,
       "tixFav": 20,
       "monFav": 40,
-      "reason": "Tix 20% + $ 40% on fav (<50)"
+      "reason": "Tix 20% + $ 40% on fav (<50)",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 4.0,
+      "homeScore": 5.0,
+      "gradedAt": "2026-11-29T07:07:50.527093Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892821",
+      "espnAway": "Anaheim Ducks",
+      "espnHome": "Los Angeles Kings"
     },
     {
       "pickKey": "m|119|tulane_at_south_florida|FAV|home|spread",
@@ -20370,7 +20710,17 @@
       "price": -102,
       "tixFav": 74,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav"
+      "reason": "Tix 74% + $ 76% on fav",
+      "result": "P",
+      "profit": 0.0,
+      "awayScore": 27.0,
+      "homeScore": 30.0,
+      "gradedAt": "2026-11-29T07:07:50.527621Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856874",
+      "espnAway": "Baylor Bears",
+      "espnHome": "Houston Cougars"
     },
     {
       "pickKey": "m|195|baylor_at_houston|DOG|away|ml",
@@ -20393,7 +20743,17 @@
       "price": 134,
       "tixFav": 74,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav"
+      "reason": "Tix 74% + $ 76% on fav",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 27.0,
+      "homeScore": 30.0,
+      "gradedAt": "2026-11-29T07:07:50.528124Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856874",
+      "espnAway": "Baylor Bears",
+      "espnHome": "Houston Cougars"
     },
     {
       "pickKey": "m|209|sam_houston_state_at_florida_international|DOG|away|spread",
@@ -20480,7 +20840,17 @@
       "price": -117,
       "tixFav": 9,
       "monFav": 23,
-      "reason": "Tix 9% + $ 23% on fav (<50)"
+      "reason": "Tix 9% + $ 23% on fav (<50)",
+      "result": "W",
+      "profit": 0.8547,
+      "awayScore": 2.0,
+      "homeScore": 1.0,
+      "gradedAt": "2026-11-29T07:07:50.528531Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892818",
+      "espnAway": "New York Islanders",
+      "espnHome": "Philadelphia Flyers"
     },
     {
       "pickKey": "m|683|robert_morris_at_northern_iowa|DOG|away|spread",
@@ -20568,7 +20938,17 @@
       "tixFav": 48,
       "monFav": 13,
       "reason": "Tix 48% + $ 13% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 107.0,
+      "homeScore": 108.0,
+      "gradedAt": "2026-11-29T07:07:50.528659Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910048",
+      "espnAway": "Indiana Pacers",
+      "espnHome": "Chicago Bulls"
     },
     {
       "pickKey": "m|553|indiana_at_chicago|FAV|away|ml",
@@ -20592,7 +20972,17 @@
       "tixFav": 48,
       "monFav": 13,
       "reason": "Tix 48% + $ 13% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.893Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.893Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 107.0,
+      "homeScore": 108.0,
+      "gradedAt": "2026-11-29T07:07:50.528784Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910048",
+      "espnAway": "Indiana Pacers",
+      "espnHome": "Chicago Bulls"
     },
     {
       "pickKey": "m|731|northern_arizona_at_cs_bakersfield|FAV|home|spread",
@@ -20680,7 +21070,17 @@
       "tixFav": 41,
       "monFav": 35,
       "reason": "Tix 41% + $ 35% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.895Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.895Z",
+      "result": "W",
+      "profit": 1.92,
+      "awayScore": 4.0,
+      "homeScore": 1.0,
+      "gradedAt": "2026-11-29T07:07:50.529108Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892817",
+      "espnAway": "Washington Capitals",
+      "espnHome": "St. Louis Blues"
     },
     {
       "pickKey": "m|9|washington_at_st_louis|FAV|away|ml",
@@ -20704,7 +21104,17 @@
       "tixFav": 33,
       "monFav": 33,
       "reason": "Tix 33% + $ 33% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:41:13.895Z"
+      "leanUpdatedAt": "2026-11-28T22:41:13.895Z",
+      "result": "W",
+      "profit": 0.8403,
+      "awayScore": 4.0,
+      "homeScore": 1.0,
+      "gradedAt": "2026-11-29T07:07:50.529421Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892817",
+      "espnAway": "Washington Capitals",
+      "espnHome": "St. Louis Blues"
     },
     {
       "pickKey": "m|19|utah_at_dallas|FAV|home|spread",
@@ -20727,7 +21137,17 @@
       "price": 173,
       "tixFav": 18,
       "monFav": 31,
-      "reason": "Tix 18% + $ 31% on fav (<50)"
+      "reason": "Tix 18% + $ 31% on fav (<50)",
+      "result": "W",
+      "profit": 1.73,
+      "awayScore": 4.0,
+      "homeScore": 7.0,
+      "gradedAt": "2026-11-29T07:07:50.529800Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892819",
+      "espnAway": "Utah Mammoth",
+      "espnHome": "Dallas Stars"
     },
     {
       "pickKey": "m|25|edmonton_at_seattle|DOG|home|ml",
@@ -20751,7 +21171,17 @@
       "tixFav": 71,
       "monFav": 97,
       "reason": "Tix 71% + $ 97% on fav",
-      "leanUpdatedAt": "2026-11-28T21:40:45.363Z"
+      "leanUpdatedAt": "2026-11-28T21:40:45.363Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 2.0,
+      "gradedAt": "2026-11-29T07:07:50.530296Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final/OT",
+      "espnEventId": "401892822",
+      "espnAway": "Edmonton Oilers",
+      "espnHome": "Seattle Kraken"
     },
     {
       "pickKey": "m|737|vmi_at_richmond|DOG|away|spread",
@@ -20775,7 +21205,17 @@
       "tixFav": 92,
       "monFav": 99,
       "reason": "Tix 92% + $ 99% on fav",
-      "leanUpdatedAt": "2026-11-28T22:26:23.444Z"
+      "leanUpdatedAt": "2026-11-28T22:26:23.444Z",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 87.0,
+      "homeScore": 89.0,
+      "gradedAt": "2026-11-29T07:07:50.534807Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911242",
+      "espnAway": "VMI Keydets",
+      "espnHome": "Richmond Spiders"
     },
     {
       "pickKey": "m|737|vmi_at_richmond|DOG|away|ml",
@@ -20799,7 +21239,17 @@
       "tixFav": 92,
       "monFav": 99,
       "reason": "Tix 92% + $ 99% on fav",
-      "leanUpdatedAt": "2026-11-28T22:26:23.444Z"
+      "leanUpdatedAt": "2026-11-28T22:26:23.444Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 87.0,
+      "homeScore": 89.0,
+      "gradedAt": "2026-11-29T07:07:50.539249Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911242",
+      "espnAway": "VMI Keydets",
+      "espnHome": "Richmond Spiders"
     },
     {
       "pickKey": "m|727|uc_irvine_at_seattle|DOG|away|spread",
@@ -20889,7 +21339,17 @@
       "tixFav": 14,
       "monFav": 46,
       "reason": "Tix 14% + $ 46% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:26:23.445Z"
+      "leanUpdatedAt": "2026-11-28T22:26:23.445Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 2.0,
+      "homeScore": 3.0,
+      "gradedAt": "2026-11-29T07:07:50.539504Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final/OT",
+      "espnEventId": "401892815",
+      "espnAway": "Toronto Maple Leafs",
+      "espnHome": "Pittsburgh Penguins"
     },
     {
       "pickKey": "m|7|toronto_at_pittsburgh|FAV|home|ml",
@@ -20913,7 +21373,17 @@
       "tixFav": 16,
       "monFav": 32,
       "reason": "Tix 16% + $ 32% on fav (<50)",
-      "leanUpdatedAt": "2026-11-28T22:26:23.445Z"
+      "leanUpdatedAt": "2026-11-28T22:26:23.445Z",
+      "result": "W",
+      "profit": 0.813,
+      "awayScore": 2.0,
+      "homeScore": 3.0,
+      "gradedAt": "2026-11-29T07:07:50.539739Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final/OT",
+      "espnEventId": "401892815",
+      "espnAway": "Toronto Maple Leafs",
+      "espnHome": "Pittsburgh Penguins"
     },
     {
       "pickKey": "m|743|utah_tech_at_santa_clara|DOG|away|spread",
@@ -20937,7 +21407,17 @@
       "tixFav": 85,
       "monFav": 90,
       "reason": "Tix 85% + $ 90% on fav",
-      "leanUpdatedAt": "2026-11-28T22:59:47.305Z"
+      "leanUpdatedAt": "2026-11-28T22:59:47.305Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 52.0,
+      "homeScore": 79.0,
+      "gradedAt": "2026-11-29T07:07:50.542657Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401917550",
+      "espnAway": "Utah Tech Trailblazers",
+      "espnHome": "Santa Clara Broncos"
     },
     {
       "pickKey": "m|203|arizona_state_at_arizona|DOG|away|spread",
@@ -20961,7 +21441,17 @@
       "tixFav": 73,
       "monFav": 81,
       "reason": "Tix 73% + $ 81% on fav",
-      "leanUpdatedAt": "2026-11-28T23:38:35.005Z"
+      "leanUpdatedAt": "2026-11-28T23:38:35.005Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 21.0,
+      "homeScore": 42.0,
+      "gradedAt": "2026-11-29T07:07:50.543139Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856873",
+      "espnAway": "Arizona State Sun Devils",
+      "espnHome": "Arizona Wildcats"
     },
     {
       "pickKey": "m|203|arizona_state_at_arizona|DOG|away|ml",
@@ -20985,7 +21475,17 @@
       "tixFav": 73,
       "monFav": 81,
       "reason": "Tix 73% + $ 81% on fav",
-      "leanUpdatedAt": "2026-11-28T23:38:35.005Z"
+      "leanUpdatedAt": "2026-11-28T23:38:35.005Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 21.0,
+      "homeScore": 42.0,
+      "gradedAt": "2026-11-29T07:07:50.543608Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401856873",
+      "espnAway": "Arizona State Sun Devils",
+      "espnHome": "Arizona Wildcats"
     },
     {
       "pickKey": "m|747|loyola_marymount_at_uc_san_diego|FAV|home|spread",
@@ -21009,7 +21509,17 @@
       "tixFav": 33,
       "monFav": 16,
       "reason": "Tix 33% + $ 16% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T00:01:29.254Z"
+      "leanUpdatedAt": "2026-11-29T00:01:29.254Z",
+      "result": "W",
+      "profit": 0.9346,
+      "awayScore": 77.0,
+      "homeScore": 84.0,
+      "gradedAt": "2026-11-29T07:07:50.546940Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401917551",
+      "espnAway": "Loyola Marymount Lions",
+      "espnHome": "UC San Diego Tritons"
     },
     {
       "pickKey": "m|747|loyola_marymount_at_uc_san_diego|FAV|home|ml",
@@ -21033,7 +21543,17 @@
       "tixFav": 33,
       "monFav": 16,
       "reason": "Tix 33% + $ 16% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T00:01:29.254Z"
+      "leanUpdatedAt": "2026-11-29T00:01:29.254Z",
+      "result": "W",
+      "profit": 0.7752,
+      "awayScore": 77.0,
+      "homeScore": 84.0,
+      "gradedAt": "2026-11-29T07:07:50.550228Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401917551",
+      "espnAway": "Loyola Marymount Lions",
+      "espnHome": "UC San Diego Tritons"
     },
     {
       "pickKey": "m|23|san_jose_at_colorado|DOG|away|spread",
@@ -21057,7 +21577,17 @@
       "tixFav": 71,
       "monFav": 75,
       "reason": "Tix 71% + $ 75% on fav",
-      "leanUpdatedAt": "2026-11-29T00:44:25.204Z"
+      "leanUpdatedAt": "2026-11-29T00:44:25.204Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 6.0,
+      "gradedAt": "2026-11-29T07:07:50.550694Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892820",
+      "espnAway": "San Jose Sharks",
+      "espnHome": "Colorado Avalanche"
     }
   ]
 }
