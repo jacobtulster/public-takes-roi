@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:00:04.539Z",
+  "updatedAt": "2026-11-29T14:00:17.142Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23806,6 +23806,52 @@
       "tixFav": 44,
       "monFav": 26,
       "reason": "Tix 44% + $ 26% on fav (<50)"
+    },
+    {
+      "pickKey": "m|843|morehead_state_at_east_tennessee_st|DOG|away|spread",
+      "matchupId": "843|morehead_state_at_east_tennessee_st|DOG|away|spread",
+      "loggedAt": "2026-11-29T14:00:12.803Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "Morehead State",
+      "home": "East Tennessee St.",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 843,
+      "takeRole": "DOG",
+      "takeTeam": "Morehead State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 13.5,
+      "price": -117,
+      "tixFav": 75,
+      "monFav": 82,
+      "reason": "Tix 75% + $ 82% on fav"
+    },
+    {
+      "pickKey": "m|843|morehead_state_at_east_tennessee_st|DOG|away|ml",
+      "matchupId": "843|morehead_state_at_east_tennessee_st|DOG|away|ml",
+      "loggedAt": "2026-11-29T14:00:12.803Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "Morehead State",
+      "home": "East Tennessee St.",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 843,
+      "takeRole": "DOG",
+      "takeTeam": "Morehead State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 669,
+      "price": 669,
+      "tixFav": 75,
+      "monFav": 82,
+      "reason": "Tix 75% + $ 82% on fav"
     }
   ]
 }
