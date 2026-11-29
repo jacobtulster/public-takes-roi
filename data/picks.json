@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:50:07.473Z",
+  "updatedAt": "2026-11-29T22:04:35.299Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -22948,9 +22948,9 @@
       "line": -6,
       "price": -105,
       "tixFav": 44,
-      "monFav": 42,
-      "reason": "Tix 44% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T21:46:27.888Z"
+      "monFav": 40,
+      "reason": "Tix 44% + $ 40% on fav (<50)",
+      "leanUpdatedAt": "2026-11-29T22:01:04.365Z"
     },
     {
       "pickKey": "m|269|las_vegas_at_cleveland|FAV|home|ml",
@@ -22972,9 +22972,9 @@
       "line": -237,
       "price": -237,
       "tixFav": 44,
-      "monFav": 42,
-      "reason": "Tix 44% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T21:46:27.888Z"
+      "monFav": 40,
+      "reason": "Tix 44% + $ 40% on fav (<50)",
+      "leanUpdatedAt": "2026-11-29T22:01:04.365Z"
     },
     {
       "pickKey": "m|275|washington_at_arizona|DOG|home|spread",
@@ -23692,10 +23692,10 @@
       "market": "spread",
       "line": 3.5,
       "price": -101,
-      "tixFav": 73,
-      "monFav": 86,
-      "reason": "Tix 73% + $ 86% on fav",
-      "leanUpdatedAt": "2026-11-29T21:46:27.888Z"
+      "tixFav": 74,
+      "monFav": 87,
+      "reason": "Tix 74% + $ 87% on fav",
+      "leanUpdatedAt": "2026-11-29T21:56:36.845Z"
     },
     {
       "pickKey": "m|563|denver_at_toronto|DOG|home|ml",
@@ -23716,10 +23716,10 @@
       "market": "ml",
       "line": 146,
       "price": 146,
-      "tixFav": 73,
-      "monFav": 86,
-      "reason": "Tix 73% + $ 86% on fav",
-      "leanUpdatedAt": "2026-11-29T21:46:27.889Z"
+      "tixFav": 74,
+      "monFav": 87,
+      "reason": "Tix 74% + $ 87% on fav",
+      "leanUpdatedAt": "2026-11-29T21:56:36.845Z"
     },
     {
       "pickKey": "m|565|orlando_at_detroit|DOG|away|spread",
@@ -24398,7 +24398,16 @@
       "tixFav": 80,
       "monFav": 89,
       "reason": "Tix 80% + $ 89% on fav",
-      "leanUpdatedAt": "2026-11-29T16:28:04.424Z"
+      "leanUpdatedAt": "2026-11-29T16:28:04.424Z",
+      "result": "W",
+      "profit": 0.9901,
+      "awayScore": 76,
+      "homeScore": 85,
+      "gradedAt": "2026-11-29T21:56:20.929Z",
+      "gradeSource": "espn",
+      "espnEventId": "401926869",
+      "espnAway": "Milwaukee Panthers",
+      "espnHome": "Oregon State Beavers"
     },
     {
       "pickKey": "m|821|utah_state_at_new_mexico|FAV|home|spread",
@@ -24465,6 +24474,54 @@
       "espnEventId": "401924898",
       "espnAway": "Utah State Aggies",
       "espnHome": "New Mexico Lobos"
+    },
+    {
+      "pickKey": "m|851|drake_at_north_texas|DOG|away|spread",
+      "matchupId": "851|drake_at_north_texas|DOG|away|spread",
+      "loggedAt": "2026-11-29T21:56:36.845Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "Drake",
+      "home": "North Texas",
+      "kick": "18:30",
+      "startAt": "2026-11-29T23:30:00.000Z",
+      "gameNumber": 851,
+      "takeRole": "DOG",
+      "takeTeam": "Drake",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -105,
+      "tixFav": 74,
+      "monFav": 92,
+      "reason": "Tix 74% + $ 92% on fav",
+      "leanUpdatedAt": "2026-11-29T22:01:04.366Z"
+    },
+    {
+      "pickKey": "m|851|drake_at_north_texas|DOG|away|ml",
+      "matchupId": "851|drake_at_north_texas|DOG|away|ml",
+      "loggedAt": "2026-11-29T21:56:36.845Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "Drake",
+      "home": "North Texas",
+      "kick": "18:30",
+      "startAt": "2026-11-29T23:30:00.000Z",
+      "gameNumber": 851,
+      "takeRole": "DOG",
+      "takeTeam": "Drake",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -100,
+      "price": -100,
+      "tixFav": 74,
+      "monFav": 92,
+      "reason": "Tix 74% + $ 92% on fav",
+      "leanUpdatedAt": "2026-11-29T22:01:04.366Z"
     }
   ]
 }
