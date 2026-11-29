@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:36:34.550Z",
+  "updatedAt": "2026-11-29T00:40:14.630Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -21016,6 +21016,29 @@
       "monFav": 16,
       "reason": "Tix 33% + $ 16% on fav (<50)",
       "leanUpdatedAt": "2026-11-29T00:01:29.254Z"
+    },
+    {
+      "pickKey": "m|23|san_jose_at_colorado|DOG|away|spread",
+      "matchupId": "23|san_jose_at_colorado|DOG|away|spread",
+      "loggedAt": "2026-11-29T00:40:11.062Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, November 28th",
+      "away": "San Jose",
+      "home": "Colorado",
+      "kick": "21:07",
+      "startAt": "2026-11-29T02:07:00.000Z",
+      "gameNumber": 23,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -124,
+      "tixFav": 71,
+      "monFav": 73,
+      "reason": "Tix 71% + $ 73% on fav"
     }
   ]
 }
