@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:01:02.320Z",
+  "updatedAt": "2026-11-29T15:01:32.676Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24008,6 +24008,52 @@
       "tixFav": 75,
       "monFav": 75,
       "reason": "Tix 75% + $ 75% on fav"
+    },
+    {
+      "pickKey": "m|27|minnesota_at_chicago|DOG|home|spread",
+      "matchupId": "27|minnesota_at_chicago|DOG|home|spread",
+      "loggedAt": "2026-11-29T15:01:28.823Z",
+      "sport": "NHL",
+      "league": "NHL - Sunday, November 29th",
+      "away": "Minnesota",
+      "home": "Chicago",
+      "kick": "14:07",
+      "startAt": "2026-11-29T19:07:00.000Z",
+      "gameNumber": 27,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -122,
+      "tixFav": 70,
+      "monFav": 99,
+      "reason": "Tix 70% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|27|minnesota_at_chicago|DOG|home|ml",
+      "matchupId": "27|minnesota_at_chicago|DOG|home|ml",
+      "loggedAt": "2026-11-29T15:01:28.823Z",
+      "sport": "NHL",
+      "league": "NHL - Sunday, November 29th",
+      "away": "Minnesota",
+      "home": "Chicago",
+      "kick": "14:07",
+      "startAt": "2026-11-29T19:07:00.000Z",
+      "gameNumber": 27,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 219,
+      "price": 219,
+      "tixFav": 70,
+      "monFav": 99,
+      "reason": "Tix 70% + $ 99% on fav"
     }
   ]
 }
