@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:02:56.494Z",
+  "updatedAt": "2026-11-29T15:03:04.445Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24054,6 +24054,52 @@
       "tixFav": 70,
       "monFav": 99,
       "reason": "Tix 70% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|847|william_mary_at_james_madison|DOG|away|spread",
+      "matchupId": "847|william_mary_at_james_madison|DOG|away|spread",
+      "loggedAt": "2026-11-29T15:03:00.829Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "William & Mary",
+      "home": "James Madison",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 847,
+      "takeRole": "DOG",
+      "takeTeam": "William & Mary",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7,
+      "price": -111,
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|847|william_mary_at_james_madison|DOG|away|ml",
+      "matchupId": "847|william_mary_at_james_madison|DOG|away|ml",
+      "loggedAt": "2026-11-29T15:03:00.830Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "William & Mary",
+      "home": "James Madison",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 847,
+      "takeRole": "DOG",
+      "takeTeam": "William & Mary",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 237,
+      "price": 237,
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav"
     }
   ]
 }
