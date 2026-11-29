@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:09:32.600Z",
+  "updatedAt": "2026-11-29T14:09:44.297Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23156,14 +23156,15 @@
       "takeRole": "FAV",
       "takeTeam": "Green Bay",
       "takeSide": "home",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "spread",
       "line": -9.5,
       "price": -114,
       "tixFav": 43,
       "monFav": 20,
-      "reason": "Tix 43% + $ 20% on fav (<50)"
+      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-11-29T14:09:40.808Z"
     },
     {
       "pickKey": "m|823|north_dakota_at_green_bay|FAV|home|ml",
@@ -23179,14 +23180,15 @@
       "takeRole": "FAV",
       "takeTeam": "Green Bay",
       "takeSide": "home",
-      "ocLean": "none",
-      "bucket": "fav_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
       "market": "ml",
       "line": -470,
       "price": -470,
       "tixFav": 43,
       "monFav": 20,
-      "reason": "Tix 43% + $ 20% on fav (<50)"
+      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-11-29T14:09:40.808Z"
     },
     {
       "pickKey": "m|827|davidson_at_florida_atlantic|FAV|away|spread",
