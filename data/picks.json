@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:20:03.317Z",
+  "updatedAt": "2026-11-29T21:25:39.826Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -23431,10 +23431,10 @@
       "market": "spread",
       "line": 1.5,
       "price": 105,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 99,
-      "reason": "Tix 90% + $ 99% on fav",
-      "leanUpdatedAt": "2026-11-29T21:15:35.528Z"
+      "reason": "Tix 91% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T21:07:40.919Z"
     },
     {
       "pickKey": "m|29|vancouver_at_boston|DOG|away|ml",
@@ -23455,10 +23455,10 @@
       "market": "ml",
       "line": 262,
       "price": 262,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 99,
-      "reason": "Tix 90% + $ 99% on fav",
-      "leanUpdatedAt": "2026-11-29T21:15:35.528Z"
+      "reason": "Tix 91% + $ 99% on fav",
+      "leanUpdatedAt": "2026-11-29T21:07:40.919Z"
     },
     {
       "pickKey": "m|557|boston_at_san_antonio|FAV|home|spread",
@@ -23563,7 +23563,16 @@
       "tixFav": 43,
       "monFav": 43,
       "reason": "Tix 43% + $ 43% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T17:59:13.484Z"
+      "leanUpdatedAt": "2026-11-29T17:59:13.484Z",
+      "result": "W",
+      "profit": 0.9091,
+      "awayScore": 23,
+      "homeScore": 12,
+      "gradedAt": "2026-11-29T21:25:17.793Z",
+      "gradeSource": "espn",
+      "espnEventId": "401873089",
+      "espnAway": "New York Jets",
+      "espnHome": "Miami Dolphins"
     },
     {
       "pickKey": "m|271|n_y_jets_at_miami|FAV|away|ml",
@@ -23587,7 +23596,16 @@
       "tixFav": 43,
       "monFav": 43,
       "reason": "Tix 43% + $ 43% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T17:59:13.485Z"
+      "leanUpdatedAt": "2026-11-29T17:59:13.485Z",
+      "result": "W",
+      "profit": 0.3745,
+      "awayScore": 23,
+      "homeScore": 12,
+      "gradedAt": "2026-11-29T21:25:17.795Z",
+      "gradeSource": "espn",
+      "espnEventId": "401873089",
+      "espnAway": "New York Jets",
+      "espnHome": "Miami Dolphins"
     },
     {
       "pickKey": "m|559|l_a_lakers_at_memphis|DOG|home|spread",
@@ -24368,7 +24386,16 @@
       "tixFav": 46,
       "monFav": 3,
       "reason": "Tix 46% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T17:31:56.007Z"
+      "leanUpdatedAt": "2026-11-29T17:31:56.007Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 71,
+      "homeScore": 77,
+      "gradedAt": "2026-11-29T21:25:29.861Z",
+      "gradeSource": "espn",
+      "espnEventId": "401924898",
+      "espnAway": "Utah State Aggies",
+      "espnHome": "New Mexico Lobos"
     },
     {
       "pickKey": "m|821|utah_state_at_new_mexico|FAV|home|ml",
@@ -24392,7 +24419,16 @@
       "tixFav": 46,
       "monFav": 3,
       "reason": "Tix 46% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-11-29T17:31:56.007Z"
+      "leanUpdatedAt": "2026-11-29T17:31:56.007Z",
+      "result": "W",
+      "profit": 0.9009,
+      "awayScore": 71,
+      "homeScore": 77,
+      "gradedAt": "2026-11-29T21:25:29.861Z",
+      "gradeSource": "espn",
+      "espnEventId": "401924898",
+      "espnAway": "Utah State Aggies",
+      "espnHome": "New Mexico Lobos"
     }
   ]
 }
