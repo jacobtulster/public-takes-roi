@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:13:54.052Z",
+  "updatedAt": "2026-11-29T15:14:06.087Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24100,6 +24100,52 @@
       "tixFav": 75,
       "monFav": 99,
       "reason": "Tix 75% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|845|utsa_at_siu_edwardsville|FAV|home|spread",
+      "matchupId": "845|utsa_at_siu_edwardsville|FAV|home|spread",
+      "loggedAt": "2026-11-29T15:14:02.805Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "UTSA",
+      "home": "SIU Edwardsville",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "FAV",
+      "takeTeam": "SIU Edwardsville",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -2,
+      "price": -104,
+      "tixFav": 40,
+      "monFav": 42,
+      "reason": "Tix 40% + $ 42% on fav (<50)"
+    },
+    {
+      "pickKey": "m|845|utsa_at_siu_edwardsville|FAV|home|ml",
+      "matchupId": "845|utsa_at_siu_edwardsville|FAV|home|ml",
+      "loggedAt": "2026-11-29T15:14:02.805Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, November 29th",
+      "away": "UTSA",
+      "home": "SIU Edwardsville",
+      "kick": "16:00",
+      "startAt": "2026-11-29T21:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "FAV",
+      "takeTeam": "SIU Edwardsville",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -126,
+      "price": -126,
+      "tixFav": 40,
+      "monFav": 42,
+      "reason": "Tix 40% + $ 42% on fav (<50)"
     }
   ]
 }
