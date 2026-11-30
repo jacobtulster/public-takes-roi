@@ -1096,11 +1096,19 @@
               : 'ESPN'
             : p.lineSource || p.lineBook || '';
         const lean = fmtLeanMeta(p);
+        const league = p.league || p.sport || '';
         return (
-          `<tr>` +
+          `<tr class="pick-row">` +
           `<td class="col-start">${escapeHtml(start.main)}${start.sub ? `<div class="meta">${escapeHtml(start.sub)}</div>` : ''}</td>` +
-          `<td class="col-matchup">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}<div class="meta">${escapeHtml(p.league || p.sport || '')}</div></td>` +
-          `<td class="col-pick"><span class="pill ${rolePill}">${escapeHtml(role || '—')}</span> ${escapeHtml(p.takeTeam || p.takeSide || '')}` +
+          `<td class="col-matchup">` +
+          `<span class="matchup-teams">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}</span>` +
+          `<div class="meta matchup-meta">` +
+          `<span class="start-inline">${escapeHtml(start.main)}</span>` +
+          `${league ? `<span class="league-inline">${escapeHtml(league)}</span>` : ''}` +
+          `</div></td>` +
+          `<td class="col-pick"><span class="pill ${rolePill}">${escapeHtml(role || '—')}</span> ` +
+          `<span class="pick-team">${escapeHtml(p.takeTeam || p.takeSide || '')}</span> ` +
+          `<span class="line-inline">${escapeHtml(line)}</span>` +
           `<div class="meta pick-sub"><span class="pill ${mktPill}">${marketLabel(mkt)}</span> · ${lean}</div></td>` +
           `<td class="col-line">${escapeHtml(line)}${src ? `<div class="meta">${escapeHtml(src)}</div>` : ''}</td>` +
           `<td class="col-result"><span class="pill ${resPill}">${r || 'OPEN'}</span>` +
