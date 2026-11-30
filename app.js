@@ -21,6 +21,8 @@
   let chart;
   let activeCard = 'all';
   let activeMarket = 'spread'; // ATS book by default; ML is a separate ledger
+  /** Table slate: today (ET) vs prior-day results archive. */
+  let activeSlate = 'today';
   /** Table sort: 'start' | 'rank' | 'novigRank' | 'combinedRank'. */
   let tableSort = { key: 'start', dir: 'asc' };
   /** Which liquidity columns to show: both | 4c | novig */
@@ -712,8 +714,28 @@
     return true;
   }
 
+  /** ET slate day for the pick; falls back to loggedAt when start is missing. */
+  function pickSlateDayKey(pick) {
+    return pickEtDayKey(pick);
+  }
+
+  function matchesSlate(pick) {
+    const todayKey = etDateKey(Date.now());
+    const day = pickSlateDayKey(pick);
+    if (activeSlate === 'results') {
+      // Prior days only — keeps the Today tab as the live slate.
+      if (!day) return false;
+      return day < todayKey;
+    }
+    // Today: same ET calendar day, or undated open picks still in play.
+    if (day) return day === todayKey;
+    const r = String(pick.result || '').toUpperCase();
+    return r !== 'W' && r !== 'L' && r !== 'P';
+  }
+
   function matchesFilter(pick) {
     if (marketOf(pick) !== activeMarket) return false;
+    if (!matchesSlate(pick)) return false;
     const bucket = $('#filter-bucket').value;
     const result = $('#filter-result').value;
     if (bucket === 'fav' || bucket === 'dog') {
@@ -723,6 +745,34 @@
     if (result === 'open' && (r === 'W' || r === 'L' || r === 'P')) return false;
     if (result && result !== 'open' && r !== result) return false;
     return true;
+  }
+
+  function renderSlateTabs() {
+    const root = $('#slate-tabs');
+    if (!root) return;
+    const marketPicks = picksForMarket(activeMarket);
+    const todayKey = etDateKey(Date.now());
+    let todayN = 0;
+    let resultsN = 0;
+    marketPicks.forEach((p) => {
+      const day = pickSlateDayKey(p);
+      if (day && day < todayKey) resultsN++;
+      else if (day === todayKey) todayN++;
+      else {
+        const r = String(p.result || '').toUpperCase();
+        if (r === 'W' || r === 'L' || r === 'P') resultsN++;
+        else todayN++;
+      }
+    });
+    const todayEl = $('#slate-count-today');
+    const resultsEl = $('#slate-count-results');
+    if (todayEl) todayEl.textContent = String(todayN);
+    if (resultsEl) resultsEl.textContent = String(resultsN);
+    root.querySelectorAll('[data-slate]').forEach((el) => {
+      const on = el.getAttribute('data-slate') === activeSlate;
+      el.classList.toggle('is-active', on);
+      el.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
   }
 
   function syncSignalFilterTabs() {
@@ -892,10 +942,17 @@
     $('#picks-empty').hidden = rows.length > 0;
     const empty = $('#picks-empty');
     if (empty) {
-      empty.textContent =
-        activeMarket === 'ml'
-          ? 'No moneyline takes yet — ML is tracked separately from ATS when OddsLogic logs an ML take.'
-          : 'No ATS picks yet — configure the OddsLogic userscript sync, then refresh.';
+      if (activeSlate === 'results') {
+        empty.textContent =
+          activeMarket === 'ml'
+            ? 'No prior-day moneyline results yet.'
+            : 'No prior-day ATS results yet.';
+      } else {
+        empty.textContent =
+          activeMarket === 'ml'
+            ? 'No moneyline takes on today’s ET slate.'
+            : 'No ATS picks on today’s ET slate — older graded games are under Results.';
+      }
     }
     body.innerHTML = rows
       .map((p) => {
@@ -1335,8 +1392,14 @@
     const chartTitle = $('#chart-title');
     if (chartTitle) chartTitle.textContent = `${marketLabel(activeMarket)} $ equity`;
     const picksTitle = $('#picks-title');
-    if (picksTitle) picksTitle.textContent = `${marketLabel(activeMarket)} picks`;
+    if (picksTitle) {
+      picksTitle.textContent =
+        activeSlate === 'results'
+          ? `${marketLabel(activeMarket)} results`
+          : `${marketLabel(activeMarket)} today`;
+    }
     renderMarketTabs();
+    renderSlateTabs();
     renderDayStats();
     renderCards(aggs);
     renderChart();
@@ -1806,6 +1869,22 @@
     activeCard = $('#chart-bucket').value;
     renderAll();
   });
+  const slateRoot = $('#slate-tabs');
+  if (slateRoot) {
+    slateRoot.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-slate]');
+      if (!btn) return;
+      const next = btn.getAttribute('data-slate');
+      if (!next || next === activeSlate) return;
+      activeSlate = next;
+      // Today: upcoming-first. Results archive: newest prior days first.
+      tableSort = {
+        key: 'start',
+        dir: activeSlate === 'results' ? 'desc' : 'asc',
+      };
+      renderAll();
+    });
+  }
   ['filter-bucket', 'filter-result'].forEach((id) => {
     $('#' + id).addEventListener('input', () => {
       renderTable();

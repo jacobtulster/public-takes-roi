@@ -54,6 +54,14 @@
           <div class="toolbar toolbar-picks">
             <div class="toolbar-row toolbar-row-stats">
               <h2 id="picks-title">ATS picks</h2>
+              <div class="slate-tabs" id="slate-tabs" role="tablist" aria-label="Slate view">
+                <button type="button" class="slate-tab is-active" data-slate="today" role="tab" aria-selected="true">
+                  Today<span class="slate-count" id="slate-count-today">0</span>
+                </button>
+                <button type="button" class="slate-tab" data-slate="results" role="tab" aria-selected="false">
+                  Results<span class="slate-count" id="slate-count-results">0</span>
+                </button>
+              </div>
               <div class="day-stats" id="day-stats" aria-label="Today, yesterday, week, and favourable-dog records">
                 <span class="day-stat" title="Today W-P-L · $ (ET)">
                   <span class="day-label">Today</span>
