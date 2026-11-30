@@ -363,6 +363,15 @@ select:hover {
   white-space: nowrap;
 }
 
+.day-stat-favdog {
+  border-color: color-mix(in srgb, var(--dog, #f0a35e) 40%, var(--line));
+  background: color-mix(in srgb, var(--dog, #f0a35e) 10%, var(--bg1));
+}
+
+.day-stat-favdog .day-label {
+  color: var(--dog, #f0a35e);
+}
+
 .day-label {
   color: var(--muted);
   font-weight: 600;

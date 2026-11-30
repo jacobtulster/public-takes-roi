@@ -233,17 +233,27 @@
     return a;
   }
 
-  /** Always-visible Today / Yesterday / Week W-P-L + $ for the active book. */
+  /** Favourable-dog picks only (dog + favorable lean) within a market book. */
+  function favDogPicks(picks) {
+    return (picks || []).filter((p) => bucketKeysFor(p).includes('dog_favorable'));
+  }
+
+  /** Always-visible Today / Yesterday / Week W-P-L + $ for the active book,
+   *  plus favourable-dog W-P-L for today and the last 7 ET days. */
   function renderDayStats() {
     const root = $('#day-stats');
     if (!root) return;
     const picks = picksForMarket(activeMarket);
+    const favDogs = favDogPicks(picks);
     const todayKey = etDateKey(Date.now());
     const yestKey = etYesterdayKey();
     const weekStart = etWeekStartKey();
+    const last7Start = shiftEtDayKey(todayKey, -6);
     const today = summarizeDay(picks, todayKey);
     const yest = summarizeDay(picks, yestKey);
     const week = summarizeRange(picks, weekStart, todayKey);
+    const fdToday = summarizeDay(favDogs, todayKey);
+    const fd7 = summarizeRange(favDogs, last7Start, todayKey);
     const paint = (prefix, agg) => {
       const rec = root.querySelector(`#${prefix}-record`);
       const dol = root.querySelector(`#${prefix}-dollars`);
@@ -256,10 +266,14 @@
     paint('day-today', today);
     paint('day-yest', yest);
     paint('day-week', week);
+    paint('day-favdog-today', fdToday);
+    paint('day-favdog-7d', fd7);
     root.title =
       `${marketLabel(activeMarket)} · Today ${fmtRecord(today)} ${fmtDollars(today.profit)}` +
       ` · Yesterday ${fmtRecord(yest)} ${fmtDollars(yest.profit)}` +
-      ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)`;
+      ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)` +
+      ` · Fav dog today ${fmtRecord(fdToday)}` +
+      ` · Fav dog 7d ${fmtRecord(fd7)}`;
   }
 
   function trustAgg(venue) {
