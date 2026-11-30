@@ -274,8 +274,8 @@
       `${marketLabel(activeMarket)} · Today ${fmtRecord(today)} ${fmtDollars(today.profit)}` +
       ` · Yesterday ${fmtRecord(yest)} ${fmtDollars(yest.profit)}` +
       ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)` +
-      ` · Fav dog today ${fmtRecord(fdToday)}` +
-      ` · Fav dog 7d ${fmtRecord(fd7)}`;
+      ` · Fav dog today ${fmtRecord(fdToday)} ${fmtDollars(fdToday.profit)}` +
+      ` · Fav dog 7d ${fmtRecord(fd7)} ${fmtDollars(fd7.profit)}`;
   }
 
   function trustAgg(venue) {
