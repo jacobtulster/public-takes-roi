@@ -81,18 +81,30 @@
                   <span class="day-sep">·</span>
                   <span class="day-dollars" id="day-week-dollars">$0</span>
                 </span>
-                <span class="day-stat day-stat-favdog" title="Favourable dogs today · W-P-L · $ (ET)">
-                  <span class="day-label">FD today</span>
+                <button
+                  type="button"
+                  class="day-stat day-stat-favdog day-stat-btn"
+                  id="day-favdog-today"
+                  data-fd="today"
+                  title="Favorable dogs today · W-P-L · $ (ET) — click for pick list"
+                >
+                  <span class="day-label">Favorable dog today</span>
                   <span class="day-record" id="day-favdog-today-record">0-0-0</span>
                   <span class="day-sep">·</span>
                   <span class="day-dollars" id="day-favdog-today-dollars">$0</span>
-                </span>
-                <span class="day-stat day-stat-favdog" title="Favourable dogs last 7 days · W-P-L · $ (ET)">
-                  <span class="day-label">FD 7d</span>
+                </button>
+                <button
+                  type="button"
+                  class="day-stat day-stat-favdog day-stat-btn"
+                  id="day-favdog-7d"
+                  data-fd="7d"
+                  title="Favorable dogs last 7 days · W-P-L · $ (ET) — click for pick list"
+                >
+                  <span class="day-label">Favorable dog 7d</span>
                   <span class="day-record" id="day-favdog-7d-record">0-0-0</span>
                   <span class="day-sep">·</span>
                   <span class="day-dollars" id="day-favdog-7d-dollars">$0</span>
-                </span>
+                </button>
               </div>
             </div>
             <div class="toolbar-row toolbar-row-filters">
@@ -132,6 +144,27 @@
             No ATS picks yet — configure the OddsLogic userscript sync, then refresh.
           </div>
         </section>
+      </div>
+    </div>
+
+    <div class="fd-modal" id="fd-modal" hidden>
+      <div class="fd-modal-backdrop" data-fd-close tabindex="-1" aria-hidden="true"></div>
+      <div
+        class="fd-modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="fd-modal-title"
+      >
+        <div class="fd-modal-head">
+          <div class="fd-modal-head-text">
+            <h3 id="fd-modal-title">Favorable dogs</h3>
+            <p class="fd-modal-sub" id="fd-modal-sub"></p>
+          </div>
+          <button type="button" class="fd-modal-close" id="fd-modal-close" aria-label="Close">
+            ×
+          </button>
+        </div>
+        <div class="fd-modal-body" id="fd-modal-body"></div>
       </div>
     </div>
   </body>

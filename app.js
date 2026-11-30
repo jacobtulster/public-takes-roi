@@ -240,6 +240,124 @@
     return (picks || []).filter((p) => bucketKeysFor(p).includes('dog_favorable'));
   }
 
+  /** Graded fav-dog picks in an inclusive ET day range (newest first). */
+  function favDogGradedInRange(startKey, endKeyInclusive) {
+    if (!startKey || !endKeyInclusive) return [];
+    return favDogPicks(picksForMarket(activeMarket))
+      .filter((pick) => {
+        const day = pickEtDayKey(pick);
+        if (!day || day < startKey || day > endKeyInclusive) return false;
+        const r = String(pick.result || '').toUpperCase();
+        return r === 'W' || r === 'L' || r === 'P';
+      })
+      .sort((a, b) => {
+        const da = pickEtDayKey(a);
+        const db = pickEtDayKey(b);
+        if (da !== db) return db.localeCompare(da);
+        return String(b.gradedAt || b.startAt || b.loggedAt || '').localeCompare(
+          String(a.gradedAt || a.startAt || a.loggedAt || '')
+        );
+      });
+  }
+
+  function fmtFdDayLabel(dayKey) {
+    if (!dayKey) return '—';
+    const bits = dayKey.split('-').map(Number);
+    if (bits.length !== 3 || bits.some((n) => !Number.isFinite(n))) return dayKey;
+    const dt = new Date(Date.UTC(bits[0], bits[1] - 1, bits[2], 12, 0, 0));
+    return dt.toLocaleDateString('en-US', {
+      timeZone: 'UTC',
+      month: 'short',
+      day: 'numeric',
+    });
+  }
+
+  function closeFavDogModal() {
+    const modal = $('#fd-modal');
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('fd-modal-open');
+  }
+
+  function openFavDogModal(mode) {
+    const modal = $('#fd-modal');
+    const titleEl = $('#fd-modal-title');
+    const subEl = $('#fd-modal-sub');
+    const bodyEl = $('#fd-modal-body');
+    if (!modal || !titleEl || !subEl || !bodyEl) return;
+
+    const todayKey = etDateKey(Date.now());
+    const last7Start = shiftEtDayKey(todayKey, -6);
+    const startKey = mode === '7d' ? last7Start : todayKey;
+    const endKey = todayKey;
+    const picks = favDogGradedInRange(startKey, endKey);
+    const agg = mode === '7d' ? summarizeRange(picks, startKey, endKey) : summarizeDay(picks, todayKey);
+
+    titleEl.textContent =
+      mode === '7d' ? 'Favorable dogs · last 7 days' : 'Favorable dogs · today';
+    subEl.textContent =
+      `${marketLabel(activeMarket)} · ${fmtRecord(agg)} · ${fmtDollars(agg.profit)}` +
+      (mode === '7d' ? ` · ${fmtFdDayLabel(startKey)}–${fmtFdDayLabel(endKey)} ET` : ' · ET');
+
+    if (!picks.length) {
+      bodyEl.innerHTML =
+        '<p class="fd-empty">No graded favorable-dog picks in this window.</p>';
+    } else {
+      const groups = [
+        { key: 'W', label: 'Won', picks: picks.filter((p) => String(p.result).toUpperCase() === 'W') },
+        { key: 'P', label: 'Pushed', picks: picks.filter((p) => String(p.result).toUpperCase() === 'P') },
+        { key: 'L', label: 'Lost', picks: picks.filter((p) => String(p.result).toUpperCase() === 'L') },
+      ];
+      bodyEl.innerHTML = groups
+        .filter((g) => g.picks.length)
+        .map((g) => {
+          const rows = g.picks
+            .map((p) => {
+              const r = String(p.result || '').toUpperCase();
+              const resPill =
+                r === 'W' ? 'pill-w' : r === 'L' ? 'pill-l' : r === 'P' ? 'pill-p' : 'pill-open';
+              const profitUnits =
+                r === 'L'
+                  ? Number.isFinite(Number(p.profit))
+                    ? Number(p.profit)
+                    : -1
+                  : Number(p.profit) || 0;
+              const profitHtml = `<span class="${dollarClass(profitUnits)}">${fmtDollars(profitUnits)}</span>`;
+              const line = fmtMarketLine(p);
+              const team = p.takeTeam || p.takeSide || '—';
+              return (
+                `<li class="fd-row">` +
+                `<div class="fd-row-day">${escapeHtml(fmtFdDayLabel(pickEtDayKey(p)))}</div>` +
+                `<div class="fd-row-main">` +
+                `<div class="fd-row-matchup">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}</div>` +
+                `<div class="fd-row-pick">${escapeHtml(team)} · ${escapeHtml(line)}` +
+                `${p.league || p.sport ? ` · ${escapeHtml(p.league || p.sport)}` : ''}</div>` +
+                `</div>` +
+                `<div class="fd-row-right">` +
+                `<span class="pill ${resPill}">${r}</span>` +
+                `<div class="meta profit-inline">${profitHtml}</div>` +
+                `</div>` +
+                `</li>`
+              );
+            })
+            .join('');
+          return (
+            `<section class="fd-section">` +
+            `<div class="fd-section-head"><span>${g.label}</span>` +
+            `<span class="fd-section-count">${g.picks.length}</span></div>` +
+            `<ul class="fd-list">${rows}</ul>` +
+            `</section>`
+          );
+        })
+        .join('');
+    }
+
+    modal.hidden = false;
+    document.body.classList.add('fd-modal-open');
+    const closeBtn = $('#fd-modal-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
   /** Always-visible Today / Yesterday / Week W-P-L + $ for the active book,
    *  plus favourable-dog W-P-L for today and the last 7 ET days. */
   function renderDayStats() {
@@ -274,8 +392,8 @@
       `${marketLabel(activeMarket)} · Today ${fmtRecord(today)} ${fmtDollars(today.profit)}` +
       ` · Yesterday ${fmtRecord(yest)} ${fmtDollars(yest.profit)}` +
       ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)` +
-      ` · Fav dog today ${fmtRecord(fdToday)} ${fmtDollars(fdToday.profit)}` +
-      ` · Fav dog 7d ${fmtRecord(fd7)} ${fmtDollars(fd7.profit)}`;
+      ` · Favorable dog today ${fmtRecord(fdToday)} ${fmtDollars(fdToday.profit)}` +
+      ` · Favorable dog 7d ${fmtRecord(fd7)} ${fmtDollars(fd7.profit)}`;
   }
 
   function trustAgg(venue) {
@@ -1885,6 +2003,27 @@
       renderAll();
     });
   }
+
+  const dayStatsRoot = $('#day-stats');
+  if (dayStatsRoot) {
+    dayStatsRoot.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-fd]');
+      if (!btn || !dayStatsRoot.contains(btn)) return;
+      const mode = btn.getAttribute('data-fd');
+      if (mode === 'today' || mode === '7d') openFavDogModal(mode);
+    });
+  }
+  const fdModal = $('#fd-modal');
+  if (fdModal) {
+    fdModal.addEventListener('click', (e) => {
+      if (e.target.closest('[data-fd-close]') || e.target.id === 'fd-modal-close') {
+        closeFavDogModal();
+      }
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeFavDogModal();
+  });
   ['filter-bucket', 'filter-result'].forEach((id) => {
     $('#' + id).addEventListener('input', () => {
       renderTable();
