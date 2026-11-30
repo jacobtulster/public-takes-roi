@@ -374,10 +374,15 @@ select:hover {
 .day-stats,
 .trust-stats {
   display: inline-flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   align-items: center;
   gap: 2px;
-  flex: 0 0 auto;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.day-when {
+  font-weight: 600;
 }
 
 .trust-stats .trust-stat {
@@ -965,23 +970,149 @@ code {
     min-width: 0;
   }
 
+  .panel-picks .toolbar-row-stats {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .panel-picks .toolbar-row-filters {
+    flex-wrap: wrap;
+  }
+
+  .slate-tabs {
+    width: 100%;
+  }
+
+  .slate-tab {
+    flex: 1;
+    justify-content: center;
+    min-height: 34px;
+  }
+
+  .day-stats {
+    width: 100%;
+    gap: 4px;
+  }
+
+  .day-stat,
+  button.day-stat-btn {
+    flex: 1 1 calc(50% - 4px);
+    justify-content: space-between;
+    padding: 6px 8px;
+    font-size: 10px;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .day-stat-favdog,
+  button.day-stat-favdog {
+    flex: 1 1 100%;
+  }
+
   .panel-picks .table-wrap {
     flex: none;
     max-height: none;
     overflow: visible;
   }
 
-  .col-start {
-    width: 58px;
+  /* Stacked pick cards — avoids fixed-column text clash */
+  .picks-table {
+    table-layout: auto;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+
+  .picks-table thead {
+    display: none;
+  }
+
+  .picks-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .picks-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'matchup result'
+      'pick pick'
+      'line start';
+    column-gap: 10px;
+    row-gap: 4px;
+    align-items: start;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--bg1) 90%, #000);
+  }
+
+  .picks-table tbody td {
+    display: block;
+    width: auto !important;
+    padding: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .picks-table .col-matchup {
+    grid-area: matchup;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    min-width: 0;
+  }
+
+  .picks-table .col-matchup .meta {
+    display: block;
+    margin-top: 2px;
+    font-size: 10px;
+    font-weight: 500;
+    white-space: normal;
+  }
+
+  .picks-table .col-result {
+    grid-area: result;
+    text-align: right;
+    justify-self: end;
+  }
+
+  .picks-table .col-pick {
+    grid-area: pick;
+    min-width: 0;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+
+  .picks-table .col-pick .pick-sub {
+    white-space: normal;
+  }
+
+  .picks-table .col-line {
+    grid-area: line;
+    font-size: 12px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .picks-table .col-line .meta {
+    display: none;
+  }
+
+  .picks-table .col-start {
+    grid-area: start;
+    text-align: right;
+    justify-self: end;
+    font-size: 11px;
+    color: var(--muted);
     white-space: nowrap;
   }
 
-  .col-matchup .meta {
-    display: none; /* drop long league banner on mobile */
-  }
-
-  .col-line .meta {
-    display: none; /* drop ESPN source line */
+  .picks-table .col-start .meta {
+    display: none;
   }
 
   .grade-src {
@@ -992,15 +1123,21 @@ code {
     font-size: 12px;
   }
 
-  th,
-  td {
-    padding: 7px 5px;
-  }
-
   /* Phones: combined summary; hide per-venue detail when Both */
   .picks-table.liq-venue-both .col-4c,
   .picks-table.liq-venue-both .col-nv {
     display: none;
+  }
+
+  .fd-modal {
+    padding: 10px;
+    align-items: flex-end;
+  }
+
+  .fd-modal-panel {
+    width: 100%;
+    max-height: min(88vh, 720px);
+    border-radius: 12px 12px 10px 10px;
   }
 }
 
@@ -1009,12 +1146,22 @@ code {
     font-size: 16px;
   }
 
-  .col-start .meta {
-    display: none;
+  .day-stat,
+  button.day-stat-btn {
+    flex: 1 1 100%;
   }
 
-  .col-matchup {
-    width: 28%;
+  .picks-table tbody tr {
+    grid-template-areas:
+      'matchup result'
+      'pick pick'
+      'line line'
+      'start start';
+  }
+
+  .picks-table .col-start {
+    text-align: left;
+    justify-self: start;
   }
 }
 
