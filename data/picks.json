@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:33:49.687640Z",
+  "updatedAt": "2026-11-30T03:46:37.625959Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -22094,7 +22094,17 @@
       "price": -105,
       "tixFav": 43,
       "monFav": 31,
-      "reason": "Tix 43% + $ 31% on fav (<50)"
+      "reason": "Tix 43% + $ 31% on fav (<50)",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 103.0,
+      "homeScore": 105.0,
+      "gradedAt": "2026-11-30T03:46:35.614273Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910059",
+      "espnAway": "LA Clippers",
+      "espnHome": "Golden State Warriors"
     },
     {
       "pickKey": "m|573|l_a_clippers_at_golden_state|FAV|home|ml",
@@ -22117,7 +22127,17 @@
       "price": -144,
       "tixFav": 43,
       "monFav": 31,
-      "reason": "Tix 43% + $ 31% on fav (<50)"
+      "reason": "Tix 43% + $ 31% on fav (<50)",
+      "result": "W",
+      "profit": 0.6944,
+      "awayScore": 103.0,
+      "homeScore": 105.0,
+      "gradedAt": "2026-11-30T03:46:35.615005Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910059",
+      "espnAway": "LA Clippers",
+      "espnHome": "Golden State Warriors"
     },
     {
       "pickKey": "m|809|memphis_at_dayton|DOG|home|spread",
@@ -22805,7 +22825,17 @@
       "tixFav": 71,
       "monFav": 85,
       "reason": "Tix 71% + $ 85% on fav",
-      "leanUpdatedAt": "2026-11-29T17:45:34.841Z"
+      "leanUpdatedAt": "2026-11-29T17:45:34.841Z",
+      "result": "W",
+      "profit": 0.9709,
+      "awayScore": 108.0,
+      "homeScore": 101.0,
+      "gradedAt": "2026-11-30T03:46:35.942802Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910055",
+      "espnAway": "Orlando Magic",
+      "espnHome": "Detroit Pistons"
     },
     {
       "pickKey": "m|565|orlando_at_detroit|DOG|away|ml",
@@ -22829,7 +22859,17 @@
       "tixFav": 71,
       "monFav": 85,
       "reason": "Tix 71% + $ 85% on fav",
-      "leanUpdatedAt": "2026-11-29T17:45:34.841Z"
+      "leanUpdatedAt": "2026-11-29T17:45:34.841Z",
+      "result": "W",
+      "profit": 1.66,
+      "awayScore": 108.0,
+      "homeScore": 101.0,
+      "gradedAt": "2026-11-30T03:46:35.943249Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401910055",
+      "espnAway": "Orlando Magic",
+      "espnHome": "Detroit Pistons"
     },
     {
       "pickKey": "m|575|minnesota_at_sacramento|DOG|home|spread",
@@ -23621,7 +23661,17 @@
       "tixFav": 77,
       "monFav": 93,
       "reason": "Tix 77% + $ 93% on fav",
-      "leanUpdatedAt": "2026-11-29T22:15:53.807Z"
+      "leanUpdatedAt": "2026-11-29T22:15:53.807Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 47.0,
+      "homeScore": 62.0,
+      "gradedAt": "2026-11-30T03:46:37.621122Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401925830",
+      "espnAway": "Drake Bulldogs",
+      "espnHome": "North Texas Mean Green"
     },
     {
       "pickKey": "m|851|drake_at_north_texas|DOG|away|ml",
@@ -23645,7 +23695,17 @@
       "tixFav": 77,
       "monFav": 93,
       "reason": "Tix 77% + $ 93% on fav",
-      "leanUpdatedAt": "2026-11-29T22:15:53.808Z"
+      "leanUpdatedAt": "2026-11-29T22:15:53.808Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 47.0,
+      "homeScore": 62.0,
+      "gradedAt": "2026-11-30T03:46:37.625942Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401925830",
+      "espnAway": "Drake Bulldogs",
+      "espnHome": "North Texas Mean Green"
     }
   ]
 }
