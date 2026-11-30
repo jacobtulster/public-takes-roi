@@ -72,6 +72,10 @@ ALIASES = {
     "kennesaw state": "kennesaw",
     "florida atlantic": "florida atlantic",
     "fau": "florida atlantic",
+    # OddsLogic "Central Florida" ↔ ESPN "UCF"
+    "central florida": "ucf",
+    "ucf": "ucf",
+    "ucf knights": "ucf",
     "vmi": "vmi",
     "virginia military": "vmi",
     "elon university": "elon",

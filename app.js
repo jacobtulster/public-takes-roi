@@ -1584,6 +1584,10 @@
     'kennesaw state': 'kennesaw',
     'elon university': 'elon',
     'tarleton state': 'tarleton',
+    // OddsLogic "Central Florida" ↔ ESPN "UCF"
+    'central florida': 'ucf',
+    ucf: 'ucf',
+    'ucf knights': 'ucf',
     vmi: 'vmi',
     'virginia military': 'vmi',
   };
