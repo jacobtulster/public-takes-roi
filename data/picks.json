@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:10:41.647Z",
+  "updatedAt": "2026-12-01T22:14:35.422Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24607,9 +24607,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -107,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 74,
-      "reason": "Tix 73% + $ 74% on fav",
+      "reason": "Tix 74% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-01T19:07:48.354Z"
     },
     {
@@ -24631,9 +24631,9 @@
       "market": "ml",
       "line": 137,
       "price": 137,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 74,
-      "reason": "Tix 73% + $ 74% on fav",
+      "reason": "Tix 74% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-01T19:07:48.354Z"
     },
     {
@@ -25846,9 +25846,9 @@
       "market": "ml",
       "line": 111,
       "price": 111,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 87,
-      "reason": "Tix 81% + $ 87% on fav",
+      "reason": "Tix 82% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-01T20:00:05.126Z"
     },
     {
@@ -25918,9 +25918,9 @@
       "market": "ml",
       "line": 160,
       "price": 160,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 88,
-      "reason": "Tix 89% + $ 88% on fav",
+      "reason": "Tix 90% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-01T19:15:52.147Z"
     },
     {
@@ -25942,9 +25942,9 @@
       "market": "ml",
       "line": 107,
       "price": 107,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 74,
-      "reason": "Tix 86% + $ 74% on fav",
+      "reason": "Tix 87% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-01T19:15:52.148Z"
     },
     {
@@ -26561,9 +26561,10 @@
       "market": "spread",
       "line": 6.5,
       "price": 101,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 76,
-      "reason": "Tix 70% + $ 76% on fav"
+      "reason": "Tix 71% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-01T22:13:14.706Z"
     },
     {
       "pickKey": "m|525|l_a_clippers_at_phoenix|DOG|away|ml",
@@ -26584,9 +26585,56 @@
       "market": "ml",
       "line": 217,
       "price": 217,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 76,
-      "reason": "Tix 70% + $ 76% on fav"
+      "reason": "Tix 71% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-01T22:13:14.707Z"
+    },
+    {
+      "pickKey": "m|521|new_york_at_chicago|DOG|home|spread",
+      "matchupId": "521|new_york_at_chicago|DOG|home|spread",
+      "loggedAt": "2026-12-01T22:13:14.703Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 1st",
+      "away": "New York",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-02T01:10:00.000Z",
+      "gameNumber": 521,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8,
+      "price": -104,
+      "tixFav": 95,
+      "monFav": 76,
+      "reason": "Tix 95% + $ 76% on fav"
+    },
+    {
+      "pickKey": "m|521|new_york_at_chicago|DOG|home|ml",
+      "matchupId": "521|new_york_at_chicago|DOG|home|ml",
+      "loggedAt": "2026-12-01T22:13:14.703Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 1st",
+      "away": "New York",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-02T01:10:00.000Z",
+      "gameNumber": 521,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 266,
+      "price": 266,
+      "tixFav": 95,
+      "monFav": 76,
+      "reason": "Tix 95% + $ 76% on fav"
     }
   ]
 }
