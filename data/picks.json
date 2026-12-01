@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:30:14.012Z",
+  "updatedAt": "2026-12-01T21:32:31.690Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -25511,9 +25511,9 @@
       "market": "spread",
       "line": -5,
       "price": -111,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 35,
-      "reason": "Tix 39% + $ 35% on fav (<50)",
+      "reason": "Tix 38% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:24.166Z"
     },
     {
@@ -25535,9 +25535,9 @@
       "market": "ml",
       "line": -224,
       "price": -224,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 35,
-      "reason": "Tix 39% + $ 35% on fav (<50)",
+      "reason": "Tix 38% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:24.166Z"
     },
     {
@@ -25770,9 +25770,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -114,
-      "tixFav": 83,
-      "monFav": 83,
-      "reason": "Tix 83% + $ 83% on fav",
+      "tixFav": 82,
+      "monFav": 98,
+      "reason": "Tix 82% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-01T19:28:25.465Z"
     },
     {
@@ -25794,9 +25794,9 @@
       "market": "ml",
       "line": 117,
       "price": 117,
-      "tixFav": 83,
-      "monFav": 83,
-      "reason": "Tix 83% + $ 83% on fav",
+      "tixFav": 82,
+      "monFav": 98,
+      "reason": "Tix 82% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-01T19:28:25.466Z"
     },
     {
@@ -26057,9 +26057,9 @@
       "market": "spread",
       "line": 1,
       "price": -117,
-      "tixFav": 41,
-      "monFav": 33,
-      "reason": "Tix 41% + $ 33% on fav (<50)",
+      "tixFav": 42,
+      "monFav": 34,
+      "reason": "Tix 42% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T20:40:03.551Z"
     },
     {
@@ -26081,9 +26081,9 @@
       "market": "ml",
       "line": -111,
       "price": -111,
-      "tixFav": 41,
-      "monFav": 33,
-      "reason": "Tix 41% + $ 33% on fav (<50)",
+      "tixFav": 42,
+      "monFav": 34,
+      "reason": "Tix 42% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T20:40:03.554Z"
     },
     {
@@ -26245,9 +26245,9 @@
       "market": "spread",
       "line": 26.5,
       "price": -113,
-      "tixFav": 76,
+      "tixFav": 80,
       "monFav": 70,
-      "reason": "Tix 76% + $ 70% on fav",
+      "reason": "Tix 80% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-01T21:05:20.706Z"
     },
     {
@@ -26437,6 +26437,98 @@
       "tixFav": 86,
       "monFav": 97,
       "reason": "Tix 86% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|627|little_rock_at_jacksonville_state|DOG|away|spread",
+      "matchupId": "627|little_rock_at_jacksonville_state|DOG|away|spread",
+      "loggedAt": "2026-12-01T21:30:38.709Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Little Rock",
+      "home": "Jacksonville State",
+      "kick": "19:00",
+      "startAt": "2026-12-02T00:00:00.000Z",
+      "gameNumber": 627,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 3.5,
+      "price": -108,
+      "tixFav": 85,
+      "monFav": 83,
+      "reason": "Tix 85% + $ 83% on fav"
+    },
+    {
+      "pickKey": "m|627|little_rock_at_jacksonville_state|DOG|away|ml",
+      "matchupId": "627|little_rock_at_jacksonville_state|DOG|away|ml",
+      "loggedAt": "2026-12-01T21:30:38.710Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Little Rock",
+      "home": "Jacksonville State",
+      "kick": "19:00",
+      "startAt": "2026-12-02T00:00:00.000Z",
+      "gameNumber": 627,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 139,
+      "price": 139,
+      "tixFav": 85,
+      "monFav": 83,
+      "reason": "Tix 85% + $ 83% on fav"
+    },
+    {
+      "pickKey": "m|667|denver_at_air_force|DOG|away|spread",
+      "matchupId": "667|denver_at_air_force|DOG|away|spread",
+      "loggedAt": "2026-12-01T21:31:30.723Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Denver",
+      "home": "Air Force",
+      "kick": "21:00",
+      "startAt": "2026-12-02T02:00:00.000Z",
+      "gameNumber": 667,
+      "takeRole": "DOG",
+      "takeTeam": "Denver",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -116,
+      "tixFav": 90,
+      "monFav": 92,
+      "reason": "Tix 90% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|667|denver_at_air_force|DOG|away|ml",
+      "matchupId": "667|denver_at_air_force|DOG|away|ml",
+      "loggedAt": "2026-12-01T21:31:30.723Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Denver",
+      "home": "Air Force",
+      "kick": "21:00",
+      "startAt": "2026-12-02T02:00:00.000Z",
+      "gameNumber": 667,
+      "takeRole": "DOG",
+      "takeTeam": "Denver",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 147,
+      "price": 147,
+      "tixFav": 90,
+      "monFav": 92,
+      "reason": "Tix 90% + $ 92% on fav"
     }
   ]
 }
