@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:48:17.362Z",
+  "updatedAt": "2026-12-01T23:50:32.080Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -24942,8 +24942,8 @@
       "line": -7.5,
       "price": -101,
       "tixFav": 24,
-      "monFav": 28,
-      "reason": "Tix 24% + $ 28% on fav (<50)",
+      "monFav": 38,
+      "reason": "Tix 24% + $ 38% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:05.798Z"
     },
     {
@@ -24966,8 +24966,8 @@
       "line": -306,
       "price": -306,
       "tixFav": 24,
-      "monFav": 28,
-      "reason": "Tix 24% + $ 28% on fav (<50)",
+      "monFav": 38,
+      "reason": "Tix 24% + $ 38% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:05.798Z"
     },
     {
@@ -25513,9 +25513,9 @@
       "market": "spread",
       "line": -5,
       "price": -111,
-      "tixFav": 33,
-      "monFav": 32,
-      "reason": "Tix 33% + $ 32% on fav (<50)",
+      "tixFav": 34,
+      "monFav": 31,
+      "reason": "Tix 34% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:24.166Z"
     },
     {
@@ -25537,9 +25537,9 @@
       "market": "ml",
       "line": -224,
       "price": -224,
-      "tixFav": 33,
-      "monFav": 32,
-      "reason": "Tix 33% + $ 32% on fav (<50)",
+      "tixFav": 34,
+      "monFav": 31,
+      "reason": "Tix 34% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T19:04:24.166Z"
     },
     {
@@ -26158,8 +26158,8 @@
       "line": 3.5,
       "price": -104,
       "tixFav": 90,
-      "monFav": 75,
-      "reason": "Tix 90% + $ 75% on fav",
+      "monFav": 79,
+      "reason": "Tix 90% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-01T23:41:52.724Z"
     },
     {
@@ -26182,8 +26182,8 @@
       "line": 149,
       "price": 149,
       "tixFav": 90,
-      "monFav": 75,
-      "reason": "Tix 90% + $ 75% on fav",
+      "monFav": 79,
+      "reason": "Tix 90% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-01T23:41:52.725Z"
     },
     {
@@ -26462,7 +26462,7 @@
       "takeRole": "DOG",
       "takeTeam": "Little Rock",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 3.5,
@@ -26486,7 +26486,7 @@
       "takeRole": "DOG",
       "takeTeam": "Little Rock",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 139,
@@ -26687,6 +26687,52 @@
       "monFav": 24,
       "reason": "Tix 22% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-01T22:41:37.044Z"
+    },
+    {
+      "pickKey": "m|619|drexel_at_old_dominion|DOG|away|spread",
+      "matchupId": "619|drexel_at_old_dominion|DOG|away|spread",
+      "loggedAt": "2026-12-01T23:49:12.728Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Drexel",
+      "home": "Old Dominion",
+      "kick": "19:00",
+      "startAt": "2026-12-02T00:00:00.000Z",
+      "gameNumber": 619,
+      "takeRole": "DOG",
+      "takeTeam": "Drexel",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -105,
+      "tixFav": 94,
+      "monFav": 97,
+      "reason": "Tix 94% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|619|drexel_at_old_dominion|DOG|away|ml",
+      "matchupId": "619|drexel_at_old_dominion|DOG|away|ml",
+      "loggedAt": "2026-12-01T23:49:12.728Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 1st",
+      "away": "Drexel",
+      "home": "Old Dominion",
+      "kick": "19:00",
+      "startAt": "2026-12-02T00:00:00.000Z",
+      "gameNumber": 619,
+      "takeRole": "DOG",
+      "takeTeam": "Drexel",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 202,
+      "price": 202,
+      "tixFav": 94,
+      "monFav": 97,
+      "reason": "Tix 94% + $ 97% on fav"
     }
   ]
 }
