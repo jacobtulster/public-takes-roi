@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:12:17.871Z",
+  "updatedAt": "2026-12-01T21:16:33.365Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -25624,7 +25624,7 @@
       "takeRole": "DOG",
       "takeTeam": "Duke",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 3.5,
@@ -25648,7 +25648,7 @@
       "takeRole": "DOG",
       "takeTeam": "Duke",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 141,
@@ -25819,8 +25819,8 @@
       "line": 126,
       "price": 126,
       "tixFav": 70,
-      "monFav": 87,
-      "reason": "Tix 70% + $ 87% on fav",
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-01T19:31:03.375Z"
     },
     {
@@ -25890,9 +25890,9 @@
       "market": "ml",
       "line": 123,
       "price": 123,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 89,
-      "reason": "Tix 83% + $ 89% on fav",
+      "reason": "Tix 84% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-01T19:23:03.180Z"
     },
     {
@@ -26319,6 +26319,29 @@
       "monFav": 88,
       "reason": "Tix 73% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-01T21:05:40.731Z"
+    },
+    {
+      "pickKey": "m|49|san_jose_at_new_jersey|DOG|away|spread",
+      "matchupId": "49|san_jose_at_new_jersey|DOG|away|spread",
+      "loggedAt": "2026-12-01T21:15:22.872Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 1st",
+      "away": "San Jose",
+      "home": "New Jersey",
+      "kick": "19:37",
+      "startAt": "2026-12-02T00:37:00.000Z",
+      "gameNumber": 49,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -105,
+      "tixFav": 95,
+      "monFav": 70,
+      "reason": "Tix 95% + $ 70% on fav"
     }
   ]
 }
