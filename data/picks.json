@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:23:22.400Z",
+  "updatedAt": "2026-12-02T20:28:56.287Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -27755,9 +27755,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -105,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 88,
-      "reason": "Tix 90% + $ 88% on fav",
+      "reason": "Tix 89% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-02T19:57:04.996Z"
     },
     {
@@ -27779,9 +27779,9 @@
       "market": "ml",
       "line": 243,
       "price": 243,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 88,
-      "reason": "Tix 90% + $ 88% on fav",
+      "reason": "Tix 89% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-02T19:57:04.998Z"
     },
     {
@@ -28656,9 +28656,10 @@
       "market": "spread",
       "line": 9.5,
       "price": -110,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 73,
-      "reason": "Tix 89% + $ 73% on fav"
+      "reason": "Tix 90% + $ 73% on fav",
+      "leanUpdatedAt": "2026-12-02T20:27:34.984Z"
     },
     {
       "pickKey": "m|545|sacramento_at_phoenix|DOG|away|ml",
@@ -28679,9 +28680,56 @@
       "market": "ml",
       "line": 284,
       "price": 284,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 73,
-      "reason": "Tix 89% + $ 73% on fav"
+      "reason": "Tix 90% + $ 73% on fav",
+      "leanUpdatedAt": "2026-12-02T20:27:34.985Z"
+    },
+    {
+      "pickKey": "m|547|minnesota_at_l_a_clippers|DOG|home|spread",
+      "matchupId": "547|minnesota_at_l_a_clippers|DOG|home|spread",
+      "loggedAt": "2026-12-02T20:27:55.000Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 2nd",
+      "away": "Minnesota",
+      "home": "L.A. Clippers",
+      "kick": "22:40",
+      "startAt": "2026-12-03T03:40:00.000Z",
+      "gameNumber": 547,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -101,
+      "tixFav": 70,
+      "monFav": 93,
+      "reason": "Tix 70% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|547|minnesota_at_l_a_clippers|DOG|home|ml",
+      "matchupId": "547|minnesota_at_l_a_clippers|DOG|home|ml",
+      "loggedAt": "2026-12-02T20:27:55.001Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 2nd",
+      "away": "Minnesota",
+      "home": "L.A. Clippers",
+      "kick": "22:40",
+      "startAt": "2026-12-03T03:40:00.000Z",
+      "gameNumber": 547,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 185,
+      "price": 185,
+      "tixFav": 70,
+      "monFav": 93,
+      "reason": "Tix 70% + $ 93% on fav"
     }
   ]
 }
