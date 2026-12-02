@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:49:01.708Z",
+  "updatedAt": "2026-12-02T21:54:45.660Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -27565,9 +27565,9 @@
       "market": "spread",
       "line": -8,
       "price": -109,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 13,
-      "reason": "Tix 39% + $ 13% on fav (<50)",
+      "reason": "Tix 38% + $ 13% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T20:11:25.015Z"
     },
     {
@@ -27589,9 +27589,9 @@
       "market": "ml",
       "line": -270,
       "price": -270,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 13,
-      "reason": "Tix 39% + $ 13% on fav (<50)",
+      "reason": "Tix 38% + $ 13% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T20:11:25.017Z"
     },
     {
@@ -27757,9 +27757,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -105,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 89,
-      "reason": "Tix 90% + $ 89% on fav",
+      "reason": "Tix 91% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-02T19:57:04.996Z"
     },
     {
@@ -27781,9 +27781,9 @@
       "market": "ml",
       "line": 243,
       "price": 243,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 89,
-      "reason": "Tix 90% + $ 89% on fav",
+      "reason": "Tix 91% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-02T19:57:04.998Z"
     },
     {
@@ -27805,9 +27805,9 @@
       "market": "spread",
       "line": 14.5,
       "price": -101,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 89,
-      "reason": "Tix 91% + $ 89% on fav",
+      "reason": "Tix 92% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-02T20:19:34.983Z"
     },
     {
@@ -27829,9 +27829,9 @@
       "market": "ml",
       "line": 576,
       "price": 576,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 89,
-      "reason": "Tix 91% + $ 89% on fav",
+      "reason": "Tix 92% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-02T20:19:34.985Z"
     },
     {
@@ -28713,9 +28713,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -101,
-      "tixFav": 76,
+      "tixFav": 79,
       "monFav": 94,
-      "reason": "Tix 76% + $ 94% on fav",
+      "reason": "Tix 79% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-02T20:36:30.996Z"
     },
     {
@@ -28737,9 +28737,9 @@
       "market": "ml",
       "line": 185,
       "price": 185,
-      "tixFav": 76,
+      "tixFav": 79,
       "monFav": 94,
-      "reason": "Tix 76% + $ 94% on fav",
+      "reason": "Tix 79% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-02T20:36:30.997Z"
     },
     {
@@ -29073,6 +29073,52 @@
       "monFav": 99,
       "reason": "Tix 72% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-02T21:47:35.014Z"
+    },
+    {
+      "pickKey": "m|543|brooklyn_at_oklahoma_city|DOG|away|spread",
+      "matchupId": "543|brooklyn_at_oklahoma_city|DOG|away|spread",
+      "loggedAt": "2026-12-02T21:53:37.004Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 2nd",
+      "away": "Brooklyn",
+      "home": "Oklahoma City",
+      "kick": "20:10",
+      "startAt": "2026-12-03T01:10:00.000Z",
+      "gameNumber": 543,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 12,
+      "price": -106,
+      "tixFav": 94,
+      "monFav": 90,
+      "reason": "Tix 94% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|543|brooklyn_at_oklahoma_city|DOG|away|ml",
+      "matchupId": "543|brooklyn_at_oklahoma_city|DOG|away|ml",
+      "loggedAt": "2026-12-02T21:53:37.005Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 2nd",
+      "away": "Brooklyn",
+      "home": "Oklahoma City",
+      "kick": "20:10",
+      "startAt": "2026-12-03T01:10:00.000Z",
+      "gameNumber": 543,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 419,
+      "price": 419,
+      "tixFav": 94,
+      "monFav": 90,
+      "reason": "Tix 94% + $ 90% on fav"
     }
   ]
 }
