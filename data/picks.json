@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:13:54.201Z",
+  "updatedAt": "2026-12-02T23:16:38.802Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -28307,9 +28307,9 @@
       "market": "spread",
       "line": -5.5,
       "price": -102,
-      "tixFav": 33,
-      "monFav": 43,
-      "reason": "Tix 33% + $ 43% on fav (<50)",
+      "tixFav": 32,
+      "monFav": 42,
+      "reason": "Tix 32% + $ 42% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:59:09.028Z"
     },
     {
@@ -28331,9 +28331,9 @@
       "market": "ml",
       "line": -227,
       "price": -227,
-      "tixFav": 33,
-      "monFav": 43,
-      "reason": "Tix 33% + $ 43% on fav (<50)",
+      "tixFav": 32,
+      "monFav": 42,
+      "reason": "Tix 32% + $ 42% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:59:09.030Z"
     },
     {
@@ -28809,9 +28809,9 @@
       "market": "spread",
       "line": 13.5,
       "price": -117,
-      "tixFav": 95,
-      "monFav": 70,
-      "reason": "Tix 95% + $ 70% on fav",
+      "tixFav": 96,
+      "monFav": 71,
+      "reason": "Tix 96% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-02T21:47:41.020Z"
     },
     {
@@ -28833,9 +28833,9 @@
       "market": "ml",
       "line": 692,
       "price": 692,
-      "tixFav": 95,
-      "monFav": 70,
-      "reason": "Tix 95% + $ 70% on fav",
+      "tixFav": 96,
+      "monFav": 71,
+      "reason": "Tix 96% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-02T21:47:41.021Z"
     },
     {
@@ -28857,9 +28857,9 @@
       "market": "spread",
       "line": 5,
       "price": -102,
-      "tixFav": 81,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 81% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-02T21:30:51.011Z"
     },
     {
@@ -28881,9 +28881,9 @@
       "market": "ml",
       "line": 180,
       "price": 180,
-      "tixFav": 81,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 81% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-02T21:30:51.011Z"
     },
     {
@@ -29146,8 +29146,8 @@
       "line": 11.5,
       "price": -105,
       "tixFav": 97,
-      "monFav": 89,
-      "reason": "Tix 97% + $ 89% on fav",
+      "monFav": 94,
+      "reason": "Tix 97% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-02T22:04:47.027Z"
     },
     {
@@ -29170,8 +29170,8 @@
       "line": 530,
       "price": 530,
       "tixFav": 97,
-      "monFav": 89,
-      "reason": "Tix 97% + $ 89% on fav",
+      "monFav": 94,
+      "reason": "Tix 97% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-02T22:04:47.028Z"
     },
     {
@@ -29334,6 +29334,52 @@
       "tixFav": 79,
       "monFav": 97,
       "reason": "Tix 79% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|717|ut_martin_at_eastern_kentucky|DOG|home|spread",
+      "matchupId": "717|ut_martin_at_eastern_kentucky|DOG|home|spread",
+      "loggedAt": "2026-12-02T23:15:21.606Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "UT Martin",
+      "home": "Eastern Kentucky",
+      "kick": "19:00",
+      "startAt": "2026-12-03T00:00:00.000Z",
+      "gameNumber": 717,
+      "takeRole": "DOG",
+      "takeTeam": "Eastern Kentucky",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3.5,
+      "price": -105,
+      "tixFav": 79,
+      "monFav": 81,
+      "reason": "Tix 79% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|717|ut_martin_at_eastern_kentucky|DOG|home|ml",
+      "matchupId": "717|ut_martin_at_eastern_kentucky|DOG|home|ml",
+      "loggedAt": "2026-12-02T23:15:21.607Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "UT Martin",
+      "home": "Eastern Kentucky",
+      "kick": "19:00",
+      "startAt": "2026-12-03T00:00:00.000Z",
+      "gameNumber": 717,
+      "takeRole": "DOG",
+      "takeTeam": "Eastern Kentucky",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 147,
+      "price": 147,
+      "tixFav": 79,
+      "monFav": 81,
+      "reason": "Tix 79% + $ 81% on fav"
     }
   ]
 }
