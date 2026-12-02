@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:30:06.240Z",
+  "updatedAt": "2026-12-02T22:34:07.783Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -28665,9 +28665,9 @@
       "market": "spread",
       "line": 9.5,
       "price": -110,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 81,
-      "reason": "Tix 90% + $ 81% on fav",
+      "reason": "Tix 91% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-02T20:27:34.984Z"
     },
     {
@@ -28689,9 +28689,9 @@
       "market": "ml",
       "line": 284,
       "price": 284,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 81,
-      "reason": "Tix 90% + $ 81% on fav",
+      "reason": "Tix 91% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-02T20:27:34.985Z"
     },
     {
@@ -29217,6 +29217,29 @@
       "tixFav": 36,
       "monFav": 35,
       "reason": "Tix 36% + $ 35% on fav (<50)"
+    },
+    {
+      "pickKey": "m|65|winnipeg_at_utah|DOG|away|ml",
+      "matchupId": "65|winnipeg_at_utah|DOG|away|ml",
+      "loggedAt": "2026-12-02T22:33:07.013Z",
+      "sport": "NHL",
+      "league": "NHL - Wednesday, December 2nd",
+      "away": "Winnipeg",
+      "home": "Utah",
+      "kick": "21:37",
+      "startAt": "2026-12-03T02:37:00.000Z",
+      "gameNumber": 65,
+      "takeRole": "DOG",
+      "takeTeam": "Winnipeg",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 112,
+      "price": 112,
+      "tixFav": 70,
+      "monFav": 70,
+      "reason": "Tix 70% + $ 70% on fav"
     }
   ]
 }
