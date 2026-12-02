@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:21:11.680Z",
+  "updatedAt": "2026-12-02T22:23:34.234Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -27853,9 +27853,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -113,
-      "tixFav": 84,
+      "tixFav": 83,
       "monFav": 75,
-      "reason": "Tix 84% + $ 75% on fav",
+      "reason": "Tix 83% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-02T19:52:39.270Z"
     },
     {
@@ -27877,9 +27877,9 @@
       "market": "ml",
       "line": 275,
       "price": 275,
-      "tixFav": 84,
+      "tixFav": 83,
       "monFav": 75,
-      "reason": "Tix 84% + $ 75% on fav",
+      "reason": "Tix 83% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-02T19:52:39.271Z"
     },
     {
@@ -28425,9 +28425,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 11,
-      "monFav": 5,
-      "reason": "Tix 11% + $ 5% on fav (<50)",
+      "tixFav": 10,
+      "monFav": 4,
+      "reason": "Tix 10% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:52:57.030Z"
     },
     {
@@ -28449,9 +28449,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 11,
-      "monFav": 5,
-      "reason": "Tix 11% + $ 5% on fav (<50)",
+      "tixFav": 10,
+      "monFav": 4,
+      "reason": "Tix 10% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:52:57.032Z"
     },
     {
@@ -29169,6 +29169,52 @@
       "monFav": 89,
       "reason": "Tix 97% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-02T22:04:47.028Z"
+    },
+    {
+      "pickKey": "m|735|tulane_at_southern_miss|FAV|home|spread",
+      "matchupId": "735|tulane_at_southern_miss|FAV|home|spread",
+      "loggedAt": "2026-12-02T22:22:33.051Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "Tulane",
+      "home": "Southern Miss",
+      "kick": "20:30",
+      "startAt": "2026-12-03T01:30:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "Southern Miss",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -2.5,
+      "price": -102,
+      "tixFav": 36,
+      "monFav": 35,
+      "reason": "Tix 36% + $ 35% on fav (<50)"
+    },
+    {
+      "pickKey": "m|735|tulane_at_southern_miss|FAV|home|ml",
+      "matchupId": "735|tulane_at_southern_miss|FAV|home|ml",
+      "loggedAt": "2026-12-02T22:22:33.051Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "Tulane",
+      "home": "Southern Miss",
+      "kick": "20:30",
+      "startAt": "2026-12-03T01:30:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "Southern Miss",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -135,
+      "price": -135,
+      "tixFav": 36,
+      "monFav": 35,
+      "reason": "Tix 36% + $ 35% on fav (<50)"
     }
   ]
 }
