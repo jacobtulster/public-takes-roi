@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:37:58.195Z",
+  "updatedAt": "2026-12-02T21:40:58.395Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -28259,9 +28259,9 @@
       "market": "spread",
       "line": 6,
       "price": -102,
-      "tixFav": 86,
-      "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "tixFav": 87,
+      "monFav": 83,
+      "reason": "Tix 87% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-02T20:29:37.037Z"
     },
     {
@@ -28283,9 +28283,9 @@
       "market": "ml",
       "line": 221,
       "price": 221,
-      "tixFav": 86,
-      "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "tixFav": 87,
+      "monFav": 83,
+      "reason": "Tix 87% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-02T20:29:37.039Z"
     },
     {
@@ -28473,9 +28473,9 @@
       "market": "spread",
       "line": -5.5,
       "price": -115,
-      "tixFav": 31,
+      "tixFav": 33,
       "monFav": 10,
-      "reason": "Tix 31% + $ 10% on fav (<50)",
+      "reason": "Tix 33% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:52:57.034Z"
     },
     {
@@ -28497,9 +28497,9 @@
       "market": "ml",
       "line": -252,
       "price": -252,
-      "tixFav": 31,
+      "tixFav": 33,
       "monFav": 10,
-      "reason": "Tix 31% + $ 10% on fav (<50)",
+      "reason": "Tix 33% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-02T19:52:57.036Z"
     },
     {
@@ -28588,7 +28588,7 @@
       "takeRole": "DOG",
       "takeTeam": "Pittsburgh",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 118,
@@ -29023,6 +29023,52 @@
       "tixFav": 11,
       "monFav": 10,
       "reason": "Tix 11% + $ 10% on fav (<50)"
+    },
+    {
+      "pickKey": "m|695|toledo_at_ohio|DOG|away|spread",
+      "matchupId": "695|toledo_at_ohio|DOG|away|spread",
+      "loggedAt": "2026-12-02T21:39:15.006Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "Toledo",
+      "home": "Ohio",
+      "kick": "19:00",
+      "startAt": "2026-12-03T00:00:00.000Z",
+      "gameNumber": 695,
+      "takeRole": "DOG",
+      "takeTeam": "Toledo",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 2.5,
+      "price": -104,
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|695|toledo_at_ohio|DOG|away|ml",
+      "matchupId": "695|toledo_at_ohio|DOG|away|ml",
+      "loggedAt": "2026-12-02T21:39:15.006Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 2nd",
+      "away": "Toledo",
+      "home": "Ohio",
+      "kick": "19:00",
+      "startAt": "2026-12-03T00:00:00.000Z",
+      "gameNumber": 695,
+      "takeRole": "DOG",
+      "takeTeam": "Toledo",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 121,
+      "price": 121,
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav"
     }
   ]
 }
