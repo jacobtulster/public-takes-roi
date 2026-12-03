@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:26:54.074Z",
+  "updatedAt": "2026-12-03T23:32:09.689Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30866,9 +30866,9 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 91,
-      "reason": "Tix 84% + $ 91% on fav",
+      "reason": "Tix 85% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-03T18:04:43.052Z"
     },
     {
@@ -31196,9 +31196,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -103,
-      "tixFav": 86,
-      "monFav": 77,
-      "reason": "Tix 86% + $ 77% on fav",
+      "tixFav": 88,
+      "monFav": 73,
+      "reason": "Tix 88% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-03T23:16:23.100Z"
     },
     {
@@ -31220,9 +31220,9 @@
       "market": "ml",
       "line": 348,
       "price": 348,
-      "tixFav": 86,
-      "monFav": 77,
-      "reason": "Tix 86% + $ 77% on fav",
+      "tixFav": 88,
+      "monFav": 73,
+      "reason": "Tix 88% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-03T23:16:23.102Z"
     },
     {
@@ -31271,6 +31271,75 @@
       "tixFav": 80,
       "monFav": 70,
       "reason": "Tix 80% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|555|cleveland_at_chicago|DOG|home|spread",
+      "matchupId": "555|cleveland_at_chicago|DOG|home|spread",
+      "loggedAt": "2026-12-03T23:30:47.099Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 3rd",
+      "away": "Cleveland",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-04T01:10:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -102,
+      "tixFav": 73,
+      "monFav": 91,
+      "reason": "Tix 73% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|555|cleveland_at_chicago|DOG|home|ml",
+      "matchupId": "555|cleveland_at_chicago|DOG|home|ml",
+      "loggedAt": "2026-12-03T23:30:47.099Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 3rd",
+      "away": "Cleveland",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-04T01:10:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 152,
+      "price": 152,
+      "tixFav": 73,
+      "monFav": 91,
+      "reason": "Tix 73% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|17|washington_at_edmonton|DOG|away|ml",
+      "matchupId": "17|washington_at_edmonton|DOG|away|ml",
+      "loggedAt": "2026-12-03T23:31:09.096Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 3rd",
+      "away": "Washington",
+      "home": "Edmonton",
+      "kick": "20:07",
+      "startAt": "2026-12-04T01:07:00.000Z",
+      "gameNumber": 17,
+      "takeRole": "DOG",
+      "takeTeam": "Washington",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 102,
+      "price": 102,
+      "tixFav": 89,
+      "monFav": 70,
+      "reason": "Tix 89% + $ 70% on fav"
     }
   ]
 }
