@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:23:29.868Z",
+  "updatedAt": "2026-12-03T18:24:38.248Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30907,6 +30907,29 @@
       "monFav": 93,
       "reason": "Tix 83% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-03T18:16:33.076Z"
+    },
+    {
+      "pickKey": "m|19|dallas_at_seattle|DOG|home|spread",
+      "matchupId": "19|dallas_at_seattle|DOG|home|spread",
+      "loggedAt": "2026-12-03T18:23:37.071Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 3rd",
+      "away": "Dallas",
+      "home": "Seattle",
+      "kick": "22:07",
+      "startAt": "2026-12-04T03:07:00.000Z",
+      "gameNumber": 19,
+      "takeRole": "DOG",
+      "takeTeam": "Seattle",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -144,
+      "tixFav": 89,
+      "monFav": 94,
+      "reason": "Tix 89% + $ 94% on fav"
     }
   ]
 }
