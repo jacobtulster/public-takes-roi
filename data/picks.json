@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:07:39.573Z",
+  "updatedAt": "2026-12-03T23:18:03.769Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30411,8 +30411,8 @@
       "line": 2.5,
       "price": -114,
       "tixFav": 77,
-      "monFav": 98,
-      "reason": "Tix 77% + $ 98% on fav",
+      "monFav": 99,
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-03T18:38:13.071Z"
     },
     {
@@ -30435,8 +30435,8 @@
       "line": 116,
       "price": 116,
       "tixFav": 77,
-      "monFav": 98,
-      "reason": "Tix 77% + $ 98% on fav",
+      "monFav": 99,
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-03T18:38:13.072Z"
     },
     {
@@ -30771,8 +30771,8 @@
       "line": 124,
       "price": 124,
       "tixFav": 87,
-      "monFav": 88,
-      "reason": "Tix 87% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 87% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-03T18:22:27.035Z"
     },
     {
@@ -30818,9 +30818,9 @@
       "market": "ml",
       "line": -140,
       "price": -140,
-      "tixFav": 6,
-      "monFav": 26,
-      "reason": "Tix 6% + $ 26% on fav (<50)",
+      "tixFav": 5,
+      "monFav": 27,
+      "reason": "Tix 5% + $ 27% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T18:16:27.047Z"
     },
     {
@@ -31196,9 +31196,10 @@
       "market": "spread",
       "line": 10.5,
       "price": -103,
-      "tixFav": 86,
-      "monFav": 78,
-      "reason": "Tix 86% + $ 78% on fav"
+      "tixFav": 85,
+      "monFav": 76,
+      "reason": "Tix 85% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-03T23:16:23.100Z"
     },
     {
       "pickKey": "m|557|utah_at_portland|DOG|away|ml",
@@ -31219,9 +31220,10 @@
       "market": "ml",
       "line": 348,
       "price": 348,
-      "tixFav": 86,
-      "monFav": 78,
-      "reason": "Tix 86% + $ 78% on fav"
+      "tixFav": 85,
+      "monFav": 76,
+      "reason": "Tix 85% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-03T23:16:23.102Z"
     },
     {
       "pickKey": "m|21|utah_at_vegas|DOG|away|ml",
@@ -31243,8 +31245,32 @@
       "line": 158,
       "price": 158,
       "tixFav": 89,
-      "monFav": 83,
-      "reason": "Tix 89% + $ 83% on fav"
+      "monFav": 81,
+      "reason": "Tix 89% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-03T23:17:03.098Z"
+    },
+    {
+      "pickKey": "m|1|san_jose_at_ny_rangers|DOG|away|ml",
+      "matchupId": "1|san_jose_at_ny_rangers|DOG|away|ml",
+      "loggedAt": "2026-12-03T23:16:43.100Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 3rd",
+      "away": "San Jose",
+      "home": "NY Rangers",
+      "kick": "19:07",
+      "startAt": "2026-12-04T00:07:00.000Z",
+      "gameNumber": 1,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 145,
+      "price": 145,
+      "tixFav": 80,
+      "monFav": 70,
+      "reason": "Tix 80% + $ 70% on fav"
     }
   ]
 }
