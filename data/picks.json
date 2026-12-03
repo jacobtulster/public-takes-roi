@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:38:00.397Z",
+  "updatedAt": "2026-12-03T23:40:18.199Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30819,8 +30819,8 @@
       "line": -140,
       "price": -140,
       "tixFav": 5,
-      "monFav": 28,
-      "reason": "Tix 5% + $ 28% on fav (<50)",
+      "monFav": 30,
+      "reason": "Tix 5% + $ 30% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T18:16:27.047Z"
     },
     {
@@ -30866,9 +30866,9 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 85,
+      "tixFav": 84,
       "monFav": 91,
-      "reason": "Tix 85% + $ 91% on fav",
+      "reason": "Tix 84% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-03T18:04:43.052Z"
     },
     {
@@ -31191,14 +31191,14 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 10.5,
       "price": -103,
-      "tixFav": 88,
+      "tixFav": 87,
       "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "reason": "Tix 87% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-03T23:16:23.100Z"
     },
     {
@@ -31215,14 +31215,14 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 348,
       "price": 348,
-      "tixFav": 88,
+      "tixFav": 87,
       "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "reason": "Tix 87% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-03T23:16:23.102Z"
     },
     {
@@ -31339,9 +31339,10 @@
       "market": "ml",
       "line": 102,
       "price": 102,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 70,
-      "reason": "Tix 89% + $ 70% on fav"
+      "reason": "Tix 90% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-03T23:39:15.099Z"
     }
   ]
 }
