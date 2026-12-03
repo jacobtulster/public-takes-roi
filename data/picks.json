@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:42:02.214Z",
+  "updatedAt": "2026-12-03T23:48:53.797Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30746,9 +30746,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -102,
-      "tixFav": 95,
-      "monFav": 90,
-      "reason": "Tix 95% + $ 90% on fav",
+      "tixFav": 96,
+      "monFav": 95,
+      "reason": "Tix 96% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-03T18:04:43.042Z"
     },
     {
@@ -30818,9 +30818,9 @@
       "market": "ml",
       "line": -140,
       "price": -140,
-      "tixFav": 5,
-      "monFav": 30,
-      "reason": "Tix 5% + $ 30% on fav (<50)",
+      "tixFav": 7,
+      "monFav": 29,
+      "reason": "Tix 7% + $ 29% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T18:16:27.047Z"
     },
     {
@@ -30866,9 +30866,9 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 91,
-      "reason": "Tix 84% + $ 91% on fav",
+      "reason": "Tix 85% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-03T18:04:43.052Z"
     },
     {
@@ -30914,9 +30914,9 @@
       "market": "ml",
       "line": 124,
       "price": 124,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 99,
-      "reason": "Tix 85% + $ 99% on fav",
+      "reason": "Tix 86% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-03T18:16:33.076Z"
     },
     {
@@ -30939,8 +30939,8 @@
       "line": 1.5,
       "price": -144,
       "tixFav": 91,
-      "monFav": 91,
-      "reason": "Tix 91% + $ 91% on fav",
+      "monFav": 90,
+      "reason": "Tix 91% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-03T18:33:21.055Z"
     },
     {
@@ -31291,9 +31291,9 @@
       "market": "spread",
       "line": 4,
       "price": -102,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 72% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-03T23:36:59.087Z"
     },
     {
@@ -31315,9 +31315,9 @@
       "market": "ml",
       "line": 152,
       "price": 152,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 72% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-03T23:36:59.088Z"
     },
     {
@@ -31340,9 +31340,55 @@
       "line": 102,
       "price": 102,
       "tixFav": 90,
-      "monFav": 70,
-      "reason": "Tix 90% + $ 70% on fav",
+      "monFav": 76,
+      "reason": "Tix 90% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-03T23:39:15.099Z"
+    },
+    {
+      "pickKey": "m|555|cleveland_at_chicago|FAV|away|spread",
+      "matchupId": "555|cleveland_at_chicago|FAV|away|spread",
+      "loggedAt": "2026-12-03T23:47:21.100Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 3rd",
+      "away": "Cleveland",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-04T01:10:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "FAV",
+      "takeTeam": "Cleveland",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -5,
+      "price": -107,
+      "tixFav": 40,
+      "monFav": 40,
+      "reason": "Tix 40% + $ 40% on fav (<50)"
+    },
+    {
+      "pickKey": "m|555|cleveland_at_chicago|FAV|away|ml",
+      "matchupId": "555|cleveland_at_chicago|FAV|away|ml",
+      "loggedAt": "2026-12-03T23:47:21.101Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 3rd",
+      "away": "Cleveland",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-04T01:10:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "FAV",
+      "takeTeam": "Cleveland",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -173,
+      "price": -173,
+      "tixFav": 40,
+      "monFav": 40,
+      "reason": "Tix 40% + $ 40% on fav (<50)"
     }
   ]
 }
