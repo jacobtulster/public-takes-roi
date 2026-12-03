@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:10:41.528Z",
+  "updatedAt": "2026-12-03T19:12:27.003Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30458,9 +30458,9 @@
       "market": "spread",
       "line": -2,
       "price": -100,
-      "tixFav": 10,
+      "tixFav": 9,
       "monFav": 4,
-      "reason": "Tix 10% + $ 4% on fav (<50)",
+      "reason": "Tix 9% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T17:58:25.898Z"
     },
     {
@@ -30482,9 +30482,9 @@
       "market": "ml",
       "line": -121,
       "price": -121,
-      "tixFav": 10,
+      "tixFav": 9,
       "monFav": 4,
-      "reason": "Tix 10% + $ 4% on fav (<50)",
+      "reason": "Tix 9% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T17:58:25.900Z"
     },
     {
@@ -30909,7 +30909,7 @@
       "takeRole": "DOG",
       "takeTeam": "Los Angeles",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 124,
@@ -31010,9 +31010,10 @@
       "market": "spread",
       "line": 3,
       "price": -113,
-      "tixFav": 82,
-      "monFav": 97,
-      "reason": "Tix 82% + $ 97% on fav"
+      "tixFav": 80,
+      "monFav": 88,
+      "reason": "Tix 80% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-03T19:10:55.073Z"
     },
     {
       "pickKey": "m|779|idaho_state_at_southern_utah|DOG|away|ml",
@@ -31033,9 +31034,10 @@
       "market": "ml",
       "line": 125,
       "price": 125,
-      "tixFav": 82,
-      "monFav": 97,
-      "reason": "Tix 82% + $ 97% on fav"
+      "tixFav": 80,
+      "monFav": 88,
+      "reason": "Tix 80% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-03T19:10:55.075Z"
     },
     {
       "pickKey": "m|781|weber_state_at_utah_tech|DOG|away|spread",
