@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:37:24.953Z",
+  "updatedAt": "2026-12-03T18:39:14.288Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30409,9 +30409,10 @@
       "market": "spread",
       "line": 2.5,
       "price": -114,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 98,
-      "reason": "Tix 90% + $ 98% on fav"
+      "reason": "Tix 91% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-03T18:38:13.071Z"
     },
     {
       "pickKey": "m|763|james_madison_at_elon_university|DOG|home|ml",
@@ -30432,9 +30433,10 @@
       "market": "ml",
       "line": 116,
       "price": 116,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 98,
-      "reason": "Tix 90% + $ 98% on fav"
+      "reason": "Tix 91% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-03T18:38:13.072Z"
     },
     {
       "pickKey": "m|765|northern_illinois_at_green_bay|FAV|home|spread",
@@ -30597,9 +30599,10 @@
       "market": "spread",
       "line": 9.5,
       "price": -118,
-      "tixFav": 93,
+      "tixFav": 91,
       "monFav": 72,
-      "reason": "Tix 93% + $ 72% on fav"
+      "reason": "Tix 91% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-03T18:37:59.070Z"
     },
     {
       "pickKey": "m|783|uc_santa_barbara_at_cs_bakersfield|DOG|home|ml",
@@ -30620,9 +30623,10 @@
       "market": "ml",
       "line": 372,
       "price": 372,
-      "tixFav": 93,
+      "tixFav": 91,
       "monFav": 72,
-      "reason": "Tix 93% + $ 72% on fav"
+      "reason": "Tix 91% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-03T18:37:59.072Z"
     },
     {
       "pickKey": "m|785|cal_poly_slo_at_csu_northridge|DOG|away|spread",
@@ -30931,6 +30935,52 @@
       "monFav": 96,
       "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-03T18:33:21.055Z"
+    },
+    {
+      "pickKey": "m|767|missouri_state_at_arkansas_state|DOG|away|spread",
+      "matchupId": "767|missouri_state_at_arkansas_state|DOG|away|spread",
+      "loggedAt": "2026-12-03T18:37:53.075Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 3rd",
+      "away": "Missouri State",
+      "home": "Arkansas State",
+      "kick": "20:00",
+      "startAt": "2026-12-04T01:00:00.000Z",
+      "gameNumber": 767,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11,
+      "price": -111,
+      "tixFav": 94,
+      "monFav": 99,
+      "reason": "Tix 94% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|767|missouri_state_at_arkansas_state|DOG|away|ml",
+      "matchupId": "767|missouri_state_at_arkansas_state|DOG|away|ml",
+      "loggedAt": "2026-12-03T18:37:53.077Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 3rd",
+      "away": "Missouri State",
+      "home": "Arkansas State",
+      "kick": "20:00",
+      "startAt": "2026-12-04T01:00:00.000Z",
+      "gameNumber": 767,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 449,
+      "price": 449,
+      "tixFav": 94,
+      "monFav": 99,
+      "reason": "Tix 94% + $ 99% on fav"
     }
   ]
 }
