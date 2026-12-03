@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:01:16.516Z",
+  "updatedAt": "2026-12-03T19:04:12.744Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -30386,9 +30386,9 @@
       "market": "spread",
       "line": -37.5,
       "price": -108,
-      "tixFav": 47,
+      "tixFav": 45,
       "monFav": 10,
-      "reason": "Tix 47% + $ 10% on fav (<50)",
+      "reason": "Tix 45% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-03T18:45:55.023Z"
     },
     {
@@ -30405,7 +30405,7 @@
       "takeRole": "DOG",
       "takeTeam": "Elon University",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 2.5,
@@ -30429,7 +30429,7 @@
       "takeRole": "DOG",
       "takeTeam": "Elon University",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 116,
@@ -30506,9 +30506,9 @@
       "market": "spread",
       "line": 3,
       "price": -104,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 76,
-      "reason": "Tix 82% + $ 76% on fav",
+      "reason": "Tix 83% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-03T17:58:49.030Z"
     },
     {
@@ -30530,9 +30530,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 76,
-      "reason": "Tix 82% + $ 76% on fav",
+      "reason": "Tix 83% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-03T17:58:49.032Z"
     },
     {
@@ -30554,9 +30554,10 @@
       "market": "spread",
       "line": 1,
       "price": -115,
-      "tixFav": 12,
+      "tixFav": 22,
       "monFav": 1,
-      "reason": "Tix 12% + $ 1% on fav (<50)"
+      "reason": "Tix 22% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-03T19:02:41.048Z"
     },
     {
       "pickKey": "m|775|idaho_at_northern_colorado|FAV|away|ml",
@@ -30577,9 +30578,10 @@
       "market": "ml",
       "line": -109,
       "price": -109,
-      "tixFav": 12,
+      "tixFav": 22,
       "monFav": 1,
-      "reason": "Tix 12% + $ 1% on fav (<50)"
+      "reason": "Tix 22% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-03T19:02:41.050Z"
     },
     {
       "pickKey": "m|783|uc_santa_barbara_at_cs_bakersfield|DOG|home|spread",
@@ -31126,6 +31128,52 @@
       "tixFav": 40,
       "monFav": 3,
       "reason": "Tix 40% + $ 3% on fav (<50)"
+    },
+    {
+      "pickKey": "m|769|uc_davis_at_north_dakota_state|FAV|home|spread",
+      "matchupId": "769|uc_davis_at_north_dakota_state|FAV|home|spread",
+      "loggedAt": "2026-12-03T19:02:57.039Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 3rd",
+      "away": "UC Davis",
+      "home": "North Dakota State",
+      "kick": "20:00",
+      "startAt": "2026-12-04T01:00:00.000Z",
+      "gameNumber": 769,
+      "takeRole": "FAV",
+      "takeTeam": "North Dakota State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -5.5,
+      "price": -105,
+      "tixFav": 25,
+      "monFav": 22,
+      "reason": "Tix 25% + $ 22% on fav (<50)"
+    },
+    {
+      "pickKey": "m|769|uc_davis_at_north_dakota_state|FAV|home|ml",
+      "matchupId": "769|uc_davis_at_north_dakota_state|FAV|home|ml",
+      "loggedAt": "2026-12-03T19:02:57.041Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 3rd",
+      "away": "UC Davis",
+      "home": "North Dakota State",
+      "kick": "20:00",
+      "startAt": "2026-12-04T01:00:00.000Z",
+      "gameNumber": 769,
+      "takeRole": "FAV",
+      "takeTeam": "North Dakota State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -215,
+      "price": -215,
+      "tixFav": 25,
+      "monFav": 22,
+      "reason": "Tix 25% + $ 22% on fav (<50)"
     }
   ]
 }
