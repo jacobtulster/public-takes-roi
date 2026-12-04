@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:50:29.991Z",
+  "updatedAt": "2026-12-04T23:56:19.964Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -31797,8 +31797,8 @@
       "line": 1,
       "price": -103,
       "tixFav": 74,
-      "monFav": 79,
-      "reason": "Tix 74% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 74% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-04T23:42:55.313Z"
     },
     {
@@ -31821,8 +31821,8 @@
       "line": 102,
       "price": 102,
       "tixFav": 74,
-      "monFav": 79,
-      "reason": "Tix 74% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 74% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-04T23:42:55.314Z"
     },
     {
@@ -31844,9 +31844,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 86,
-      "reason": "Tix 74% + $ 86% on fav",
+      "reason": "Tix 72% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:22.863Z"
     },
     {
@@ -31868,9 +31868,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 86,
-      "reason": "Tix 74% + $ 86% on fav",
+      "reason": "Tix 72% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:22.863Z"
     },
     {
@@ -31892,9 +31892,10 @@
       "market": "ml",
       "line": 247,
       "price": 247,
-      "tixFav": 92,
-      "monFav": 90,
-      "reason": "Tix 92% + $ 90% on fav"
+      "tixFav": 91,
+      "monFav": 86,
+      "reason": "Tix 91% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-04T23:54:06.879Z"
     },
     {
       "pickKey": "m|879|merrimack_at_siena|DOG|away|spread",
@@ -31916,8 +31917,8 @@
       "line": 4.5,
       "price": -112,
       "tixFav": 82,
-      "monFav": 83,
-      "reason": "Tix 82% + $ 83% on fav",
+      "monFav": 84,
+      "reason": "Tix 82% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:06.875Z"
     },
     {
@@ -31940,8 +31941,8 @@
       "line": 159,
       "price": 159,
       "tixFav": 82,
-      "monFav": 83,
-      "reason": "Tix 82% + $ 83% on fav",
+      "monFav": 84,
+      "reason": "Tix 82% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:06.876Z"
     },
     {
@@ -32010,8 +32011,8 @@
       "line": 3.5,
       "price": -116,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 88% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:28.880Z"
     },
     {
@@ -32034,9 +32035,32 @@
       "line": 126,
       "price": 126,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 88% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:28.881Z"
+    },
+    {
+      "pickKey": "m|29|buffalo_at_vancouver|DOG|home|spread",
+      "matchupId": "29|buffalo_at_vancouver|DOG|home|spread",
+      "loggedAt": "2026-12-04T23:54:06.879Z",
+      "sport": "NHL",
+      "league": "NHL - Friday, December 4th",
+      "away": "Buffalo",
+      "home": "Vancouver",
+      "kick": "21:07",
+      "startAt": "2026-12-05T02:07:00.000Z",
+      "gameNumber": 29,
+      "takeRole": "DOG",
+      "takeTeam": "Vancouver",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -143,
+      "tixFav": 94,
+      "monFav": 71,
+      "reason": "Tix 94% + $ 71% on fav"
     }
   ]
 }
