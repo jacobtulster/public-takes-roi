@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:11:32.475Z",
+  "updatedAt": "2026-12-05T22:15:26.076Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33323,7 +33323,7 @@
       "takeRole": "DOG",
       "takeTeam": "Winnipeg",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 140,
@@ -33451,7 +33451,16 @@
       "tixFav": 79,
       "monFav": 96,
       "reason": "Tix 79% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-05T15:08:21.984Z"
+      "leanUpdatedAt": "2026-12-05T15:08:21.984Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 65,
+      "homeScore": 87,
+      "gradedAt": "2026-12-05T22:14:25.282Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917558",
+      "espnAway": "Saint Mary's Gaels",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|669|saint_mary_s_ca_at_oklahoma_state|DOG|away|ml",
@@ -33475,7 +33484,16 @@
       "tixFav": 79,
       "monFav": 96,
       "reason": "Tix 79% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-05T15:08:21.985Z"
+      "leanUpdatedAt": "2026-12-05T15:08:21.985Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 65,
+      "homeScore": 87,
+      "gradedAt": "2026-12-05T22:14:25.283Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917558",
+      "espnAway": "Saint Mary's Gaels",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|611|louisville_at_michigan|DOG|home|spread",
@@ -34746,7 +34764,16 @@
       "tixFav": 17,
       "monFav": 7,
       "reason": "Tix 17% + $ 7% on fav (<50)",
-      "leanUpdatedAt": "2026-12-05T16:11:43.864Z"
+      "leanUpdatedAt": "2026-12-05T16:11:43.864Z",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 65,
+      "homeScore": 87,
+      "gradedAt": "2026-12-05T22:14:25.310Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917558",
+      "espnAway": "Saint Mary's Gaels",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|669|saint_mary_s_ca_at_oklahoma_state|FAV|home|ml",
@@ -34770,7 +34797,16 @@
       "tixFav": 17,
       "monFav": 7,
       "reason": "Tix 17% + $ 7% on fav (<50)",
-      "leanUpdatedAt": "2026-12-05T16:11:43.865Z"
+      "leanUpdatedAt": "2026-12-05T16:11:43.865Z",
+      "result": "W",
+      "profit": 0.3247,
+      "awayScore": 65,
+      "homeScore": 87,
+      "gradedAt": "2026-12-05T22:14:25.310Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917558",
+      "espnAway": "Saint Mary's Gaels",
+      "espnHome": "Oklahoma State Cowboys"
     },
     {
       "pickKey": "m|691|virginia_tech_at_west_virginia|FAV|home|spread",
