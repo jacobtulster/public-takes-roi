@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:33:07.682Z",
+  "updatedAt": "2026-12-05T23:35:45.270Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33436,9 +33436,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -104,
-      "tixFav": 94,
+      "tixFav": 95,
       "monFav": 76,
-      "reason": "Tix 94% + $ 76% on fav",
+      "reason": "Tix 95% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-05T12:50:25.589Z"
     },
     {
@@ -35548,6 +35548,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_718_1796513741926_14284_message_popup",
+      "capturedAt": "2026-12-05T23:35:41.948Z",
+      "alertTime": "6:36:04 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "718",
+      "market": "Game Moneyline",
+      "matchup": "Boise State @ Wichita State",
+      "away": "Boise State",
+      "home": "Wichita State",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Wichita State -232",
+      "avgMove": "2.25%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-210",
+          "to": "-235"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-209",
+          "to": "-232"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-213",
+          "to": "-238"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%",
+      "coreId": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%"
+    },
+    {
+      "toastId": "sharp_play_live_660_718_1796513741822_91104_message_popup",
+      "capturedAt": "2026-12-05T23:35:41.846Z",
+      "alertTime": "6:36:04 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "718",
+      "market": "Game Spread",
+      "matchup": "Boise State @ Wichita State",
+      "away": "Boise State",
+      "home": "Wichita State",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Wichita State -4.5",
+      "avgMove": "2.57%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4.5 -112",
+          "to": "-5 -112"
+        },
+        {
+          "name": "BetWar",
+          "from": "-4.5 -108",
+          "to": "-5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4.5 -114",
+          "to": "-4.5 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|718|game spread|wichita state -4.5|boise state @ wichita state|2.57%",
+      "coreId": "college basketball|718|game spread|wichita state -4.5|boise state @ wichita state|2.57%"
+    },
     {
       "toastId": "sharp_play_live_660_714_1796511510213_82765_message_popup",
       "capturedAt": "2026-12-05T22:58:30.233Z",
