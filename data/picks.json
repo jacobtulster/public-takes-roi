@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:21:04.096Z",
+  "updatedAt": "2026-12-05T15:22:57.356Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34182,6 +34182,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_717_1796484174496_46444_message_popup",
+      "capturedAt": "2026-12-05T15:22:54.517Z",
+      "alertTime": "10:23:15 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "717",
+      "market": "Game Spread",
+      "matchup": "Boise State @ Wichita State",
+      "away": "Boise State",
+      "home": "Wichita State",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Boise State +5",
+      "avgMove": "2.34%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+4.5 -104",
+          "to": "+4.5 -116"
+        },
+        {
+          "name": "Caesars",
+          "from": "+5 -110",
+          "to": "+4.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "+5 -110",
+          "to": "+4.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%",
+      "coreId": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%"
+    },
     {
       "id": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
       "coreId": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
