@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:35:08.563Z",
+  "updatedAt": "2026-12-05T15:37:05.020Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34186,6 +34186,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_727_1796485022155_35799_message_popup",
+      "capturedAt": "2026-12-05T15:37:02.187Z",
+      "alertTime": "10:37:23 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "727",
+      "market": "Game Spread",
+      "matchup": "Purdue @ Iowa State",
+      "away": "Purdue",
+      "home": "Iowa State",
+      "startText": "Dec 5, 2026, 5:00 PM PT",
+      "selection": "Purdue +9.5",
+      "avgMove": "3.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "+9.5 -105",
+          "to": "+9 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+9.5 -106",
+          "to": "+9 -111"
+        },
+        {
+          "name": "Caesars",
+          "from": "+9.5 -110",
+          "to": "+9 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%",
+      "coreId": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%"
+    },
     {
       "toastId": "sharp_play_live_660_728_1796484463044_62021_message_popup",
       "capturedAt": "2026-12-05T15:27:43.076Z",
