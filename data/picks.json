@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:56:19.964Z",
+  "updatedAt": "2026-12-05T00:03:47.748Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -31844,9 +31844,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 86,
-      "reason": "Tix 72% + $ 86% on fav",
+      "reason": "Tix 73% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:22.863Z"
     },
     {
@@ -31868,9 +31868,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 86,
-      "reason": "Tix 72% + $ 86% on fav",
+      "reason": "Tix 73% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:22.863Z"
     },
     {
@@ -31893,8 +31893,8 @@
       "line": 247,
       "price": 247,
       "tixFav": 91,
-      "monFav": 86,
-      "reason": "Tix 91% + $ 86% on fav",
+      "monFav": 84,
+      "reason": "Tix 91% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-04T23:54:06.879Z"
     },
     {
@@ -31965,8 +31965,9 @@
       "line": 8.5,
       "price": -108,
       "tixFav": 98,
-      "monFav": 95,
-      "reason": "Tix 98% + $ 95% on fav"
+      "monFav": 87,
+      "reason": "Tix 98% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-05T00:01:17.378Z"
     },
     {
       "pickKey": "m|889|bradley_at_north_texas|DOG|away|ml",
@@ -31988,8 +31989,9 @@
       "line": 322,
       "price": 322,
       "tixFav": 98,
-      "monFav": 95,
-      "reason": "Tix 98% + $ 95% on fav"
+      "monFav": 87,
+      "reason": "Tix 98% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-05T00:01:17.379Z"
     },
     {
       "pickKey": "m|893|hawaii_at_loyola_marymount|DOG|away|spread",
@@ -32058,9 +32060,33 @@
       "market": "spread",
       "line": 1.5,
       "price": -143,
-      "tixFav": 94,
-      "monFav": 71,
-      "reason": "Tix 94% + $ 71% on fav"
+      "tixFav": 95,
+      "monFav": 72,
+      "reason": "Tix 95% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-04T23:59:38.872Z"
+    },
+    {
+      "pickKey": "m|31|seattle_at_anaheim|DOG|away|spread",
+      "matchupId": "31|seattle_at_anaheim|DOG|away|spread",
+      "loggedAt": "2026-12-04T23:59:38.872Z",
+      "sport": "NHL",
+      "league": "NHL - Friday, December 4th",
+      "away": "Seattle",
+      "home": "Anaheim",
+      "kick": "22:07",
+      "startAt": "2026-12-05T03:07:00.000Z",
+      "gameNumber": 31,
+      "takeRole": "DOG",
+      "takeTeam": "Seattle",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -138,
+      "tixFav": 76,
+      "monFav": 70,
+      "reason": "Tix 76% + $ 70% on fav"
     }
   ]
 }
