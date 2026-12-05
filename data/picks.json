@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:50:20.784Z",
+  "updatedAt": "2026-12-05T21:53:58.495Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34853,7 +34853,8 @@
       "price": -106,
       "tixFav": 82,
       "monFav": 77,
-      "reason": "Tix 82% + $ 77% on fav"
+      "reason": "Tix 82% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-05T21:52:57.731Z"
     },
     {
       "pickKey": "m|713|umkc_at_duquesne|DOG|away|ml",
@@ -34876,7 +34877,8 @@
       "price": 432,
       "tixFav": 82,
       "monFav": 77,
-      "reason": "Tix 82% + $ 77% on fav"
+      "reason": "Tix 82% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-05T21:52:57.732Z"
     },
     {
       "pickKey": "m|721|valparaiso_at_nc_wilmington|FAV|home|spread",
@@ -35160,6 +35162,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_714_1796507572824_52166_message_popup",
+      "capturedAt": "2026-12-05T21:52:52.864Z",
+      "alertTime": "4:53:15 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "714",
+      "market": "Game Spread",
+      "matchup": "UMKC @ Duquesne",
+      "away": "UMKC",
+      "home": "Duquesne",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Duquesne -10",
+      "avgMove": "2.47%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -111",
+          "to": "-11 -103"
+        },
+        {
+          "name": "BetUS",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%",
+      "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%"
+    },
     {
       "toastId": "sharp_play_live_660_308915_1796486197072_51550_message_popup",
       "capturedAt": "2026-12-05T15:56:37.099Z",
