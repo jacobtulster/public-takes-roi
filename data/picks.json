@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:30:16.366Z",
+  "updatedAt": "2026-12-05T22:31:42.773Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33151,9 +33151,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -101,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 83,
-      "reason": "Tix 73% + $ 83% on fav",
+      "reason": "Tix 74% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.653Z"
     },
     {
@@ -33175,9 +33175,9 @@
       "market": "ml",
       "line": 110,
       "price": 110,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 83,
-      "reason": "Tix 73% + $ 83% on fav",
+      "reason": "Tix 74% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.654Z"
     },
     {
@@ -35391,6 +35391,52 @@
       "tixFav": 97,
       "monFav": 91,
       "reason": "Tix 97% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|747|colorado_state_at_colorado|DOG|away|spread",
+      "matchupId": "747|colorado_state_at_colorado|DOG|away|spread",
+      "loggedAt": "2026-12-05T22:30:21.738Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Colorado State",
+      "home": "Colorado",
+      "kick": "22:00",
+      "startAt": "2026-12-06T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "DOG",
+      "takeTeam": "Colorado State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -113,
+      "tixFav": 80,
+      "monFav": 84,
+      "reason": "Tix 80% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|747|colorado_state_at_colorado|DOG|away|ml",
+      "matchupId": "747|colorado_state_at_colorado|DOG|away|ml",
+      "loggedAt": "2026-12-05T22:30:21.739Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Colorado State",
+      "home": "Colorado",
+      "kick": "22:00",
+      "startAt": "2026-12-06T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "DOG",
+      "takeTeam": "Colorado State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 139,
+      "price": 139,
+      "tixFav": 80,
+      "monFav": 84,
+      "reason": "Tix 80% + $ 84% on fav"
     }
   ],
   "sharpPlays": [
