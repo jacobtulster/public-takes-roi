@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:59:20.429Z",
+  "updatedAt": "2026-12-05T22:02:17.925Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32271,9 +32271,9 @@
       "market": "spread",
       "line": 5,
       "price": -101,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav",
+      "reason": "Tix 73% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.532Z"
     },
     {
@@ -32295,9 +32295,9 @@
       "market": "ml",
       "line": 173,
       "price": 173,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav",
+      "reason": "Tix 73% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.533Z"
     },
     {
@@ -33320,8 +33320,8 @@
       "line": 140,
       "price": 140,
       "tixFav": 89,
-      "monFav": 82,
-      "reason": "Tix 89% + $ 82% on fav",
+      "monFav": 83,
+      "reason": "Tix 89% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-05T13:04:29.557Z"
     },
     {
@@ -33416,8 +33416,8 @@
       "line": 294,
       "price": 294,
       "tixFav": 97,
-      "monFav": 74,
-      "reason": "Tix 97% + $ 74% on fav",
+      "monFav": 76,
+      "reason": "Tix 97% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-05T13:12:17.561Z"
     },
     {
@@ -33719,8 +33719,8 @@
       "line": 1.5,
       "price": -135,
       "tixFav": 95,
-      "monFav": 72,
-      "reason": "Tix 95% + $ 72% on fav",
+      "monFav": 75,
+      "reason": "Tix 95% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T14:48:58.150Z"
     },
     {
@@ -34816,7 +34816,7 @@
       "takeRole": "DOG",
       "takeTeam": "Idaho",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 7.5,
@@ -34840,7 +34840,7 @@
       "takeRole": "DOG",
       "takeTeam": "Idaho",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 263,
@@ -35182,6 +35182,53 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_697_1796508134391_66071_message_popup",
+      "capturedAt": "2026-12-05T22:02:14.424Z",
+      "alertTime": "5:02:36 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "697",
+      "market": "Game Spread",
+      "matchup": "Idaho @ Portland State",
+      "away": "Idaho",
+      "home": "Portland State",
+      "startText": "Dec 5, 2026, 2:00 PM PT",
+      "selection": "Idaho +7.5",
+      "avgMove": "2.34%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+7.5 -114",
+          "to": "+7 -113"
+        },
+        {
+          "name": "Fanatics",
+          "from": "+8.5 -125",
+          "to": "+7.5 -120"
+        },
+        {
+          "name": "Polymarket",
+          "from": "+7.5 -108",
+          "to": "+7.5 -133"
+        },
+        {
+          "name": "JConsensusUS",
+          "from": "+8.5 -125",
+          "to": "+7.5 -115"
+        },
+        {
+          "name": "STN Sports",
+          "from": "+7.5 -108",
+          "to": "+7.5 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%",
+      "coreId": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%"
+    },
     {
       "toastId": "sharp_play_live_660_714_1796507572824_52166_message_popup",
       "capturedAt": "2026-12-05T21:52:52.864Z",
