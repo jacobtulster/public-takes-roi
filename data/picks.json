@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:58:06.059Z",
+  "updatedAt": "2026-12-05T22:58:33.858Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -35204,9 +35204,9 @@
       "market": "spread",
       "line": 10,
       "price": -111,
-      "tixFav": 78,
-      "monFav": 98,
-      "reason": "Tix 78% + $ 98% on fav",
+      "tixFav": 70,
+      "monFav": 89,
+      "reason": "Tix 70% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-05T22:10:17.748Z"
     },
     {
@@ -35228,9 +35228,9 @@
       "market": "ml",
       "line": 394,
       "price": 394,
-      "tixFav": 78,
-      "monFav": 98,
-      "reason": "Tix 78% + $ 98% on fav",
+      "tixFav": 70,
+      "monFav": 89,
+      "reason": "Tix 70% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-05T22:10:17.749Z"
     },
     {
@@ -35519,6 +35519,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_714_1796511510213_82765_message_popup",
+      "capturedAt": "2026-12-05T22:58:30.233Z",
+      "alertTime": "5:58:52 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "714",
+      "market": "Game Spread",
+      "matchup": "UMKC @ Duquesne",
+      "away": "UMKC",
+      "home": "Duquesne",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Duquesne -10",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -104",
+          "to": "-10 -113"
+        },
+        {
+          "name": "BetWar",
+          "from": "-10 -102",
+          "to": "-10 -113"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-10 +104",
+          "to": "-10 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%",
+      "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%"
+    },
     {
       "toastId": "sharp_play_live_660_713_1796508173846_65982_message_popup",
       "capturedAt": "2026-12-05T22:02:53.881Z",
