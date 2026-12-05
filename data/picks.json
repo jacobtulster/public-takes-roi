@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:37:05.020Z",
+  "updatedAt": "2026-12-05T15:38:17.106Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34186,6 +34186,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_658_1796485093966_3956_message_popup",
+      "capturedAt": "2026-12-05T15:38:13.992Z",
+      "alertTime": "10:38:32 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "658",
+      "market": "Game Spread",
+      "matchup": "Drake @ Michigan State",
+      "away": "Drake",
+      "home": "Michigan State",
+      "startText": "Dec 5, 2026, 11:30 AM PT",
+      "selection": "Michigan State -23",
+      "avgMove": "3.5%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-23 -115",
+          "to": "-24 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-23 -111",
+          "to": "-24 -107"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-23 -110",
+          "to": "-24 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%",
+      "coreId": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%"
+    },
     {
       "toastId": "sharp_play_live_660_727_1796485022155_35799_message_popup",
       "capturedAt": "2026-12-05T15:37:02.187Z",
