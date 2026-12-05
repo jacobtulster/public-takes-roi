@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:08:59.542Z",
+  "updatedAt": "2026-12-05T00:16:58.577Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32013,8 +32013,8 @@
       "line": 3.5,
       "price": -116,
       "tixFav": 88,
-      "monFav": 74,
-      "reason": "Tix 88% + $ 74% on fav",
+      "monFav": 75,
+      "reason": "Tix 88% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:28.880Z"
     },
     {
@@ -32037,8 +32037,8 @@
       "line": 126,
       "price": 126,
       "tixFav": 88,
-      "monFav": 74,
-      "reason": "Tix 88% + $ 74% on fav",
+      "monFav": 75,
+      "reason": "Tix 88% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-04T23:49:28.881Z"
     },
     {
@@ -32085,8 +32085,32 @@
       "line": 1.5,
       "price": -138,
       "tixFav": 76,
-      "monFav": 70,
-      "reason": "Tix 76% + $ 70% on fav"
+      "monFav": 71,
+      "reason": "Tix 76% + $ 71% on fav",
+      "leanUpdatedAt": "2026-12-05T00:14:57.633Z"
+    },
+    {
+      "pickKey": "m|29|buffalo_at_vancouver|DOG|home|ml",
+      "matchupId": "29|buffalo_at_vancouver|DOG|home|ml",
+      "loggedAt": "2026-12-05T00:11:07.390Z",
+      "sport": "NHL",
+      "league": "NHL - Friday, December 4th",
+      "away": "Buffalo",
+      "home": "Vancouver",
+      "kick": "21:07",
+      "startAt": "2026-12-05T02:07:00.000Z",
+      "gameNumber": 29,
+      "takeRole": "DOG",
+      "takeTeam": "Vancouver",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 162,
+      "price": 162,
+      "tixFav": 94,
+      "monFav": 74,
+      "reason": "Tix 94% + $ 74% on fav"
     }
   ]
 }
