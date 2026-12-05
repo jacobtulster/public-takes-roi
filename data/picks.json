@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:46:35.958Z",
+  "updatedAt": "2026-12-05T12:52:32.227Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32317,9 +32317,10 @@
       "market": "spread",
       "line": 3.5,
       "price": -104,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 98,
-      "reason": "Tix 70% + $ 98% on fav"
+      "reason": "Tix 71% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-05T12:49:31.521Z"
     },
     {
       "pickKey": "m|583|memphis_at_portland|DOG|away|ml",
@@ -32340,9 +32341,10 @@
       "market": "ml",
       "line": 142,
       "price": 142,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 98,
-      "reason": "Tix 70% + $ 98% on fav"
+      "reason": "Tix 71% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-05T12:49:31.522Z"
     },
     {
       "pickKey": "m|601|memphis_at_baylor|FAV|home|spread",
@@ -32363,9 +32365,9 @@
       "market": "spread",
       "line": -10.5,
       "price": -102,
-      "tixFav": 35,
+      "tixFav": 33,
       "monFav": 4,
-      "reason": "Tix 35% + $ 4% on fav (<50)",
+      "reason": "Tix 33% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:38:58.891Z"
     },
     {
@@ -32387,9 +32389,9 @@
       "market": "ml",
       "line": -555,
       "price": -555,
-      "tixFav": 35,
+      "tixFav": 33,
       "monFav": 4,
-      "reason": "Tix 35% + $ 4% on fav (<50)",
+      "reason": "Tix 33% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:38:58.892Z"
     },
     {
@@ -32459,9 +32461,9 @@
       "market": "spread",
       "line": -3,
       "price": -111,
-      "tixFav": 36,
+      "tixFav": 37,
       "monFav": 24,
-      "reason": "Tix 36% + $ 24% on fav (<50)",
+      "reason": "Tix 37% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:38:58.897Z"
     },
     {
@@ -32483,9 +32485,9 @@
       "market": "ml",
       "line": -155,
       "price": -155,
-      "tixFav": 36,
+      "tixFav": 37,
       "monFav": 24,
-      "reason": "Tix 36% + $ 24% on fav (<50)",
+      "reason": "Tix 37% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:38:58.899Z"
     },
     {
@@ -32602,8 +32604,9 @@
       "line": 4,
       "price": -109,
       "tixFav": 75,
-      "monFav": 96,
-      "reason": "Tix 75% + $ 96% on fav"
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T12:51:03.539Z"
     },
     {
       "pickKey": "m|627|northern_kentucky_at_detroit_mercy|DOG|home|ml",
@@ -32625,8 +32628,9 @@
       "line": 149,
       "price": 149,
       "tixFav": 75,
-      "monFav": 96,
-      "reason": "Tix 75% + $ 96% on fav"
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T12:51:03.540Z"
     },
     {
       "pickKey": "m|633|hofstra_at_lsu|DOG|away|spread",
@@ -32719,9 +32723,9 @@
       "market": "spread",
       "line": -1,
       "price": -108,
-      "tixFav": 17,
-      "monFav": 5,
-      "reason": "Tix 17% + $ 5% on fav (<50)",
+      "tixFav": 14,
+      "monFav": 4,
+      "reason": "Tix 14% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:45:34.426Z"
     },
     {
@@ -32743,9 +32747,9 @@
       "market": "ml",
       "line": -113,
       "price": -113,
-      "tixFav": 17,
-      "monFav": 5,
-      "reason": "Tix 17% + $ 5% on fav (<50)",
+      "tixFav": 14,
+      "monFav": 4,
+      "reason": "Tix 14% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T12:45:34.428Z"
     },
     {
@@ -33161,9 +33165,9 @@
       "market": "ml",
       "line": 126,
       "price": 126,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 99,
-      "reason": "Tix 85% + $ 99% on fav",
+      "reason": "Tix 86% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-05T12:43:16.879Z"
     },
     {
@@ -33203,14 +33207,15 @@
       "takeRole": "DOG",
       "takeTeam": "Toronto",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
       "price": -104,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 77,
-      "reason": "Tix 89% + $ 77% on fav"
+      "reason": "Tix 90% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-05T12:50:25.589Z"
     },
     {
       "pickKey": "m|55|dallas_at_vancouver|DOG|home|ml",
@@ -33348,9 +33353,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -103,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 81,
-      "reason": "Tix 91% + $ 81% on fav",
+      "reason": "Tix 92% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T12:44:26.836Z"
     },
     {
@@ -33372,10 +33377,79 @@
       "market": "ml",
       "line": 231,
       "price": 231,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 81,
-      "reason": "Tix 91% + $ 81% on fav",
+      "reason": "Tix 92% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T12:44:26.837Z"
+    },
+    {
+      "pickKey": "m|313|toledo_at_buffalo|DOG|home|spread",
+      "matchupId": "313|toledo_at_buffalo|DOG|home|spread",
+      "loggedAt": "2026-12-05T12:50:43.534Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - MAC CHAMPIONSHIP - Saturday, December 5th",
+      "away": "Toledo",
+      "home": "Buffalo",
+      "kick": "12:00",
+      "startAt": "2026-12-05T17:00:00.000Z",
+      "gameNumber": 313,
+      "takeRole": "DOG",
+      "takeTeam": "Buffalo",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -106,
+      "tixFav": 74,
+      "monFav": 70,
+      "reason": "Tix 74% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|313|toledo_at_buffalo|DOG|home|ml",
+      "matchupId": "313|toledo_at_buffalo|DOG|home|ml",
+      "loggedAt": "2026-12-05T12:50:43.535Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - MAC CHAMPIONSHIP - Saturday, December 5th",
+      "away": "Toledo",
+      "home": "Buffalo",
+      "kick": "12:00",
+      "startAt": "2026-12-05T17:00:00.000Z",
+      "gameNumber": 313,
+      "takeRole": "DOG",
+      "takeTeam": "Buffalo",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 262,
+      "price": 262,
+      "tixFav": 74,
+      "monFav": 70,
+      "reason": "Tix 74% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|615|appalachian_state_at_kentucky|DOG|away|spread",
+      "matchupId": "615|appalachian_state_at_kentucky|DOG|away|spread",
+      "loggedAt": "2026-12-05T12:51:31.529Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Appalachian State",
+      "home": "Kentucky",
+      "kick": "13:00",
+      "startAt": "2026-12-05T18:00:00.000Z",
+      "gameNumber": 615,
+      "takeRole": "DOG",
+      "takeTeam": "Appalachian State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 18,
+      "price": -116,
+      "tixFav": 82,
+      "monFav": 74,
+      "reason": "Tix 82% + $ 74% on fav"
     }
   ]
 }
