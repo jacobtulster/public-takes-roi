@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:53:58.495Z",
+  "updatedAt": "2026-12-05T21:57:02.842Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33077,8 +33077,8 @@
       "line": -6,
       "price": -107,
       "tixFav": 40,
-      "monFav": 28,
-      "reason": "Tix 40% + $ 28% on fav (<50)",
+      "monFav": 41,
+      "reason": "Tix 40% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T13:06:59.571Z"
     },
     {
@@ -33101,8 +33101,8 @@
       "line": -251,
       "price": -251,
       "tixFav": 40,
-      "monFav": 28,
-      "reason": "Tix 40% + $ 28% on fav (<50)",
+      "monFav": 41,
+      "reason": "Tix 40% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-05T13:06:59.572Z"
     },
     {
@@ -33319,9 +33319,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 82,
-      "reason": "Tix 90% + $ 82% on fav",
+      "reason": "Tix 89% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-05T13:04:29.557Z"
     },
     {
@@ -34277,7 +34277,16 @@
       "tixFav": 88,
       "monFav": 98,
       "reason": "Tix 88% + $ 98% on fav",
-      "leanUpdatedAt": "2026-12-05T15:57:47.817Z"
+      "leanUpdatedAt": "2026-12-05T15:57:47.817Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 65,
+      "homeScore": 75,
+      "gradedAt": "2026-12-05T21:54:29.548Z",
+      "gradeSource": "espn",
+      "espnEventId": "401929621",
+      "espnAway": "UTSA Roadrunners",
+      "espnHome": "South Alabama Jaguars"
     },
     {
       "pickKey": "m|665|utsa_at_south_alabama|DOG|away|ml",
@@ -34301,7 +34310,16 @@
       "tixFav": 88,
       "monFav": 98,
       "reason": "Tix 88% + $ 98% on fav",
-      "leanUpdatedAt": "2026-12-05T15:57:47.818Z"
+      "leanUpdatedAt": "2026-12-05T15:57:47.818Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 65,
+      "homeScore": 75,
+      "gradedAt": "2026-12-05T21:54:29.548Z",
+      "gradeSource": "espn",
+      "espnEventId": "401929621",
+      "espnAway": "UTSA Roadrunners",
+      "espnHome": "South Alabama Jaguars"
     },
     {
       "pickKey": "m|667|tarleton_state_at_pittsburgh|DOG|away|spread",
@@ -34945,9 +34963,10 @@
       "market": "spread",
       "line": 8.5,
       "price": -108,
-      "tixFav": 71,
-      "monFav": 97,
-      "reason": "Tix 71% + $ 97% on fav"
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T21:55:53.761Z"
     },
     {
       "pickKey": "m|723|long_beach_state_at_cs_fullerton|DOG|away|ml",
@@ -34968,9 +34987,10 @@
       "market": "ml",
       "line": 319,
       "price": 319,
-      "tixFav": 71,
-      "monFav": 97,
-      "reason": "Tix 71% + $ 97% on fav"
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T21:55:53.762Z"
     },
     {
       "pickKey": "m|729|montana_state_at_northern_arizona|DOG|home|spread",
@@ -35132,8 +35152,8 @@
       "line": 3.5,
       "price": -111,
       "tixFav": 70,
-      "monFav": 79,
-      "reason": "Tix 70% + $ 79% on fav",
+      "monFav": 75,
+      "reason": "Tix 70% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T21:43:11.732Z"
     },
     {
@@ -35156,8 +35176,8 @@
       "line": 142,
       "price": 142,
       "tixFav": 70,
-      "monFav": 79,
-      "reason": "Tix 70% + $ 79% on fav",
+      "monFav": 75,
+      "reason": "Tix 70% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T21:43:11.733Z"
     }
   ],
