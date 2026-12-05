@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:52:18.517Z",
+  "updatedAt": "2026-12-05T15:56:40.166Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34232,6 +34232,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_308915_1796486197072_51550_message_popup",
+      "capturedAt": "2026-12-05T15:56:37.099Z",
+      "alertTime": "10:56:58 AM",
+      "profile": "DEFAULT",
+      "sport": "FCS",
+      "gameNum": "308915",
+      "market": "Game Spread",
+      "matchup": "Lehigh @ Stephen F. Austin",
+      "away": "Lehigh",
+      "home": "Stephen F. Austin",
+      "startText": "Dec 5, 2026, 11:00 AM PT",
+      "selection": "Lehigh +17.5",
+      "avgMove": "3%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "+17.5 -106",
+          "to": "+17.5 -116"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+17.5 -115",
+          "to": "+17.5 -141"
+        },
+        {
+          "name": "Fanduel",
+          "from": "+17.5 -105",
+          "to": "+17.5 -115"
+        }
+      ],
+      "league": "92",
+      "source": "toast",
+      "id": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%",
+      "coreId": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%"
+    },
     {
       "toastId": "sharp_play_live_660_645_1796485298779_71303_message_popup",
       "capturedAt": "2026-12-05T15:41:38.805Z",
