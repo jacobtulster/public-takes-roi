@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:26:46.719Z",
+  "updatedAt": "2026-12-05T14:53:28.412980Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -2036,7 +2036,7 @@
       "gradedAt": "2026-11-23T12:48:01.856Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -2069,7 +2069,7 @@
       "gradedAt": "2026-11-23T12:48:01.858Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -4836,7 +4836,7 @@
       "gradedAt": "2026-11-24T19:11:08.348Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -4868,7 +4868,7 @@
       "gradedAt": "2026-11-24T19:11:08.358Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -18946,7 +18946,7 @@
       "gradedAt": "2026-11-29T13:46:21.288Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -18994,7 +18994,7 @@
       "gradedAt": "2026-11-29T13:46:21.292Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -33558,6 +33558,156 @@
       "tixFav": 90,
       "monFav": 97,
       "reason": "Tix 90% + $ 97% on fav"
+    }
+  ],
+  "sharpPlays": [
+    {
+      "id": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
+      "coreId": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
+      "toastId": "sharp_play_live_660_616_1796482082614_28789_message_popup",
+      "capturedAt": "2026-12-05T14:48:23.000Z",
+      "alertTime": "9:48:23 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "616",
+      "market": "Game Spread",
+      "matchup": "Appalachian State @ Kentucky",
+      "away": "Appalachian State",
+      "home": "Kentucky",
+      "startText": "Dec 5, 2026, 10:00 AM PT",
+      "selection": "Kentucky -17",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-17 -113",
+          "to": "-18 -105"
+        },
+        {
+          "name": "Caesars",
+          "from": "-17 -110",
+          "to": "-17.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-17 -110",
+          "to": "-17.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast"
+    },
+    {
+      "id": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
+      "coreId": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
+      "toastId": "sharp_play_live_660_711_1796482020881_57341_message_popup",
+      "capturedAt": "2026-12-05T14:47:21.000Z",
+      "alertTime": "9:47:21 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "711",
+      "market": "Game Spread",
+      "matchup": "Montana @ Utah State",
+      "away": "Montana",
+      "home": "Utah State",
+      "startText": "Dec 5, 2026, 3:30 PM PT",
+      "selection": "Montana +25.5",
+      "avgMove": "3.1%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+25.5 -111",
+          "to": "+24.5 -107"
+        },
+        {
+          "name": "WPH",
+          "from": "+25.5 -110",
+          "to": "+25 -110"
+        },
+        {
+          "name": "4caster",
+          "from": "+25.5 +102",
+          "to": "+25.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast"
+    },
+    {
+      "id": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
+      "coreId": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
+      "toastId": "sharp_play_live_660_718_1796481517156_35727_message_popup",
+      "capturedAt": "2026-12-05T14:38:58.000Z",
+      "alertTime": "9:38:58 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "718",
+      "market": "Game Spread",
+      "matchup": "Boise State @ Wichita State",
+      "away": "Boise State",
+      "home": "Wichita State",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "Wichita State -5.5",
+      "avgMove": "3.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-5.5 +112",
+          "to": "-5.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -111",
+          "to": "-4.5 -112"
+        },
+        {
+          "name": "Caesars",
+          "from": "-4 -110",
+          "to": "-4.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast"
+    },
+    {
+      "id": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
+      "coreId": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
+      "toastId": "sharp_play_live_660_601_1796481379668_50619_message_popup",
+      "capturedAt": "2026-12-05T14:36:38.000Z",
+      "alertTime": "9:36:38 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "601",
+      "market": "Game Spread",
+      "matchup": "Memphis @ Baylor",
+      "away": "Memphis",
+      "home": "Baylor",
+      "startText": "Dec 5, 2026, 9:00 AM PT",
+      "selection": "Memphis +10.5",
+      "avgMove": "3.1%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "+10.5 -110",
+          "to": "+10 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -106",
+          "to": "+10 -112"
+        },
+        {
+          "name": "WPH",
+          "from": "+10.5 -110",
+          "to": "+10 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast"
     }
   ]
 }
