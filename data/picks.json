@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:09:46.392Z",
+  "updatedAt": "2026-12-05T22:11:32.475Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33133,9 +33133,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -101,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 82,
-      "reason": "Tix 72% + $ 82% on fav",
+      "reason": "Tix 73% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.653Z"
     },
     {
@@ -33157,9 +33157,9 @@
       "market": "ml",
       "line": 110,
       "price": 110,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 82,
-      "reason": "Tix 72% + $ 82% on fav",
+      "reason": "Tix 73% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.654Z"
     },
     {
@@ -34003,9 +34003,9 @@
       "market": "spread",
       "line": 22,
       "price": -101,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 71,
-      "reason": "Tix 76% + $ 71% on fav",
+      "reason": "Tix 75% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-05T14:50:36.222Z"
     },
     {
@@ -34981,9 +34981,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -108,
-      "tixFav": 75,
+      "tixFav": 78,
       "monFav": 99,
-      "reason": "Tix 75% + $ 99% on fav",
+      "reason": "Tix 78% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-05T21:55:53.761Z"
     },
     {
@@ -35005,9 +35005,9 @@
       "market": "ml",
       "line": 319,
       "price": 319,
-      "tixFav": 75,
+      "tixFav": 78,
       "monFav": 99,
-      "reason": "Tix 75% + $ 99% on fav",
+      "reason": "Tix 78% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-05T21:55:53.762Z"
     },
     {
@@ -35123,9 +35123,10 @@
       "market": "spread",
       "line": 10,
       "price": -111,
-      "tixFav": 71,
+      "tixFav": 75,
       "monFav": 96,
-      "reason": "Tix 71% + $ 96% on fav"
+      "reason": "Tix 75% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-05T22:10:17.748Z"
     },
     {
       "pickKey": "m|757|villanova_at_st_joseph_s|DOG|home|ml",
@@ -35146,9 +35147,10 @@
       "market": "ml",
       "line": 394,
       "price": 394,
-      "tixFav": 71,
+      "tixFav": 75,
       "monFav": 96,
-      "reason": "Tix 71% + $ 96% on fav"
+      "reason": "Tix 75% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-05T22:10:17.749Z"
     },
     {
       "pickKey": "m|725|xavier_at_cincinnati|DOG|away|spread",
@@ -35169,9 +35171,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -111,
-      "tixFav": 70,
+      "tixFav": 72,
       "monFav": 75,
-      "reason": "Tix 70% + $ 75% on fav",
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T21:43:11.732Z"
     },
     {
@@ -35193,9 +35195,9 @@
       "market": "ml",
       "line": 142,
       "price": 142,
-      "tixFav": 70,
+      "tixFav": 72,
       "monFav": 75,
-      "reason": "Tix 70% + $ 75% on fav",
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T21:43:11.733Z"
     },
     {
@@ -35243,6 +35245,52 @@
       "tixFav": 95,
       "monFav": 74,
       "reason": "Tix 95% + $ 74% on fav"
+    },
+    {
+      "pickKey": "m|745|idaho_state_at_utah_tech|DOG|away|spread",
+      "matchupId": "745|idaho_state_at_utah_tech|DOG|away|spread",
+      "loggedAt": "2026-12-05T22:10:03.748Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Idaho State",
+      "home": "Utah Tech",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 745,
+      "takeRole": "DOG",
+      "takeTeam": "Idaho State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -105,
+      "tixFav": 89,
+      "monFav": 99,
+      "reason": "Tix 89% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|745|idaho_state_at_utah_tech|DOG|away|ml",
+      "matchupId": "745|idaho_state_at_utah_tech|DOG|away|ml",
+      "loggedAt": "2026-12-05T22:10:03.750Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Idaho State",
+      "home": "Utah Tech",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 745,
+      "takeRole": "DOG",
+      "takeTeam": "Idaho State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 137,
+      "price": 137,
+      "tixFav": 89,
+      "monFav": 99,
+      "reason": "Tix 89% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
