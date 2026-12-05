@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:52:32.227Z",
+  "updatedAt": "2026-12-05T12:55:02.187Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33091,14 +33091,15 @@
       "takeRole": "DOG",
       "takeTeam": "Pittsburgh",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 131,
       "price": 131,
       "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 92% + $ 99% on fav"
+      "reason": "Tix 92% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T12:54:01.557Z"
     },
     {
       "pickKey": "m|41|washington_at_calgary|DOG|home|ml",
