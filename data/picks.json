@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:02:17.925Z",
+  "updatedAt": "2026-12-05T22:02:57.110Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -35179,9 +35179,92 @@
       "monFav": 75,
       "reason": "Tix 70% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-05T21:43:11.733Z"
+    },
+    {
+      "pickKey": "m|707|smu_at_depaul|DOG|away|spread",
+      "matchupId": "707|smu_at_depaul|DOG|away|spread",
+      "loggedAt": "2026-12-05T22:02:51.726Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "SMU",
+      "home": "DePaul",
+      "kick": "17:30",
+      "startAt": "2026-12-05T22:30:00.000Z",
+      "gameNumber": 707,
+      "takeRole": "DOG",
+      "takeTeam": "SMU",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -113,
+      "tixFav": 95,
+      "monFav": 74,
+      "reason": "Tix 95% + $ 74% on fav"
+    },
+    {
+      "pickKey": "m|707|smu_at_depaul|DOG|away|ml",
+      "matchupId": "707|smu_at_depaul|DOG|away|ml",
+      "loggedAt": "2026-12-05T22:02:51.728Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "SMU",
+      "home": "DePaul",
+      "kick": "17:30",
+      "startAt": "2026-12-05T22:30:00.000Z",
+      "gameNumber": 707,
+      "takeRole": "DOG",
+      "takeTeam": "SMU",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 265,
+      "price": 265,
+      "tixFav": 95,
+      "monFav": 74,
+      "reason": "Tix 95% + $ 74% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_713_1796508173846_65982_message_popup",
+      "capturedAt": "2026-12-05T22:02:53.881Z",
+      "alertTime": "5:03:15 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "713",
+      "market": "Game Spread",
+      "matchup": "UMKC @ Duquesne",
+      "away": "UMKC",
+      "home": "Duquesne",
+      "startText": "Dec 5, 2026, 4:00 PM PT",
+      "selection": "UMKC +10.5",
+      "avgMove": "2.54%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -115",
+          "to": "+9.5 -108"
+        },
+        {
+          "name": "VSO247",
+          "from": "+10.5 -110",
+          "to": "+10 -110"
+        },
+        {
+          "name": "IAS",
+          "from": "+10.5 -110",
+          "to": "+10 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%",
+      "coreId": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%"
+    },
     {
       "toastId": "sharp_play_live_660_697_1796508134391_66071_message_popup",
       "capturedAt": "2026-12-05T22:02:14.424Z",
