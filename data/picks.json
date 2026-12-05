@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:35:35.219Z",
+  "updatedAt": "2026-12-05T21:37:46.442Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32271,9 +32271,9 @@
       "market": "spread",
       "line": 5,
       "price": -101,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 94,
-      "reason": "Tix 75% + $ 94% on fav",
+      "reason": "Tix 74% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.532Z"
     },
     {
@@ -32295,9 +32295,9 @@
       "market": "ml",
       "line": 173,
       "price": 173,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 94,
-      "reason": "Tix 75% + $ 94% on fav",
+      "reason": "Tix 74% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.533Z"
     },
     {
@@ -34741,14 +34741,15 @@
       "takeRole": "FAV",
       "takeTeam": "West Virginia",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -7.5,
       "price": -117,
       "tixFav": 37,
       "monFav": 39,
-      "reason": "Tix 37% + $ 39% on fav (<50)"
+      "reason": "Tix 37% + $ 39% on fav (<50)",
+      "leanUpdatedAt": "2026-12-05T21:36:19.723Z"
     },
     {
       "pickKey": "m|691|virginia_tech_at_west_virginia|FAV|home|ml",
@@ -34764,14 +34765,15 @@
       "takeRole": "FAV",
       "takeTeam": "West Virginia",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -364,
       "price": -364,
       "tixFav": 37,
       "monFav": 39,
-      "reason": "Tix 37% + $ 39% on fav (<50)"
+      "reason": "Tix 37% + $ 39% on fav (<50)",
+      "leanUpdatedAt": "2026-12-05T21:36:19.724Z"
     },
     {
       "pickKey": "m|697|idaho_at_portland_state|DOG|away|spread",
