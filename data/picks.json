@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:37:46.442Z",
+  "updatedAt": "2026-12-05T21:40:10.478Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -34198,7 +34198,16 @@
       "price": -105,
       "tixFav": 75,
       "monFav": 90,
-      "reason": "Tix 75% + $ 90% on fav"
+      "reason": "Tix 75% + $ 90% on fav",
+      "result": "W",
+      "profit": 0.9524,
+      "awayScore": 64,
+      "homeScore": 72,
+      "gradedAt": "2026-12-05T21:39:09.112Z",
+      "gradeSource": "espn",
+      "espnEventId": "401924899",
+      "espnAway": "New Mexico State Aggies",
+      "espnHome": "New Mexico Lobos"
     },
     {
       "pickKey": "m|201325|inter_milan_at_frosinone|DOG|home|spread",
@@ -34794,9 +34803,10 @@
       "market": "spread",
       "line": 7.5,
       "price": -109,
-      "tixFav": 79,
-      "monFav": 76,
-      "reason": "Tix 79% + $ 76% on fav"
+      "tixFav": 80,
+      "monFav": 77,
+      "reason": "Tix 80% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-05T21:38:03.727Z"
     },
     {
       "pickKey": "m|697|idaho_at_portland_state|DOG|away|ml",
@@ -34817,9 +34827,10 @@
       "market": "ml",
       "line": 263,
       "price": 263,
-      "tixFav": 79,
-      "monFav": 76,
-      "reason": "Tix 79% + $ 76% on fav"
+      "tixFav": 80,
+      "monFav": 77,
+      "reason": "Tix 80% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-05T21:38:03.728Z"
     },
     {
       "pickKey": "m|713|umkc_at_duquesne|DOG|away|spread",
@@ -35096,6 +35107,52 @@
       "tixFav": 71,
       "monFav": 96,
       "reason": "Tix 71% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|725|xavier_at_cincinnati|DOG|away|spread",
+      "matchupId": "725|xavier_at_cincinnati|DOG|away|spread",
+      "loggedAt": "2026-12-05T21:38:13.728Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Xavier",
+      "home": "Cincinnati",
+      "kick": "20:00",
+      "startAt": "2026-12-06T01:00:00.000Z",
+      "gameNumber": 725,
+      "takeRole": "DOG",
+      "takeTeam": "Xavier",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 3.5,
+      "price": -111,
+      "tixFav": 73,
+      "monFav": 79,
+      "reason": "Tix 73% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|725|xavier_at_cincinnati|DOG|away|ml",
+      "matchupId": "725|xavier_at_cincinnati|DOG|away|ml",
+      "loggedAt": "2026-12-05T21:38:13.729Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Xavier",
+      "home": "Cincinnati",
+      "kick": "20:00",
+      "startAt": "2026-12-06T01:00:00.000Z",
+      "gameNumber": 725,
+      "takeRole": "DOG",
+      "takeTeam": "Xavier",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 142,
+      "price": 142,
+      "tixFav": 73,
+      "monFav": 79,
+      "reason": "Tix 73% + $ 79% on fav"
     }
   ],
   "sharpPlays": [
