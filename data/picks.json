@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:40:26.384Z",
+  "updatedAt": "2026-12-05T22:41:38.382Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -35437,6 +35437,52 @@
       "tixFav": 80,
       "monFav": 84,
       "reason": "Tix 80% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|731|santa_clara_at_grand_canyon|DOG|away|spread",
+      "matchupId": "731|santa_clara_at_grand_canyon|DOG|away|spread",
+      "loggedAt": "2026-12-05T22:40:37.731Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Santa Clara",
+      "home": "Grand Canyon",
+      "kick": "20:00",
+      "startAt": "2026-12-06T01:00:00.000Z",
+      "gameNumber": 731,
+      "takeRole": "DOG",
+      "takeTeam": "Santa Clara",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -104,
+      "tixFav": 70,
+      "monFav": 70,
+      "reason": "Tix 70% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|731|santa_clara_at_grand_canyon|DOG|away|ml",
+      "matchupId": "731|santa_clara_at_grand_canyon|DOG|away|ml",
+      "loggedAt": "2026-12-05T22:40:37.732Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Santa Clara",
+      "home": "Grand Canyon",
+      "kick": "20:00",
+      "startAt": "2026-12-06T01:00:00.000Z",
+      "gameNumber": 731,
+      "takeRole": "DOG",
+      "takeTeam": "Santa Clara",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 274,
+      "price": 274,
+      "tixFav": 70,
+      "monFav": 70,
+      "reason": "Tix 70% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
