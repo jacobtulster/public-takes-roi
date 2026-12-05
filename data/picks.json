@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:08:01.923Z",
+  "updatedAt": "2026-12-05T13:13:18.234Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32271,9 +32271,9 @@
       "market": "spread",
       "line": 5,
       "price": -101,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 72% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.532Z"
     },
     {
@@ -32295,9 +32295,9 @@
       "market": "ml",
       "line": 173,
       "price": 173,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 72% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.533Z"
     },
     {
@@ -33151,9 +33151,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 94,
-      "reason": "Tix 91% + $ 94% on fav",
+      "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-05T13:04:29.557Z"
     },
     {
@@ -33175,9 +33175,9 @@
       "market": "ml",
       "line": 126,
       "price": 126,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 99,
-      "reason": "Tix 86% + $ 99% on fav",
+      "reason": "Tix 87% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-05T12:43:16.879Z"
     },
     {
@@ -33222,9 +33222,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -104,
-      "tixFav": 90,
-      "monFav": 78,
-      "reason": "Tix 90% + $ 78% on fav",
+      "tixFav": 89,
+      "monFav": 79,
+      "reason": "Tix 89% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-05T12:50:25.589Z"
     },
     {
@@ -33246,9 +33246,10 @@
       "market": "ml",
       "line": 294,
       "price": 294,
-      "tixFav": 80,
+      "tixFav": 98,
       "monFav": 99,
-      "reason": "Tix 80% + $ 99% on fav"
+      "reason": "Tix 98% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-05T13:12:17.561Z"
     },
     {
       "pickKey": "m|669|saint_mary_s_ca_at_oklahoma_state|DOG|away|spread",
@@ -33462,6 +33463,29 @@
       "tixFav": 82,
       "monFav": 74,
       "reason": "Tix 82% + $ 74% on fav"
+    },
+    {
+      "pickKey": "m|51|philadelphia_at_minnesota|DOG|away|spread",
+      "matchupId": "51|philadelphia_at_minnesota|DOG|away|spread",
+      "loggedAt": "2026-12-05T13:12:11.567Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, December 5th",
+      "away": "Philadelphia",
+      "home": "Minnesota",
+      "kick": "20:07",
+      "startAt": "2026-12-06T01:07:00.000Z",
+      "gameNumber": 51,
+      "takeRole": "DOG",
+      "takeTeam": "Philadelphia",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -135,
+      "tixFav": 98,
+      "monFav": 97,
+      "reason": "Tix 98% + $ 97% on fav"
     }
   ]
 }
