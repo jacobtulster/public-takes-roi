@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:45:21.749Z",
+  "updatedAt": "2026-12-05T23:50:41.738Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -32271,9 +32271,9 @@
       "market": "spread",
       "line": 5,
       "price": -101,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 89,
-      "reason": "Tix 76% + $ 89% on fav",
+      "reason": "Tix 77% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.532Z"
     },
     {
@@ -32295,9 +32295,9 @@
       "market": "ml",
       "line": 173,
       "price": 173,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 89,
-      "reason": "Tix 76% + $ 89% on fav",
+      "reason": "Tix 77% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-05T12:56:37.533Z"
     },
     {
@@ -33364,9 +33364,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 93,
-      "reason": "Tix 90% + $ 93% on fav",
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-05T13:04:29.557Z"
     },
     {
@@ -33437,8 +33437,8 @@
       "line": 1.5,
       "price": -104,
       "tixFav": 95,
-      "monFav": 78,
-      "reason": "Tix 95% + $ 78% on fav",
+      "monFav": 84,
+      "reason": "Tix 95% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-05T12:50:25.589Z"
     },
     {
@@ -34950,7 +34950,16 @@
       "tixFav": 80,
       "monFav": 77,
       "reason": "Tix 80% + $ 77% on fav",
-      "leanUpdatedAt": "2026-12-05T21:38:03.727Z"
+      "leanUpdatedAt": "2026-12-05T21:38:03.727Z",
+      "result": "W",
+      "profit": 0.9174,
+      "awayScore": 71,
+      "homeScore": 78,
+      "gradedAt": "2026-12-05T23:48:50.209Z",
+      "gradeSource": "espn",
+      "espnEventId": "401913422",
+      "espnAway": "Idaho Vandals",
+      "espnHome": "Portland State Vikings"
     },
     {
       "pickKey": "m|697|idaho_at_portland_state|DOG|away|ml",
@@ -34974,7 +34983,16 @@
       "tixFav": 80,
       "monFav": 77,
       "reason": "Tix 80% + $ 77% on fav",
-      "leanUpdatedAt": "2026-12-05T21:38:03.728Z"
+      "leanUpdatedAt": "2026-12-05T21:38:03.728Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 71,
+      "homeScore": 78,
+      "gradedAt": "2026-12-05T23:48:50.212Z",
+      "gradeSource": "espn",
+      "espnEventId": "401913422",
+      "espnAway": "Idaho Vandals",
+      "espnHome": "Portland State Vikings"
     },
     {
       "pickKey": "m|713|umkc_at_duquesne|DOG|away|spread",
