@@ -9,7 +9,7 @@
     { key: 'dog_not_favorable', label: 'Dog + not' },
   ];
 
-  let store = { updatedAt: null, picks: [] };
+  let store = { updatedAt: null, picks: [], sharpPlays: [] };
   let liqStore = { updatedAt: null, games: [], error: null };
   let novigStore = { updatedAt: null, games: [], error: null };
   /** Fade-heavy disparity ledger (4C / Novig top-3 ≥ 2× → bet light). */
@@ -21,8 +21,6 @@
   let chart;
   let activeCard = 'all';
   let activeMarket = 'spread'; // ATS book by default; ML is a separate ledger
-  /** Table slate: today (ET) vs prior-day results archive. */
-  let activeSlate = 'today';
   /** Table sort: 'start' | 'rank' | 'novigRank' | 'combinedRank'. */
   let tableSort = { key: 'start', dir: 'asc' };
   /** Which liquidity columns to show: both | 4c | novig */
@@ -235,145 +233,17 @@
     return a;
   }
 
-  /** Favourable-dog picks only (dog + favorable lean) within a market book. */
-  function favDogPicks(picks) {
-    return (picks || []).filter((p) => bucketKeysFor(p).includes('dog_favorable'));
-  }
-
-  /** Graded fav-dog picks in an inclusive ET day range (newest first). */
-  function favDogGradedInRange(startKey, endKeyInclusive) {
-    if (!startKey || !endKeyInclusive) return [];
-    return favDogPicks(picksForMarket(activeMarket))
-      .filter((pick) => {
-        const day = pickEtDayKey(pick);
-        if (!day || day < startKey || day > endKeyInclusive) return false;
-        const r = String(pick.result || '').toUpperCase();
-        return r === 'W' || r === 'L' || r === 'P';
-      })
-      .sort((a, b) => {
-        const da = pickEtDayKey(a);
-        const db = pickEtDayKey(b);
-        if (da !== db) return db.localeCompare(da);
-        return String(b.gradedAt || b.startAt || b.loggedAt || '').localeCompare(
-          String(a.gradedAt || a.startAt || a.loggedAt || '')
-        );
-      });
-  }
-
-  function fmtFdDayLabel(dayKey) {
-    if (!dayKey) return '—';
-    const bits = dayKey.split('-').map(Number);
-    if (bits.length !== 3 || bits.some((n) => !Number.isFinite(n))) return dayKey;
-    const dt = new Date(Date.UTC(bits[0], bits[1] - 1, bits[2], 12, 0, 0));
-    return dt.toLocaleDateString('en-US', {
-      timeZone: 'UTC',
-      month: 'short',
-      day: 'numeric',
-    });
-  }
-
-  function closeFavDogModal() {
-    const modal = $('#fd-modal');
-    if (!modal || modal.hidden) return;
-    modal.hidden = true;
-    document.body.classList.remove('fd-modal-open');
-  }
-
-  function openFavDogModal(mode) {
-    const modal = $('#fd-modal');
-    const titleEl = $('#fd-modal-title');
-    const subEl = $('#fd-modal-sub');
-    const bodyEl = $('#fd-modal-body');
-    if (!modal || !titleEl || !subEl || !bodyEl) return;
-
-    const todayKey = etDateKey(Date.now());
-    const last7Start = shiftEtDayKey(todayKey, -6);
-    const startKey = mode === '7d' ? last7Start : todayKey;
-    const endKey = todayKey;
-    const picks = favDogGradedInRange(startKey, endKey);
-    const agg = mode === '7d' ? summarizeRange(picks, startKey, endKey) : summarizeDay(picks, todayKey);
-
-    titleEl.textContent =
-      mode === '7d' ? 'Favorable dogs · last 7 days' : 'Favorable dogs · today';
-    subEl.textContent =
-      `${marketLabel(activeMarket)} · ${fmtRecord(agg)} · ${fmtDollars(agg.profit)}` +
-      (mode === '7d' ? ` · ${fmtFdDayLabel(startKey)}–${fmtFdDayLabel(endKey)} ET` : ' · ET');
-
-    if (!picks.length) {
-      bodyEl.innerHTML =
-        '<p class="fd-empty">No graded favorable-dog picks in this window.</p>';
-    } else {
-      const groups = [
-        { key: 'W', label: 'Won', picks: picks.filter((p) => String(p.result).toUpperCase() === 'W') },
-        { key: 'P', label: 'Pushed', picks: picks.filter((p) => String(p.result).toUpperCase() === 'P') },
-        { key: 'L', label: 'Lost', picks: picks.filter((p) => String(p.result).toUpperCase() === 'L') },
-      ];
-      bodyEl.innerHTML = groups
-        .filter((g) => g.picks.length)
-        .map((g) => {
-          const rows = g.picks
-            .map((p) => {
-              const r = String(p.result || '').toUpperCase();
-              const resPill =
-                r === 'W' ? 'pill-w' : r === 'L' ? 'pill-l' : r === 'P' ? 'pill-p' : 'pill-open';
-              const profitUnits =
-                r === 'L'
-                  ? Number.isFinite(Number(p.profit))
-                    ? Number(p.profit)
-                    : -1
-                  : Number(p.profit) || 0;
-              const profitHtml = `<span class="${dollarClass(profitUnits)}">${fmtDollars(profitUnits)}</span>`;
-              const line = fmtMarketLine(p);
-              const team = p.takeTeam || p.takeSide || '—';
-              return (
-                `<li class="fd-row">` +
-                `<div class="fd-row-day">${escapeHtml(fmtFdDayLabel(pickEtDayKey(p)))}</div>` +
-                `<div class="fd-row-main">` +
-                `<div class="fd-row-matchup">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}</div>` +
-                `<div class="fd-row-pick">${escapeHtml(team)} · ${escapeHtml(line)}` +
-                `${p.league || p.sport ? ` · ${escapeHtml(p.league || p.sport)}` : ''}</div>` +
-                `</div>` +
-                `<div class="fd-row-right">` +
-                `<span class="pill ${resPill}">${r}</span>` +
-                `<div class="meta profit-inline">${profitHtml}</div>` +
-                `</div>` +
-                `</li>`
-              );
-            })
-            .join('');
-          return (
-            `<section class="fd-section">` +
-            `<div class="fd-section-head"><span>${g.label}</span>` +
-            `<span class="fd-section-count">${g.picks.length}</span></div>` +
-            `<ul class="fd-list">${rows}</ul>` +
-            `</section>`
-          );
-        })
-        .join('');
-    }
-
-    modal.hidden = false;
-    document.body.classList.add('fd-modal-open');
-    const closeBtn = $('#fd-modal-close');
-    if (closeBtn) closeBtn.focus();
-  }
-
-  /** Always-visible Today / Yesterday / Week W-P-L + $ for the active book,
-   *  plus favourable-dog W-P-L for today and the last 7 ET days. */
+  /** Always-visible Today / Yesterday / Week W-P-L + $ for the active book. */
   function renderDayStats() {
     const root = $('#day-stats');
     if (!root) return;
     const picks = picksForMarket(activeMarket);
-    const favDogs = favDogPicks(picks);
     const todayKey = etDateKey(Date.now());
     const yestKey = etYesterdayKey();
     const weekStart = etWeekStartKey();
-    const last7Start = shiftEtDayKey(todayKey, -6);
     const today = summarizeDay(picks, todayKey);
     const yest = summarizeDay(picks, yestKey);
     const week = summarizeRange(picks, weekStart, todayKey);
-    const fdToday = summarizeDay(favDogs, todayKey);
-    const fd7 = summarizeRange(favDogs, last7Start, todayKey);
     const paint = (prefix, agg) => {
       const rec = root.querySelector(`#${prefix}-record`);
       const dol = root.querySelector(`#${prefix}-dollars`);
@@ -386,14 +256,10 @@
     paint('day-today', today);
     paint('day-yest', yest);
     paint('day-week', week);
-    paint('day-favdog-today', fdToday);
-    paint('day-favdog-7d', fd7);
     root.title =
       `${marketLabel(activeMarket)} · Today ${fmtRecord(today)} ${fmtDollars(today.profit)}` +
       ` · Yesterday ${fmtRecord(yest)} ${fmtDollars(yest.profit)}` +
-      ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)` +
-      ` · Favorable dog today ${fmtRecord(fdToday)} ${fmtDollars(fdToday.profit)}` +
-      ` · Favorable dog 7d ${fmtRecord(fd7)} ${fmtDollars(fd7.profit)}`;
+      ` · Week ${fmtRecord(week)} ${fmtDollars(week.profit)} (Mon–Sun ET)`;
   }
 
   function trustAgg(venue) {
@@ -832,28 +698,8 @@
     return true;
   }
 
-  /** ET slate day for the pick; falls back to loggedAt when start is missing. */
-  function pickSlateDayKey(pick) {
-    return pickEtDayKey(pick);
-  }
-
-  function matchesSlate(pick) {
-    const todayKey = etDateKey(Date.now());
-    const day = pickSlateDayKey(pick);
-    if (activeSlate === 'results') {
-      // Prior days only — keeps the Today tab as the live slate.
-      if (!day) return false;
-      return day < todayKey;
-    }
-    // Today: same ET calendar day, or undated open picks still in play.
-    if (day) return day === todayKey;
-    const r = String(pick.result || '').toUpperCase();
-    return r !== 'W' && r !== 'L' && r !== 'P';
-  }
-
   function matchesFilter(pick) {
     if (marketOf(pick) !== activeMarket) return false;
-    if (!matchesSlate(pick)) return false;
     const bucket = $('#filter-bucket').value;
     const result = $('#filter-result').value;
     if (bucket === 'fav' || bucket === 'dog') {
@@ -862,35 +708,8 @@
     const r = String(pick.result || '').toUpperCase();
     if (result === 'open' && (r === 'W' || r === 'L' || r === 'P')) return false;
     if (result && result !== 'open' && r !== result) return false;
+    if (!matchesSignalFilter(pick)) return false;
     return true;
-  }
-
-  function renderSlateTabs() {
-    const root = $('#slate-tabs');
-    if (!root) return;
-    const marketPicks = picksForMarket(activeMarket);
-    const todayKey = etDateKey(Date.now());
-    let todayN = 0;
-    let resultsN = 0;
-    marketPicks.forEach((p) => {
-      const day = pickSlateDayKey(p);
-      if (day && day < todayKey) resultsN++;
-      else if (day === todayKey) todayN++;
-      else {
-        const r = String(p.result || '').toUpperCase();
-        if (r === 'W' || r === 'L' || r === 'P') resultsN++;
-        else todayN++;
-      }
-    });
-    const todayEl = $('#slate-count-today');
-    const resultsEl = $('#slate-count-results');
-    if (todayEl) todayEl.textContent = String(todayN);
-    if (resultsEl) resultsEl.textContent = String(resultsN);
-    root.querySelectorAll('[data-slate]').forEach((el) => {
-      const on = el.getAttribute('data-slate') === activeSlate;
-      el.classList.toggle('is-active', on);
-      el.setAttribute('aria-selected', on ? 'true' : 'false');
-    });
   }
 
   function syncSignalFilterTabs() {
@@ -985,6 +804,25 @@
   }
 
   function comparePicksForTable(a, b, now) {
+    if (tableSort.key === 'rank' || tableSort.key === 'novigRank' || tableSort.key === 'combinedRank') {
+      const venue =
+        tableSort.key === 'novigRank' ? 'novig' : tableSort.key === 'combinedRank' ? 'combined' : '4c';
+      const ra = pickLiqRatio(a, venue);
+      const rb = pickLiqRatio(b, venue);
+      const aMiss = ra == null;
+      const bMiss = rb == null;
+      if (aMiss !== bMiss) return aMiss ? 1 : -1;
+      if (!aMiss && ra !== rb) {
+        // desc = highest ratio first (default); asc = lowest first
+        return tableSort.dir === 'asc' ? ra - rb : rb - ra;
+      }
+      // Tie-break by OI rank (#1 first) — skip for combined
+      if (venue !== 'combined') {
+        const oa = pickLiqRank(a, venue);
+        const ob = pickLiqRank(b, venue);
+        if (oa != null && ob != null && oa !== ob) return oa - ob;
+      }
+    }
     return comparePicksByStart(a, b, now);
   }
 
@@ -1057,20 +895,14 @@
       .filter(matchesFilter)
       .sort((a, b) => comparePicksForTable(a, b, now));
     syncSortHeaders();
+    syncLiqVenue();
     $('#picks-empty').hidden = rows.length > 0;
     const empty = $('#picks-empty');
     if (empty) {
-      if (activeSlate === 'results') {
-        empty.textContent =
-          activeMarket === 'ml'
-            ? 'No prior-day moneyline results yet.'
-            : 'No prior-day ATS results yet.';
-      } else {
-        empty.textContent =
-          activeMarket === 'ml'
-            ? 'No moneyline takes on today’s ET slate.'
-            : 'No ATS picks on today’s ET slate — older graded games are under Results.';
-      }
+      empty.textContent =
+        activeMarket === 'ml'
+          ? 'No moneyline takes yet — ML is tracked separately from ATS when OddsLogic logs an ML take.'
+          : 'No ATS picks yet — configure the OddsLogic userscript sync, then refresh.';
     }
     body.innerHTML = rows
       .map((p) => {
@@ -1096,21 +928,20 @@
               : 'ESPN'
             : p.lineSource || p.lineBook || '';
         const lean = fmtLeanMeta(p);
-        const league = p.league || p.sport || '';
+        const liq4c = renderPickLiquidityCells(p, liqStore, 'col-4c');
+        const liqNv = renderPickLiquidityCells(p, novigStore, 'col-nv');
+        const liqComb = renderCombinedRatioCell(p);
+        const rowSkew = liq4c.rowClass || liqNv.rowClass || liqComb.rowClass || '';
         return (
-          `<tr class="pick-row">` +
+          `<tr class="${rowSkew}">` +
           `<td class="col-start">${escapeHtml(start.main)}${start.sub ? `<div class="meta">${escapeHtml(start.sub)}</div>` : ''}</td>` +
-          `<td class="col-matchup">` +
-          `<span class="matchup-teams">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}</span>` +
-          `<div class="meta matchup-meta">` +
-          `<span class="start-inline">${escapeHtml(start.main)}</span>` +
-          `${league ? `<span class="league-inline">${escapeHtml(league)}</span>` : ''}` +
-          `</div></td>` +
-          `<td class="col-pick"><span class="pill ${rolePill}">${escapeHtml(role || '—')}</span> ` +
-          `<span class="pick-team">${escapeHtml(p.takeTeam || p.takeSide || '')}</span> ` +
-          `<span class="line-inline">${escapeHtml(line)}</span>` +
+          `<td class="col-matchup">${escapeHtml(p.away || '?')} @ ${escapeHtml(p.home || '?')}<div class="meta">${escapeHtml(p.league || p.sport || '')}</div></td>` +
+          `<td class="col-pick"><span class="pill ${rolePill}">${escapeHtml(role || '—')}</span> ${escapeHtml(p.takeTeam || p.takeSide || '')}` +
           `<div class="meta pick-sub"><span class="pill ${mktPill}">${marketLabel(mkt)}</span> · ${lean}</div></td>` +
           `<td class="col-line">${escapeHtml(line)}${src ? `<div class="meta">${escapeHtml(src)}</div>` : ''}</td>` +
+          liq4c.cells +
+          liqNv.cells +
+          liqComb.cells +
           `<td class="col-result"><span class="pill ${resPill}">${r || 'OPEN'}</span>` +
           `<div class="meta profit-inline">${profit}</div>` +
           `${p.gradeSource ? `<div class="meta grade-src">${escapeHtml(p.gradeSource)}</div>` : ''}</td>` +
@@ -1505,11 +1336,19 @@
   function renderAll() {
     const marketPicks = picksForMarket(activeMarket);
     const aggs = summarize(marketPicks);
-    const updated = store.updatedAt
+    let updated = store.updatedAt
       ? 'Updated ' + new Date(store.updatedAt).toLocaleString()
       : marketPicks.length
         ? `${marketPicks.length} ${marketLabel(activeMarket)} picks`
         : 'No data yet';
+    if (liqStore.updatedAt) {
+      updated +=
+        ' · 4C ' + new Date(liqStore.updatedAt).toLocaleString();
+    }
+    if (novigStore.updatedAt) {
+      updated +=
+        ' · NV ' + new Date(novigStore.updatedAt).toLocaleString();
+    }
     $('#updated-at').textContent = updated;
     const bookHint = $('#book-hint');
     if (bookHint) {
@@ -1518,27 +1357,99 @@
     const chartTitle = $('#chart-title');
     if (chartTitle) chartTitle.textContent = `${marketLabel(activeMarket)} $ equity`;
     const picksTitle = $('#picks-title');
-    if (picksTitle) {
-      picksTitle.textContent =
-        activeSlate === 'results'
-          ? `${marketLabel(activeMarket)} results`
-          : `${marketLabel(activeMarket)} today`;
-    }
+    if (picksTitle) picksTitle.textContent = `${marketLabel(activeMarket)} picks`;
     renderMarketTabs();
-    renderSlateTabs();
     renderDayStats();
+    renderTrustStats();
+    renderGoodSignalStats();
+    renderDogLiqStats();
     renderCards(aggs);
     renderChart();
     renderTable();
+    renderSharpPlays();
   }
 
   function normalizeStore(raw) {
-    if (!raw || typeof raw !== 'object') return { updatedAt: null, picks: [] };
-    if (Array.isArray(raw)) return { updatedAt: null, picks: raw };
+    if (!raw || typeof raw !== 'object') return { updatedAt: null, picks: [], sharpPlays: [] };
+    if (Array.isArray(raw)) return { updatedAt: null, picks: raw, sharpPlays: [] };
     return {
       updatedAt: raw.updatedAt || null,
       picks: Array.isArray(raw.picks) ? raw.picks : [],
+      sharpPlays: Array.isArray(raw.sharpPlays) ? raw.sharpPlays : [],
     };
+  }
+
+  function renderSharpPlays() {
+    const list = $('#sharp-plays-list');
+    const empty = $('#sharp-plays-empty');
+    const meta = $('#sharp-plays-meta');
+    if (!list || !empty) return;
+    const plays = Array.isArray(store.sharpPlays) ? store.sharpPlays.slice() : [];
+    plays.sort(
+      (a, b) => (Date.parse(b.capturedAt || '') || 0) - (Date.parse(a.capturedAt || '') || 0)
+    );
+    if (meta) {
+      meta.textContent = plays.length ? plays.length + ' alert' + (plays.length === 1 ? '' : 's') : '';
+    }
+    if (!plays.length) {
+      list.innerHTML = '';
+      empty.hidden = false;
+      return;
+    }
+    empty.hidden = true;
+    list.innerHTML = plays
+      .map((p) => {
+        const books = Array.isArray(p.books) ? p.books : [];
+        const booksHtml = books.length
+          ? `<div class="sharp-play-books-heading">${escapeHtml(
+              p.booksHeading || books.length + ' sportsbooks moved'
+            )}</div>` +
+            `<div class="sharp-play-books">` +
+            books
+              .map((b) => {
+                const from = b.from || '';
+                const to = b.to || '';
+                return (
+                  `<div class="sharp-play-book">` +
+                  `<span class="sharp-play-book-name">${escapeHtml(b.name || '')}</span>` +
+                  `<span class="sharp-play-book-move">` +
+                  (from ? `<span>${escapeHtml(from)}</span>` : '') +
+                  (from && to ? `<span class="sharp-play-book-arrow">→</span>` : '') +
+                  (to ? `<strong>${escapeHtml(to)}</strong>` : '') +
+                  `</span></div>`
+                );
+              })
+              .join('') +
+            `</div>`
+          : '';
+        const metaLine = [p.sport, p.gameNum, p.market].filter(Boolean).join(' · ');
+        const matchup =
+          p.matchup ||
+          ([p.away, p.home].filter(Boolean).join(' @ ') || '—');
+        return (
+          `<article class="sharp-play-card">` +
+          `<div class="sharp-play-top">` +
+          `<span class="sharp-play-brand">Sharp play</span>` +
+          `<span class="sharp-play-time">${escapeHtml(p.alertTime || '')}</span>` +
+          `</div>` +
+          (metaLine ? `<div class="sharp-play-meta">${escapeHtml(metaLine)}</div>` : '') +
+          (p.startText ? `<div class="sharp-play-meta">${escapeHtml(p.startText)}</div>` : '') +
+          `<div class="sharp-play-matchup">${escapeHtml(matchup)}</div>` +
+          `<div class="sharp-play-summary">` +
+          `<div class="sharp-play-summary-item">` +
+          `<span class="sharp-play-label">Sharp side</span>` +
+          `<span class="sharp-play-selection">${escapeHtml(p.selection || '—')}</span>` +
+          `</div>` +
+          `<div class="sharp-play-summary-item">` +
+          `<span class="sharp-play-label">Avg book move</span>` +
+          `<span class="sharp-play-move">${escapeHtml(p.avgMove || '—')}</span>` +
+          `</div>` +
+          `</div>` +
+          booksHtml +
+          `</article>`
+        );
+      })
+      .join('');
   }
 
   // ——— ESPN live grade (browser) — settle open picks as soon as ESPN marks FINAL ———
@@ -1584,10 +1495,6 @@
     'kennesaw state': 'kennesaw',
     'elon university': 'elon',
     'tarleton state': 'tarleton',
-    // OddsLogic "Central Florida" ↔ ESPN "UCF"
-    'central florida': 'ucf',
-    ucf: 'ucf',
-    'ucf knights': 'ucf',
     vmi: 'vmi',
     'virginia military': 'vmi',
   };
@@ -1962,6 +1869,8 @@
     renderAll();
     // Grade finals immediately from ESPN (do not wait for OddsLogic / GH Action).
     gradeOpenPicksFromEspn().catch(() => {});
+    loadLiquidityRemote().catch(() => {});
+    loadTrustRemote().catch(() => {});
   }
 
   function exportJson() {
@@ -1999,43 +1908,6 @@
     activeCard = $('#chart-bucket').value;
     renderAll();
   });
-  const slateRoot = $('#slate-tabs');
-  if (slateRoot) {
-    slateRoot.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-slate]');
-      if (!btn) return;
-      const next = btn.getAttribute('data-slate');
-      if (!next || next === activeSlate) return;
-      activeSlate = next;
-      // Today: upcoming-first. Results archive: newest prior days first.
-      tableSort = {
-        key: 'start',
-        dir: activeSlate === 'results' ? 'desc' : 'asc',
-      };
-      renderAll();
-    });
-  }
-
-  const dayStatsRoot = $('#day-stats');
-  if (dayStatsRoot) {
-    dayStatsRoot.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-fd]');
-      if (!btn || !dayStatsRoot.contains(btn)) return;
-      const mode = btn.getAttribute('data-fd');
-      if (mode === 'today' || mode === '7d') openFavDogModal(mode);
-    });
-  }
-  const fdModal = $('#fd-modal');
-  if (fdModal) {
-    fdModal.addEventListener('click', (e) => {
-      if (e.target.closest('[data-fd-close]') || e.target.id === 'fd-modal-close') {
-        closeFavDogModal();
-      }
-    });
-  }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeFavDogModal();
-  });
   ['filter-bucket', 'filter-result'].forEach((id) => {
     $('#' + id).addEventListener('input', () => {
       renderTable();
@@ -2044,6 +1916,16 @@
       renderTable();
     });
   });
+
+  document.querySelectorAll('#signal-filter-tabs [data-signal]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const v = btn.getAttribute('data-signal') || '';
+      signalFilter = v;
+      syncSignalFilterTabs();
+      renderTable();
+    });
+  });
+  syncSignalFilterTabs();
 
   document.querySelectorAll('th.th-sort').forEach((th) => {
     th.addEventListener('click', () => {
@@ -2060,6 +1942,14 @@
     });
   });
 
+  document.querySelectorAll('#liq-venue-tabs .liq-venue-tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const v = btn.getAttribute('data-venue');
+      if (!v || v === liqVenue) return;
+      liqVenue = v;
+      syncLiqVenue();
+    });
+  });
   loadRemote().catch(() => {
     store = { updatedAt: null, picks: [] };
     renderAll();
@@ -2072,6 +1962,10 @@
   setInterval(() => {
     gradeOpenPicksFromEspn().catch(() => {});
   }, 20000);
+  setInterval(() => {
+    loadLiquidityRemote().catch(() => {});
+    loadTrustRemote().catch(() => {});
+  }, 60000);
 
   let _chartMqTimer = 0;
   if (window.matchMedia) {
