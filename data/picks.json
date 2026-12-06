@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:24:36.957Z",
+  "updatedAt": "2026-12-06T13:26:06.819Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37109,6 +37109,52 @@
       "monFav": 79,
       "reason": "Tix 74% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-06T13:04:59.540Z"
+    },
+    {
+      "pickKey": "m|807|kansas_at_missouri|DOG|home|spread",
+      "matchupId": "807|kansas_at_missouri|DOG|home|spread",
+      "loggedAt": "2026-12-06T13:25:05.623Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Kansas",
+      "home": "Missouri",
+      "kick": "17:00",
+      "startAt": "2026-12-06T22:00:00.000Z",
+      "gameNumber": 807,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6,
+      "price": -109,
+      "tixFav": 87,
+      "monFav": 95,
+      "reason": "Tix 87% + $ 95% on fav"
+    },
+    {
+      "pickKey": "m|807|kansas_at_missouri|DOG|home|ml",
+      "matchupId": "807|kansas_at_missouri|DOG|home|ml",
+      "loggedAt": "2026-12-06T13:25:05.625Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Kansas",
+      "home": "Missouri",
+      "kick": "17:00",
+      "startAt": "2026-12-06T22:00:00.000Z",
+      "gameNumber": 807,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 214,
+      "price": 214,
+      "tixFav": 87,
+      "monFav": 95,
+      "reason": "Tix 87% + $ 95% on fav"
     }
   ],
   "sharpPlays": [
