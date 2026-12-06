@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:21.700Z",
+  "updatedAt": "2026-12-06T00:47:58.050Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -35710,6 +35710,29 @@
       "monFav": 2,
       "reason": "Tix 37% + $ 2% on fav (<50)",
       "leanUpdatedAt": "2026-12-06T00:44:21.047Z"
+    },
+    {
+      "pickKey": "m|51|philadelphia_at_minnesota|DOG|away|ml",
+      "matchupId": "51|philadelphia_at_minnesota|DOG|away|ml",
+      "loggedAt": "2026-12-06T00:46:57.037Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, December 5th",
+      "away": "Philadelphia",
+      "home": "Minnesota",
+      "kick": "20:07",
+      "startAt": "2026-12-06T01:07:00.000Z",
+      "gameNumber": 51,
+      "takeRole": "DOG",
+      "takeTeam": "Philadelphia",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 167,
+      "price": 167,
+      "tixFav": 95,
+      "monFav": 90,
+      "reason": "Tix 95% + $ 90% on fav"
     }
   ],
   "sharpPlays": [
