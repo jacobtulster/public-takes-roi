@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:02:53.346Z",
+  "updatedAt": "2026-12-06T23:03:04.727Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37738,6 +37738,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_514_1796598179433_60405_message_popup",
+      "capturedAt": "2026-12-06T23:02:59.452Z",
+      "alertTime": "6:03:23 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "514",
+      "market": "Game Spread",
+      "matchup": "Sacramento @ Denver",
+      "away": "Sacramento",
+      "home": "Denver",
+      "startText": "Dec 6, 2026, 6:10 PM PT",
+      "selection": "Denver -14",
+      "avgMove": "1 pt",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14",
+          "to": "-15"
+        },
+        {
+          "name": "Bet105",
+          "from": "-14",
+          "to": "-15"
+        },
+        {
+          "name": "Bracco",
+          "from": "-14",
+          "to": "-14.5"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|514|game spread|denver -14|sacramento @ denver|1 pt",
+      "coreId": "nba|514|game spread|denver -14|sacramento @ denver|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_514_1796598170491_60773_message_popup",
       "capturedAt": "2026-12-06T23:02:50.512Z",
