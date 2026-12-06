@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:30:51.606Z",
+  "updatedAt": "2026-12-06T23:30:56.116Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37832,6 +37832,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_509_1796599852983_10780_message_popup",
+      "capturedAt": "2026-12-06T23:30:53.003Z",
+      "alertTime": "6:31:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "509",
+      "market": "Game Spread",
+      "matchup": "L.A. Clippers @ Minnesota",
+      "away": "L.A. Clippers",
+      "home": "Minnesota",
+      "startText": "Dec 6, 2026, 4:10 PM PT",
+      "selection": "L.A. Clippers +6.5",
+      "avgMove": "0.5 pts",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6.5",
+          "to": "-6"
+        },
+        {
+          "name": "BetWar",
+          "from": "-6.5",
+          "to": "-6"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6.5",
+          "to": "-6"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts",
+      "coreId": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts"
+    },
     {
       "toastId": "sharp_play_live_660_509_1796599848744_39294_message_popup",
       "capturedAt": "2026-12-06T23:30:48.766Z",
