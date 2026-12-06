@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:54:50.564Z",
+  "updatedAt": "2026-12-06T01:00:06.098Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33188,8 +33188,8 @@
       "line": 1.5,
       "price": -101,
       "tixFav": 74,
-      "monFav": 81,
-      "reason": "Tix 74% + $ 81% on fav",
+      "monFav": 82,
+      "reason": "Tix 74% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.653Z"
     },
     {
@@ -33212,8 +33212,8 @@
       "line": 110,
       "price": 110,
       "tixFav": 74,
-      "monFav": 81,
-      "reason": "Tix 74% + $ 81% on fav",
+      "monFav": 82,
+      "reason": "Tix 74% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.654Z"
     },
     {
@@ -35779,6 +35779,52 @@
       "tixFav": 84,
       "monFav": 82,
       "reason": "Tix 84% + $ 82% on fav"
+    },
+    {
+      "pickKey": "m|741|seattle_at_san_jose_state|DOG|home|spread",
+      "matchupId": "741|seattle_at_san_jose_state|DOG|home|spread",
+      "loggedAt": "2026-12-06T00:59:05.041Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Seattle",
+      "home": "San Jose State",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 741,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -113,
+      "tixFav": 78,
+      "monFav": 99,
+      "reason": "Tix 78% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|741|seattle_at_san_jose_state|DOG|home|ml",
+      "matchupId": "741|seattle_at_san_jose_state|DOG|home|ml",
+      "loggedAt": "2026-12-06T00:59:05.042Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "Seattle",
+      "home": "San Jose State",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 741,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 127,
+      "price": 127,
+      "tixFav": 78,
+      "monFav": 99,
+      "reason": "Tix 78% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
