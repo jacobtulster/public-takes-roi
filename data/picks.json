@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:36:54.243Z",
+  "updatedAt": "2026-12-06T00:42:00.294Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33028,7 +33028,16 @@
       "tixFav": 33,
       "monFav": 3,
       "reason": "Tix 33% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-12-05T15:00:56.004Z"
+      "leanUpdatedAt": "2026-12-05T15:00:56.004Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 101,
+      "homeScore": 108,
+      "gradedAt": "2026-12-06T00:40:58.040Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911824",
+      "espnAway": "Samford Bulldogs",
+      "espnHome": "Tennessee Tech Golden Eagles"
     },
     {
       "pickKey": "m|695|samford_at_tennessee_tech|FAV|home|ml",
@@ -33052,7 +33061,16 @@
       "tixFav": 33,
       "monFav": 3,
       "reason": "Tix 33% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-12-05T15:00:56.006Z"
+      "leanUpdatedAt": "2026-12-05T15:00:56.006Z",
+      "result": "W",
+      "profit": 0.2681,
+      "awayScore": 101,
+      "homeScore": 108,
+      "gradedAt": "2026-12-06T00:40:58.040Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911824",
+      "espnAway": "Samford Bulldogs",
+      "espnHome": "Tennessee Tech Golden Eagles"
     },
     {
       "pickKey": "m|727|purdue_at_iowa_state|DOG|away|spread",
@@ -35559,9 +35577,9 @@
       "market": "spread",
       "line": 4,
       "price": -113,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 90,
-      "reason": "Tix 82% + $ 90% on fav",
+      "reason": "Tix 83% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-05T22:51:33.756Z"
     },
     {
@@ -35583,9 +35601,9 @@
       "market": "ml",
       "line": 139,
       "price": 139,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 90,
-      "reason": "Tix 82% + $ 90% on fav",
+      "reason": "Tix 83% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-05T22:51:33.758Z"
     },
     {
