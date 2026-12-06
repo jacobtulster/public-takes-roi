@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:55:07.786Z",
+  "updatedAt": "2026-12-06T22:57:19.957Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37738,6 +37738,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_506_1796597832985_9814_message_popup",
+      "capturedAt": "2026-12-06T22:57:13.004Z",
+      "alertTime": "5:57:37 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "506",
+      "market": "Game Spread",
+      "matchup": "Orlando @ Cleveland",
+      "away": "Orlando",
+      "home": "Cleveland",
+      "startText": "Dec 6, 2026, 3:10 PM PT",
+      "selection": "Cleveland -1",
+      "avgMove": "0.5 pts",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1",
+          "to": "-2"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-1",
+          "to": "-1.5"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1",
+          "to": "-1.5"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts",
+      "coreId": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts"
+    },
     {
       "toastId": "sharp_play_live_660_813_1796597704508_17771_message_popup",
       "capturedAt": "2026-12-06T22:55:04.526Z",
