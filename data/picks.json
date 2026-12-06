@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:57:19.957Z",
+  "updatedAt": "2026-12-06T23:02:53.346Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37738,6 +37738,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_514_1796598170491_60773_message_popup",
+      "capturedAt": "2026-12-06T23:02:50.512Z",
+      "alertTime": "6:03:14 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "514",
+      "market": "Game Moneyline",
+      "matchup": "Sacramento @ Denver",
+      "away": "Sacramento",
+      "home": "Denver",
+      "startText": "Dec 6, 2026, 6:10 PM PT",
+      "selection": "Denver -918",
+      "avgMove": "55¢",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-842",
+          "to": "-883"
+        },
+        {
+          "name": "Kalshi",
+          "from": "-733",
+          "to": "-809"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-918",
+          "to": "-966"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢",
+      "coreId": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢"
+    },
     {
       "toastId": "sharp_play_live_660_506_1796597832985_9814_message_popup",
       "capturedAt": "2026-12-06T22:57:13.004Z",
