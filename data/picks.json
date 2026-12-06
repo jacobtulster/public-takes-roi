@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T01:00:06.098Z",
+  "updatedAt": "2026-12-06T01:05:22.098Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33187,9 +33187,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -101,
-      "tixFav": 74,
-      "monFav": 82,
-      "reason": "Tix 74% + $ 82% on fav",
+      "tixFav": 72,
+      "monFav": 81,
+      "reason": "Tix 72% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.653Z"
     },
     {
@@ -33211,9 +33211,9 @@
       "market": "ml",
       "line": 110,
       "price": 110,
-      "tixFav": 74,
-      "monFav": 82,
-      "reason": "Tix 74% + $ 82% on fav",
+      "tixFav": 72,
+      "monFav": 81,
+      "reason": "Tix 72% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.654Z"
     },
     {
@@ -35799,9 +35799,10 @@
       "market": "spread",
       "line": 3,
       "price": -113,
-      "tixFav": 78,
+      "tixFav": 76,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav"
+      "reason": "Tix 76% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-06T01:04:07.048Z"
     },
     {
       "pickKey": "m|741|seattle_at_san_jose_state|DOG|home|ml",
@@ -35822,9 +35823,56 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 78,
+      "tixFav": 76,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav"
+      "reason": "Tix 76% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-06T01:04:07.050Z"
+    },
+    {
+      "pickKey": "m|739|california_baptist_at_uc_riverside|DOG|away|spread",
+      "matchupId": "739|california_baptist_at_uc_riverside|DOG|away|spread",
+      "loggedAt": "2026-12-06T01:04:21.087Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "California Baptist",
+      "home": "UC Riverside",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 739,
+      "takeRole": "DOG",
+      "takeTeam": "California Baptist",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -108,
+      "tixFav": 93,
+      "monFav": 98,
+      "reason": "Tix 93% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|739|california_baptist_at_uc_riverside|DOG|away|ml",
+      "matchupId": "739|california_baptist_at_uc_riverside|DOG|away|ml",
+      "loggedAt": "2026-12-06T01:04:21.088Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 5th",
+      "away": "California Baptist",
+      "home": "UC Riverside",
+      "kick": "21:00",
+      "startAt": "2026-12-06T02:00:00.000Z",
+      "gameNumber": 739,
+      "takeRole": "DOG",
+      "takeTeam": "California Baptist",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 264,
+      "price": 264,
+      "tixFav": 93,
+      "monFav": 98,
+      "reason": "Tix 93% + $ 98% on fav"
     }
   ],
   "sharpPlays": [
