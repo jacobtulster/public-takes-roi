@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:45:51.903Z",
+  "updatedAt": "2026-12-06T22:48:32.260Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37654,14 +37654,15 @@
       "takeRole": "DOG",
       "takeTeam": "NC State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 5,
       "price": -115,
       "tixFav": 88,
       "monFav": 95,
-      "reason": "Tix 88% + $ 95% on fav"
+      "reason": "Tix 88% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-06T22:48:27.213Z"
     },
     {
       "pickKey": "m|811|nc_state_at_tennessee|DOG|away|ml",
@@ -37677,14 +37678,15 @@
       "takeRole": "DOG",
       "takeTeam": "NC State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 171,
       "price": 171,
       "tixFav": 88,
       "monFav": 95,
-      "reason": "Tix 88% + $ 95% on fav"
+      "reason": "Tix 88% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-06T22:48:27.214Z"
     },
     {
       "pickKey": "m|813|vanderbilt_at_california|DOG|home|spread",
@@ -37734,6 +37736,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_812_1796597308993_78009_message_popup",
+      "capturedAt": "2026-12-06T22:48:29.016Z",
+      "alertTime": "5:48:53 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "812",
+      "market": "Game Moneyline",
+      "matchup": "NC State @ Tennessee",
+      "away": "NC State",
+      "home": "Tennessee",
+      "startText": "Dec 6, 2026, 4:00 PM PT",
+      "selection": "Tennessee -203",
+      "avgMove": "20¢",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-203",
+          "to": "-223"
+        },
+        {
+          "name": "Bet105",
+          "from": "-203",
+          "to": "-223"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-207",
+          "to": "-228"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢",
+      "coreId": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢"
+    },
     {
       "toastId": "sharp_play_live_660_789_1796563365152_2648_message_popup",
       "capturedAt": "2026-12-06T13:22:45.192Z",
