@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:24:22.012Z",
+  "updatedAt": "2026-12-06T23:27:33.610Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37659,9 +37659,9 @@
       "market": "spread",
       "line": 5,
       "price": -115,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "reason": "Tix 85% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-06T22:52:07.341Z"
     },
     {
@@ -37683,9 +37683,9 @@
       "market": "ml",
       "line": 171,
       "price": 171,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "reason": "Tix 85% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-06T22:52:07.342Z"
     },
     {
@@ -37783,6 +37783,52 @@
       "monFav": 12,
       "reason": "Tix 36% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-06T23:17:41.050Z"
+    },
+    {
+      "pickKey": "m|207|texas_tech_at_miami_florida|FAV|home|spread",
+      "matchupId": "207|texas_tech_at_miami_florida|FAV|home|spread",
+      "loggedAt": "2026-12-06T23:26:32.962Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL ROUND 1 - PLAYOFFS - Saturday, December 19th",
+      "away": "Texas Tech",
+      "home": "Miami Florida",
+      "kick": "19:30",
+      "startAt": "2026-12-20T00:30:00.000Z",
+      "gameNumber": 207,
+      "takeRole": "FAV",
+      "takeTeam": "Miami Florida",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -6,
+      "price": -119,
+      "tixFav": 15,
+      "monFav": 44,
+      "reason": "Tix 15% + $ 44% on fav (<50)"
+    },
+    {
+      "pickKey": "m|207|texas_tech_at_miami_florida|FAV|home|ml",
+      "matchupId": "207|texas_tech_at_miami_florida|FAV|home|ml",
+      "loggedAt": "2026-12-06T23:26:32.963Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL ROUND 1 - PLAYOFFS - Saturday, December 19th",
+      "away": "Texas Tech",
+      "home": "Miami Florida",
+      "kick": "19:30",
+      "startAt": "2026-12-20T00:30:00.000Z",
+      "gameNumber": 207,
+      "takeRole": "FAV",
+      "takeTeam": "Miami Florida",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -252,
+      "price": -252,
+      "tixFav": 15,
+      "monFav": 44,
+      "reason": "Tix 15% + $ 44% on fav (<50)"
     }
   ],
   "sharpPlays": [
