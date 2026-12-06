@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:42:00.294Z",
+  "updatedAt": "2026-12-06T00:45:21.700Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -33092,8 +33092,8 @@
       "line": 8,
       "price": -106,
       "tixFav": 92,
-      "monFav": 74,
-      "reason": "Tix 92% + $ 74% on fav",
+      "monFav": 71,
+      "reason": "Tix 92% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-05T12:45:34.440Z"
     },
     {
@@ -33116,8 +33116,8 @@
       "line": 302,
       "price": 302,
       "tixFav": 92,
-      "monFav": 74,
-      "reason": "Tix 92% + $ 74% on fav",
+      "monFav": 71,
+      "reason": "Tix 92% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-05T12:45:34.442Z"
     },
     {
@@ -33187,9 +33187,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -101,
-      "tixFav": 74,
-      "monFav": 80,
-      "reason": "Tix 74% + $ 80% on fav",
+      "tixFav": 75,
+      "monFav": 81,
+      "reason": "Tix 75% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.653Z"
     },
     {
@@ -33211,9 +33211,9 @@
       "market": "ml",
       "line": 110,
       "price": 110,
-      "tixFav": 74,
-      "monFav": 80,
-      "reason": "Tix 74% + $ 80% on fav",
+      "tixFav": 75,
+      "monFav": 81,
+      "reason": "Tix 75% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-05T13:23:05.654Z"
     },
     {
@@ -34132,7 +34132,16 @@
       "tixFav": 75,
       "monFav": 87,
       "reason": "Tix 75% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-05T14:50:36.222Z"
+      "leanUpdatedAt": "2026-12-05T14:50:36.222Z",
+      "result": "P",
+      "profit": 0,
+      "awayScore": 51,
+      "homeScore": 73,
+      "gradedAt": "2026-12-06T00:44:03.879Z",
+      "gradeSource": "espn",
+      "espnEventId": "401925704",
+      "espnAway": "Texas State Bobcats",
+      "espnHome": "Houston Cougars"
     },
     {
       "pickKey": "m|629|tcu_at_notre_dame|FAV|home|spread",
@@ -35577,9 +35586,9 @@
       "market": "spread",
       "line": 4,
       "price": -113,
-      "tixFav": 83,
+      "tixFav": 85,
       "monFav": 90,
-      "reason": "Tix 83% + $ 90% on fav",
+      "reason": "Tix 85% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-05T22:51:33.756Z"
     },
     {
@@ -35601,9 +35610,9 @@
       "market": "ml",
       "line": 139,
       "price": 139,
-      "tixFav": 83,
+      "tixFav": 85,
       "monFav": 90,
-      "reason": "Tix 83% + $ 90% on fav",
+      "reason": "Tix 85% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-05T22:51:33.758Z"
     },
     {
@@ -35673,9 +35682,10 @@
       "market": "spread",
       "line": -11.5,
       "price": -107,
-      "tixFav": 43,
+      "tixFav": 37,
       "monFav": 2,
-      "reason": "Tix 43% + $ 2% on fav (<50)"
+      "reason": "Tix 37% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-06T00:44:21.046Z"
     },
     {
       "pickKey": "m|743|cal_poly_slo_at_uc_santa_barbara|FAV|home|ml",
@@ -35696,9 +35706,10 @@
       "market": "ml",
       "line": -728,
       "price": -728,
-      "tixFav": 43,
+      "tixFav": 37,
       "monFav": 2,
-      "reason": "Tix 43% + $ 2% on fav (<50)"
+      "reason": "Tix 37% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-06T00:44:21.047Z"
     }
   ],
   "sharpPlays": [
