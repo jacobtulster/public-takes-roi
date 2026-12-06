@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:37:48.951Z",
+  "updatedAt": "2026-12-06T13:38:51.294Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37161,6 +37161,52 @@
       "tixFav": 87,
       "monFav": 95,
       "reason": "Tix 87% + $ 95% on fav"
+    },
+    {
+      "pickKey": "m|775|marist_at_iona|DOG|away|spread",
+      "matchupId": "775|marist_at_iona|DOG|away|spread",
+      "loggedAt": "2026-12-06T13:37:50.466Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Marist",
+      "home": "Iona",
+      "kick": "13:00",
+      "startAt": "2026-12-06T18:00:00.000Z",
+      "gameNumber": 775,
+      "takeRole": "DOG",
+      "takeTeam": "Marist",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 5,
+      "price": -110,
+      "tixFav": 83,
+      "monFav": 87,
+      "reason": "Tix 83% + $ 87% on fav"
+    },
+    {
+      "pickKey": "m|775|marist_at_iona|DOG|away|ml",
+      "matchupId": "775|marist_at_iona|DOG|away|ml",
+      "loggedAt": "2026-12-06T13:37:50.469Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Marist",
+      "home": "Iona",
+      "kick": "13:00",
+      "startAt": "2026-12-06T18:00:00.000Z",
+      "gameNumber": 775,
+      "takeRole": "DOG",
+      "takeTeam": "Marist",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 180,
+      "price": 180,
+      "tixFav": 83,
+      "monFav": 87,
+      "reason": "Tix 83% + $ 87% on fav"
     }
   ],
   "sharpPlays": [
