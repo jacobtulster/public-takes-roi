@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:10:42.344Z",
+  "updatedAt": "2026-12-06T14:12:42.680Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -36995,9 +36995,9 @@
       "market": "spread",
       "line": 3,
       "price": -100,
-      "tixFav": 83,
+      "tixFav": 79,
       "monFav": 86,
-      "reason": "Tix 83% + $ 86% on fav",
+      "reason": "Tix 79% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-06T13:58:47.679Z"
     },
     {
@@ -37019,9 +37019,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 83,
+      "tixFav": 79,
       "monFav": 86,
-      "reason": "Tix 83% + $ 86% on fav",
+      "reason": "Tix 79% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-06T13:58:47.681Z"
     },
     {
@@ -37233,9 +37233,10 @@
       "market": "spread",
       "line": 4.5,
       "price": 101,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 74,
-      "reason": "Tix 89% + $ 74% on fav"
+      "reason": "Tix 90% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-06T14:11:27.552Z"
     },
     {
       "pickKey": "m|791|ul_lafayette_at_tulane|DOG|away|ml",
@@ -37256,9 +37257,10 @@
       "market": "ml",
       "line": 168,
       "price": 168,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 74,
-      "reason": "Tix 89% + $ 74% on fav"
+      "reason": "Tix 90% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-06T14:11:27.554Z"
     },
     {
       "pickKey": "m|795|butler_at_north_carolina|DOG|away|spread",
@@ -37307,6 +37309,52 @@
       "monFav": 94,
       "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-06T14:05:33.578Z"
+    },
+    {
+      "pickKey": "m|809|tulsa_at_missouri_state|DOG|home|spread",
+      "matchupId": "809|tulsa_at_missouri_state|DOG|home|spread",
+      "loggedAt": "2026-12-06T14:11:41.578Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "kick": "19:00",
+      "startAt": "2026-12-07T00:00:00.000Z",
+      "gameNumber": 809,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11,
+      "price": -106,
+      "tixFav": 89,
+      "monFav": 76,
+      "reason": "Tix 89% + $ 76% on fav"
+    },
+    {
+      "pickKey": "m|809|tulsa_at_missouri_state|DOG|home|ml",
+      "matchupId": "809|tulsa_at_missouri_state|DOG|home|ml",
+      "loggedAt": "2026-12-06T14:11:41.579Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "kick": "19:00",
+      "startAt": "2026-12-07T00:00:00.000Z",
+      "gameNumber": 809,
+      "takeRole": "DOG",
+      "takeTeam": "Missouri State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 486,
+      "price": 486,
+      "tixFav": 89,
+      "monFav": 76,
+      "reason": "Tix 89% + $ 76% on fav"
     }
   ],
   "sharpPlays": [
