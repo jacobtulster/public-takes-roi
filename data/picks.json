@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:17:10.418Z",
+  "updatedAt": "2026-12-06T13:22:48.736Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -36613,9 +36613,10 @@
       "market": "spread",
       "line": 6,
       "price": -109,
-      "tixFav": 80,
-      "monFav": 92,
-      "reason": "Tix 80% + $ 92% on fav"
+      "tixFav": 79,
+      "monFav": 80,
+      "reason": "Tix 79% + $ 80% on fav",
+      "leanUpdatedAt": "2026-12-06T13:22:32.419Z"
     },
     {
       "pickKey": "m|451|l_a_chargers_at_tampa_bay|DOG|away|ml",
@@ -36636,9 +36637,10 @@
       "market": "ml",
       "line": 233,
       "price": 233,
-      "tixFav": 80,
-      "monFav": 92,
-      "reason": "Tix 80% + $ 92% on fav"
+      "tixFav": 79,
+      "monFav": 80,
+      "reason": "Tix 79% + $ 80% on fav",
+      "leanUpdatedAt": "2026-12-06T13:22:32.439Z"
     },
     {
       "pickKey": "m|457|green_bay_at_new_orleans|DOG|home|spread",
@@ -37110,6 +37112,127 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_789_1796563365152_2648_message_popup",
+      "capturedAt": "2026-12-06T13:22:45.192Z",
+      "alertTime": "8:23:07 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "789",
+      "market": "Game Moneyline",
+      "matchup": "Siena @ Quinnipiac",
+      "away": "Siena",
+      "home": "Quinnipiac",
+      "startText": "Dec 6, 2026, 11:00 AM PT",
+      "selection": "Siena -156",
+      "avgMove": "3.05%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-169",
+          "to": "-194"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-172",
+          "to": "-198"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-156",
+          "to": "-178"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%",
+      "coreId": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%"
+    },
+    {
+      "toastId": "sharp_play_live_660_789_1796563364957_4622_message_popup",
+      "capturedAt": "2026-12-06T13:22:45.016Z",
+      "alertTime": "8:23:07 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "789",
+      "market": "Game Spread",
+      "matchup": "Siena @ Quinnipiac",
+      "away": "Siena",
+      "home": "Quinnipiac",
+      "startText": "Dec 6, 2026, 11:00 AM PT",
+      "selection": "Siena -3.5",
+      "avgMove": "3.7%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3.5 -109",
+          "to": "-4.5 -105"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-3.5 -110",
+          "to": "-4.5 -110"
+        },
+        {
+          "name": "BetUS",
+          "from": "-3.5 -110",
+          "to": "-4.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-3.5 -110",
+          "to": "-4 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-3.5 -106",
+          "to": "-4.5 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%",
+      "coreId": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%"
+    },
+    {
+      "toastId": "sharp_play_live_660_812_1796563033087_7474_message_popup",
+      "capturedAt": "2026-12-06T13:17:13.144Z",
+      "alertTime": "8:17:34 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "812",
+      "market": "Game Spread",
+      "matchup": "NC State @ Tennessee",
+      "away": "NC State",
+      "home": "Tennessee",
+      "startText": "Dec 6, 2026, 4:00 PM PT",
+      "selection": "Tennessee -5",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5 +102",
+          "to": "-5 -108"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-5 -101",
+          "to": "-5 -110"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-5 +109",
+          "to": "-5 +100"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%",
+      "coreId": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%"
+    },
     {
       "toastId": "sharp_play_live_660_794_1796556715801_43571_message_popup",
       "capturedAt": "2026-12-06T11:31:55.826Z",
