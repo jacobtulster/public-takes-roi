@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:22:07.089Z",
+  "updatedAt": "2026-12-06T11:31:59.468Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -36358,6 +36358,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_794_1796556715801_43571_message_popup",
+      "capturedAt": "2026-12-06T11:31:55.826Z",
+      "alertTime": "6:32:18 AM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "794",
+      "market": "Game Spread",
+      "matchup": "Little Rock @ Arkansas State",
+      "away": "Little Rock",
+      "home": "Arkansas State",
+      "startText": "Dec 6, 2026, 12:00 PM PT",
+      "selection": "Arkansas State -10",
+      "avgMove": "3.1%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-10.5 -106",
+          "to": "-11 -112"
+        },
+        {
+          "name": "WPH",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-10.5 -108",
+          "to": "-10.5 -125"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%",
+      "coreId": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%"
+    },
     {
       "toastId": "sharp_play_live_660_738_1796519219903_38568_message_popup",
       "capturedAt": "2026-12-06T01:06:59.928Z",
