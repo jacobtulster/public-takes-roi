@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:47:44.408Z",
+  "updatedAt": "2026-12-06T13:49:44.680Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37178,14 +37178,15 @@
       "takeRole": "DOG",
       "takeTeam": "Marist",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 5,
       "price": -110,
       "tixFav": 83,
       "monFav": 87,
-      "reason": "Tix 83% + $ 87% on fav"
+      "reason": "Tix 83% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-06T13:48:43.581Z"
     },
     {
       "pickKey": "m|775|marist_at_iona|DOG|away|ml",
@@ -37201,14 +37202,15 @@
       "takeRole": "DOG",
       "takeTeam": "Marist",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 180,
       "price": 180,
       "tixFav": 83,
       "monFav": 87,
-      "reason": "Tix 83% + $ 87% on fav"
+      "reason": "Tix 83% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-06T13:48:43.582Z"
     }
   ],
   "sharpPlays": [
