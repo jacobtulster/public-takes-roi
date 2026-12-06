@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:10:49.843Z",
+  "updatedAt": "2026-12-06T23:13:53.370Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37660,8 +37660,8 @@
       "line": 5,
       "price": -115,
       "tixFav": 87,
-      "monFav": 81,
-      "reason": "Tix 87% + $ 81% on fav",
+      "monFav": 82,
+      "reason": "Tix 87% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-06T22:52:07.341Z"
     },
     {
@@ -37684,8 +37684,8 @@
       "line": 171,
       "price": 171,
       "tixFav": 87,
-      "monFav": 81,
-      "reason": "Tix 87% + $ 81% on fav",
+      "monFav": 82,
+      "reason": "Tix 87% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-06T22:52:07.342Z"
     },
     {
@@ -37707,9 +37707,9 @@
       "market": "spread",
       "line": 9,
       "price": -110,
-      "tixFav": 97,
-      "monFav": 74,
-      "reason": "Tix 97% + $ 74% on fav",
+      "tixFav": 92,
+      "monFav": 92,
+      "reason": "Tix 92% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-06T22:53:42.965Z"
     },
     {
@@ -37731,13 +37731,133 @@
       "market": "ml",
       "line": 346,
       "price": 346,
-      "tixFav": 97,
-      "monFav": 74,
-      "reason": "Tix 97% + $ 74% on fav",
+      "tixFav": 92,
+      "monFav": 92,
+      "reason": "Tix 92% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-06T22:53:42.966Z"
+    },
+    {
+      "pickKey": "m|809|tulsa_at_missouri_state|FAV|away|spread",
+      "matchupId": "809|tulsa_at_missouri_state|FAV|away|spread",
+      "loggedAt": "2026-12-06T23:13:46.980Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "kick": "19:00",
+      "startAt": "2026-12-07T00:00:00.000Z",
+      "gameNumber": 809,
+      "takeRole": "FAV",
+      "takeTeam": "Tulsa",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -11,
+      "price": -105,
+      "tixFav": 38,
+      "monFav": 12,
+      "reason": "Tix 38% + $ 12% on fav (<50)"
+    },
+    {
+      "pickKey": "m|809|tulsa_at_missouri_state|FAV|away|ml",
+      "matchupId": "809|tulsa_at_missouri_state|FAV|away|ml",
+      "loggedAt": "2026-12-06T23:13:46.981Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 6th",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "kick": "19:00",
+      "startAt": "2026-12-07T00:00:00.000Z",
+      "gameNumber": 809,
+      "takeRole": "FAV",
+      "takeTeam": "Tulsa",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -614,
+      "price": -614,
+      "tixFav": 38,
+      "monFav": 12,
+      "reason": "Tix 38% + $ 12% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_205_1796598830453_95816_message_popup",
+      "capturedAt": "2026-12-06T23:13:50.472Z",
+      "alertTime": "6:14:14 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "205",
+      "market": "Game Moneyline",
+      "matchup": "Iowa @ Tennessee",
+      "away": "Iowa",
+      "home": "Tennessee",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Iowa +200",
+      "avgMove": "10¢",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-237",
+          "to": "-227"
+        },
+        {
+          "name": "Bet105",
+          "from": "-237",
+          "to": "-227"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-249",
+          "to": "-238"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢",
+      "coreId": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢"
+    },
+    {
+      "toastId": "sharp_play_live_660_205_1796598830342_89326_message_popup",
+      "capturedAt": "2026-12-06T23:13:50.379Z",
+      "alertTime": "6:14:14 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "205",
+      "market": "Game Spread",
+      "matchup": "Iowa @ Tennessee",
+      "away": "Iowa",
+      "home": "Tennessee",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Iowa +6.5",
+      "avgMove": "1 pt",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6.5",
+          "to": "-5.5"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-6.5",
+          "to": "-5.5"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6",
+          "to": "-5.5"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt",
+      "coreId": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_513_1796598205473_56743_message_popup",
       "capturedAt": "2026-12-06T23:03:25.494Z",
