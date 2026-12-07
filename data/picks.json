@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:58:47.634Z",
+  "updatedAt": "2026-12-07T00:02:48.187Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37750,7 +37750,7 @@
       "takeRole": "FAV",
       "takeTeam": "Tulsa",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -11,
@@ -37774,7 +37774,7 @@
       "takeRole": "FAV",
       "takeTeam": "Tulsa",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -614,
@@ -37832,6 +37832,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_810_1796601765000_77074_message_popup",
+      "capturedAt": "2026-12-07T00:02:45.025Z",
+      "alertTime": "7:03:09 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "810",
+      "market": "Game Spread",
+      "matchup": "Tulsa @ Missouri State",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "startText": "Dec 6, 2026, 4:00 PM PT",
+      "selection": "Missouri State +11.5",
+      "avgMove": "0.5 pts",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5",
+          "to": "-11"
+        },
+        {
+          "name": "Bet105",
+          "from": "-11.5",
+          "to": "-11"
+        },
+        {
+          "name": "Bracco",
+          "from": "-11.5",
+          "to": "-11"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts",
+      "coreId": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts"
+    },
+    {
+      "toastId": "sharp_play_live_660_810_1796601761803_89709_message_popup",
+      "capturedAt": "2026-12-07T00:02:41.830Z",
+      "alertTime": "7:03:05 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "810",
+      "market": "Game Moneyline",
+      "matchup": "Tulsa @ Missouri State",
+      "away": "Tulsa",
+      "home": "Missouri State",
+      "startText": "Dec 6, 2026, 4:00 PM PT",
+      "selection": "Missouri State +460",
+      "avgMove": "66¢",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-673",
+          "to": "-626"
+        },
+        {
+          "name": "Fanatics",
+          "from": "-800",
+          "to": "-750"
+        },
+        {
+          "name": "HardRock",
+          "from": "-1100",
+          "to": "-1000"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢",
+      "coreId": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢"
+    },
     {
       "toastId": "sharp_play_live_660_509_1796599962119_18329_message_popup",
       "capturedAt": "2026-12-06T23:32:42.143Z",
