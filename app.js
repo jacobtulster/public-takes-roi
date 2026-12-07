@@ -31,6 +31,8 @@
   let signalFilter = '';
   let seasonGames = [];
   let seasonStatus = { loading: false, error: null, updatedAt: null };
+  /** Season slate sort: start | disparity | highest | lowest */
+  let seasonSort = 'start';
   /** ET calendar day (YYYY-MM-DD) of the last successfully built slate. */
   let seasonSlateDay = '';
   const _seasonTeamCache = Object.create(null);
@@ -2246,7 +2248,70 @@
     }
   }
 
-  function renderSeasonSideCell(teamName, side) {
+  function seasonSideDollars(side) {
+    return side && Number.isFinite(side.dollars) ? side.dollars : null;
+  }
+
+  function seasonGameMoneyMetrics(g) {
+    const a = seasonSideDollars(g && g.awayStat);
+    const h = seasonSideDollars(g && g.homeStat);
+    const vals = [];
+    if (a != null) vals.push(a);
+    if (h != null) vals.push(h);
+    return {
+      away: a,
+      home: h,
+      disparity: a != null && h != null ? Math.abs(a - h) : null,
+      highest: vals.length ? Math.max.apply(null, vals) : null,
+      lowest: vals.length ? Math.min.apply(null, vals) : null,
+    };
+  }
+
+  function cmpNullableDesc(a, b) {
+    const aNull = a == null || !Number.isFinite(a);
+    const bNull = b == null || !Number.isFinite(b);
+    if (aNull && bNull) return 0;
+    if (aNull) return 1;
+    if (bNull) return -1;
+    return b - a;
+  }
+
+  function cmpNullableAsc(a, b) {
+    const aNull = a == null || !Number.isFinite(a);
+    const bNull = b == null || !Number.isFinite(b);
+    if (aNull && bNull) return 0;
+    if (aNull) return 1;
+    if (bNull) return -1;
+    return a - b;
+  }
+
+  function sortSeasonRows(rows, now) {
+    const mode = seasonSort || 'start';
+    return (rows || []).slice().sort((a, b) => {
+      if (mode === 'disparity' || mode === 'highest' || mode === 'lowest') {
+        const ma = seasonGameMoneyMetrics(a);
+        const mb = seasonGameMoneyMetrics(b);
+        let cmp = 0;
+        if (mode === 'disparity') cmp = cmpNullableDesc(ma.disparity, mb.disparity);
+        else if (mode === 'highest') cmp = cmpNullableDesc(ma.highest, mb.highest);
+        else cmp = cmpNullableAsc(ma.lowest, mb.lowest);
+        if (cmp) return cmp;
+      }
+      const ba = gameBucket(a.startMs, a.statusName, now);
+      const bb = gameBucket(b.startMs, b.statusName, now);
+      if (ba !== bb) return ba - bb;
+      return (a.startMs != null ? a.startMs : Infinity) - (b.startMs != null ? b.startMs : Infinity);
+    });
+  }
+
+  function seasonSortLabel(mode) {
+    if (mode === 'disparity') return 'by $ disparity';
+    if (mode === 'highest') return 'by highest team $';
+    if (mode === 'lowest') return 'by worst team −$';
+    return 'soonest first';
+  }
+
+  function renderSeasonSideCell(teamName, side, highlight) {
     const pl = side && Number.isFinite(side.dollars) ? side.dollars : null;
     const pill =
       side && side.label
@@ -2264,8 +2329,9 @@
         : side && side.record && side.record !== '—'
           ? ` · no closing lines yet`
           : '';
+    const hiCls = highlight ? ' is-season-hot' : '';
     return (
-      `<div class="season-side">` +
+      `<div class="season-side${hiCls}">` +
       `<div class="season-side-name">${escapeHtml(teamName || '—')}${pill}</div>` +
       `<div class="season-side-rec">${escapeHtml((side && side.record) || '—')}` +
       `${escapeHtml(recMeta)}</div>` +
@@ -2280,21 +2346,18 @@
     const body = $('#season-body');
     const empty = $('#season-empty');
     const meta = $('#season-meta');
+    const sortEl = $('#season-sort');
+    if (sortEl && sortEl.value !== seasonSort) sortEl.value = seasonSort;
     if (!body || !empty) return;
     const now = Date.now();
-    const rows = (seasonGames || []).slice().sort((a, b) => {
-      const ba = gameBucket(a.startMs, a.statusName, now);
-      const bb = gameBucket(b.startMs, b.statusName, now);
-      if (ba !== bb) return ba - bb;
-      return (a.startMs != null ? a.startMs : Infinity) - (b.startMs != null ? b.startMs : Infinity);
-    });
+    const rows = sortSeasonRows(seasonGames || [], now);
     if (meta) {
       if (seasonStatus.loading) meta.textContent = 'Loading ESPN slate…';
       else if (seasonStatus.error && !rows.length) meta.textContent = seasonStatus.error;
       else {
         const today = etDateKey(Date.now());
         meta.textContent =
-          `${rows.length} game${rows.length === 1 ? '' : 's'} · ${today} ET` +
+          `${rows.length} game${rows.length === 1 ? '' : 's'} · ${today} ET · ${seasonSortLabel(seasonSort)}` +
           (seasonStatus.updatedAt ? ` · refreshed ${new Date(seasonStatus.updatedAt).toLocaleTimeString()}` : '');
       }
     }
@@ -2309,15 +2372,35 @@
         const bucket = gameBucket(g.startMs, g.statusName, now);
         const rowCls = bucket === 1 ? ' season-row-live' : bucket === 2 ? ' season-row-final' : '';
         const start = fmtSeasonStart(g.startMs, g.statusDetail);
+        const money = seasonGameMoneyMetrics(g);
+        let hotAway = false;
+        let hotHome = false;
+        if (seasonSort === 'highest' && money.highest != null) {
+          hotAway = money.away === money.highest;
+          hotHome = money.home === money.highest;
+        } else if (seasonSort === 'lowest' && money.lowest != null) {
+          hotAway = money.away === money.lowest;
+          hotHome = money.home === money.lowest;
+        } else if (seasonSort === 'disparity' && money.disparity != null) {
+          // Highlight the stronger season side in a big gap.
+          if (money.away != null && money.home != null) {
+            if (money.away > money.home) hotAway = true;
+            else if (money.home > money.away) hotHome = true;
+          }
+        }
+        const gapMeta =
+          seasonSort === 'disparity' && money.disparity != null
+            ? `<div class="meta season-gap">Δ $${Math.round(Math.abs(money.disparity)).toLocaleString('en-US')}</div>`
+            : '';
         return (
           `<tr class="${rowCls.trim()}">` +
           `<td class="col-start">${escapeHtml(start.main)}` +
           `${start.sub ? `<div class="meta">${escapeHtml(start.sub)}</div>` : ''}</td>` +
           `<td class="col-league">${escapeHtml(g.league)}</td>` +
           `<td class="col-matchup">${escapeHtml(g.awayName || '?')} @ ${escapeHtml(g.homeName || '?')}` +
-          `${g.scoreText ? `<div class="meta">${escapeHtml(g.scoreText)}</div>` : ''}</td>` +
-          `<td class="col-season-side">${renderSeasonSideCell(g.awayName, g.awayStat)}</td>` +
-          `<td class="col-season-side">${renderSeasonSideCell(g.homeName, g.homeStat)}</td>` +
+          `${g.scoreText ? `<div class="meta">${escapeHtml(g.scoreText)}</div>` : ''}${gapMeta}</td>` +
+          `<td class="col-season-side">${renderSeasonSideCell(g.awayName, g.awayStat, hotAway)}</td>` +
+          `<td class="col-season-side">${renderSeasonSideCell(g.homeName, g.homeStat, hotHome)}</td>` +
           `</tr>`
         );
       })
@@ -2502,6 +2585,14 @@
   if (btnSeasonRefresh) {
     btnSeasonRefresh.addEventListener('click', () => {
       loadSeasonSlate(true).catch((e) => alert('Slate refresh failed: ' + (e && e.message)));
+    });
+  }
+  const seasonSortEl = $('#season-sort');
+  if (seasonSortEl) {
+    seasonSortEl.value = seasonSort;
+    seasonSortEl.addEventListener('change', () => {
+      seasonSort = seasonSortEl.value || 'start';
+      renderSeasonTable();
     });
   }
   $('#btn-export').addEventListener('click', exportJson);

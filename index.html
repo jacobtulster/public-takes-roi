@@ -237,6 +237,14 @@
             <span class="meta" id="season-meta">Loading…</span>
             <button type="button" class="btn" id="btn-season-refresh">Reload slate</button>
           </div>
+          <div class="toolbar-row toolbar-row-filters">
+            <select id="season-sort" aria-label="Sort slate by season dollars">
+              <option value="start">Soonest first</option>
+              <option value="disparity">Biggest $ disparity</option>
+              <option value="highest">Highest team $</option>
+              <option value="lowest">Worst team −$</option>
+            </select>
+          </div>
           <p class="season-hint" id="season-hint">
             Season P/L uses ESPN DraftKings closing prices — NHL/MLB moneyline, other sports spread — $100 stake every priced game. Games without a close are skipped (not assumed −110).
           </p>

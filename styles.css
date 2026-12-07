@@ -219,6 +219,19 @@ select:hover {
   border-radius: 6px;
 }
 
+.season-side.is-season-hot {
+  background: color-mix(in srgb, var(--accent, #2f6fed) 12%, transparent);
+  border-radius: 6px;
+  outline: 1px solid color-mix(in srgb, var(--accent, #2f6fed) 35%, transparent);
+  padding: 4px 6px;
+  margin: -4px -6px;
+}
+
+.season-gap {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
 .season-table {
   width: 100%;
   border-collapse: collapse;
