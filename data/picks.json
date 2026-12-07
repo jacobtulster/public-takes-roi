@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:07:53.144Z",
+  "updatedAt": "2026-12-07T00:08:53.204Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -37850,6 +37850,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_66_1796602129886_52153_message_popup",
+      "capturedAt": "2026-12-07T00:08:49.920Z",
+      "alertTime": "7:09:14 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "66",
+      "market": "Game Moneyline",
+      "matchup": "Buffalo @ Seattle",
+      "away": "Buffalo",
+      "home": "Seattle",
+      "startText": "Dec 6, 2026, 5:07 PM PT",
+      "selection": "Seattle +138",
+      "avgMove": "11¢",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-164",
+          "to": "-153"
+        },
+        {
+          "name": "Bet105",
+          "from": "-165",
+          "to": "-154"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-172",
+          "to": "-160"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢",
+      "coreId": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢"
+    },
     {
       "toastId": "sharp_play_live_660_810_1796601765000_77074_message_popup",
       "capturedAt": "2026-12-07T00:02:45.025Z",
