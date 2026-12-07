@@ -21,12 +21,22 @@
   let chart;
   let activeCard = 'all';
   let activeMarket = 'spread'; // ATS book by default; ML is a separate ledger
+  /** Top-level view: takes ledgers vs today's season ATS/ML slate. */
+  let activeView = 'takes'; // 'takes' | 'season'
   /** Table sort: 'start' | 'rank' | 'novigRank' | 'combinedRank'. */
   let tableSort = { key: 'start', dir: 'asc' };
   /** Which liquidity columns to show: both | 4c | novig */
   let liqVenue = 'both';
   /** '' | 'good_fav' | 'good_dog' */
   let signalFilter = '';
+  let seasonGames = [];
+  let seasonStatus = { loading: false, error: null, updatedAt: null };
+  /** ET calendar day (YYYY-MM-DD) of the last successfully built slate. */
+  let seasonSlateDay = '';
+  const _seasonTeamCache = Object.create(null);
+  const _seasonSchedCache = Object.create(null);
+  const _seasonOddsCache = Object.create(null);
+  let _seasonLoadToken = 0;
 
   const $ = (sel) => document.querySelector(sel);
 
@@ -455,29 +465,60 @@
     const counts = {
       spread: picksForMarket('spread').length,
       ml: picksForMarket('ml').length,
+      season: seasonGames.length || '·',
     };
     root.innerHTML = [
-      { key: 'spread', label: 'ATS' },
-      { key: 'ml', label: 'Moneyline' },
+      { key: 'spread', label: 'ATS', view: 'takes' },
+      { key: 'ml', label: 'Moneyline', view: 'takes' },
+      { key: 'season', label: 'Season ATS/ML', view: 'season' },
     ]
       .map((tab) => {
-        const on = activeMarket === tab.key ? ' is-active' : '';
+        const on =
+          tab.view === 'season'
+            ? activeView === 'season'
+              ? ' is-active'
+              : ''
+            : activeView === 'takes' && activeMarket === tab.key
+              ? ' is-active'
+              : '';
+        const count =
+          tab.key === 'season'
+            ? seasonStatus.loading
+              ? '…'
+              : counts.season
+            : counts[tab.key];
         return (
-          `<button type="button" class="market-tab${on}" data-market="${tab.key}">` +
-          `${tab.label}<span class="market-count">${counts[tab.key]}</span>` +
+          `<button type="button" class="market-tab${on}" data-market="${tab.key}" data-view="${tab.view}">` +
+          `${tab.label}<span class="market-count">${count}</span>` +
           `</button>`
         );
       })
       .join('');
     root.querySelectorAll('[data-market]').forEach((el) => {
       el.addEventListener('click', () => {
-        activeMarket = el.getAttribute('data-market');
+        const view = el.getAttribute('data-view') || 'takes';
+        const market = el.getAttribute('data-market');
+        if (view === 'season') {
+          activeView = 'season';
+          renderAll();
+          loadSeasonSlate().catch(() => {});
+          return;
+        }
+        activeView = 'takes';
+        activeMarket = market === 'ml' ? 'ml' : 'spread';
         activeCard = 'all';
         const chartSel = $('#chart-bucket');
         if (chartSel) chartSel.value = 'all';
         renderAll();
       });
     });
+  }
+
+  function syncViewPanels() {
+    const takes = $('#takes-view');
+    const season = $('#season-view');
+    if (takes) takes.hidden = activeView !== 'takes';
+    if (season) season.hidden = activeView !== 'season';
   }
 
   function renderCards(aggs) {
@@ -1334,6 +1375,21 @@
   }
 
   function renderAll() {
+    syncViewPanels();
+    renderMarketTabs();
+    if (activeView === 'season') {
+      const bookHint = $('#book-hint');
+      if (bookHint) bookHint.textContent = 'Season book · $100/game ATS or ML';
+      let updated = seasonStatus.updatedAt
+        ? 'Slate ' + new Date(seasonStatus.updatedAt).toLocaleString()
+        : seasonStatus.loading
+          ? 'Loading today’s slate…'
+          : 'Season ATS/ML';
+      if (seasonStatus.error) updated += ' · ' + seasonStatus.error;
+      $('#updated-at').textContent = updated;
+      renderSeasonTable();
+      return;
+    }
     const marketPicks = picksForMarket(activeMarket);
     const aggs = summarize(marketPicks);
     let updated = store.updatedAt
@@ -1358,7 +1414,6 @@
     if (chartTitle) chartTitle.textContent = `${marketLabel(activeMarket)} $ equity`;
     const picksTitle = $('#picks-title');
     if (picksTitle) picksTitle.textContent = `${marketLabel(activeMarket)} picks`;
-    renderMarketTabs();
     renderDayStats();
     renderTrustStats();
     renderGoodSignalStats();
@@ -1702,10 +1757,14 @@
   }
 
   async function fetchEspnBoard(conf, ymd) {
-    const key = conf.path + '|' + ymd;
+    const dateKey = ymd ? String(ymd) : 'live';
+    const key = conf.path + '|' + dateKey;
     const hit = _espnBoardCache[key];
     if (hit && Date.now() - hit.at < 45000) return hit.data;
-    const url = ESPN_SITE + '/' + conf.path + '/scoreboard?dates=' + ymd + (conf.q || '');
+    // conf.q already starts with & when present (e.g. &groups=50&limit=400).
+    let url = ESPN_SITE + '/' + conf.path + '/scoreboard';
+    if (ymd) url += '?dates=' + encodeURIComponent(ymd) + (conf.q || '');
+    else if (conf.q) url += '?' + String(conf.q).replace(/^&/, '');
     const res = await fetch(url, { cache: 'no-store' });
     if (!res.ok) {
       _espnBoardCache[key] = { at: Date.now(), data: null };
@@ -1861,6 +1920,543 @@
     }
   }
 
+  // ——— Today's slate · season ATS / ML ($100/game) ———
+  const ESPN_CORE = 'https://sports.core.api.espn.com/v2/sports';
+  const SEASON_SPORTS = [
+    { key: 'NHL', label: 'NHL', path: 'hockey/nhl', core: 'hockey/leagues/nhl', q: '', mode: 'ml' },
+    { key: 'MLB', label: 'MLB', path: 'baseball/mlb', core: 'baseball/leagues/mlb', q: '', mode: 'ml' },
+    { key: 'NBA', label: 'NBA', path: 'basketball/nba', core: 'basketball/leagues/nba', q: '', mode: 'ats' },
+    { key: 'NFL', label: 'NFL', path: 'football/nfl', core: 'football/leagues/nfl', q: '', mode: 'ats' },
+    {
+      key: 'NCAAB',
+      label: 'NCAAB',
+      path: 'basketball/mens-college-basketball',
+      core: 'basketball/leagues/mens-college-basketball',
+      q: '&groups=50&limit=400',
+      mode: 'ats',
+    },
+    {
+      key: 'NCAAF',
+      label: 'NCAAF',
+      path: 'football/college-football',
+      core: 'football/leagues/college-football',
+      q: '&groups=80&limit=400',
+      mode: 'ats',
+    },
+    { key: 'WNBA', label: 'WNBA', path: 'basketball/wnba', core: 'basketball/leagues/wnba', q: '', mode: 'ats' },
+  ];
+
+  function etYmdCompact(ms) {
+    const key = etDateKey(ms || Date.now());
+    return key ? key.replace(/-/g, '') : '';
+  }
+
+  function seasonYearFallback(sportKey) {
+    const now = new Date();
+    const y = now.getUTCFullYear();
+    const m = now.getUTCMonth();
+    if (sportKey === 'NBA' || sportKey === 'NHL' || sportKey === 'NCAAB' || sportKey === 'WNBA') {
+      return m >= 7 ? y + 1 : y;
+    }
+    return y;
+  }
+
+  function fmtAbsDollars(dollars) {
+    if (!Number.isFinite(dollars)) return '—';
+    const sign = dollars > 0 ? '+' : dollars < 0 ? '-' : '';
+    const abs = Math.abs(dollars);
+    const body =
+      Math.abs(abs - Math.round(abs)) < 0.05
+        ? Math.round(abs).toLocaleString('en-US')
+        : abs.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+    return sign + '$' + body;
+  }
+
+  async function mapPool(items, concurrency, fn) {
+    const list = items || [];
+    const out = new Array(list.length);
+    let i = 0;
+    async function worker() {
+      while (i < list.length) {
+        const idx = i++;
+        out[idx] = await fn(list[idx], idx);
+      }
+    }
+    const n = Math.max(1, Math.min(concurrency || 4, list.length || 1));
+    await Promise.all(Array.from({ length: n }, () => worker()));
+    return out;
+  }
+
+  function parseAmericanOdds(v) {
+    if (v == null || v === '') return null;
+    if (typeof v === 'number' && Number.isFinite(v) && v !== 0) return v;
+    const s = String(v).trim();
+    if (/^even$/i.test(s)) return 100;
+    const n = Number(s.replace(/^\+/, ''));
+    return Number.isFinite(n) && n !== 0 ? n : null;
+  }
+
+  function parseSpreadLine(v) {
+    if (v == null || v === '') return null;
+    if (typeof v === 'number' && Number.isFinite(v)) return v;
+    const n = Number(String(v).trim().replace(/^\+/, ''));
+    return Number.isFinite(n) ? n : null;
+  }
+
+  /** $100 flat stake at American odds. */
+  function profitAt100(american, result) {
+    const r = String(result || '').toUpperCase();
+    if (r === 'P') return 0;
+    if (r === 'L') return -100;
+    if (r !== 'W') return null;
+    const a = parseAmericanOdds(american);
+    if (a == null) return null;
+    if (a > 0) return (a / 100) * 100;
+    return (100 / Math.abs(a)) * 100;
+  }
+
+  function competitorScore(c) {
+    if (!c) return null;
+    if (c.score && typeof c.score === 'object') {
+      const n = Number(c.score.value != null ? c.score.value : c.score.displayValue);
+      return Number.isFinite(n) ? n : null;
+    }
+    const n = Number(c.score);
+    return Number.isFinite(n) ? n : null;
+  }
+
+  function pickEspnOddsItem(items) {
+    const list = items || [];
+    if (!list.length) return null;
+    const prefer = list.find((it) => {
+      const id = String((it.provider && it.provider.id) || '');
+      const name = String((it.provider && it.provider.name) || '');
+      return id === '100' || /draftkings/i.test(name);
+    });
+    return prefer || list[0];
+  }
+
+  function sideClosePrice(sideOdds, mode) {
+    if (!sideOdds) return null;
+    const close = sideOdds.close || {};
+    if (mode === 'ml') {
+      const ml =
+        parseAmericanOdds(close.moneyLine && close.moneyLine.american) ||
+        parseAmericanOdds(sideOdds.moneyLine) ||
+        parseAmericanOdds(
+          sideOdds.current && sideOdds.current.moneyLine && sideOdds.current.moneyLine.american
+        );
+      return ml == null ? null : { price: ml, line: null };
+    }
+    const line =
+      parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
+      parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
+      null;
+    const juice =
+      parseAmericanOdds(close.spread && close.spread.american) ||
+      parseAmericanOdds(sideOdds.spreadOdds) ||
+      parseAmericanOdds(sideOdds.current && sideOdds.current.spread && sideOdds.current.spread.american);
+    if (line == null || juice == null) return null;
+    return { price: juice, line };
+  }
+
+  async function fetchTeamSchedule(sport, seasonYear, teamId) {
+    const key = sport.key + '|' + seasonYear + '|' + teamId;
+    const hit = _seasonSchedCache[key];
+    if (hit && Date.now() - hit.at < 6 * 60 * 60 * 1000) return hit.data;
+    let url = ESPN_SITE + '/' + sport.path + '/teams/' + teamId + '/schedule';
+    if (seasonYear) url += '?season=' + encodeURIComponent(seasonYear);
+    const res = await fetch(url, { cache: 'no-store' });
+    if (!res.ok) {
+      _seasonSchedCache[key] = { at: Date.now(), data: null };
+      return null;
+    }
+    const data = await res.json();
+    _seasonSchedCache[key] = { at: Date.now(), data };
+    return data;
+  }
+
+  async function fetchEventClosingOdds(sport, eventId, competitionId) {
+    const eid = String(eventId || '');
+    const cid = String(competitionId || eventId || '');
+    if (!eid) return null;
+    const key = sport.core + '|' + eid;
+    const hit = _seasonOddsCache[key];
+    if (hit && Date.now() - hit.at < 12 * 60 * 60 * 1000) return hit.item;
+    const url = ESPN_CORE + '/' + sport.core + '/events/' + eid + '/competitions/' + cid + '/odds';
+    try {
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) {
+        _seasonOddsCache[key] = { at: Date.now(), item: null };
+        return null;
+      }
+      const data = await res.json();
+      const item = pickEspnOddsItem(data && data.items);
+      _seasonOddsCache[key] = { at: Date.now(), item: item || null };
+      return item || null;
+    } catch (_) {
+      _seasonOddsCache[key] = { at: Date.now(), item: null };
+      return null;
+    }
+  }
+
+  function gradeMlResult(teamScore, oppScore) {
+    if (!Number.isFinite(teamScore) || !Number.isFinite(oppScore)) return null;
+    if (teamScore > oppScore) return 'W';
+    if (teamScore < oppScore) return 'L';
+    return 'P';
+  }
+
+  function gradeAtsResult(teamScore, oppScore, line) {
+    if (!Number.isFinite(teamScore) || !Number.isFinite(oppScore) || !Number.isFinite(line)) return null;
+    const margin = teamScore + line - oppScore;
+    if (margin > 0) return 'W';
+    if (margin < 0) return 'L';
+    return 'P';
+  }
+
+  function emptySeasonSide(mode) {
+    return {
+      mode,
+      record: '—',
+      dollars: null,
+      label: mode === 'ml' ? 'ML' : 'ATS',
+      priced: 0,
+      missing: 0,
+      source: '',
+    };
+  }
+
+  async function loadTeamSeasonStat(sport, seasonYear, team) {
+    const teamId = String(team.id || '');
+    const mode = sport.mode;
+    if (!teamId) return emptySeasonSide(mode);
+    const cacheKey = sport.key + '|' + seasonYear + '|' + teamId + '|' + mode + '|close';
+    const hit = _seasonTeamCache[cacheKey];
+    if (hit && Date.now() - hit.at < 6 * 60 * 60 * 1000) return hit.side;
+
+    const sched = await fetchTeamSchedule(sport, seasonYear, teamId);
+    const events = (sched && sched.events) || [];
+    let w = 0;
+    let l = 0;
+    let p = 0;
+    let dollars = 0;
+    let priced = 0;
+    let missing = 0;
+    let book = '';
+
+    const completed = [];
+    for (let i = 0; i < events.length; i++) {
+      const ev = events[i];
+      const comp = (ev && ev.competitions && ev.competitions[0]) || null;
+      if (!comp) continue;
+      const st = (comp.status && comp.status.type) || {};
+      const done =
+        st.completed === true ||
+        /FINAL|FULL_TIME/i.test(String(st.name || '')) ||
+        /final/i.test(String(st.description || ''));
+      if (!done) continue;
+      const teams = comp.competitors || [];
+      let away = null;
+      let homeSide = null;
+      for (let j = 0; j < teams.length; j++) {
+        if (teams[j].homeAway === 'away') away = teams[j];
+        if (teams[j].homeAway === 'home') homeSide = teams[j];
+      }
+      if (!away || !homeSide) continue;
+      const awayId = String((away.team && away.team.id) || away.id || '');
+      const homeId = String((homeSide.team && homeSide.team.id) || homeSide.id || '');
+      if (awayId !== teamId && homeId !== teamId) continue;
+      completed.push({
+        eventId: String(ev.id || comp.id || ''),
+        competitionId: String(comp.id || ev.id || ''),
+        away,
+        home: homeSide,
+        isAway: awayId === teamId,
+      });
+    }
+
+    await mapPool(completed, 6, async (g) => {
+      const oddsItem = await fetchEventClosingOdds(sport, g.eventId, g.competitionId);
+      if (!oddsItem) {
+        missing++;
+        return;
+      }
+      if (!book && oddsItem.provider && oddsItem.provider.name) book = String(oddsItem.provider.name);
+      const sideOdds = g.isAway ? oddsItem.awayTeamOdds : oddsItem.homeTeamOdds;
+      const pricedSide = sideClosePrice(sideOdds, mode);
+      if (!pricedSide) {
+        missing++;
+        return;
+      }
+      const teamComp = g.isAway ? g.away : g.home;
+      const oppComp = g.isAway ? g.home : g.away;
+      const ts = competitorScore(teamComp);
+      const os = competitorScore(oppComp);
+      const result =
+        mode === 'ml' ? gradeMlResult(ts, os) : gradeAtsResult(ts, os, pricedSide.line);
+      const profit = profitAt100(pricedSide.price, result);
+      if (!result || profit == null) {
+        missing++;
+        return;
+      }
+      priced++;
+      dollars += profit;
+      if (result === 'W') w++;
+      else if (result === 'L') l++;
+      else p++;
+    });
+
+    const side = {
+      mode,
+      record: mode === 'ml' ? w + '-' + l : w + '-' + l + '-' + p,
+      dollars: priced ? dollars : null,
+      label: mode === 'ml' ? 'ML' : 'ATS',
+      priced,
+      missing,
+      source: book ? book + ' close' : 'ESPN close',
+    };
+    _seasonTeamCache[cacheKey] = { at: Date.now(), side };
+    return side;
+  }
+  function gameBucket(startMs, statusName, now) {
+    const name = String(statusName || '').toUpperCase();
+    if (name.indexOf('FINAL') >= 0 || name.indexOf('FULL_TIME') >= 0) return 2;
+    if (name.indexOf('IN_PROGRESS') >= 0 || name.indexOf('HALFTIME') >= 0 || name.indexOf('END_') >= 0) {
+      return 1;
+    }
+    if (startMs != null && startMs <= now) return 1;
+    return 0;
+  }
+
+  function fmtSeasonStart(startMs, statusDetail) {
+    if (statusDetail && /final|in progress|half|end /i.test(String(statusDetail))) {
+      return { main: String(statusDetail), sub: '' };
+    }
+    if (startMs == null || !Number.isFinite(startMs)) return { main: '—', sub: '' };
+    try {
+      const main = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        hour: 'numeric',
+        minute: '2-digit',
+      }).format(new Date(startMs));
+      return { main, sub: 'ET' };
+    } catch (_) {
+      return { main: new Date(startMs).toLocaleTimeString(), sub: '' };
+    }
+  }
+
+  function renderSeasonSideCell(teamName, side) {
+    const pl = side && Number.isFinite(side.dollars) ? side.dollars : null;
+    const pill =
+      side && side.label
+        ? `<span class="season-mode-pill ${side.mode === 'ml' ? 'is-ml' : 'is-ats'}">${escapeHtml(
+            side.label
+          )}</span>`
+        : '';
+    const market = side && side.mode === 'ml' ? 'ML' : 'ATS';
+    const src = (side && side.source) || 'close';
+    const priced = side && side.priced ? side.priced : 0;
+    const missing = side && side.missing ? side.missing : 0;
+    const recMeta =
+      priced > 0
+        ? ` · $100 ${market} @ ${src}` + (missing ? ` · ${missing} no line` : '')
+        : side && side.record && side.record !== '—'
+          ? ` · no closing lines yet`
+          : '';
+    return (
+      `<div class="season-side">` +
+      `<div class="season-side-name">${escapeHtml(teamName || '—')}${pill}</div>` +
+      `<div class="season-side-rec">${escapeHtml((side && side.record) || '—')}` +
+      `${escapeHtml(recMeta)}</div>` +
+      `<div class="season-side-pl ${dollarClass(pl == null ? 0 : pl / 100)}">${
+        pl == null ? '—' : fmtAbsDollars(pl)
+      }</div>` +
+      `</div>`
+    );
+  }
+
+  function renderSeasonTable() {
+    const body = $('#season-body');
+    const empty = $('#season-empty');
+    const meta = $('#season-meta');
+    if (!body || !empty) return;
+    const now = Date.now();
+    const rows = (seasonGames || []).slice().sort((a, b) => {
+      const ba = gameBucket(a.startMs, a.statusName, now);
+      const bb = gameBucket(b.startMs, b.statusName, now);
+      if (ba !== bb) return ba - bb;
+      return (a.startMs != null ? a.startMs : Infinity) - (b.startMs != null ? b.startMs : Infinity);
+    });
+    if (meta) {
+      if (seasonStatus.loading) meta.textContent = 'Loading ESPN slate…';
+      else if (seasonStatus.error && !rows.length) meta.textContent = seasonStatus.error;
+      else {
+        const today = etDateKey(Date.now());
+        meta.textContent =
+          `${rows.length} game${rows.length === 1 ? '' : 's'} · ${today} ET` +
+          (seasonStatus.updatedAt ? ` · refreshed ${new Date(seasonStatus.updatedAt).toLocaleTimeString()}` : '');
+      }
+    }
+    if (!rows.length) {
+      body.innerHTML = '';
+      empty.hidden = !!seasonStatus.loading;
+      return;
+    }
+    empty.hidden = true;
+    body.innerHTML = rows
+      .map((g) => {
+        const bucket = gameBucket(g.startMs, g.statusName, now);
+        const rowCls = bucket === 1 ? ' season-row-live' : bucket === 2 ? ' season-row-final' : '';
+        const start = fmtSeasonStart(g.startMs, g.statusDetail);
+        return (
+          `<tr class="${rowCls.trim()}">` +
+          `<td class="col-start">${escapeHtml(start.main)}` +
+          `${start.sub ? `<div class="meta">${escapeHtml(start.sub)}</div>` : ''}</td>` +
+          `<td class="col-league">${escapeHtml(g.league)}</td>` +
+          `<td class="col-matchup">${escapeHtml(g.awayName || '?')} @ ${escapeHtml(g.homeName || '?')}` +
+          `${g.scoreText ? `<div class="meta">${escapeHtml(g.scoreText)}</div>` : ''}</td>` +
+          `<td class="col-season-side">${renderSeasonSideCell(g.awayName, g.awayStat)}</td>` +
+          `<td class="col-season-side">${renderSeasonSideCell(g.homeName, g.homeStat)}</td>` +
+          `</tr>`
+        );
+      })
+      .join('');
+  }
+
+  function parseBoardGame(sport, ev, seasonYear) {
+    const comp = (ev && ev.competitions && ev.competitions[0]) || null;
+    if (!comp) return null;
+    const teams = comp.competitors || [];
+    let away = null;
+    let home = null;
+    for (let i = 0; i < teams.length; i++) {
+      const t = teams[i];
+      if (!t) continue;
+      if (t.homeAway === 'away') away = t;
+      if (t.homeAway === 'home') home = t;
+    }
+    if (!away || !home) return null;
+    const st = (comp.status && comp.status.type) || (ev.status && ev.status.type) || {};
+    const startMs = Date.parse(ev.date || comp.date || '') || null;
+    const awayScore = away.score != null && away.score !== '' ? String(away.score) : '';
+    const homeScore = home.score != null && home.score !== '' ? String(home.score) : '';
+    const scoreText =
+      awayScore !== '' && homeScore !== '' ? `${awayScore}–${homeScore}` : '';
+    return {
+      id: String(ev.id || comp.id || ''),
+      league: sport.label,
+      sportKey: sport.key,
+      mode: sport.mode,
+      seasonYear,
+      startMs: Number.isFinite(startMs) ? startMs : null,
+      statusName: st.name || '',
+      statusDetail: st.shortDetail || st.detail || st.description || '',
+      scoreText,
+      awayId: String((away.team && away.team.id) || away.id || ''),
+      homeId: String((home.team && home.team.id) || home.id || ''),
+      awayName:
+        (away.team && (away.team.shortDisplayName || away.team.displayName)) ||
+        away.displayName ||
+        'Away',
+      homeName:
+        (home.team && (home.team.shortDisplayName || home.team.displayName)) ||
+        home.displayName ||
+        'Home',
+      awayStat: null,
+      homeStat: null,
+    };
+  }
+
+  function clearSeasonStatCaches() {
+    Object.keys(_seasonTeamCache).forEach((k) => delete _seasonTeamCache[k]);
+    Object.keys(_seasonSchedCache).forEach((k) => delete _seasonSchedCache[k]);
+    // Keep _seasonOddsCache — closing lines for past games don't change.
+  }
+
+  async function loadSeasonSlate(force) {
+    if (seasonStatus.loading && !force) return;
+    const todayKey = etDateKey(Date.now());
+    const dayChanged = !!(seasonSlateDay && seasonSlateDay !== todayKey);
+    const token = ++_seasonLoadToken;
+    if (force || dayChanged) clearSeasonStatCaches();
+    seasonStatus = { loading: true, error: null, updatedAt: seasonStatus.updatedAt };
+    renderMarketTabs();
+    renderSeasonTable();
+    const ymd = etYmdCompact(Date.now());
+    const games = [];
+    try {
+      await mapPool(SEASON_SPORTS, 3, async (sport) => {
+        if (token !== _seasonLoadToken) return;
+        const conf = { path: sport.path, q: sport.q || '' };
+        // Dated boards often omit season.year — also grab undated for the year.
+        const [board, liveBoard] = await Promise.all([
+          fetchEspnBoard(conf, ymd),
+          fetchEspnBoard(conf, ''),
+        ]);
+        if (!board) return;
+        const seasonYear =
+          Number(board.season && board.season.year) ||
+          Number(liveBoard && liveBoard.season && liveBoard.season.year) ||
+          seasonYearFallback(sport.key);
+        const events = board.events || [];
+        for (let i = 0; i < events.length; i++) {
+          const g = parseBoardGame(sport, events[i], seasonYear);
+          if (g) games.push(g);
+        }
+      });
+      if (token !== _seasonLoadToken) return;
+      games.sort(
+        (a, b) => (a.startMs != null ? a.startMs : Infinity) - (b.startMs != null ? b.startMs : Infinity)
+      );
+      seasonGames = games;
+      renderSeasonTable();
+      renderMarketTabs();
+
+      const teamJobs = [];
+      games.forEach((g) => {
+        const sport = SEASON_SPORTS.find((s) => s.key === g.sportKey);
+        if (!sport) return;
+        teamJobs.push({ game: g, sport, side: 'away', team: { id: g.awayId } });
+        teamJobs.push({ game: g, sport, side: 'home', team: { id: g.homeId } });
+      });
+      let filled = 0;
+      await mapPool(teamJobs, 6, async (job) => {
+        if (token !== _seasonLoadToken) return;
+        const stat = await loadTeamSeasonStat(job.sport, job.game.seasonYear, job.team);
+        if (job.side === 'away') job.game.awayStat = stat;
+        else job.game.homeStat = stat;
+        filled++;
+        if (filled % 8 === 0 || filled === teamJobs.length) {
+          if (token === _seasonLoadToken) renderSeasonTable();
+        }
+      });
+      if (token !== _seasonLoadToken) return;
+      seasonSlateDay = todayKey;
+      seasonStatus = { loading: false, error: null, updatedAt: new Date().toISOString() };
+    } catch (e) {
+      if (token !== _seasonLoadToken) return;
+      seasonGames = games;
+      seasonStatus = {
+        loading: false,
+        error: (e && e.message) || 'Slate load failed',
+        updatedAt: new Date().toISOString(),
+      };
+    }
+    renderAll();
+  }
+
+  /** New ET day or stale season view → rebuild today's slate. */
+  function maybeRefreshSeasonSlate() {
+    if (activeView !== 'season') return;
+    const todayKey = etDateKey(Date.now());
+    const dayChanged = !!(seasonSlateDay && seasonSlateDay !== todayKey);
+    const staleMs = Date.now() - (Date.parse(seasonStatus.updatedAt || '') || 0);
+    if (dayChanged || !seasonStatus.updatedAt || staleMs > 10 * 60 * 1000) {
+      loadSeasonSlate(dayChanged).catch(() => {});
+    }
+  }
+
   async function loadRemote() {
     const url = './data/picks.json?t=' + Date.now();
     const res = await fetch(url, { cache: 'no-store' });
@@ -1896,8 +2492,18 @@
   }
 
   $('#btn-refresh').addEventListener('click', () => {
+    if (activeView === 'season') {
+      loadSeasonSlate(true).catch((e) => alert('Slate refresh failed: ' + (e && e.message)));
+      return;
+    }
     loadRemote().catch((e) => alert('Refresh failed: ' + (e && e.message)));
   });
+  const btnSeasonRefresh = $('#btn-season-refresh');
+  if (btnSeasonRefresh) {
+    btnSeasonRefresh.addEventListener('click', () => {
+      loadSeasonSlate(true).catch((e) => alert('Slate refresh failed: ' + (e && e.message)));
+    });
+  }
   $('#btn-export').addEventListener('click', exportJson);
   $('#file-import').addEventListener('change', (e) => {
     const f = e.target.files && e.target.files[0];
@@ -1966,6 +2572,13 @@
     loadLiquidityRemote().catch(() => {});
     loadTrustRemote().catch(() => {});
   }, 60000);
+  // Season tab: roll to the new ET slate after midnight and refresh closes ~every 10m.
+  setInterval(() => {
+    maybeRefreshSeasonSlate();
+  }, 60000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') maybeRefreshSeasonSlate();
+  });
 
   let _chartMqTimer = 0;
   if (window.matchMedia) {
@@ -1981,3 +2594,4 @@
     else if (mq.addListener) mq.addListener(onMq);
   }
 })();
+

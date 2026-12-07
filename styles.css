@@ -173,6 +173,138 @@ select:hover {
   white-space: nowrap;
 }
 
+#takes-view {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#takes-view[hidden],
+#season-view[hidden] {
+  display: none !important;
+}
+
+.panel-season {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+.toolbar-season {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+
+.season-hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.35;
+}
+
+.season-table-wrap {
+  flex: 1;
+  min-height: 0;
+}
+
+.season-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.season-table th,
+.season-table td {
+  padding: 7px 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  text-align: left;
+  vertical-align: top;
+}
+
+.season-table th {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  position: sticky;
+  top: 0;
+  background: color-mix(in srgb, var(--card) 96%, #0a101c);
+  z-index: 1;
+}
+
+.season-table .col-league {
+  width: 64px;
+  white-space: nowrap;
+}
+
+.season-table .col-season-side {
+  min-width: 140px;
+}
+
+.season-side {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.season-side-name {
+  font-weight: 600;
+}
+
+.season-side-rec {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.season-side-pl {
+  font-weight: 650;
+  font-size: 13px;
+}
+
+.season-side-pl.pos {
+  color: var(--green);
+}
+
+.season-side-pl.neg {
+  color: var(--red);
+}
+
+.season-mode-pill {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  vertical-align: middle;
+}
+
+.season-mode-pill.is-ats {
+  background: rgba(94, 200, 255, 0.14);
+  color: var(--accent);
+}
+
+.season-mode-pill.is-ml {
+  background: rgba(196, 167, 255, 0.16);
+  color: #c4a7ff;
+}
+
+.season-row-live td {
+  background: color-mix(in srgb, rgba(240, 163, 94, 0.08) 70%, transparent);
+}
+
+.season-row-final td {
+  opacity: 0.72;
+}
+
 .grid-cards {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));

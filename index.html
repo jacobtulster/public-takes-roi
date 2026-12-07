@@ -31,6 +31,7 @@
         </div>
       </header>
 
+      <div id="takes-view">
       <section class="grid-cards" id="summary-cards" aria-label="Bucket ROI"></section>
 
       <div class="main-split">
@@ -227,6 +228,37 @@
           </div>
         </section>
       </div>
+      </div>
+
+      <section class="panel panel-season" id="season-view" hidden>
+        <div class="toolbar toolbar-season">
+          <div class="toolbar-row">
+            <h2>Today’s slate · season ATS / ML</h2>
+            <span class="meta" id="season-meta">Loading…</span>
+            <button type="button" class="btn" id="btn-season-refresh">Reload slate</button>
+          </div>
+          <p class="season-hint" id="season-hint">
+            Season P/L uses ESPN DraftKings closing prices — NHL/MLB moneyline, other sports spread — $100 stake every priced game. Games without a close are skipped (not assumed −110).
+          </p>
+        </div>
+        <div class="table-wrap season-table-wrap">
+          <table class="season-table">
+            <thead>
+              <tr>
+                <th class="col-start">Start</th>
+                <th class="col-league">League</th>
+                <th class="col-matchup">Matchup</th>
+                <th class="col-season-side">Away</th>
+                <th class="col-season-side">Home</th>
+              </tr>
+            </thead>
+            <tbody id="season-body"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="season-empty" hidden>
+          No games found for today’s ET slate — try Reload slate.
+        </div>
+      </section>
     </div>
   </body>
 </html>
