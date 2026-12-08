@@ -2398,6 +2398,11 @@
     return side && Number.isFinite(side.dollars) ? side.dollars : null;
   }
 
+  function seasonSideRecord(side) {
+    const rec = side && side.record != null ? String(side.record).trim() : '';
+    return rec && rec !== '—' ? rec : null;
+  }
+
   function seasonGameMoneyMetrics(g) {
     const a = seasonSideDollars(g && g.awayStat);
     const h = seasonSideDollars(g && g.homeStat);
@@ -2407,6 +2412,8 @@
     return {
       away: a,
       home: h,
+      awayRecord: seasonSideRecord(g && g.awayStat),
+      homeRecord: seasonSideRecord(g && g.homeStat),
       disparity: a != null && h != null ? Math.abs(a - h) : null,
       highest: vals.length ? Math.max.apply(null, vals) : null,
       lowest: vals.length ? Math.min.apply(null, vals) : null,
@@ -2658,6 +2665,10 @@
         awayDollars: m.away,
         homeDollars: m.home,
         signalDollars: signalSide === 'away' ? m.away : m.home,
+        awayRecord: m.awayRecord,
+        homeRecord: m.homeRecord,
+        signalRecord: signalSide === 'away' ? m.awayRecord : m.homeRecord,
+        betRecord: betSide === 'away' ? m.awayRecord : m.homeRecord,
       });
     }
     return out;
@@ -2670,6 +2681,10 @@
       awayDollars: m.away,
       homeDollars: m.home,
       signalDollars: side === 'away' ? m.away : side === 'home' ? m.home : null,
+      awayRecord: m.awayRecord,
+      homeRecord: m.homeRecord,
+      signalRecord: side === 'away' ? m.awayRecord : side === 'home' ? m.homeRecord : null,
+      betRecord: betSide === 'away' ? m.awayRecord : betSide === 'home' ? m.homeRecord : null,
       metric:
         m.disparity != null || m.highest != null || m.lowest != null
           ? {
@@ -2698,12 +2713,20 @@
     return '$' + body;
   }
 
-  /** Compact season-$ context under each strategy pick (HTML; already escaped). */
+  function fmtRecordBit(rec) {
+    if (!rec || rec === '—') return '';
+    return ' <span class="strat-rec">(' + escapeHtml(rec) + ')</span>';
+  }
+
+  /** Compact season-$ + record context under each strategy pick (HTML). */
   function formatStrategySignalMeta(bet) {
     if (!bet) return '';
     const away = Number.isFinite(bet.awayDollars) ? bet.awayDollars : null;
     const home = Number.isFinite(bet.homeDollars) ? bet.homeDollars : null;
     const signal = Number.isFinite(bet.signalDollars) ? bet.signalDollars : null;
+    const awayRec = bet.awayRecord || null;
+    const homeRec = bet.homeRecord || null;
+    const signalRec = bet.signalRecord || null;
     if (bet.strategy === 'disparity') {
       if (away == null || home == null) return '';
       const gap =
@@ -2711,8 +2734,10 @@
       const helped = bet.betTeamName || (away >= home ? 'away' : 'home');
       return (
         fmtDollarsSpan(away) +
+        fmtRecordBit(awayRec) +
         ' vs ' +
         fmtDollarsSpan(home) +
+        fmtRecordBit(homeRec) +
         ' · Δ ' +
         escapeHtml(fmtGapDollars(gap)) +
         ' helps ' +
@@ -2721,14 +2746,20 @@
     }
     if (bet.strategy === 'highest') {
       const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
-      return v == null ? '' : fmtDollarsSpan(v);
+      if (v == null) return '';
+      return fmtDollarsSpan(v) + fmtRecordBit(signalRec || bet.betRecord);
     }
     if (bet.strategy === 'lowest') {
       const coldName = bet.signalTeamName || 'cold';
       const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
-      return v == null
-        ? ''
-        : 'fade ' + escapeHtml(coldName) + ' ' + fmtDollarsSpan(v);
+      if (v == null) return '';
+      return (
+        'fade ' +
+        escapeHtml(coldName) +
+        fmtRecordBit(signalRec) +
+        ' ' +
+        fmtDollarsSpan(v)
+      );
     }
     return Number.isFinite(bet.metric) ? fmtDollarsSpan(bet.metric) : '';
   }
@@ -2792,6 +2823,10 @@
           prior.awayDollars = p.awayDollars;
           prior.homeDollars = p.homeDollars;
           prior.signalDollars = p.signalDollars;
+          prior.awayRecord = p.awayRecord;
+          prior.homeRecord = p.homeRecord;
+          prior.signalRecord = p.signalRecord;
+          prior.betRecord = p.betRecord;
           if (Number.isFinite(p.game.startMs)) prior.startMs = p.game.startMs;
           ledger.bets.push(prior);
           dirty = true;
@@ -2819,6 +2854,10 @@
           awayDollars: p.awayDollars,
           homeDollars: p.homeDollars,
           signalDollars: p.signalDollars,
+          awayRecord: p.awayRecord,
+          homeRecord: p.homeRecord,
+          signalRecord: p.signalRecord,
+          betRecord: p.betRecord,
           startMs: Number.isFinite(p.game.startMs) ? p.game.startMs : null,
           price: priced && Number.isFinite(priced.price) ? priced.price : null,
           line: priced && priced.line != null ? priced.line : null,
@@ -2896,6 +2935,20 @@
         ) {
           bet.signalDollars = filled.signalDollars;
           dirty = true;
+        }
+        const recFields = [
+          ['awayRecord', filled.awayRecord],
+          ['homeRecord', filled.homeRecord],
+          ['signalRecord', filled.signalRecord],
+          ['betRecord', filled.betRecord],
+        ];
+        for (let r = 0; r < recFields.length; r++) {
+          const key = recFields[r][0];
+          const val = recFields[r][1];
+          if (val != null && (open || bet[key] == null) && bet[key] !== val) {
+            bet[key] = val;
+            dirty = true;
+          }
         }
         if (filled.metric) {
           let nextMetric = null;

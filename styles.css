@@ -410,6 +410,12 @@ select:hover {
   font-weight: 700;
 }
 
+.season-strat-today .strat-pick-sub .strat-rec {
+  color: var(--muted);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
 .season-strat-today .strat-res {
   flex-shrink: 0;
   font-variant-numeric: tabular-nums;
