@@ -2650,9 +2650,57 @@
       }
       const metric =
         strategyKey === 'disparity' ? m.disparity : strategyKey === 'highest' ? m.highest : m.lowest;
-      out.push({ game: g, betSide, signalSide, metric });
+      out.push({
+        game: g,
+        betSide,
+        signalSide,
+        metric,
+        awayDollars: m.away,
+        homeDollars: m.home,
+        signalDollars: signalSide === 'away' ? m.away : m.home,
+      });
     }
     return out;
+  }
+
+  function strategyMoneySnapshot(game, betSide, signalSide) {
+    const m = seasonGameMoneyMetrics(game);
+    const side = signalSide || betSide;
+    return {
+      awayDollars: m.away,
+      homeDollars: m.home,
+      signalDollars: side === 'away' ? m.away : side === 'home' ? m.home : null,
+      metric:
+        m.disparity != null || m.highest != null || m.lowest != null
+          ? {
+              disparity: m.disparity,
+              highest: m.highest,
+              lowest: m.lowest,
+            }
+          : null,
+    };
+  }
+
+  /** Compact season-$ context under each strategy pick. */
+  function formatStrategySignalMeta(bet) {
+    if (!bet) return '';
+    const away = Number.isFinite(bet.awayDollars) ? bet.awayDollars : null;
+    const home = Number.isFinite(bet.homeDollars) ? bet.homeDollars : null;
+    const signal = Number.isFinite(bet.signalDollars) ? bet.signalDollars : null;
+    if (bet.strategy === 'disparity') {
+      if (away == null || home == null) return '';
+      return fmtAbsDollars(away) + ' vs ' + fmtAbsDollars(home);
+    }
+    if (bet.strategy === 'highest') {
+      const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
+      return v == null ? '' : fmtAbsDollars(v);
+    }
+    if (bet.strategy === 'lowest') {
+      const coldName = bet.signalTeamName || 'cold';
+      const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
+      return v == null ? '' : 'fade ' + coldName + ' ' + fmtAbsDollars(v);
+    }
+    return Number.isFinite(bet.metric) ? fmtAbsDollars(bet.metric) : '';
   }
 
   async function ensureDayStrategyLocks(dayKey, games) {
@@ -2686,6 +2734,10 @@
           oppTeamName: p.betSide === 'away' ? p.game.homeName : p.game.awayName,
           signalTeamName: p.signalSide === 'away' ? p.game.awayName : p.game.homeName,
           metric: p.metric,
+          awayDollars: p.awayDollars,
+          homeDollars: p.homeDollars,
+          signalDollars: p.signalDollars,
+          startMs: Number.isFinite(p.game.startMs) ? p.game.startMs : null,
           price: priced && Number.isFinite(priced.price) ? priced.price : null,
           line: priced && priced.line != null ? priced.line : null,
           result: null,
@@ -2732,6 +2784,42 @@
             if (priced.mode) bet.mode = priced.mode;
             dirty = true;
           }
+        }
+      }
+      // Backfill tip time + season-$ context for older locks / UI.
+      if (Number.isFinite(g.startMs) && bet.startMs !== g.startMs) {
+        bet.startMs = g.startMs;
+        dirty = true;
+      }
+      if (
+        bet.awayDollars == null ||
+        bet.homeDollars == null ||
+        bet.signalDollars == null ||
+        bet.metric == null
+      ) {
+        // Infer signal side for lowest (fade cold) vs take-signal strategies.
+        let signalSide = bet.betSide;
+        if (bet.strategy === 'lowest') {
+          signalSide = bet.betSide === 'away' ? 'home' : 'away';
+        }
+        const filled = strategyMoneySnapshot(g, bet.betSide, signalSide);
+        if (bet.awayDollars == null && filled.awayDollars != null) {
+          bet.awayDollars = filled.awayDollars;
+          dirty = true;
+        }
+        if (bet.homeDollars == null && filled.homeDollars != null) {
+          bet.homeDollars = filled.homeDollars;
+          dirty = true;
+        }
+        if (bet.signalDollars == null && filled.signalDollars != null) {
+          bet.signalDollars = filled.signalDollars;
+          dirty = true;
+        }
+        if (bet.metric == null && filled.metric) {
+          if (bet.strategy === 'disparity') bet.metric = filled.metric.disparity;
+          else if (bet.strategy === 'highest') bet.metric = filled.metric.highest;
+          else if (bet.strategy === 'lowest') bet.metric = filled.metric.lowest;
+          if (bet.metric != null) dirty = true;
         }
       }
       if (bet.result) continue;
@@ -2846,12 +2934,22 @@
                   b.price != null
                     ? ' @ ' + (b.price > 0 ? '+' : '') + b.price
                     : '';
+                const tip = fmtSeasonStart(b.startMs, null).main;
+                const tipBit =
+                  tip && tip !== '—'
+                    ? '<span class="strat-tip">' + escapeHtml(tip) + '</span>'
+                    : '';
+                const signalBit = formatStrategySignalMeta(b);
                 const label =
+                  '<span class="strat-pick-main">' +
                   escapeHtml(b.betTeamName || '?') +
                   escapeHtml(lineBit) +
-                  '<span class="meta"> · ' +
+                  tipBit +
+                  '</span>' +
+                  '<span class="meta strat-pick-sub">' +
                   escapeHtml(b.league || '') +
                   escapeHtml(px) +
+                  (signalBit ? ' · ' + escapeHtml(signalBit) : '') +
                   '</span>';
                 let resHtml;
                 if (b.result === 'W') {
