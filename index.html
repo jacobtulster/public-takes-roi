@@ -237,13 +237,39 @@
             <span class="meta" id="season-meta">Loading…</span>
             <button type="button" class="btn" id="btn-season-refresh">Reload slate</button>
           </div>
-          <div class="toolbar-row toolbar-row-filters">
-            <select id="season-sort" aria-label="Sort slate by season dollars">
-              <option value="start">Soonest first</option>
-              <option value="disparity">Biggest $ disparity</option>
-              <option value="highest">Highest team $</option>
-              <option value="lowest">Worst team −$</option>
-            </select>
+          <div
+            class="liq-venue-tabs season-sort-pills"
+            id="season-sort-tabs"
+            role="tablist"
+            aria-label="Sort slate by season dollars"
+          >
+            <button type="button" class="liq-venue-tab season-sort-pill is-active" data-season-sort="start" title="Soonest tip first">
+              Soonest
+            </button>
+            <button
+              type="button"
+              class="liq-venue-tab season-sort-pill season-sort-pill-gap"
+              data-season-sort="disparity"
+              title="Biggest away/home season $ gap"
+            >
+              Big Δ$
+            </button>
+            <button
+              type="button"
+              class="liq-venue-tab season-sort-pill season-sort-pill-hi"
+              data-season-sort="highest"
+              title="Highest season $ on either team"
+            >
+              Hot +$
+            </button>
+            <button
+              type="button"
+              class="liq-venue-tab season-sort-pill season-sort-pill-lo"
+              data-season-sort="lowest"
+              title="Worst season −$ on either team"
+            >
+              Cold −$
+            </button>
           </div>
           <p class="season-hint" id="season-hint">
             Season P/L uses ESPN DraftKings closing prices — NHL/MLB moneyline, other sports spread — $100 stake every priced game. Games without a close are skipped (not assumed −110).

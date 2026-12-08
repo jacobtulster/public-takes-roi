@@ -2304,11 +2304,12 @@
     });
   }
 
-  function seasonSortLabel(mode) {
-    if (mode === 'disparity') return 'by $ disparity';
-    if (mode === 'highest') return 'by highest team $';
-    if (mode === 'lowest') return 'by worst team −$';
-    return 'soonest first';
+  function syncSeasonSortPills() {
+    document.querySelectorAll('#season-sort-tabs [data-season-sort]').forEach((btn) => {
+      const on = (btn.getAttribute('data-season-sort') || 'start') === seasonSort;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
   }
 
   function renderSeasonSideCell(teamName, side, highlight) {
@@ -2346,8 +2347,7 @@
     const body = $('#season-body');
     const empty = $('#season-empty');
     const meta = $('#season-meta');
-    const sortEl = $('#season-sort');
-    if (sortEl && sortEl.value !== seasonSort) sortEl.value = seasonSort;
+    syncSeasonSortPills();
     if (!body || !empty) return;
     const now = Date.now();
     const rows = sortSeasonRows(seasonGames || [], now);
@@ -2357,7 +2357,7 @@
       else {
         const today = etDateKey(Date.now());
         meta.textContent =
-          `${rows.length} game${rows.length === 1 ? '' : 's'} · ${today} ET · ${seasonSortLabel(seasonSort)}` +
+          `${rows.length} game${rows.length === 1 ? '' : 's'} · ${today} ET` +
           (seasonStatus.updatedAt ? ` · refreshed ${new Date(seasonStatus.updatedAt).toLocaleTimeString()}` : '');
       }
     }
@@ -2587,14 +2587,12 @@
       loadSeasonSlate(true).catch((e) => alert('Slate refresh failed: ' + (e && e.message)));
     });
   }
-  const seasonSortEl = $('#season-sort');
-  if (seasonSortEl) {
-    seasonSortEl.value = seasonSort;
-    seasonSortEl.addEventListener('change', () => {
-      seasonSort = seasonSortEl.value || 'start';
+  document.querySelectorAll('#season-sort-tabs [data-season-sort]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      seasonSort = btn.getAttribute('data-season-sort') || 'start';
       renderSeasonTable();
     });
-  }
+  });
   $('#btn-export').addEventListener('click', exportJson);
   $('#file-import').addEventListener('change', (e) => {
     const f = e.target.files && e.target.files[0];
