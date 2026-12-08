@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:56:22.526Z",
+  "updatedAt": "2026-12-08T23:58:05.633Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38489,9 +38489,9 @@
       "market": "spread",
       "line": 5,
       "price": -111,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 85,
-      "reason": "Tix 82% + $ 85% on fav",
+      "reason": "Tix 83% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.835Z"
     },
     {
@@ -38513,9 +38513,9 @@
       "market": "ml",
       "line": 181,
       "price": 181,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 85,
-      "reason": "Tix 82% + $ 85% on fav",
+      "reason": "Tix 83% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.836Z"
     },
     {
@@ -38585,9 +38585,9 @@
       "market": "spread",
       "line": 32.5,
       "price": -107,
-      "tixFav": 85,
-      "monFav": 87,
-      "reason": "Tix 85% + $ 87% on fav",
+      "tixFav": 86,
+      "monFav": 88,
+      "reason": "Tix 86% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:43.824Z"
     },
     {
@@ -39118,6 +39118,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_609_1796774282402_56617_message_popup",
+      "capturedAt": "2026-12-08T23:58:02.426Z",
+      "alertTime": "6:58:30 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "609",
+      "market": "Game Spread",
+      "matchup": "Hampton @ Wake Forest",
+      "away": "Hampton",
+      "home": "Wake Forest",
+      "startText": "Dec 8, 2026, 4:00 PM PT",
+      "selection": "Hampton +22.5",
+      "avgMove": "2.37%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+22.5 -103",
+          "to": "+22.5 -114"
+        },
+        {
+          "name": "Bet105",
+          "from": "+22.5 -103",
+          "to": "+22.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22 +105",
+          "to": "+22 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%",
+      "coreId": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%"
+    },
     {
       "toastId": "sharp_play_live_660_226_1796774074258_67030_message_popup",
       "capturedAt": "2026-12-08T23:54:34.301Z",
