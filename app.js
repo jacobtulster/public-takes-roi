@@ -2732,12 +2732,18 @@
       const gap =
         Number.isFinite(bet.metric) ? Math.abs(bet.metric) : Math.abs(away - home);
       const helped = bet.betTeamName || (away >= home ? 'away' : 'home');
+      // Lead with the side we're betting (the +$ / helped team).
+      const betIsAway = bet.betSide === 'away';
+      const firstDollars = betIsAway ? away : home;
+      const firstRec = betIsAway ? awayRec : homeRec;
+      const secondDollars = betIsAway ? home : away;
+      const secondRec = betIsAway ? homeRec : awayRec;
       return (
-        fmtDollarsSpan(away) +
-        fmtRecordBit(awayRec) +
+        fmtDollarsSpan(firstDollars) +
+        fmtRecordBit(firstRec) +
         ' vs ' +
-        fmtDollarsSpan(home) +
-        fmtRecordBit(homeRec) +
+        fmtDollarsSpan(secondDollars) +
+        fmtRecordBit(secondRec) +
         ' · Δ ' +
         escapeHtml(fmtGapDollars(gap)) +
         ' helps ' +
