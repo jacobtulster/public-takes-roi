@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:12:15.372Z",
+  "updatedAt": "2026-12-08T23:14:06.745Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38417,9 +38417,9 @@
       "market": "spread",
       "line": 3,
       "price": -110,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 96,
-      "reason": "Tix 72% + $ 96% on fav",
+      "reason": "Tix 73% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.831Z"
     },
     {
@@ -38441,9 +38441,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 96,
-      "reason": "Tix 72% + $ 96% on fav",
+      "reason": "Tix 73% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.832Z"
     },
     {
@@ -38490,8 +38490,8 @@
       "line": 5,
       "price": -111,
       "tixFav": 85,
-      "monFav": 94,
-      "reason": "Tix 85% + $ 94% on fav",
+      "monFav": 96,
+      "reason": "Tix 85% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.835Z"
     },
     {
@@ -38514,8 +38514,8 @@
       "line": 181,
       "price": 181,
       "tixFav": 85,
-      "monFav": 94,
-      "reason": "Tix 85% + $ 94% on fav",
+      "monFav": 96,
+      "reason": "Tix 85% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:13.836Z"
     },
     {
@@ -39045,6 +39045,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_604_1796771643869_50725_message_popup",
+      "capturedAt": "2026-12-08T23:14:03.891Z",
+      "alertTime": "6:14:31 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "604",
+      "market": "Game Spread",
+      "matchup": "Alabama @ Houston",
+      "away": "Alabama",
+      "home": "Houston",
+      "startText": "Dec 8, 2026, 3:30 PM PT",
+      "selection": "Houston -11",
+      "avgMove": "4.33%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11 -110",
+          "to": "-12 -109"
+        },
+        {
+          "name": "EZStreet",
+          "from": "-11 -110",
+          "to": "-12 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11 -112",
+          "to": "-11 -136"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%",
+      "coreId": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%"
+    },
     {
       "toastId": "sharp_play_live_660_620_1796769020673_66736_message_popup",
       "capturedAt": "2026-12-08T22:30:20.696Z",
