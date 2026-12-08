@@ -2681,7 +2681,24 @@
     };
   }
 
-  /** Compact season-$ context under each strategy pick. */
+  function fmtDollarsSpan(dollars) {
+    if (!Number.isFinite(dollars)) return '—';
+    const cls = dollarClass(dollars);
+    const txt = escapeHtml(fmtAbsDollars(dollars));
+    return cls ? '<span class="' + cls + '">' + txt + '</span>' : txt;
+  }
+
+  function fmtGapDollars(dollars) {
+    if (!Number.isFinite(dollars)) return '—';
+    const abs = Math.abs(dollars);
+    const body =
+      Math.abs(abs - Math.round(abs)) < 0.05
+        ? Math.round(abs).toLocaleString('en-US')
+        : abs.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+    return '$' + body;
+  }
+
+  /** Compact season-$ context under each strategy pick (HTML; already escaped). */
   function formatStrategySignalMeta(bet) {
     if (!bet) return '';
     const away = Number.isFinite(bet.awayDollars) ? bet.awayDollars : null;
@@ -2689,18 +2706,47 @@
     const signal = Number.isFinite(bet.signalDollars) ? bet.signalDollars : null;
     if (bet.strategy === 'disparity') {
       if (away == null || home == null) return '';
-      return fmtAbsDollars(away) + ' vs ' + fmtAbsDollars(home);
+      const gap =
+        Number.isFinite(bet.metric) ? Math.abs(bet.metric) : Math.abs(away - home);
+      const helped = bet.betTeamName || (away >= home ? 'away' : 'home');
+      return (
+        fmtDollarsSpan(away) +
+        ' vs ' +
+        fmtDollarsSpan(home) +
+        ' · Δ ' +
+        escapeHtml(fmtGapDollars(gap)) +
+        ' helps ' +
+        escapeHtml(helped)
+      );
     }
     if (bet.strategy === 'highest') {
       const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
-      return v == null ? '' : fmtAbsDollars(v);
+      return v == null ? '' : fmtDollarsSpan(v);
     }
     if (bet.strategy === 'lowest') {
       const coldName = bet.signalTeamName || 'cold';
       const v = signal != null ? signal : Number.isFinite(bet.metric) ? bet.metric : null;
-      return v == null ? '' : 'fade ' + coldName + ' ' + fmtAbsDollars(v);
+      return v == null
+        ? ''
+        : 'fade ' + escapeHtml(coldName) + ' ' + fmtDollarsSpan(v);
     }
-    return Number.isFinite(bet.metric) ? fmtAbsDollars(bet.metric) : '';
+    return Number.isFinite(bet.metric) ? fmtDollarsSpan(bet.metric) : '';
+  }
+
+  function sortStrategyTodayBets(strategyKey, bets) {
+    return (bets || []).slice().sort((a, b) => {
+      if (strategyKey === 'lowest') {
+        const av = Number.isFinite(a.signalDollars) ? a.signalDollars : a.metric;
+        const bv = Number.isFinite(b.signalDollars) ? b.signalDollars : b.metric;
+        return cmpNullableAsc(av, bv);
+      }
+      if (strategyKey === 'disparity') {
+        return cmpNullableDesc(a.metric, b.metric);
+      }
+      const av = Number.isFinite(a.signalDollars) ? a.signalDollars : a.metric;
+      const bv = Number.isFinite(b.signalDollars) ? b.signalDollars : b.metric;
+      return cmpNullableDesc(av, bv);
+    });
   }
 
   async function ensureDayStrategyLocks(dayKey, games) {
@@ -2710,14 +2756,50 @@
     for (let d = 0; d < STRATEGY_DEFS.length; d++) {
       const def = STRATEGY_DEFS[d];
       const existing = ledger.bets.filter((b) => b.day === dayKey && b.strategy === def.key);
-      if (existing.length) continue;
+      // Once any bet grades, freeze that day's top-5. While all still open,
+      // re-rank from live slate so order matches current season $ (e.g. Texas St).
+      const allOpen =
+        existing.length > 0 && existing.every((b) => !b.result);
+      if (existing.length && !allOpen) continue;
       const picks = pickStrategySides(games, def.key);
       if (!picks.length) continue;
+      const nextIds = picks.map(
+        (p) => dayKey + '|' + def.key + '|' + p.game.id + '|' + p.betSide
+      );
+      if (allOpen) {
+        const prevIds = existing.map((b) => b.id);
+        const sameOrder =
+          nextIds.length === prevIds.length &&
+          nextIds.every((id, i) => id === prevIds[i]);
+        if (sameOrder) continue;
+        ledger.bets = ledger.bets.filter(
+          (b) => !(b.day === dayKey && b.strategy === def.key)
+        );
+        dirty = true;
+      }
+      const keptById = Object.create(null);
+      if (allOpen) {
+        existing.forEach((b) => {
+          keptById[b.id] = b;
+        });
+      }
       for (let i = 0; i < picks.length; i++) {
         const p = picks[i];
+        const id = nextIds[i];
+        const prior = keptById[id];
+        if (prior) {
+          prior.metric = p.metric;
+          prior.awayDollars = p.awayDollars;
+          prior.homeDollars = p.homeDollars;
+          prior.signalDollars = p.signalDollars;
+          if (Number.isFinite(p.game.startMs)) prior.startMs = p.game.startMs;
+          ledger.bets.push(prior);
+          dirty = true;
+          continue;
+        }
         const priced = await priceStrategyBet(p.game, p.betSide);
         ledger.bets.push({
-          id: dayKey + '|' + def.key + '|' + p.game.id + '|' + p.betSide,
+          id,
           day: dayKey,
           strategy: def.key,
           eventId: String(p.game.id),
@@ -2786,40 +2868,44 @@
           }
         }
       }
-      // Backfill tip time + season-$ context for older locks / UI.
+      // Tip time + live season-$ for UI. Open bets stay synced to slate;
+      // graded bets only backfill missing fields.
       if (Number.isFinite(g.startMs) && bet.startMs !== g.startMs) {
         bet.startMs = g.startMs;
         dirty = true;
       }
-      if (
-        bet.awayDollars == null ||
-        bet.homeDollars == null ||
-        bet.signalDollars == null ||
-        bet.metric == null
-      ) {
-        // Infer signal side for lowest (fade cold) vs take-signal strategies.
+      {
         let signalSide = bet.betSide;
         if (bet.strategy === 'lowest') {
           signalSide = bet.betSide === 'away' ? 'home' : 'away';
         }
         const filled = strategyMoneySnapshot(g, bet.betSide, signalSide);
-        if (bet.awayDollars == null && filled.awayDollars != null) {
+        const open = !bet.result;
+        if (filled.awayDollars != null && (open || bet.awayDollars == null) && bet.awayDollars !== filled.awayDollars) {
           bet.awayDollars = filled.awayDollars;
           dirty = true;
         }
-        if (bet.homeDollars == null && filled.homeDollars != null) {
+        if (filled.homeDollars != null && (open || bet.homeDollars == null) && bet.homeDollars !== filled.homeDollars) {
           bet.homeDollars = filled.homeDollars;
           dirty = true;
         }
-        if (bet.signalDollars == null && filled.signalDollars != null) {
+        if (
+          filled.signalDollars != null &&
+          (open || bet.signalDollars == null) &&
+          bet.signalDollars !== filled.signalDollars
+        ) {
           bet.signalDollars = filled.signalDollars;
           dirty = true;
         }
-        if (bet.metric == null && filled.metric) {
-          if (bet.strategy === 'disparity') bet.metric = filled.metric.disparity;
-          else if (bet.strategy === 'highest') bet.metric = filled.metric.highest;
-          else if (bet.strategy === 'lowest') bet.metric = filled.metric.lowest;
-          if (bet.metric != null) dirty = true;
+        if (filled.metric) {
+          let nextMetric = null;
+          if (bet.strategy === 'disparity') nextMetric = filled.metric.disparity;
+          else if (bet.strategy === 'highest') nextMetric = filled.metric.highest;
+          else if (bet.strategy === 'lowest') nextMetric = filled.metric.lowest;
+          if (nextMetric != null && (open || bet.metric == null) && bet.metric !== nextMetric) {
+            bet.metric = nextMetric;
+            dirty = true;
+          }
         }
       }
       if (bet.result) continue;
@@ -2856,7 +2942,10 @@
   function strategySummary(strategyKey, dayKey) {
     const ledger = ensureStrategyLedger();
     const all = ledger.bets.filter((b) => b.strategy === strategyKey);
-    const today = all.filter((b) => b.day === dayKey);
+    const today = sortStrategyTodayBets(
+      strategyKey,
+      all.filter((b) => b.day === dayKey)
+    );
     let w = 0;
     let l = 0;
     let p = 0;
@@ -2949,7 +3038,7 @@
                   '<span class="meta strat-pick-sub">' +
                   escapeHtml(b.league || '') +
                   escapeHtml(px) +
-                  (signalBit ? ' · ' + escapeHtml(signalBit) : '') +
+                  (signalBit ? ' · ' + signalBit : '') +
                   '</span>';
                 let resHtml;
                 if (b.result === 'W') {
