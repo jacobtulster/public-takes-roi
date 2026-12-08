@@ -29,6 +29,9 @@ jobs:
       - name: Grade open picks via ESPN scoreboards
         run: python scripts/grade_picks.py
 
+      - name: Grade season strategy top-5 ledger
+        run: python scripts/grade_season_strategy.py
+
       - name: Commit graded picks
         run: |
           set -euo pipefail
@@ -36,12 +39,12 @@ jobs:
           git config user.email "public-takes-bot@users.noreply.github.com"
 
           try_commit_push() {
-            git add data/picks.json
+            git add data/picks.json data/season_strategy.json
             if git diff --staged --quiet; then
               echo "No grading changes."
               return 0
             fi
-            git commit -m "chore: grade settled public % takes (ESPN)"
+            git commit -m "chore: grade settled public % takes + season strategy (ESPN)"
             git push origin HEAD:main
           }
 
@@ -55,6 +58,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python scripts/grade_picks.py
+            python scripts/grade_season_strategy.py
             if try_commit_push; then
               exit 0
             fi

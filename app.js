@@ -35,8 +35,9 @@
   let seasonSort = 'start';
   /** ET calendar day (YYYY-MM-DD) of the last successfully built slate. */
   let seasonSlateDay = '';
-  /** Daily top-5 strategy ledger (localStorage). */
+  /** Daily top-5 strategy ledger (GitHub data/ + localStorage merge). */
   let strategyLedger = null;
+  let strategyRemoteLoaded = false;
   const STRATEGY_LS_KEY = 'seasonStrategyRoi.v1';
   const STRATEGY_TOP_N = 5;
   const STRATEGY_DEFS = [
@@ -2457,20 +2458,84 @@
     });
   }
 
-  function loadStrategyLedger() {
+  function emptyStrategyLedger() {
+    return { version: 1, updatedAt: null, bets: [] };
+  }
+
+  function normalizeStrategyLedger(raw) {
+    if (!raw || !Array.isArray(raw.bets)) return emptyStrategyLedger();
+    return {
+      version: 1,
+      updatedAt: raw.updatedAt || null,
+      bets: raw.bets.filter((b) => b && typeof b === 'object' && b.id),
+    };
+  }
+
+  function loadStrategyLedgerLocal() {
     try {
       const raw = localStorage.getItem(STRATEGY_LS_KEY);
-      if (!raw) return { version: 1, bets: [] };
-      const parsed = JSON.parse(raw);
-      if (!parsed || !Array.isArray(parsed.bets)) return { version: 1, bets: [] };
-      return { version: 1, bets: parsed.bets };
+      if (!raw) return emptyStrategyLedger();
+      return normalizeStrategyLedger(JSON.parse(raw));
     } catch (_) {
-      return { version: 1, bets: [] };
+      return emptyStrategyLedger();
     }
   }
 
+  /**
+   * Merge remote (GitHub) + local. Same id: prefer graded remote, else newer graded,
+   * else remote fields for price/line/mode when local is still open.
+   */
+  function mergeStrategyLedgers(remote, local) {
+    const byId = Object.create(null);
+    const put = (bet, preferRemoteGraded) => {
+      if (!bet || !bet.id) return;
+      const id = String(bet.id);
+      const prev = byId[id];
+      if (!prev) {
+        byId[id] = Object.assign({}, bet);
+        return;
+      }
+      const prevGraded = !!prev.result;
+      const nextGraded = !!bet.result;
+      if (preferRemoteGraded && nextGraded) {
+        byId[id] = Object.assign({}, prev, bet);
+        return;
+      }
+      if (!preferRemoteGraded && nextGraded && !prevGraded) {
+        byId[id] = Object.assign({}, prev, bet);
+        return;
+      }
+      if (prevGraded && !nextGraded) return;
+      // Fill missing price/line on open bets from the other copy.
+      const merged = Object.assign({}, prev);
+      Object.keys(bet).forEach((k) => {
+        if (merged[k] == null && bet[k] != null) merged[k] = bet[k];
+      });
+      if (!merged.result && bet.result) {
+        merged.result = bet.result;
+        merged.profit = bet.profit;
+        merged.gradedAt = bet.gradedAt;
+      }
+      byId[id] = merged;
+    };
+    (remote && remote.bets ? remote.bets : []).forEach((b) => put(b, true));
+    (local && local.bets ? local.bets : []).forEach((b) => put(b, false));
+    const bets = Object.keys(byId)
+      .map((k) => byId[k])
+      .sort((a, b) => String(a.day || '').localeCompare(String(b.day || '')) || String(a.id).localeCompare(String(b.id)));
+    return {
+      version: 1,
+      updatedAt: (remote && remote.updatedAt) || (local && local.updatedAt) || null,
+      bets,
+    };
+  }
+
+  function loadStrategyLedger() {
+    return loadStrategyLedgerLocal();
+  }
+
   function saveStrategyLedger(ledger) {
-    strategyLedger = ledger || { version: 1, bets: [] };
+    strategyLedger = ledger || emptyStrategyLedger();
     try {
       localStorage.setItem(STRATEGY_LS_KEY, JSON.stringify(strategyLedger));
     } catch (_) {
@@ -2481,6 +2546,24 @@
   function ensureStrategyLedger() {
     if (!strategyLedger) strategyLedger = loadStrategyLedger();
     return strategyLedger;
+  }
+
+  async function loadStrategyRemote() {
+    const stamp = Date.now();
+    try {
+      const res = await fetch('./data/season_strategy.json?t=' + stamp, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const remote = normalizeStrategyLedger(await res.json());
+      const local = loadStrategyLedgerLocal();
+      strategyLedger = mergeStrategyLedgers(remote, local);
+      strategyRemoteLoaded = true;
+      saveStrategyLedger(strategyLedger);
+      renderStrategyRoi();
+      return strategyLedger;
+    } catch (_) {
+      if (!strategyLedger) strategyLedger = loadStrategyLedgerLocal();
+      return strategyLedger;
+    }
   }
 
   /** Current market first, then close — for locking today's strategy bets. */
@@ -2810,6 +2893,9 @@
   }
 
   async function syncStrategyTracking(games, dayKey) {
+    if (!strategyRemoteLoaded) {
+      await loadStrategyRemote().catch(() => {});
+    }
     await ensureDayStrategyLocks(dayKey || etDateKey(Date.now()), games || seasonGames);
     await refreshStrategyBets(games || seasonGames);
     renderStrategyRoi();
@@ -3066,6 +3152,7 @@
     gradeOpenPicksFromEspn().catch(() => {});
     loadLiquidityRemote().catch(() => {});
     loadTrustRemote().catch(() => {});
+    loadStrategyRemote().catch(() => {});
   }
 
   function exportJson() {
