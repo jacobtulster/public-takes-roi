@@ -2099,6 +2099,7 @@
     if (!sideOdds) return null;
     const cur = sideOdds.current || {};
     const close = sideOdds.close || {};
+    const open = sideOdds.open || {};
     let line = null;
     let juice = null;
     if (preferCurrent) {
@@ -2107,22 +2108,28 @@
         parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
         parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
         parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
+        parseSpreadLine(open.pointSpread && open.pointSpread.american) ||
+        parseSpreadLine(open.pointSpread && open.pointSpread.alternateDisplayValue) ||
         null;
       juice =
         parseAmericanOdds(cur.spread && cur.spread.american) ||
         parseAmericanOdds(sideOdds.spreadOdds) ||
-        parseAmericanOdds(close.spread && close.spread.american);
+        parseAmericanOdds(close.spread && close.spread.american) ||
+        parseAmericanOdds(open.spread && open.spread.american);
     } else {
       line =
         parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
         parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
         parseSpreadLine(cur.pointSpread && cur.pointSpread.american) ||
         parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
+        parseSpreadLine(open.pointSpread && open.pointSpread.american) ||
+        parseSpreadLine(open.pointSpread && open.pointSpread.alternateDisplayValue) ||
         null;
       juice =
         parseAmericanOdds(close.spread && close.spread.american) ||
         parseAmericanOdds(sideOdds.spreadOdds) ||
-        parseAmericanOdds(cur.spread && cur.spread.american);
+        parseAmericanOdds(cur.spread && cur.spread.american) ||
+        parseAmericanOdds(open.spread && open.spread.american);
     }
     if (line == null || juice == null) return null;
     return { line, price: juice };
@@ -2132,17 +2139,20 @@
     if (!sideOdds) return null;
     const cur = sideOdds.current || {};
     const close = sideOdds.close || {};
+    const open = sideOdds.open || {};
     let ml = null;
     if (preferCurrent) {
       ml =
         parseAmericanOdds(cur.moneyLine && cur.moneyLine.american) ||
         parseAmericanOdds(sideOdds.moneyLine) ||
-        parseAmericanOdds(close.moneyLine && close.moneyLine.american);
+        parseAmericanOdds(close.moneyLine && close.moneyLine.american) ||
+        parseAmericanOdds(open.moneyLine && open.moneyLine.american);
     } else {
       ml =
         parseAmericanOdds(close.moneyLine && close.moneyLine.american) ||
         parseAmericanOdds(sideOdds.moneyLine) ||
-        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american);
+        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american) ||
+        parseAmericanOdds(open.moneyLine && open.moneyLine.american);
     }
     return ml == null ? null : { price: ml, line: null };
   }
@@ -2617,16 +2627,28 @@
       const bet = ledger.bets[i];
       const g = byId[String(bet.eventId)];
       if (!g) continue;
+      // Open NHL/MLB always re-resolve (−1.5 vs ML) so pre-rule ML locks
+      // (e.g. Capitals −298) flip to −1.5 when juice is in −150…+110.
+      const isMl15 =
+        g.mode === 'ml15' || bet.sportKey === 'NHL' || bet.sportKey === 'MLB';
       const needsPrice =
         !bet.result &&
-        (bet.price == null || (bet.mode === 'ats' && (bet.line == null || !Number.isFinite(bet.line))));
+        (isMl15 ||
+          bet.price == null ||
+          (bet.mode === 'ats' && (bet.line == null || !Number.isFinite(bet.line))));
       if (needsPrice) {
         const priced = await priceStrategyBet(g, bet.betSide);
         if (priced && Number.isFinite(priced.price)) {
-          bet.price = priced.price;
-          bet.line = priced.line != null ? priced.line : null;
-          if (priced.mode) bet.mode = priced.mode;
-          dirty = true;
+          if (
+            bet.price !== priced.price ||
+            bet.line !== (priced.line != null ? priced.line : null) ||
+            (priced.mode && bet.mode !== priced.mode)
+          ) {
+            bet.price = priced.price;
+            bet.line = priced.line != null ? priced.line : null;
+            if (priced.mode) bet.mode = priced.mode;
+            dirty = true;
+          }
         }
       }
       if (bet.result) continue;
