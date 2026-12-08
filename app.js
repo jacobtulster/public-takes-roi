@@ -1949,9 +1949,13 @@
 
   // ——— Today's slate · season ATS / ML ($100/game) ———
   const ESPN_CORE = 'https://sports.core.api.espn.com/v2/sports';
+  /** NHL/MLB: use −1.5 when that juice is in [−150, +110]; else ML. */
+  const NHL_MLB_MINUS15_LO = -150;
+  const NHL_MLB_MINUS15_HI = 110;
+
   const SEASON_SPORTS = [
-    { key: 'NHL', label: 'NHL', path: 'hockey/nhl', core: 'hockey/leagues/nhl', q: '', mode: 'ml' },
-    { key: 'MLB', label: 'MLB', path: 'baseball/mlb', core: 'baseball/leagues/mlb', q: '', mode: 'ml' },
+    { key: 'NHL', label: 'NHL', path: 'hockey/nhl', core: 'hockey/leagues/nhl', q: '', mode: 'ml15' },
+    { key: 'MLB', label: 'MLB', path: 'baseball/mlb', core: 'baseball/leagues/mlb', q: '', mode: 'ml15' },
     { key: 'NBA', label: 'NBA', path: 'basketball/nba', core: 'basketball/leagues/nba', q: '', mode: 'ats' },
     { key: 'NFL', label: 'NFL', path: 'football/nfl', core: 'football/leagues/nfl', q: '', mode: 'ats' },
     {
@@ -2073,7 +2077,7 @@
         parseAmericanOdds(
           sideOdds.current && sideOdds.current.moneyLine && sideOdds.current.moneyLine.american
         );
-      return ml == null ? null : { price: ml, line: null };
+      return ml == null ? null : { price: ml, line: null, mode: 'ml' };
     }
     const line =
       parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
@@ -2084,7 +2088,107 @@
       parseAmericanOdds(sideOdds.spreadOdds) ||
       parseAmericanOdds(sideOdds.current && sideOdds.current.spread && sideOdds.current.spread.american);
     if (line == null || juice == null) return null;
-    return { price: juice, line };
+    return { price: juice, line, mode: 'ats' };
+  }
+
+  function isApproxLine(line, target) {
+    return line != null && Number.isFinite(line) && Math.abs(line - target) < 0.05;
+  }
+
+  function sideOddsSpreadParts(sideOdds, preferCurrent) {
+    if (!sideOdds) return null;
+    const cur = sideOdds.current || {};
+    const close = sideOdds.close || {};
+    let line = null;
+    let juice = null;
+    if (preferCurrent) {
+      line =
+        parseSpreadLine(cur.pointSpread && cur.pointSpread.american) ||
+        parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
+        parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
+        parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
+        null;
+      juice =
+        parseAmericanOdds(cur.spread && cur.spread.american) ||
+        parseAmericanOdds(sideOdds.spreadOdds) ||
+        parseAmericanOdds(close.spread && close.spread.american);
+    } else {
+      line =
+        parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
+        parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
+        parseSpreadLine(cur.pointSpread && cur.pointSpread.american) ||
+        parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
+        null;
+      juice =
+        parseAmericanOdds(close.spread && close.spread.american) ||
+        parseAmericanOdds(sideOdds.spreadOdds) ||
+        parseAmericanOdds(cur.spread && cur.spread.american);
+    }
+    if (line == null || juice == null) return null;
+    return { line, price: juice };
+  }
+
+  function sideOddsMlParts(sideOdds, preferCurrent) {
+    if (!sideOdds) return null;
+    const cur = sideOdds.current || {};
+    const close = sideOdds.close || {};
+    let ml = null;
+    if (preferCurrent) {
+      ml =
+        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american) ||
+        parseAmericanOdds(sideOdds.moneyLine) ||
+        parseAmericanOdds(close.moneyLine && close.moneyLine.american);
+    } else {
+      ml =
+        parseAmericanOdds(close.moneyLine && close.moneyLine.american) ||
+        parseAmericanOdds(sideOdds.moneyLine) ||
+        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american);
+    }
+    return ml == null ? null : { price: ml, line: null };
+  }
+
+  /** True when the −1.5 side is priced in [−150, +110]. */
+  function nhlMlbMinus15InBand(oddsItem, preferCurrent) {
+    if (!oddsItem) return false;
+    const sides = [oddsItem.awayTeamOdds, oddsItem.homeTeamOdds];
+    for (let i = 0; i < sides.length; i++) {
+      const sp = sideOddsSpreadParts(sides[i], preferCurrent);
+      if (sp && isApproxLine(sp.line, -1.5) && sp.price >= NHL_MLB_MINUS15_LO && sp.price <= NHL_MLB_MINUS15_HI) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  /**
+   * NHL/MLB market pick for one side:
+   * use ±1.5 when −1.5 juice is −150…+110; otherwise ML.
+   */
+  function resolveNhlMlbSidePrice(oddsItem, isAway, preferCurrent) {
+    if (!oddsItem) return null;
+    const sideOdds = isAway ? oddsItem.awayTeamOdds : oddsItem.homeTeamOdds;
+    if (nhlMlbMinus15InBand(oddsItem, preferCurrent)) {
+      const sp = sideOddsSpreadParts(sideOdds, preferCurrent);
+      if (sp && (isApproxLine(sp.line, -1.5) || isApproxLine(sp.line, 1.5))) {
+        return { price: sp.price, line: sp.line, mode: 'ats' };
+      }
+    }
+    const ml = sideOddsMlParts(sideOdds, preferCurrent);
+    if (!ml) return null;
+    return { price: ml.price, line: null, mode: 'ml' };
+  }
+
+  function seasonModeLabel(mode) {
+    if (mode === 'ml') return 'ML';
+    if (mode === 'ml15') return 'ML/−1.5';
+    return 'ATS';
+  }
+
+  function resolveSeasonSidePrice(sport, oddsItem, isAway) {
+    if (!sport) return null;
+    if (sport.mode === 'ml15') return resolveNhlMlbSidePrice(oddsItem, isAway, false);
+    const sideOdds = isAway ? oddsItem.awayTeamOdds : oddsItem.homeTeamOdds;
+    return sideClosePrice(sideOdds, sport.mode);
   }
 
   async function fetchTeamSchedule(sport, seasonYear, teamId) {
@@ -2147,7 +2251,7 @@
       mode,
       record: '—',
       dollars: null,
-      label: mode === 'ml' ? 'ML' : 'ATS',
+      label: seasonModeLabel(mode),
       priced: 0,
       missing: 0,
       source: '',
@@ -2158,7 +2262,7 @@
     const teamId = String(team.id || '');
     const mode = sport.mode;
     if (!teamId) return emptySeasonSide(mode);
-    const cacheKey = sport.key + '|' + seasonYear + '|' + teamId + '|' + mode + '|close';
+    const cacheKey = sport.key + '|' + seasonYear + '|' + teamId + '|' + mode + '|close-v2';
     const hit = _seasonTeamCache[cacheKey];
     if (hit && Date.now() - hit.at < 6 * 60 * 60 * 1000) return hit.side;
 
@@ -2171,6 +2275,8 @@
     let priced = 0;
     let missing = 0;
     let book = '';
+    let usedAts = 0;
+    let usedMl = 0;
 
     const completed = [];
     for (let i = 0; i < events.length; i++) {
@@ -2210,9 +2316,8 @@
         return;
       }
       if (!book && oddsItem.provider && oddsItem.provider.name) book = String(oddsItem.provider.name);
-      const sideOdds = g.isAway ? oddsItem.awayTeamOdds : oddsItem.homeTeamOdds;
-      const pricedSide = sideClosePrice(sideOdds, mode);
-      if (!pricedSide) {
+      const pricedSide = resolveSeasonSidePrice(sport, oddsItem, g.isAway);
+      if (!pricedSide || !Number.isFinite(pricedSide.price)) {
         missing++;
         return;
       }
@@ -2220,8 +2325,8 @@
       const oppComp = g.isAway ? g.home : g.away;
       const ts = competitorScore(teamComp);
       const os = competitorScore(oppComp);
-      const result =
-        mode === 'ml' ? gradeMlResult(ts, os) : gradeAtsResult(ts, os, pricedSide.line);
+      const useAts = pricedSide.mode === 'ats' && Number.isFinite(pricedSide.line);
+      const result = useAts ? gradeAtsResult(ts, os, pricedSide.line) : gradeMlResult(ts, os);
       const profit = profitAt100(pricedSide.price, result);
       if (!result || profit == null) {
         missing++;
@@ -2229,18 +2334,23 @@
       }
       priced++;
       dollars += profit;
+      if (useAts) usedAts++;
+      else usedMl++;
       if (result === 'W') w++;
       else if (result === 'L') l++;
       else p++;
     });
 
+    const showPush = mode === 'ats' || mode === 'ml15' || p > 0;
     const side = {
       mode,
-      record: mode === 'ml' ? w + '-' + l : w + '-' + l + '-' + p,
+      record: showPush ? w + '-' + l + '-' + p : w + '-' + l,
       dollars: priced ? dollars : null,
-      label: mode === 'ml' ? 'ML' : 'ATS',
+      label: seasonModeLabel(mode),
       priced,
       missing,
+      usedAts,
+      usedMl,
       source: book ? book + ' close' : 'ESPN close',
     };
     _seasonTeamCache[cacheKey] = { at: Date.now(), side };
@@ -2366,27 +2476,13 @@
   /** Current market first, then close — for locking today's strategy bets. */
   function sideMarketPrice(sideOdds, mode) {
     if (!sideOdds) return null;
-    const cur = sideOdds.current || {};
-    const close = sideOdds.close || {};
     if (mode === 'ml') {
-      const ml =
-        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american) ||
-        parseAmericanOdds(sideOdds.moneyLine) ||
-        parseAmericanOdds(close.moneyLine && close.moneyLine.american);
-      return ml == null ? null : { price: ml, line: null };
+      const ml = sideOddsMlParts(sideOdds, true);
+      return ml ? { price: ml.price, line: null, mode: 'ml' } : null;
     }
-    const line =
-      parseSpreadLine(cur.pointSpread && cur.pointSpread.american) ||
-      parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
-      parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
-      parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
-      null;
-    const juice =
-      parseAmericanOdds(cur.spread && cur.spread.american) ||
-      parseAmericanOdds(sideOdds.spreadOdds) ||
-      parseAmericanOdds(close.spread && close.spread.american);
-    if (line == null || juice == null) return null;
-    return { price: juice, line };
+    const sp = sideOddsSpreadParts(sideOdds, true);
+    if (!sp) return null;
+    return { price: sp.price, line: sp.line, mode: 'ats' };
   }
 
   async function priceStrategyBet(game, betSide) {
@@ -2413,6 +2509,9 @@
       _strategyOddsCache[cacheKey] = { at: Date.now(), item };
     }
     if (!item) return null;
+    if (game.mode === 'ml15' || sport.mode === 'ml15') {
+      return resolveNhlMlbSidePrice(item, betSide === 'away', true);
+    }
     const sideOdds = betSide === 'away' ? item.awayTeamOdds : item.homeTeamOdds;
     return sideMarketPrice(sideOdds, game.mode);
   }
@@ -2483,7 +2582,9 @@
           eventId: String(p.game.id),
           competitionId: String(p.game.competitionId || p.game.id),
           sportKey: p.game.sportKey,
-          mode: p.game.mode,
+          mode:
+            (priced && priced.mode) ||
+            (p.game.mode === 'ml15' ? 'ml' : p.game.mode),
           league: p.game.league,
           matchup: (p.game.awayName || '?') + ' @ ' + (p.game.homeName || '?'),
           betSide: p.betSide,
@@ -2523,7 +2624,8 @@
         const priced = await priceStrategyBet(g, bet.betSide);
         if (priced && Number.isFinite(priced.price)) {
           bet.price = priced.price;
-          if (priced.line != null) bet.line = priced.line;
+          bet.line = priced.line != null ? priced.line : null;
+          if (priced.mode) bet.mode = priced.mode;
           dirty = true;
         }
       }
@@ -2534,11 +2636,11 @@
       if (!finalish) continue;
       if (!Number.isFinite(g.awayScore) || !Number.isFinite(g.homeScore)) continue;
       if (bet.price == null || !Number.isFinite(bet.price)) continue;
-      if (bet.mode === 'ats' && (bet.line == null || !Number.isFinite(bet.line))) continue;
+      const useAts = bet.mode === 'ats' && Number.isFinite(bet.line);
+      if (bet.mode === 'ats' && !useAts) continue;
       const ts = bet.betSide === 'away' ? g.awayScore : g.homeScore;
       const os = bet.betSide === 'away' ? g.homeScore : g.awayScore;
-      const result =
-        bet.mode === 'ml' ? gradeMlResult(ts, os) : gradeAtsResult(ts, os, bet.line);
+      const result = useAts ? gradeAtsResult(ts, os, bet.line) : gradeMlResult(ts, os);
       const profit = profitAt100(bet.price, result);
       if (!result || profit == null) continue;
       bet.result = result;
@@ -2693,13 +2795,18 @@
 
   function renderSeasonSideCell(teamName, side, highlight) {
     const pl = side && Number.isFinite(side.dollars) ? side.dollars : null;
+    const pillCls =
+      side && side.mode === 'ml' ? 'is-ml' : side && side.mode === 'ml15' ? 'is-ml15' : 'is-ats';
     const pill =
       side && side.label
-        ? `<span class="season-mode-pill ${side.mode === 'ml' ? 'is-ml' : 'is-ats'}">${escapeHtml(
-            side.label
-          )}</span>`
+        ? `<span class="season-mode-pill ${pillCls}">${escapeHtml(side.label)}</span>`
         : '';
-    const market = side && side.mode === 'ml' ? 'ML' : 'ATS';
+    let market = seasonModeLabel(side && side.mode);
+    if (side && side.mode === 'ml15' && side.priced) {
+      const a = side.usedAts || 0;
+      const m = side.usedMl || 0;
+      if (a || m) market = `−1.5×${a}/ML×${m}`;
+    }
     const src = (side && side.source) || 'close';
     const priced = side && side.priced ? side.priced : 0;
     const missing = side && side.missing ? side.missing : 0;

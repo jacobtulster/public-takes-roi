@@ -479,6 +479,11 @@ select:hover {
   color: #c4a7ff;
 }
 
+.season-mode-pill.is-ml15 {
+  background: rgba(94, 200, 255, 0.12);
+  color: #9fd0ff;
+}
+
 .season-row-live td {
   background: color-mix(in srgb, rgba(240, 163, 94, 0.08) 70%, transparent);
 }
