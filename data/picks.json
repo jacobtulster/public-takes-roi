@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:59:58.745Z",
+  "updatedAt": "2026-12-08T22:00:25.021Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38321,9 +38321,10 @@
       "market": "spread",
       "line": 5,
       "price": -104,
-      "tixFav": 74,
-      "monFav": 91,
-      "reason": "Tix 74% + $ 91% on fav"
+      "tixFav": 72,
+      "monFav": 83,
+      "reason": "Tix 72% + $ 83% on fav",
+      "leanUpdatedAt": "2026-12-08T22:00:19.801Z"
     },
     {
       "pickKey": "m|531|boston_at_atlanta|DOG|home|ml",
@@ -38344,9 +38345,10 @@
       "market": "ml",
       "line": 166,
       "price": 166,
-      "tixFav": 74,
-      "monFav": 91,
-      "reason": "Tix 74% + $ 91% on fav"
+      "tixFav": 72,
+      "monFav": 83,
+      "reason": "Tix 72% + $ 83% on fav",
+      "leanUpdatedAt": "2026-12-08T22:00:19.802Z"
     },
     {
       "pickKey": "m|533|san_antonio_at_memphis|DOG|home|spread",
@@ -38368,8 +38370,9 @@
       "line": 9.5,
       "price": -104,
       "tixFav": 92,
-      "monFav": 75,
-      "reason": "Tix 92% + $ 75% on fav"
+      "monFav": 76,
+      "reason": "Tix 92% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-08T22:00:19.803Z"
     },
     {
       "pickKey": "m|533|san_antonio_at_memphis|DOG|home|ml",
@@ -38391,8 +38394,9 @@
       "line": 334,
       "price": 334,
       "tixFav": 92,
-      "monFav": 75,
-      "reason": "Tix 92% + $ 75% on fav"
+      "monFav": 76,
+      "reason": "Tix 92% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-08T22:00:19.805Z"
     },
     {
       "pickKey": "m|601|denver_at_umkc|DOG|away|spread",
@@ -38948,6 +38952,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_615_1796767221600_80284_message_popup",
+      "capturedAt": "2026-12-08T22:00:21.619Z",
+      "alertTime": "5:00:49 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "615",
+      "market": "Game Moneyline",
+      "matchup": "Hofstra @ Columbia",
+      "away": "Hofstra",
+      "home": "Columbia",
+      "startText": "Dec 8, 2026, 4:00 PM PT",
+      "selection": "Hofstra +181",
+      "avgMove": "2.05%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+181",
+          "to": "+165"
+        },
+        {
+          "name": "BetWar",
+          "from": "+181",
+          "to": "+165"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+177",
+          "to": "+162"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%",
+      "coreId": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%"
+    },
+    {
+      "toastId": "sharp_play_live_660_615_1796767220174_75426_message_popup",
+      "capturedAt": "2026-12-08T22:00:20.196Z",
+      "alertTime": "5:00:48 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "615",
+      "market": "Game Spread",
+      "matchup": "Hofstra @ Columbia",
+      "away": "Hofstra",
+      "home": "Columbia",
+      "startText": "Dec 8, 2026, 4:00 PM PT",
+      "selection": "Hofstra +5",
+      "avgMove": "2.87%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "+5 -110",
+          "to": "+4.5 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+5 -111",
+          "to": "+4 -105"
+        },
+        {
+          "name": "BetUS",
+          "from": "+5 -110",
+          "to": "+4.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%",
+      "coreId": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%"
+    },
     {
       "toastId": "sharp_play_live_660_893_1796690529539_66367_message_popup",
       "capturedAt": "2026-12-08T00:42:09.564Z",
