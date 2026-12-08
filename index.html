@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Public % Takes — ROI</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -252,7 +252,8 @@
               data-season-sort="disparity"
               title="Biggest away/home season $ gap"
             >
-              Biggest $ differential
+              <span class="label-full">Biggest $ differential</span>
+              <span class="label-short">Δ $</span>
             </button>
             <button
               type="button"
@@ -260,7 +261,8 @@
               data-season-sort="highest"
               title="Highest season $ on either team"
             >
-              Most profitable teams
+              <span class="label-full">Most profitable teams</span>
+              <span class="label-short">Best $</span>
             </button>
             <button
               type="button"
@@ -268,7 +270,8 @@
               data-season-sort="lowest"
               title="Worst season −$ on either team"
             >
-              Least profitable teams
+              <span class="label-full">Least profitable teams</span>
+              <span class="label-short">Worst $</span>
             </button>
           </div>
           <p class="season-hint" id="season-hint">

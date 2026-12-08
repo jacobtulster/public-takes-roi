@@ -213,17 +213,24 @@ select:hover {
 
 .season-table-wrap {
   flex: 1;
-  min-height: 0;
+  min-height: 12rem;
   overflow-x: hidden;
   overflow-y: auto;
   border-radius: 6px;
+  -webkit-overflow-scrolling: touch;
 }
 
 .season-sort-pills {
   align-self: flex-start;
+  flex-wrap: wrap;
+  max-width: 100%;
   gap: 4px;
   padding: 3px;
   border-radius: 999px;
+}
+
+.season-sort-pills .label-short {
+  display: none;
 }
 
 .season-sort-pills .season-sort-pill {
@@ -390,8 +397,68 @@ select:hover {
 }
 
 @media (max-width: 900px) {
+  /* Unlock page scroll before strategy cards stack and crush the slate. */
+  html,
+  body {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body {
+    padding: 8px;
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    padding-left: max(8px, env(safe-area-inset-left));
+    padding-right: max(8px, env(safe-area-inset-right));
+  }
+
+  .wrap {
+    height: auto;
+    min-height: calc(100dvh - 16px);
+    max-height: none;
+  }
+
+  #takes-view,
+  #season-view,
+  .panel-season {
+    flex: none;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+
   .season-strategy-roi {
     grid-template-columns: 1fr;
+  }
+
+  .season-table-wrap {
+    flex: none;
+    min-height: 0;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .toolbar-season .toolbar-row {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .toolbar-season h2 {
+    flex: 1 1 auto;
+    font-size: 13px;
+  }
+
+  .season-sort-pills {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .season-sort-pills .season-sort-pill {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 36px;
   }
 }
 
@@ -1032,27 +1099,7 @@ code {
 }
 
 @media (max-width: 720px) {
-  /* Page must scroll on phones */
-  html,
-  body {
-    height: auto;
-    min-height: 100%;
-    overflow-x: hidden;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  body {
-    padding: 8px;
-    padding-bottom: max(16px, env(safe-area-inset-bottom));
-    padding-left: max(8px, env(safe-area-inset-left));
-    padding-right: max(8px, env(safe-area-inset-right));
-  }
-
   .wrap {
-    height: auto;
-    min-height: calc(100dvh - 16px);
-    max-height: none;
     gap: 8px;
   }
 
@@ -1078,6 +1125,7 @@ code {
 
   .hero-actions {
     width: 100%;
+    flex-wrap: wrap;
   }
 
   .hero-actions .btn,
@@ -1194,17 +1242,129 @@ code {
   .panel-picks .table-wrap {
     flex: none;
     max-height: none;
-    overflow: visible;
+    overflow-x: auto;
+    overflow-y: visible;
+    -webkit-overflow-scrolling: touch;
   }
 
-  .panel-season {
-    overflow: visible;
+  .day-stats,
+  .trust-stats,
+  .good-signal-stats,
+  .dog-liq-stats {
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 6px 10px;
   }
 
-  .season-table-wrap {
-    flex: none;
-    max-height: none;
-    overflow: visible;
+  .season-hint {
+    display: none;
+  }
+
+  .season-sort-pills .label-full {
+    display: none;
+  }
+
+  .season-sort-pills .label-short {
+    display: inline;
+  }
+
+  .season-strat-card {
+    padding: 10px 12px;
+  }
+
+  .season-strat-pl {
+    font-size: 22px;
+  }
+
+  .season-strat-today li {
+    font-size: 11px;
+  }
+
+  /* Season slate → stacked game cards (no wide 5-col table) */
+  .season-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+  }
+
+  .season-table thead {
+    display: none;
+  }
+
+  .season-table tbody {
+    display: block;
+  }
+
+  .season-table tr {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas:
+      "start matchup league"
+      "away away away"
+      "home home home";
+    gap: 6px 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--bg1) 70%, transparent);
+  }
+
+  .season-table td {
+    border: 0;
+    padding: 0;
+    width: auto !important;
+  }
+
+  .season-table .col-start {
+    grid-area: start;
+    width: auto;
+    white-space: nowrap;
+    font-weight: 700;
+  }
+
+  .season-table .col-league {
+    grid-area: league;
+    display: block;
+    justify-self: end;
+    align-self: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .season-table .col-matchup {
+    grid-area: matchup;
+    font-weight: 650;
+    align-self: center;
+    min-width: 0;
+  }
+
+  .season-table .col-matchup .meta {
+    display: block;
+  }
+
+  .season-table td.col-season-side:nth-child(4) {
+    grid-area: away;
+  }
+
+  .season-table td.col-season-side:nth-child(5) {
+    grid-area: home;
+  }
+
+  .season-side {
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--bg2) 80%, transparent);
+  }
+
+  .season-side-name {
+    font-size: 13px;
+  }
+
+  .season-side-pl {
+    font-size: 16px;
   }
 
   .col-start {
@@ -1213,11 +1373,11 @@ code {
   }
 
   .col-matchup .meta {
-    display: none; /* drop long league banner on mobile */
+    display: none; /* drop long league banner on mobile picks table */
   }
 
   .col-line .meta {
-    display: none; /* drop ESPN source line */
+    display: none;
   }
 
   .grade-src {
@@ -1249,8 +1409,17 @@ code {
     display: none;
   }
 
-  .col-matchup {
+  .picks-table .col-matchup {
     width: 28%;
+  }
+
+  .season-table tr {
+    padding: 8px 10px;
+  }
+
+  .market-tab .day-dollars,
+  .market-tab .meta {
+    font-size: 10px;
   }
 }
 
