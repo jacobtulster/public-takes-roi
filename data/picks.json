@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:30:02.958Z",
+  "updatedAt": "2026-12-08T00:42:13.237Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38234,6 +38234,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_893_1796690529539_66367_message_popup",
+      "capturedAt": "2026-12-08T00:42:09.564Z",
+      "alertTime": "7:42:35 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "893",
+      "market": "Game Spread",
+      "matchup": "William & Mary @ Mississippi",
+      "away": "William & Mary",
+      "home": "Mississippi",
+      "startText": "Dec 7, 2026, 5:00 PM PT",
+      "selection": "William & Mary +21.5",
+      "avgMove": "2.49%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+21.5 -100",
+          "to": "+21.5 -110"
+        },
+        {
+          "name": "BetOnline",
+          "from": "+21.5 -108",
+          "to": "+21 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "+21.5 -104",
+          "to": "+21 -106"
+        },
+        {
+          "name": "Bone",
+          "from": "+22 -110",
+          "to": "+22 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%",
+      "coreId": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%"
+    },
     {
       "toastId": "sharp_play_history_14_233_2026-12-07_12_16_58",
       "capturedAt": "2026-12-07T23:56:29.606Z",
