@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:25:01.369Z",
+  "updatedAt": "2026-12-08T22:30:23.544Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38465,9 +38465,9 @@
       "market": "spread",
       "line": 23.5,
       "price": -108,
-      "tixFav": 91,
+      "tixFav": 88,
       "monFav": 81,
-      "reason": "Tix 91% + $ 81% on fav",
+      "reason": "Tix 88% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-08T22:11:37.831Z"
     },
     {
@@ -38580,7 +38580,7 @@
       "takeRole": "DOG",
       "takeTeam": "Nebraska Omaha",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 32.5,
@@ -39043,6 +39043,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_620_1796769020673_66736_message_popup",
+      "capturedAt": "2026-12-08T22:30:20.696Z",
+      "alertTime": "5:30:48 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "620",
+      "market": "Game Spread",
+      "matchup": "Nebraska Omaha @ Texas Tech",
+      "away": "Nebraska Omaha",
+      "home": "Texas Tech",
+      "startText": "Dec 8, 2026, 4:30 PM PT",
+      "selection": "Texas Tech -32.5",
+      "avgMove": "2.51%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-32.5 -110",
+          "to": "-33 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-32.5 -112",
+          "to": "-33.5 -106"
+        },
+        {
+          "name": "BetUS",
+          "from": "-32.5 -110",
+          "to": "-33 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%",
+      "coreId": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%"
+    },
     {
       "toastId": "sharp_play_live_660_622_1796767950190_20577_message_popup",
       "capturedAt": "2026-12-08T22:12:30.218Z",
