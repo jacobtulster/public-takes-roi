@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:00:25.021Z",
+  "updatedAt": "2026-12-08T22:01:36.591Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38854,9 +38854,10 @@
       "market": "ml",
       "line": 162,
       "price": 162,
-      "tixFav": 83,
+      "tixFav": 82,
       "monFav": 74,
-      "reason": "Tix 83% + $ 74% on fav"
+      "reason": "Tix 82% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-08T22:00:35.826Z"
     },
     {
       "pickKey": "m|9|philadelphia_at_winnipeg|DOG|away|ml",
@@ -38949,6 +38950,29 @@
       "tixFav": 16,
       "monFav": 26,
       "reason": "Tix 16% + $ 26% on fav (<50)"
+    },
+    {
+      "pickKey": "m|15|colorado_at_st_louis|DOG|home|ml",
+      "matchupId": "15|colorado_at_st_louis|DOG|home|ml",
+      "loggedAt": "2026-12-08T22:00:35.830Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 8th",
+      "away": "Colorado",
+      "home": "St. Louis",
+      "kick": "20:07",
+      "startAt": "2026-12-09T01:07:00.000Z",
+      "gameNumber": 15,
+      "takeRole": "DOG",
+      "takeTeam": "St. Louis",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -101,
+      "price": -101,
+      "tixFav": 79,
+      "monFav": 71,
+      "reason": "Tix 79% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
