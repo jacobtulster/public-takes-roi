@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:32:06.534Z",
+  "updatedAt": "2026-12-08T23:36:43.061Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -38322,8 +38322,8 @@
       "line": 5,
       "price": -104,
       "tixFav": 70,
-      "monFav": 79,
-      "reason": "Tix 70% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-08T22:00:19.801Z"
     },
     {
@@ -38346,8 +38346,8 @@
       "line": 166,
       "price": 166,
       "tixFav": 70,
-      "monFav": 79,
-      "reason": "Tix 70% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-08T22:00:19.802Z"
     },
     {
@@ -38802,8 +38802,8 @@
       "line": 336,
       "price": 336,
       "tixFav": 94,
-      "monFav": 93,
-      "reason": "Tix 94% + $ 93% on fav",
+      "monFav": 94,
+      "reason": "Tix 94% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-08T23:11:13.826Z"
     },
     {
@@ -38850,8 +38850,8 @@
       "line": -137,
       "price": -137,
       "tixFav": 34,
-      "monFav": 36,
-      "reason": "Tix 34% + $ 36% on fav (<50)",
+      "monFav": 38,
+      "reason": "Tix 34% + $ 38% on fav (<50)",
       "leanUpdatedAt": "2026-12-08T23:29:35.836Z"
     },
     {
@@ -38868,7 +38868,7 @@
       "takeRole": "DOG",
       "takeTeam": "Anaheim",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 162,
@@ -38898,8 +38898,8 @@
       "line": 108,
       "price": 108,
       "tixFav": 79,
-      "monFav": 94,
-      "reason": "Tix 79% + $ 94% on fav",
+      "monFav": 91,
+      "reason": "Tix 79% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-08T23:20:53.823Z"
     },
     {
@@ -38945,9 +38945,9 @@
       "market": "ml",
       "line": 131,
       "price": 131,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 71,
-      "reason": "Tix 79% + $ 71% on fav",
+      "reason": "Tix 80% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-08T22:15:47.838Z"
     },
     {
@@ -39090,6 +39090,30 @@
       "tixFav": 71,
       "monFav": 84,
       "reason": "Tix 71% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|19|seattle_at_san_jose|FAV|home|ml",
+      "matchupId": "19|seattle_at_san_jose|FAV|home|ml",
+      "loggedAt": "2026-12-08T23:35:31.814Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 8th",
+      "away": "Seattle",
+      "home": "San Jose",
+      "kick": "22:07",
+      "startAt": "2026-12-09T03:07:00.000Z",
+      "gameNumber": 19,
+      "takeRole": "FAV",
+      "takeTeam": "San Jose",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -140,
+      "price": -140,
+      "tixFav": 5,
+      "monFav": 36,
+      "reason": "Tix 5% + $ 36% on fav (<50)",
+      "leanUpdatedAt": "2026-12-08T23:35:41.820Z"
     }
   ],
   "sharpPlays": [
