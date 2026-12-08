@@ -282,6 +282,119 @@ select:hover {
   font-variant-numeric: tabular-nums;
 }
 
+.season-strategy-roi {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.season-strat-card {
+  border: 1px solid color-mix(in srgb, var(--border, #2a3140) 80%, transparent);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: color-mix(in srgb, var(--card, #151a24) 88%, transparent);
+  min-width: 0;
+}
+
+.season-strat-card.is-gap {
+  border-color: color-mix(in srgb, var(--accent, #5ec8ff) 40%, transparent);
+}
+
+.season-strat-card.is-hi {
+  border-color: color-mix(in srgb, var(--fav, #3dd68c) 40%, transparent);
+}
+
+.season-strat-card.is-lo {
+  border-color: color-mix(in srgb, var(--red, #ff6b6b) 40%, transparent);
+}
+
+.season-strat-title {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.season-strat-rule {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.season-strat-pl {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.season-strat-pl.pos {
+  color: var(--fav, #3dd68c);
+}
+
+.season-strat-pl.neg {
+  color: var(--red, #ff6b6b);
+}
+
+.season-strat-meta {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.season-strat-today {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.season-strat-today li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 10px;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.season-strat-today .strat-pick {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.season-strat-today .strat-res {
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.season-strat-today .strat-res.is-open {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.season-strat-today .strat-res.pos {
+  color: var(--fav, #3dd68c);
+}
+
+.season-strat-today .strat-res.neg {
+  color: var(--red, #ff6b6b);
+}
+
+@media (max-width: 900px) {
+  .season-strategy-roi {
+    grid-template-columns: 1fr;
+  }
+}
+
 .season-table {
   width: 100%;
   border-collapse: collapse;

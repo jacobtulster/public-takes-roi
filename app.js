@@ -35,9 +35,34 @@
   let seasonSort = 'start';
   /** ET calendar day (YYYY-MM-DD) of the last successfully built slate. */
   let seasonSlateDay = '';
+  /** Daily top-5 strategy ledger (localStorage). */
+  let strategyLedger = null;
+  const STRATEGY_LS_KEY = 'seasonStrategyRoi.v1';
+  const STRATEGY_TOP_N = 5;
+  const STRATEGY_DEFS = [
+    {
+      key: 'disparity',
+      title: 'Biggest $ differential',
+      rule: 'Top 5 Δ · take the +$ side',
+      tone: 'gap',
+    },
+    {
+      key: 'highest',
+      title: 'Most profitable teams',
+      rule: 'Top 5 · take the +$ side',
+      tone: 'hi',
+    },
+    {
+      key: 'lowest',
+      title: 'Least profitable teams',
+      rule: 'Top 5 cold · take the other team',
+      tone: 'lo',
+    },
+  ];
   const _seasonTeamCache = Object.create(null);
   const _seasonSchedCache = Object.create(null);
   const _seasonOddsCache = Object.create(null);
+  const _strategyOddsCache = Object.create(null);
   let _seasonLoadToken = 0;
 
   const $ = (sel) => document.querySelector(sel);
@@ -2312,6 +2337,360 @@
     });
   }
 
+  function loadStrategyLedger() {
+    try {
+      const raw = localStorage.getItem(STRATEGY_LS_KEY);
+      if (!raw) return { version: 1, bets: [] };
+      const parsed = JSON.parse(raw);
+      if (!parsed || !Array.isArray(parsed.bets)) return { version: 1, bets: [] };
+      return { version: 1, bets: parsed.bets };
+    } catch (_) {
+      return { version: 1, bets: [] };
+    }
+  }
+
+  function saveStrategyLedger(ledger) {
+    strategyLedger = ledger || { version: 1, bets: [] };
+    try {
+      localStorage.setItem(STRATEGY_LS_KEY, JSON.stringify(strategyLedger));
+    } catch (_) {
+      /* quota / private mode */
+    }
+  }
+
+  function ensureStrategyLedger() {
+    if (!strategyLedger) strategyLedger = loadStrategyLedger();
+    return strategyLedger;
+  }
+
+  /** Current market first, then close — for locking today's strategy bets. */
+  function sideMarketPrice(sideOdds, mode) {
+    if (!sideOdds) return null;
+    const cur = sideOdds.current || {};
+    const close = sideOdds.close || {};
+    if (mode === 'ml') {
+      const ml =
+        parseAmericanOdds(cur.moneyLine && cur.moneyLine.american) ||
+        parseAmericanOdds(sideOdds.moneyLine) ||
+        parseAmericanOdds(close.moneyLine && close.moneyLine.american);
+      return ml == null ? null : { price: ml, line: null };
+    }
+    const line =
+      parseSpreadLine(cur.pointSpread && cur.pointSpread.american) ||
+      parseSpreadLine(cur.pointSpread && cur.pointSpread.alternateDisplayValue) ||
+      parseSpreadLine(close.pointSpread && close.pointSpread.american) ||
+      parseSpreadLine(close.pointSpread && close.pointSpread.alternateDisplayValue) ||
+      null;
+    const juice =
+      parseAmericanOdds(cur.spread && cur.spread.american) ||
+      parseAmericanOdds(sideOdds.spreadOdds) ||
+      parseAmericanOdds(close.spread && close.spread.american);
+    if (line == null || juice == null) return null;
+    return { price: juice, line };
+  }
+
+  async function priceStrategyBet(game, betSide) {
+    const sport = SEASON_SPORTS.find((s) => s.key === game.sportKey);
+    if (!sport || !game || !game.id) return null;
+    const eid = String(game.id);
+    const cid = String(game.competitionId || eid);
+    const cacheKey = sport.core + '|' + eid + '|strat';
+    const hit = _strategyOddsCache[cacheKey];
+    let item = null;
+    if (hit && Date.now() - hit.at < 2 * 60 * 1000) {
+      item = hit.item;
+    } else {
+      try {
+        const url = ESPN_CORE + '/' + sport.core + '/events/' + eid + '/competitions/' + cid + '/odds';
+        const res = await fetch(url, { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          item = pickEspnOddsItem(data && data.items) || null;
+        }
+      } catch (_) {
+        item = null;
+      }
+      _strategyOddsCache[cacheKey] = { at: Date.now(), item };
+    }
+    if (!item) return null;
+    const sideOdds = betSide === 'away' ? item.awayTeamOdds : item.homeTeamOdds;
+    return sideMarketPrice(sideOdds, game.mode);
+  }
+
+  function pickStrategySides(games, strategyKey) {
+    const scored = (games || []).map((g) => ({ g, m: seasonGameMoneyMetrics(g) }));
+    let ranked;
+    if (strategyKey === 'disparity') {
+      ranked = scored
+        .filter((x) => x.m.disparity != null)
+        .sort((a, b) => cmpNullableDesc(a.m.disparity, b.m.disparity));
+    } else if (strategyKey === 'highest') {
+      ranked = scored
+        .filter((x) => x.m.highest != null)
+        .sort((a, b) => cmpNullableDesc(a.m.highest, b.m.highest));
+    } else {
+      ranked = scored
+        .filter((x) => x.m.lowest != null)
+        .sort((a, b) => cmpNullableAsc(a.m.lowest, b.m.lowest));
+    }
+    const out = [];
+    for (let i = 0; i < ranked.length && out.length < STRATEGY_TOP_N; i++) {
+      const { g, m } = ranked[i];
+      let betSide = null;
+      let signalSide = null;
+      if (strategyKey === 'disparity') {
+        if (m.away == null || m.home == null) continue;
+        betSide = m.away >= m.home ? 'away' : 'home';
+        signalSide = betSide;
+      } else if (strategyKey === 'highest') {
+        if (m.away === m.highest) betSide = 'away';
+        else if (m.home === m.highest) betSide = 'home';
+        else continue;
+        signalSide = betSide;
+      } else {
+        if (m.away === m.lowest) {
+          signalSide = 'away';
+          betSide = 'home';
+        } else if (m.home === m.lowest) {
+          signalSide = 'home';
+          betSide = 'away';
+        } else continue;
+      }
+      const metric =
+        strategyKey === 'disparity' ? m.disparity : strategyKey === 'highest' ? m.highest : m.lowest;
+      out.push({ game: g, betSide, signalSide, metric });
+    }
+    return out;
+  }
+
+  async function ensureDayStrategyLocks(dayKey, games) {
+    if (!dayKey) return;
+    const ledger = ensureStrategyLedger();
+    let dirty = false;
+    for (let d = 0; d < STRATEGY_DEFS.length; d++) {
+      const def = STRATEGY_DEFS[d];
+      const existing = ledger.bets.filter((b) => b.day === dayKey && b.strategy === def.key);
+      if (existing.length) continue;
+      const picks = pickStrategySides(games, def.key);
+      if (!picks.length) continue;
+      for (let i = 0; i < picks.length; i++) {
+        const p = picks[i];
+        const priced = await priceStrategyBet(p.game, p.betSide);
+        ledger.bets.push({
+          id: dayKey + '|' + def.key + '|' + p.game.id + '|' + p.betSide,
+          day: dayKey,
+          strategy: def.key,
+          eventId: String(p.game.id),
+          competitionId: String(p.game.competitionId || p.game.id),
+          sportKey: p.game.sportKey,
+          mode: p.game.mode,
+          league: p.game.league,
+          matchup: (p.game.awayName || '?') + ' @ ' + (p.game.homeName || '?'),
+          betSide: p.betSide,
+          betTeamId: p.betSide === 'away' ? p.game.awayId : p.game.homeId,
+          betTeamName: p.betSide === 'away' ? p.game.awayName : p.game.homeName,
+          oppTeamName: p.betSide === 'away' ? p.game.homeName : p.game.awayName,
+          signalTeamName: p.signalSide === 'away' ? p.game.awayName : p.game.homeName,
+          metric: p.metric,
+          price: priced && Number.isFinite(priced.price) ? priced.price : null,
+          line: priced && priced.line != null ? priced.line : null,
+          result: null,
+          profit: null,
+          lockedAt: new Date().toISOString(),
+          gradedAt: null,
+        });
+        dirty = true;
+      }
+    }
+    if (dirty) saveStrategyLedger(ledger);
+  }
+
+  async function refreshStrategyBets(games) {
+    const ledger = ensureStrategyLedger();
+    const byId = Object.create(null);
+    (games || []).forEach((g) => {
+      if (g && g.id) byId[String(g.id)] = g;
+    });
+    let dirty = false;
+    for (let i = 0; i < ledger.bets.length; i++) {
+      const bet = ledger.bets[i];
+      const g = byId[String(bet.eventId)];
+      if (!g) continue;
+      const needsPrice =
+        !bet.result &&
+        (bet.price == null || (bet.mode === 'ats' && (bet.line == null || !Number.isFinite(bet.line))));
+      if (needsPrice) {
+        const priced = await priceStrategyBet(g, bet.betSide);
+        if (priced && Number.isFinite(priced.price)) {
+          bet.price = priced.price;
+          if (priced.line != null) bet.line = priced.line;
+          dirty = true;
+        }
+      }
+      if (bet.result) continue;
+      const finalish =
+        /FINAL|FULL_TIME/i.test(String(g.statusName || '')) ||
+        /final/i.test(String(g.statusDetail || ''));
+      if (!finalish) continue;
+      if (!Number.isFinite(g.awayScore) || !Number.isFinite(g.homeScore)) continue;
+      if (bet.price == null || !Number.isFinite(bet.price)) continue;
+      if (bet.mode === 'ats' && (bet.line == null || !Number.isFinite(bet.line))) continue;
+      const ts = bet.betSide === 'away' ? g.awayScore : g.homeScore;
+      const os = bet.betSide === 'away' ? g.homeScore : g.awayScore;
+      const result =
+        bet.mode === 'ml' ? gradeMlResult(ts, os) : gradeAtsResult(ts, os, bet.line);
+      const profit = profitAt100(bet.price, result);
+      if (!result || profit == null) continue;
+      bet.result = result;
+      bet.profit = profit;
+      bet.gradedAt = new Date().toISOString();
+      dirty = true;
+    }
+    if (dirty) saveStrategyLedger(ledger);
+  }
+
+  function strategySummary(strategyKey, dayKey) {
+    const ledger = ensureStrategyLedger();
+    const all = ledger.bets.filter((b) => b.strategy === strategyKey);
+    const today = all.filter((b) => b.day === dayKey);
+    let w = 0;
+    let l = 0;
+    let p = 0;
+    let dollars = 0;
+    let graded = 0;
+    let open = 0;
+    let staked = 0;
+    all.forEach((b) => {
+      if (!b.result) {
+        open++;
+        return;
+      }
+      graded++;
+      staked += 100;
+      dollars += Number.isFinite(b.profit) ? b.profit : 0;
+      if (b.result === 'W') w++;
+      else if (b.result === 'L') l++;
+      else p++;
+    });
+    const todayGraded = today.filter((b) => b.result).length;
+    const todayOpen = today.filter((b) => !b.result).length;
+    let todayDollars = 0;
+    today.forEach((b) => {
+      if (b.result && Number.isFinite(b.profit)) todayDollars += b.profit;
+    });
+    const roi = staked > 0 ? (dollars / staked) * 100 : null;
+    return {
+      all,
+      today,
+      w,
+      l,
+      p,
+      dollars,
+      graded,
+      open,
+      staked,
+      roi,
+      todayGraded,
+      todayOpen,
+      todayDollars,
+    };
+  }
+
+  function renderStrategyRoi() {
+    const el = $('#season-strategy-roi');
+    if (!el) return;
+    const dayKey = etDateKey(Date.now());
+    ensureStrategyLedger();
+    el.innerHTML = STRATEGY_DEFS.map((def) => {
+      const s = strategySummary(def.key, dayKey);
+      const rec =
+        s.graded > 0
+          ? s.w + '-' + s.l + (s.p ? '-' + s.p : '')
+          : '—';
+      const roiTxt =
+        s.roi == null
+          ? 'no grades yet'
+          : (s.roi >= 0 ? '+' : '') + s.roi.toFixed(1) + '% ROI · ' + s.graded + ' bet' + (s.graded === 1 ? '' : 's');
+      const todayBits =
+        s.today.length === 0
+          ? '<li><span class="strat-pick">Top 5 locks after slate stats load</span><span class="strat-res is-open">—</span></li>'
+          : s.today
+              .map((b) => {
+                const lineBit =
+                  b.mode === 'ats' && b.line != null
+                    ? ' ' + (b.line > 0 ? '+' : '') + b.line
+                    : '';
+                const px =
+                  b.price != null
+                    ? ' @ ' + (b.price > 0 ? '+' : '') + b.price
+                    : '';
+                const label =
+                  escapeHtml(b.betTeamName || '?') +
+                  escapeHtml(lineBit) +
+                  '<span class="meta"> · ' +
+                  escapeHtml(b.league || '') +
+                  escapeHtml(px) +
+                  '</span>';
+                let resHtml;
+                if (b.result === 'W') {
+                  resHtml =
+                    '<span class="strat-res pos">' +
+                    escapeHtml(fmtAbsDollars(b.profit)) +
+                    '</span>';
+                } else if (b.result === 'L') {
+                  resHtml =
+                    '<span class="strat-res neg">' +
+                    escapeHtml(fmtAbsDollars(b.profit)) +
+                    '</span>';
+                } else if (b.result === 'P') {
+                  resHtml = '<span class="strat-res">Push</span>';
+                } else {
+                  resHtml = '<span class="strat-res is-open">open</span>';
+                }
+                return '<li><span class="strat-pick">' + label + '</span>' + resHtml + '</li>';
+              })
+              .join('');
+      return (
+        '<article class="season-strat-card is-' +
+        escapeHtml(def.tone) +
+        '">' +
+        '<div class="season-strat-title">' +
+        escapeHtml(def.title) +
+        '</div>' +
+        '<div class="season-strat-rule">' +
+        escapeHtml(def.rule) +
+        '</div>' +
+        '<div class="season-strat-pl ' +
+        dollarClass(s.dollars == null || !s.graded ? 0 : s.dollars / 100) +
+        '">' +
+        (s.graded ? escapeHtml(fmtAbsDollars(s.dollars)) : '—') +
+        '</div>' +
+        '<div class="season-strat-meta">' +
+        escapeHtml(rec) +
+        ' · ' +
+        escapeHtml(roiTxt) +
+        (s.today.length
+          ? ' · today ' +
+            s.todayGraded +
+            '/' +
+            s.today.length +
+            (s.todayGraded ? ' · ' + fmtAbsDollars(s.todayDollars) : '')
+          : '') +
+        '</div>' +
+        '<ul class="season-strat-today">' +
+        todayBits +
+        '</ul>' +
+        '</article>'
+      );
+    }).join('');
+  }
+
+  async function syncStrategyTracking(games, dayKey) {
+    await ensureDayStrategyLocks(dayKey || etDateKey(Date.now()), games || seasonGames);
+    await refreshStrategyBets(games || seasonGames);
+    renderStrategyRoi();
+  }
+
   function renderSeasonSideCell(teamName, side, highlight) {
     const pl = side && Number.isFinite(side.dollars) ? side.dollars : null;
     const pill =
@@ -2405,6 +2784,7 @@
         );
       })
       .join('');
+    renderStrategyRoi();
   }
 
   function parseBoardGame(sport, ev, seasonYear) {
@@ -2426,8 +2806,11 @@
     const homeScore = home.score != null && home.score !== '' ? String(home.score) : '';
     const scoreText =
       awayScore !== '' && homeScore !== '' ? `${awayScore}–${homeScore}` : '';
+    const awayScoreNum = Number(away.score);
+    const homeScoreNum = Number(home.score);
     return {
       id: String(ev.id || comp.id || ''),
+      competitionId: String(comp.id || ev.id || ''),
       league: sport.label,
       sportKey: sport.key,
       mode: sport.mode,
@@ -2436,6 +2819,8 @@
       statusName: st.name || '',
       statusDetail: st.shortDetail || st.detail || st.description || '',
       scoreText,
+      awayScore: Number.isFinite(awayScoreNum) ? awayScoreNum : null,
+      homeScore: Number.isFinite(homeScoreNum) ? homeScoreNum : null,
       awayId: String((away.team && away.team.id) || away.id || ''),
       homeId: String((home.team && home.team.id) || home.id || ''),
       awayName:
@@ -2517,6 +2902,7 @@
       if (token !== _seasonLoadToken) return;
       seasonSlateDay = todayKey;
       seasonStatus = { loading: false, error: null, updatedAt: new Date().toISOString() };
+      await syncStrategyTracking(seasonGames, todayKey);
     } catch (e) {
       if (token !== _seasonLoadToken) return;
       seasonGames = games;
@@ -2527,6 +2913,7 @@
       };
     }
     renderAll();
+    renderStrategyRoi();
   }
 
   /** New ET day or stale season view → rebuild today's slate. */
