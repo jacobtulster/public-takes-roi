@@ -2740,7 +2740,16 @@
         /final/i.test(String(g.statusDetail || ''));
       if (!finalish) continue;
       if (!Number.isFinite(g.awayScore) || !Number.isFinite(g.homeScore)) continue;
-      if (bet.price == null || !Number.isFinite(bet.price)) continue;
+      // No ESPN price after final → void (e.g. cupcake games with no DK market).
+      if (bet.price == null || !Number.isFinite(bet.price)) {
+        bet.result = 'V';
+        bet.profit = 0;
+        bet.gradedAt = new Date().toISOString();
+        bet.gradeSource = 'void';
+        bet.note = bet.note || 'Void — no ESPN market/price';
+        dirty = true;
+        continue;
+      }
       const useAts = bet.mode === 'ats' && Number.isFinite(bet.line);
       if (bet.mode === 'ats' && !useAts) continue;
       const ts = bet.betSide === 'away' ? g.awayScore : g.homeScore;
@@ -2768,22 +2777,28 @@
     let open = 0;
     let staked = 0;
     all.forEach((b) => {
-      if (!b.result) {
+      const r = String(b.result || '').toUpperCase();
+      if (!r) {
         open++;
         return;
       }
+      if (r === 'V') return; // void — no stake / ROI
       graded++;
       staked += 100;
       dollars += Number.isFinite(b.profit) ? b.profit : 0;
-      if (b.result === 'W') w++;
-      else if (b.result === 'L') l++;
+      if (r === 'W') w++;
+      else if (r === 'L') l++;
       else p++;
     });
-    const todayGraded = today.filter((b) => b.result).length;
+    const todayGraded = today.filter((b) => {
+      const r = String(b.result || '').toUpperCase();
+      return r && r !== 'V';
+    }).length;
     const todayOpen = today.filter((b) => !b.result).length;
     let todayDollars = 0;
     today.forEach((b) => {
-      if (b.result && Number.isFinite(b.profit)) todayDollars += b.profit;
+      const r = String(b.result || '').toUpperCase();
+      if (r && r !== 'V' && Number.isFinite(b.profit)) todayDollars += b.profit;
     });
     const roi = staked > 0 ? (dollars / staked) * 100 : null;
     return {
@@ -2851,6 +2866,8 @@
                     '</span>';
                 } else if (b.result === 'P') {
                   resHtml = '<span class="strat-res">Push</span>';
+                } else if (String(b.result || '').toUpperCase() === 'V') {
+                  resHtml = '<span class="strat-res">void</span>';
                 } else {
                   resHtml = '<span class="strat-res is-open">open</span>';
                 }

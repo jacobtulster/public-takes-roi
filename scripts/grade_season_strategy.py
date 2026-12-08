@@ -173,7 +173,7 @@ def fetch_final_scores(bet: dict[str, Any], cache: dict[str, Any]) -> dict[str, 
 
 
 def grade_bet(bet: dict[str, Any], score: dict[str, Any]) -> bool:
-    if str(bet.get("result") or "").upper() in {"W", "L", "P"}:
+    if str(bet.get("result") or "").upper() in {"W", "L", "P", "V"}:
         return False
     price = bet.get("price")
     try:
@@ -181,7 +181,17 @@ def grade_bet(bet: dict[str, Any], score: dict[str, Any]) -> bool:
     except (TypeError, ValueError):
         price_f = None
     if price_f is None:
-        return False
+        # Final game but never got an ESPN market → void (no stake).
+        bet["result"] = "V"
+        bet["profit"] = 0.0
+        bet["awayScore"] = score["awayScore"]
+        bet["homeScore"] = score["homeScore"]
+        bet["gradedAt"] = _now_iso()
+        bet["gradeSource"] = "void"
+        bet["gradeDetail"] = score.get("detail")
+        if not bet.get("note"):
+            bet["note"] = "Void — no ESPN market/price"
+        return True
     side = str(bet.get("betSide") or "").lower()
     if side not in {"away", "home"}:
         return False
@@ -216,7 +226,7 @@ def main() -> int:
     graded = 0
     open_n = 0
     for bet in bets:
-        if str(bet.get("result") or "").upper() in {"W", "L", "P"}:
+        if str(bet.get("result") or "").upper() in {"W", "L", "P", "V"}:
             continue
         open_n += 1
         score = fetch_final_scores(bet, cache)
