@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:41:34.371Z",
+  "updatedAt": "2026-12-09T23:46:19.903Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -40148,6 +40148,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_288_1796859976882_1750_message_popup",
+      "capturedAt": "2026-12-09T23:46:16.912Z",
+      "alertTime": "6:46:46 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "288",
+      "market": "Game Spread",
+      "matchup": "Fresno State @ South Alabama",
+      "away": "Fresno State",
+      "home": "South Alabama",
+      "startText": "Dec 16, 2026, 4:30 PM PT",
+      "selection": "South Alabama +5.5",
+      "avgMove": "2.31%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5.5 -115",
+          "to": "+4 -108"
+        },
+        {
+          "name": "WPH",
+          "from": "+5 -112",
+          "to": "+4 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+5 -112",
+          "to": "+4 -110"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%",
+      "coreId": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%"
+    },
     {
       "toastId": "sharp_play_live_660_664_1796858676962_23382_message_popup",
       "capturedAt": "2026-12-09T23:24:36.998Z",
