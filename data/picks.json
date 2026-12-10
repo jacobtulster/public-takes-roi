@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:01:35.631Z",
+  "updatedAt": "2026-12-10T17:05:19.118Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -40780,9 +40780,10 @@
       "market": "spread",
       "line": 7.5,
       "price": -103,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav"
+      "reason": "Tix 72% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-10T17:03:54.202Z"
     },
     {
       "pickKey": "m|719|air_force_at_austin_peay|DOG|away|ml",
@@ -40803,9 +40804,10 @@
       "market": "ml",
       "line": 277,
       "price": 277,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav"
+      "reason": "Tix 72% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-10T17:03:54.204Z"
     },
     {
       "pickKey": "m|721|cs_fullerton_at_idaho_state|FAV|away|spread",
@@ -40987,7 +40989,7 @@
       "takeRole": "DOG",
       "takeTeam": "Chicago",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 1.5,
@@ -41091,6 +41093,52 @@
       "monFav": 92,
       "reason": "Tix 72% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-10T16:50:30.143Z"
+    },
+    {
+      "pickKey": "m|713|iowa_state_at_iowa|FAV|away|spread",
+      "matchupId": "713|iowa_state_at_iowa|FAV|away|spread",
+      "loggedAt": "2026-12-10T17:03:38.265Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 10th",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "kick": "19:00",
+      "startAt": "2026-12-11T00:00:00.000Z",
+      "gameNumber": 713,
+      "takeRole": "FAV",
+      "takeTeam": "Iowa State",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -111,
+      "tixFav": 47,
+      "monFav": 28,
+      "reason": "Tix 47% + $ 28% on fav (<50)"
+    },
+    {
+      "pickKey": "m|713|iowa_state_at_iowa|FAV|away|ml",
+      "matchupId": "713|iowa_state_at_iowa|FAV|away|ml",
+      "loggedAt": "2026-12-10T17:03:38.267Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 10th",
+      "away": "Iowa State",
+      "home": "Iowa",
+      "kick": "19:00",
+      "startAt": "2026-12-11T00:00:00.000Z",
+      "gameNumber": 713,
+      "takeRole": "FAV",
+      "takeTeam": "Iowa State",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -123,
+      "price": -123,
+      "tixFav": 47,
+      "monFav": 28,
+      "reason": "Tix 47% + $ 28% on fav (<50)"
     }
   ],
   "sharpPlays": [
