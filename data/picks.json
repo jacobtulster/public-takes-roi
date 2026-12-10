@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:11:28.333Z",
+  "updatedAt": "2026-12-10T00:15:46.866Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -39924,14 +39924,14 @@
       "takeRole": "DOG",
       "takeTeam": "Toronto",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 161,
       "price": 161,
       "tixFav": 91,
-      "monFav": 89,
-      "reason": "Tix 91% + $ 89% on fav",
+      "monFav": 87,
+      "reason": "Tix 91% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-09T23:03:19.627Z"
     },
     {
@@ -39953,9 +39953,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -133,
-      "tixFav": 77,
-      "monFav": 76,
-      "reason": "Tix 77% + $ 76% on fav",
+      "tixFav": 76,
+      "monFav": 74,
+      "reason": "Tix 76% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-09T23:11:21.624Z"
     },
     {
@@ -40152,6 +40152,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_688_1796861743252_40159_message_popup",
+      "capturedAt": "2026-12-10T00:15:43.278Z",
+      "alertTime": "7:16:12 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "688",
+      "market": "Game Spread",
+      "matchup": "Campbell @ Davidson",
+      "away": "Campbell",
+      "home": "Davidson",
+      "startText": "Dec 9, 2026, 4:30 PM PT",
+      "selection": "Davidson -11.5",
+      "avgMove": "2.11%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -108",
+          "to": "-11.5 -118"
+        },
+        {
+          "name": "Bone",
+          "from": "-11.5 -115",
+          "to": "-11.5 -125"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11.5 -110",
+          "to": "-11.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%",
+      "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%"
+    },
     {
       "toastId": "sharp_play_live_660_288_1796859976882_1750_message_popup",
       "capturedAt": "2026-12-09T23:46:16.912Z",
