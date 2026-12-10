@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:27:28.346Z",
+  "updatedAt": "2026-12-10T00:29:40.700Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -39948,7 +39948,7 @@
       "takeRole": "DOG",
       "takeTeam": "San Jose",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
@@ -40175,6 +40175,95 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_25_1796862519117_17569_message_popup",
+      "capturedAt": "2026-12-10T00:28:39.151Z",
+      "alertTime": "7:29:08 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "25",
+      "market": "Game Spread",
+      "matchup": "San Jose @ Los Angeles",
+      "away": "San Jose",
+      "home": "Los Angeles",
+      "startText": "Dec 9, 2026, 6:37 PM PT",
+      "selection": "San Jose +1.5",
+      "avgMove": "2.75%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -152",
+          "to": "+1.5 -173"
+        },
+        {
+          "name": "EZStreet",
+          "from": "+1.5 -140",
+          "to": "+1.5 -155"
+        },
+        {
+          "name": "Bet105",
+          "from": "+1.5 -150",
+          "to": "+1.5 -170"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%",
+      "coreId": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%"
+    },
+    {
+      "toastId": "sharp_play_live_660_25_1796862518867_87897_message_popup",
+      "capturedAt": "2026-12-10T00:28:38.901Z",
+      "alertTime": "7:29:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "25",
+      "market": "Game Moneyline",
+      "matchup": "San Jose @ Los Angeles",
+      "away": "San Jose",
+      "home": "Los Angeles",
+      "startText": "Dec 9, 2026, 6:37 PM PT",
+      "selection": "San Jose +167",
+      "avgMove": "2.69%",
+      "booksHeading": "6 sportsbooks moved",
+      "books": [
+        {
+          "name": "South Point",
+          "from": "+180",
+          "to": "+160"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+167",
+          "to": "+139"
+        },
+        {
+          "name": "Amapola",
+          "from": "+176",
+          "to": "+163"
+        },
+        {
+          "name": "BetAnything",
+          "from": "+185",
+          "to": "+170"
+        },
+        {
+          "name": "DS",
+          "from": "+170",
+          "to": "+156"
+        },
+        {
+          "name": "DSS",
+          "from": "+170",
+          "to": "+156"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%",
+      "coreId": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%"
+    },
     {
       "toastId": "sharp_play_live_660_688_1796861799141_76029_message_popup",
       "capturedAt": "2026-12-10T00:16:39.169Z",
