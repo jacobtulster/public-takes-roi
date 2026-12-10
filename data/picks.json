@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:10:14.986Z",
+  "updatedAt": "2026-12-10T17:11:41.134Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -40947,8 +40947,8 @@
       "line": 153,
       "price": 153,
       "tixFav": 84,
-      "monFav": 92,
-      "reason": "Tix 84% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 84% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-10T16:51:04.142Z"
     },
     {
@@ -41108,14 +41108,15 @@
       "takeRole": "FAV",
       "takeTeam": "Iowa State",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -1.5,
       "price": -111,
       "tixFav": 47,
       "monFav": 28,
-      "reason": "Tix 47% + $ 28% on fav (<50)"
+      "reason": "Tix 47% + $ 28% on fav (<50)",
+      "leanUpdatedAt": "2026-12-10T17:10:40.253Z"
     },
     {
       "pickKey": "m|713|iowa_state_at_iowa|FAV|away|ml",
@@ -41131,14 +41132,15 @@
       "takeRole": "FAV",
       "takeTeam": "Iowa State",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -123,
       "price": -123,
       "tixFav": 47,
       "monFav": 28,
-      "reason": "Tix 47% + $ 28% on fav (<50)"
+      "reason": "Tix 47% + $ 28% on fav (<50)",
+      "leanUpdatedAt": "2026-12-10T17:10:40.255Z"
     }
   ],
   "sharpPlays": [
