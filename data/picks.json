@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:43:36.601Z",
+  "updatedAt": "2026-12-10T21:38:36.810Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41018,9 +41018,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -106,
-      "tixFav": 98,
+      "tixFav": 99,
       "monFav": 98,
-      "reason": "Tix 98% + $ 98% on fav",
+      "reason": "Tix 99% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-10T17:27:27.344Z"
     },
     {
@@ -41142,6 +41142,30 @@
       "monFav": 28,
       "reason": "Tix 47% + $ 28% on fav (<50)",
       "leanUpdatedAt": "2026-12-10T17:10:40.255Z"
+    },
+    {
+      "pickKey": "m|47|washington_at_seattle|DOG|home|spread",
+      "matchupId": "47|washington_at_seattle|DOG|home|spread",
+      "loggedAt": "2026-12-10T18:47:25.562Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 10th",
+      "away": "Washington",
+      "home": "Seattle",
+      "kick": "21:37",
+      "startAt": "2026-12-11T02:37:00.000Z",
+      "gameNumber": 47,
+      "takeRole": "DOG",
+      "takeTeam": "Seattle",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -144,
+      "tixFav": 82,
+      "monFav": 86,
+      "reason": "Tix 82% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-10T18:48:23.520Z"
     }
   ],
   "sharpPlays": [
