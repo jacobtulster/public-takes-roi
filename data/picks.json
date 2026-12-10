@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:40:58.361Z",
+  "updatedAt": "2026-12-10T16:41:16.367Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41087,6 +41087,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_277_1796920873024_1224_message_popup",
+      "capturedAt": "2026-12-10T16:41:13.047Z",
+      "alertTime": "11:41:44 AM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "277",
+      "market": "Game Moneyline",
+      "matchup": "Memphis @ Louisiana Tech",
+      "away": "Memphis",
+      "home": "Louisiana Tech",
+      "startText": "Jan 2, 2027, 12:30 PM PT",
+      "selection": "Memphis +118",
+      "avgMove": "2.83%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+113",
+          "to": "+100"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+108",
+          "to": "-104"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+118",
+          "to": "+105"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|277|game moneyline|memphis +118|memphis @ louisiana tech|2.83%",
+      "coreId": "college football|277|game moneyline|memphis +118|memphis @ louisiana tech|2.83%"
+    },
     {
       "toastId": "sharp_play_live_660_25_1796862519117_17569_message_popup",
       "capturedAt": "2026-12-10T00:28:39.151Z",
