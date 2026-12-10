@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:23:40.581Z",
+  "updatedAt": "2026-12-10T00:27:28.346Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -39857,9 +39857,9 @@
       "market": "spread",
       "line": 13,
       "price": -102,
-      "tixFav": 82,
-      "monFav": 96,
-      "reason": "Tix 82% + $ 96% on fav",
+      "tixFav": 78,
+      "monFav": 77,
+      "reason": "Tix 78% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-09T23:40:33.691Z"
     },
     {
@@ -39881,9 +39881,9 @@
       "market": "ml",
       "line": 674,
       "price": 674,
-      "tixFav": 82,
-      "monFav": 96,
-      "reason": "Tix 82% + $ 96% on fav",
+      "tixFav": 78,
+      "monFav": 77,
+      "reason": "Tix 78% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-09T23:40:33.692Z"
     },
     {
@@ -39948,7 +39948,7 @@
       "takeRole": "DOG",
       "takeTeam": "San Jose",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
@@ -40074,8 +40074,8 @@
       "line": 5,
       "price": -106,
       "tixFav": 84,
-      "monFav": 80,
-      "reason": "Tix 84% + $ 80% on fav",
+      "monFav": 76,
+      "reason": "Tix 84% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-09T23:40:01.623Z"
     },
     {
@@ -40098,8 +40098,8 @@
       "line": 191,
       "price": 191,
       "tixFav": 84,
-      "monFav": 80,
-      "reason": "Tix 84% + $ 80% on fav",
+      "monFav": 76,
+      "reason": "Tix 84% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-09T23:40:01.624Z"
     },
     {
@@ -40149,6 +40149,29 @@
       "monFav": 87,
       "reason": "Tix 72% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-09T23:50:09.641Z"
+    },
+    {
+      "pickKey": "m|25|san_jose_at_los_angeles|DOG|away|ml",
+      "matchupId": "25|san_jose_at_los_angeles|DOG|away|ml",
+      "loggedAt": "2026-12-10T00:26:27.614Z",
+      "sport": "NHL",
+      "league": "NHL - Wednesday, December 9th",
+      "away": "San Jose",
+      "home": "Los Angeles",
+      "kick": "21:37",
+      "startAt": "2026-12-10T02:37:00.000Z",
+      "gameNumber": 25,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 166,
+      "price": 166,
+      "tixFav": 76,
+      "monFav": 74,
+      "reason": "Tix 76% + $ 74% on fav"
     }
   ],
   "sharpPlays": [
