@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:51:08.774Z",
+  "updatedAt": "2026-12-10T18:00:17.004Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41145,6 +41145,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_715_1796925614128_46376_message_popup",
+      "capturedAt": "2026-12-10T18:00:14.153Z",
+      "alertTime": "1:00:45 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "715",
+      "market": "Game Spread",
+      "matchup": "Long Beach State @ Illinois State",
+      "away": "Long Beach State",
+      "home": "Illinois State",
+      "startText": "Dec 10, 2026, 4:00 PM PT",
+      "selection": "Long Beach State +14.5",
+      "avgMove": "2.67%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -111",
+          "to": "+14 -112"
+        },
+        {
+          "name": "WPH",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+14.5 -113",
+          "to": "+14 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%",
+      "coreId": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%"
+    },
     {
       "toastId": "sharp_play_live_660_277_1796920882832_57453_message_popup",
       "capturedAt": "2026-12-10T16:41:22.851Z",
