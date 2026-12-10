@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:15:46.866Z",
+  "updatedAt": "2026-12-10T00:16:34.633Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -40152,6 +40152,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_688_1796861791397_19937_message_popup",
+      "capturedAt": "2026-12-10T00:16:31.436Z",
+      "alertTime": "7:17:01 PM",
+      "profile": "LINES",
+      "sport": "College Basketball",
+      "gameNum": "688",
+      "market": "Game Spread",
+      "matchup": "Campbell @ Davidson",
+      "away": "Campbell",
+      "home": "Davidson",
+      "startText": "Dec 9, 2026, 4:30 PM PT",
+      "selection": "Davidson -11.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-11.5",
+          "to": "-12.5"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-11.5",
+          "to": "-12.5"
+        },
+        {
+          "name": "Sports411",
+          "from": "-12",
+          "to": "-12.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5",
+          "to": "-12.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt",
+      "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_688_1796861743252_40159_message_popup",
       "capturedAt": "2026-12-10T00:15:43.278Z",
