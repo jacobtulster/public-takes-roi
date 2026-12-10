@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:41:56.694Z",
+  "updatedAt": "2026-12-10T05:53:24.150808Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -2036,7 +2036,7 @@
       "gradedAt": "2026-11-23T12:48:01.856Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -2069,7 +2069,7 @@
       "gradedAt": "2026-11-23T12:48:01.858Z",
       "gradeSource": "espn",
       "espnEventId": "401911233",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Loyola Chicago Ramblers"
     },
     {
@@ -4836,7 +4836,7 @@
       "gradedAt": "2026-11-24T08:00:39.162Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -4868,7 +4868,7 @@
       "gradedAt": "2026-11-24T08:00:39.163Z",
       "gradeSource": "espn",
       "espnEventId": "401921664",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "UC San Diego Tritons"
     },
     {
@@ -18946,7 +18946,7 @@
       "gradedAt": "2026-11-28T23:00:29.048Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -18994,7 +18994,7 @@
       "gradedAt": "2026-11-28T23:00:29.050Z",
       "gradeSource": "espn",
       "espnEventId": "401920436",
-      "espnAway": "San José State Spartans",
+      "espnAway": "San Jos\u00e9 State Spartans",
       "espnHome": "Utah Valley Wolverines"
     },
     {
@@ -36252,7 +36252,7 @@
       "gradeDetail": "Final",
       "espnEventId": "401911474",
       "espnAway": "Seattle U Redhawks",
-      "espnHome": "San José State Spartans"
+      "espnHome": "San Jos\u00e9 State Spartans"
     },
     {
       "pickKey": "m|741|seattle_at_san_jose_state|DOG|home|ml",
@@ -36286,7 +36286,7 @@
       "gradeDetail": "Final",
       "espnEventId": "401911474",
       "espnAway": "Seattle U Redhawks",
-      "espnHome": "San José State Spartans"
+      "espnHome": "San Jos\u00e9 State Spartans"
     },
     {
       "pickKey": "m|739|california_baptist_at_uc_riverside|DOG|away|spread",
@@ -39478,7 +39478,17 @@
       "tixFav": 73,
       "monFav": 99,
       "reason": "Tix 73% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:51.607Z"
+      "leanUpdatedAt": "2026-12-09T23:05:51.607Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 87.0,
+      "homeScore": 119.0,
+      "gradedAt": "2026-12-10T05:53:23.935253Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401909519",
+      "espnAway": "Rider Broncs",
+      "espnHome": "Georgetown Hoyas"
     },
     {
       "pickKey": "m|671|the_citadel_at_georgia_tech|DOG|away|spread",
@@ -39502,7 +39512,17 @@
       "tixFav": 71,
       "monFav": 94,
       "reason": "Tix 71% + $ 94% on fav",
-      "leanUpdatedAt": "2026-12-09T23:30:59.613Z"
+      "leanUpdatedAt": "2026-12-09T23:30:59.613Z",
+      "result": "W",
+      "profit": 0.9709,
+      "awayScore": 62.0,
+      "homeScore": 71.0,
+      "gradedAt": "2026-12-10T05:53:23.937075Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920312",
+      "espnAway": "The Citadel Bulldogs",
+      "espnHome": "Georgia Tech Yellow Jackets"
     },
     {
       "pickKey": "m|671|the_citadel_at_georgia_tech|DOG|away|ml",
@@ -39526,7 +39546,17 @@
       "tixFav": 71,
       "monFav": 94,
       "reason": "Tix 71% + $ 94% on fav",
-      "leanUpdatedAt": "2026-12-09T23:30:59.614Z"
+      "leanUpdatedAt": "2026-12-09T23:30:59.614Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 62.0,
+      "homeScore": 71.0,
+      "gradedAt": "2026-12-10T05:53:23.938521Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920312",
+      "espnAway": "The Citadel Bulldogs",
+      "espnHome": "Georgia Tech Yellow Jackets"
     },
     {
       "pickKey": "m|673|ipfw_at_xavier|DOG|away|spread",
@@ -39550,7 +39580,17 @@
       "tixFav": 91,
       "monFav": 79,
       "reason": "Tix 91% + $ 79% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:31.628Z"
+      "leanUpdatedAt": "2026-12-09T23:05:31.628Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 55.0,
+      "homeScore": 95.0,
+      "gradedAt": "2026-12-10T05:53:23.940499Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401909548",
+      "espnAway": "Purdue Fort Wayne Mastodons",
+      "espnHome": "Xavier Musketeers"
     },
     {
       "pickKey": "m|675|north_dakota_at_siu_edwardsville|FAV|home|spread",
@@ -39574,7 +39614,17 @@
       "tixFav": 22,
       "monFav": 28,
       "reason": "Tix 22% + $ 28% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:05:59.611Z"
+      "leanUpdatedAt": "2026-12-09T23:05:59.611Z",
+      "result": "W",
+      "profit": 0.9009,
+      "awayScore": 62.0,
+      "homeScore": 72.0,
+      "gradedAt": "2026-12-10T05:53:23.941653Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401926148",
+      "espnAway": "North Dakota Fighting Hawks",
+      "espnHome": "SIU Edwardsville Cougars"
     },
     {
       "pickKey": "m|675|north_dakota_at_siu_edwardsville|FAV|home|ml",
@@ -39598,7 +39648,17 @@
       "tixFav": 22,
       "monFav": 28,
       "reason": "Tix 22% + $ 28% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:05:59.612Z"
+      "leanUpdatedAt": "2026-12-09T23:05:59.612Z",
+      "result": "W",
+      "profit": 0.641,
+      "awayScore": 62.0,
+      "homeScore": 72.0,
+      "gradedAt": "2026-12-10T05:53:23.942795Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401926148",
+      "espnAway": "North Dakota Fighting Hawks",
+      "espnHome": "SIU Edwardsville Cougars"
     },
     {
       "pickKey": "m|681|kent_state_at_central_michigan|FAV|away|spread",
@@ -39622,7 +39682,17 @@
       "tixFav": 27,
       "monFav": 11,
       "reason": "Tix 27% + $ 11% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:05:53.628Z"
+      "leanUpdatedAt": "2026-12-09T23:05:53.628Z",
+      "result": "W",
+      "profit": 0.9709,
+      "awayScore": 86.0,
+      "homeScore": 71.0,
+      "gradedAt": "2026-12-10T05:53:23.944700Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911047",
+      "espnAway": "Kent State Golden Flashes",
+      "espnHome": "Central Michigan Chippewas"
     },
     {
       "pickKey": "m|681|kent_state_at_central_michigan|FAV|away|ml",
@@ -39646,7 +39716,17 @@
       "tixFav": 27,
       "monFav": 11,
       "reason": "Tix 27% + $ 11% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:05:53.629Z"
+      "leanUpdatedAt": "2026-12-09T23:05:53.629Z",
+      "result": "W",
+      "profit": 0.5435,
+      "awayScore": 86.0,
+      "homeScore": 71.0,
+      "gradedAt": "2026-12-10T05:53:23.946502Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911047",
+      "espnAway": "Kent State Golden Flashes",
+      "espnHome": "Central Michigan Chippewas"
     },
     {
       "pickKey": "m|683|james_madison_at_north_carolina_a_t|DOG|home|spread",
@@ -39670,7 +39750,17 @@
       "tixFav": 90,
       "monFav": 96,
       "reason": "Tix 90% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:51.617Z"
+      "leanUpdatedAt": "2026-12-09T23:05:51.617Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 78.0,
+      "homeScore": 65.0,
+      "gradedAt": "2026-12-10T05:53:23.947889Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921161",
+      "espnAway": "James Madison Dukes",
+      "espnHome": "North Carolina A&T Aggies"
     },
     {
       "pickKey": "m|683|james_madison_at_north_carolina_a_t|DOG|home|ml",
@@ -39694,7 +39784,17 @@
       "tixFav": 90,
       "monFav": 96,
       "reason": "Tix 90% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:51.618Z"
+      "leanUpdatedAt": "2026-12-09T23:05:51.618Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 78.0,
+      "homeScore": 65.0,
+      "gradedAt": "2026-12-10T05:53:23.949278Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921161",
+      "espnAway": "James Madison Dukes",
+      "espnHome": "North Carolina A&T Aggies"
     },
     {
       "pickKey": "m|693|robert_morris_at_duquesne|FAV|home|spread",
@@ -39717,7 +39817,17 @@
       "price": 100,
       "tixFav": 30,
       "monFav": 1,
-      "reason": "Tix 30% + $ 1% on fav (<50)"
+      "reason": "Tix 30% + $ 1% on fav (<50)",
+      "result": "W",
+      "profit": 1.0,
+      "awayScore": 43.0,
+      "homeScore": 66.0,
+      "gradedAt": "2026-12-10T05:53:23.952011Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921688",
+      "espnAway": "Robert Morris Colonials",
+      "espnHome": "Duquesne Dukes"
     },
     {
       "pickKey": "m|693|robert_morris_at_duquesne|FAV|home|ml",
@@ -39740,7 +39850,17 @@
       "price": -522,
       "tixFav": 30,
       "monFav": 1,
-      "reason": "Tix 30% + $ 1% on fav (<50)"
+      "reason": "Tix 30% + $ 1% on fav (<50)",
+      "result": "W",
+      "profit": 0.1916,
+      "awayScore": 43.0,
+      "homeScore": 66.0,
+      "gradedAt": "2026-12-10T05:53:23.954746Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921688",
+      "espnAway": "Robert Morris Colonials",
+      "espnHome": "Duquesne Dukes"
     },
     {
       "pickKey": "m|695|michigan_state_at_maryland|DOG|home|spread",
@@ -39764,7 +39884,17 @@
       "tixFav": 84,
       "monFav": 93,
       "reason": "Tix 84% + $ 93% on fav",
-      "leanUpdatedAt": "2026-12-09T23:06:07.635Z"
+      "leanUpdatedAt": "2026-12-09T23:06:07.635Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 76.0,
+      "homeScore": 66.0,
+      "gradedAt": "2026-12-10T05:53:23.954847Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921886",
+      "espnAway": "Michigan State Spartans",
+      "espnHome": "Maryland Terrapins"
     },
     {
       "pickKey": "m|695|michigan_state_at_maryland|DOG|home|ml",
@@ -39788,7 +39918,17 @@
       "tixFav": 84,
       "monFav": 93,
       "reason": "Tix 84% + $ 93% on fav",
-      "leanUpdatedAt": "2026-12-09T23:06:07.636Z"
+      "leanUpdatedAt": "2026-12-09T23:06:07.636Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 76.0,
+      "homeScore": 66.0,
+      "gradedAt": "2026-12-10T05:53:23.954939Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921886",
+      "espnAway": "Michigan State Spartans",
+      "espnHome": "Maryland Terrapins"
     },
     {
       "pickKey": "m|697|csu_northridge_at_fresno_state|DOG|away|spread",
@@ -39812,7 +39952,17 @@
       "tixFav": 76,
       "monFav": 97,
       "reason": "Tix 76% + $ 97% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:37.631Z"
+      "leanUpdatedAt": "2026-12-09T23:05:37.631Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 75.0,
+      "homeScore": 89.0,
+      "gradedAt": "2026-12-10T05:53:23.957945Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920300",
+      "espnAway": "Cal State Northridge Matadors",
+      "espnHome": "Fresno State Bulldogs"
     },
     {
       "pickKey": "m|697|csu_northridge_at_fresno_state|DOG|away|ml",
@@ -39836,7 +39986,17 @@
       "tixFav": 76,
       "monFav": 97,
       "reason": "Tix 76% + $ 97% on fav",
-      "leanUpdatedAt": "2026-12-09T23:05:37.632Z"
+      "leanUpdatedAt": "2026-12-09T23:05:37.632Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 75.0,
+      "homeScore": 89.0,
+      "gradedAt": "2026-12-10T05:53:23.960855Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401920300",
+      "espnAway": "Cal State Northridge Matadors",
+      "espnHome": "Fresno State Bulldogs"
     },
     {
       "pickKey": "m|703|loyola_marymount_at_nevada|DOG|away|spread",
@@ -39860,7 +40020,17 @@
       "tixFav": 75,
       "monFav": 77,
       "reason": "Tix 75% + $ 77% on fav",
-      "leanUpdatedAt": "2026-12-09T23:40:33.691Z"
+      "leanUpdatedAt": "2026-12-09T23:40:33.691Z",
+      "result": "W",
+      "profit": 0.9804,
+      "awayScore": 68.0,
+      "homeScore": 78.0,
+      "gradedAt": "2026-12-10T05:53:23.964024Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911461",
+      "espnAway": "Loyola Marymount Lions",
+      "espnHome": "Nevada Wolf Pack"
     },
     {
       "pickKey": "m|703|loyola_marymount_at_nevada|DOG|away|ml",
@@ -39884,7 +40054,17 @@
       "tixFav": 75,
       "monFav": 77,
       "reason": "Tix 75% + $ 77% on fav",
-      "leanUpdatedAt": "2026-12-09T23:40:33.692Z"
+      "leanUpdatedAt": "2026-12-09T23:40:33.692Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 68.0,
+      "homeScore": 78.0,
+      "gradedAt": "2026-12-10T05:53:23.967179Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911461",
+      "espnAway": "Loyola Marymount Lions",
+      "espnHome": "Nevada Wolf Pack"
     },
     {
       "pickKey": "m|21|detroit_at_new_jersey|DOG|away|ml",
@@ -39908,7 +40088,17 @@
       "tixFav": 94,
       "monFav": 91,
       "reason": "Tix 94% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-09T23:03:19.626Z"
+      "leanUpdatedAt": "2026-12-09T23:03:19.626Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 1.0,
+      "homeScore": 7.0,
+      "gradedAt": "2026-12-10T05:53:24.135194Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892891",
+      "espnAway": "Detroit Red Wings",
+      "espnHome": "New Jersey Devils"
     },
     {
       "pickKey": "m|23|toronto_at_dallas|DOG|away|ml",
@@ -39932,7 +40122,17 @@
       "tixFav": 90,
       "monFav": 87,
       "reason": "Tix 90% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-09T23:03:19.627Z"
+      "leanUpdatedAt": "2026-12-09T23:03:19.627Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 0.0,
+      "homeScore": 3.0,
+      "gradedAt": "2026-12-10T05:53:24.135441Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892892",
+      "espnAway": "Toronto Maple Leafs",
+      "espnHome": "Dallas Stars"
     },
     {
       "pickKey": "m|25|san_jose_at_los_angeles|DOG|away|spread",
@@ -39956,7 +40156,17 @@
       "tixFav": 76,
       "monFav": 74,
       "reason": "Tix 76% + $ 74% on fav",
-      "leanUpdatedAt": "2026-12-09T23:11:21.624Z"
+      "leanUpdatedAt": "2026-12-09T23:11:21.624Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 6.0,
+      "gradedAt": "2026-12-10T05:53:24.135714Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892893",
+      "espnAway": "San Jose Sharks",
+      "espnHome": "Los Angeles Kings"
     },
     {
       "pickKey": "m|667|eastern_michigan_at_toledo|DOG|away|spread",
@@ -39980,7 +40190,17 @@
       "tixFav": 80,
       "monFav": 82,
       "reason": "Tix 80% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-09T23:30:37.607Z"
+      "leanUpdatedAt": "2026-12-09T23:30:37.607Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 67.0,
+      "homeScore": 80.0,
+      "gradedAt": "2026-12-10T05:53:24.137602Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911045",
+      "espnAway": "Eastern Michigan Eagles",
+      "espnHome": "Toledo Rockets"
     },
     {
       "pickKey": "m|667|eastern_michigan_at_toledo|DOG|away|ml",
@@ -40004,7 +40224,17 @@
       "tixFav": 80,
       "monFav": 82,
       "reason": "Tix 80% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-09T23:30:37.608Z"
+      "leanUpdatedAt": "2026-12-09T23:30:37.608Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 67.0,
+      "homeScore": 80.0,
+      "gradedAt": "2026-12-10T05:53:24.139429Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401911045",
+      "espnAway": "Eastern Michigan Eagles",
+      "espnHome": "Toledo Rockets"
     },
     {
       "pickKey": "m|689|ut_martin_at_north_alabama|FAV|away|spread",
@@ -40028,7 +40258,17 @@
       "tixFav": 40,
       "monFav": 34,
       "reason": "Tix 40% + $ 34% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:49:59.612Z"
+      "leanUpdatedAt": "2026-12-09T23:49:59.612Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 83.0,
+      "homeScore": 67.0,
+      "gradedAt": "2026-12-10T05:53:24.141463Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401926736",
+      "espnAway": "UT Martin Skyhawks",
+      "espnHome": "North Alabama Lions"
     },
     {
       "pickKey": "m|689|ut_martin_at_north_alabama|FAV|away|ml",
@@ -40052,7 +40292,17 @@
       "tixFav": 40,
       "monFav": 34,
       "reason": "Tix 40% + $ 34% on fav (<50)",
-      "leanUpdatedAt": "2026-12-09T23:49:59.614Z"
+      "leanUpdatedAt": "2026-12-09T23:49:59.614Z",
+      "result": "W",
+      "profit": 0.5,
+      "awayScore": 83.0,
+      "homeScore": 67.0,
+      "gradedAt": "2026-12-10T05:53:24.143542Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401926736",
+      "espnAway": "UT Martin Skyhawks",
+      "espnHome": "North Alabama Lions"
     },
     {
       "pickKey": "m|705|utah_state_at_byu|DOG|away|spread",
@@ -40076,7 +40326,17 @@
       "tixFav": 83,
       "monFav": 75,
       "reason": "Tix 83% + $ 75% on fav",
-      "leanUpdatedAt": "2026-12-09T23:40:01.623Z"
+      "leanUpdatedAt": "2026-12-09T23:40:01.623Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 95.0,
+      "homeScore": 82.0,
+      "gradedAt": "2026-12-10T05:53:24.143702Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921743",
+      "espnAway": "Utah State Aggies",
+      "espnHome": "BYU Cougars"
     },
     {
       "pickKey": "m|705|utah_state_at_byu|DOG|away|ml",
@@ -40100,7 +40360,17 @@
       "tixFav": 83,
       "monFav": 75,
       "reason": "Tix 83% + $ 75% on fav",
-      "leanUpdatedAt": "2026-12-09T23:40:01.624Z"
+      "leanUpdatedAt": "2026-12-09T23:40:01.624Z",
+      "result": "W",
+      "profit": 1.91,
+      "awayScore": 95.0,
+      "homeScore": 82.0,
+      "gradedAt": "2026-12-10T05:53:24.143848Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401921743",
+      "espnAway": "Utah State Aggies",
+      "espnHome": "BYU Cougars"
     },
     {
       "pickKey": "m|707|new_mexico_state_at_saint_mary_s_ca|DOG|away|spread",
@@ -40124,7 +40394,17 @@
       "tixFav": 72,
       "monFav": 87,
       "reason": "Tix 72% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-09T23:50:09.640Z"
+      "leanUpdatedAt": "2026-12-09T23:50:09.640Z",
+      "result": "W",
+      "profit": 0.9346,
+      "awayScore": 73.0,
+      "homeScore": 77.0,
+      "gradedAt": "2026-12-10T05:53:24.147177Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401917564",
+      "espnAway": "New Mexico State Aggies",
+      "espnHome": "Saint Mary's Gaels"
     },
     {
       "pickKey": "m|707|new_mexico_state_at_saint_mary_s_ca|DOG|away|ml",
@@ -40148,7 +40428,17 @@
       "tixFav": 72,
       "monFav": 87,
       "reason": "Tix 72% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-09T23:50:09.641Z"
+      "leanUpdatedAt": "2026-12-09T23:50:09.641Z",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 73.0,
+      "homeScore": 77.0,
+      "gradedAt": "2026-12-10T05:53:24.150573Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401917564",
+      "espnAway": "New Mexico State Aggies",
+      "espnHome": "Saint Mary's Gaels"
     },
     {
       "pickKey": "m|25|san_jose_at_los_angeles|DOG|away|ml",
@@ -40171,2919 +40461,17 @@
       "price": 166,
       "tixFav": 76,
       "monFav": 74,
-      "reason": "Tix 76% + $ 74% on fav"
-    }
-  ],
-  "sharpPlays": [
-    {
-      "toastId": "sharp_play_live_660_25_1796862519117_17569_message_popup",
-      "capturedAt": "2026-12-10T00:28:39.151Z",
-      "alertTime": "7:29:08 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "25",
-      "market": "Game Spread",
-      "matchup": "San Jose @ Los Angeles",
-      "away": "San Jose",
-      "home": "Los Angeles",
-      "startText": "Dec 9, 2026, 6:37 PM PT",
-      "selection": "San Jose +1.5",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -152",
-          "to": "+1.5 -173"
-        },
-        {
-          "name": "EZStreet",
-          "from": "+1.5 -140",
-          "to": "+1.5 -155"
-        },
-        {
-          "name": "Bet105",
-          "from": "+1.5 -150",
-          "to": "+1.5 -170"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%",
-      "coreId": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%"
-    },
-    {
-      "toastId": "sharp_play_live_660_25_1796862518867_87897_message_popup",
-      "capturedAt": "2026-12-10T00:28:38.901Z",
-      "alertTime": "7:29:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "25",
-      "market": "Game Moneyline",
-      "matchup": "San Jose @ Los Angeles",
-      "away": "San Jose",
-      "home": "Los Angeles",
-      "startText": "Dec 9, 2026, 6:37 PM PT",
-      "selection": "San Jose +167",
-      "avgMove": "2.69%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "+180",
-          "to": "+160"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+167",
-          "to": "+139"
-        },
-        {
-          "name": "Amapola",
-          "from": "+176",
-          "to": "+163"
-        },
-        {
-          "name": "BetAnything",
-          "from": "+185",
-          "to": "+170"
-        },
-        {
-          "name": "DS",
-          "from": "+170",
-          "to": "+156"
-        },
-        {
-          "name": "DSS",
-          "from": "+170",
-          "to": "+156"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%",
-      "coreId": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1796861799141_76029_message_popup",
-      "capturedAt": "2026-12-10T00:16:39.169Z",
-      "alertTime": "7:17:08 PM",
-      "profile": "LINES",
-      "sport": "College Basketball",
-      "gameNum": "688",
-      "market": "Game Moneyline",
-      "matchup": "Campbell @ Davidson",
-      "away": "Campbell",
-      "home": "Davidson",
-      "startText": "Dec 9, 2026, 4:30 PM PT",
-      "selection": "Davidson -783",
-      "avgMove": "58¢",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-750",
-          "to": "-900"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-750",
-          "to": "-810"
-        },
-        {
-          "name": "Sports411",
-          "from": "-750",
-          "to": "-767"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-783",
-          "to": "-794"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-750",
-          "to": "-800"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|688|game moneyline|davidson -783|campbell @ davidson|58¢",
-      "coreId": "college basketball|688|game moneyline|davidson -783|campbell @ davidson|58¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1796861791397_19937_message_popup",
-      "capturedAt": "2026-12-10T00:16:31.436Z",
-      "alertTime": "7:17:01 PM",
-      "profile": "LINES",
-      "sport": "College Basketball",
-      "gameNum": "688",
-      "market": "Game Spread",
-      "matchup": "Campbell @ Davidson",
-      "away": "Campbell",
-      "home": "Davidson",
-      "startText": "Dec 9, 2026, 4:30 PM PT",
-      "selection": "Davidson -11.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-11.5",
-          "to": "-12.5"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-11.5",
-          "to": "-12.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "-12",
-          "to": "-12.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5",
-          "to": "-12.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt",
-      "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1796861743252_40159_message_popup",
-      "capturedAt": "2026-12-10T00:15:43.278Z",
-      "alertTime": "7:16:12 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "688",
-      "market": "Game Spread",
-      "matchup": "Campbell @ Davidson",
-      "away": "Campbell",
-      "home": "Davidson",
-      "startText": "Dec 9, 2026, 4:30 PM PT",
-      "selection": "Davidson -11.5",
-      "avgMove": "2.11%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -108",
-          "to": "-11.5 -118"
-        },
-        {
-          "name": "Bone",
-          "from": "-11.5 -115",
-          "to": "-11.5 -125"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11.5 -110",
-          "to": "-11.5 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%",
-      "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%"
-    },
-    {
-      "toastId": "sharp_play_live_660_288_1796859976882_1750_message_popup",
-      "capturedAt": "2026-12-09T23:46:16.912Z",
-      "alertTime": "6:46:46 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "288",
-      "market": "Game Spread",
-      "matchup": "Fresno State @ South Alabama",
-      "away": "Fresno State",
-      "home": "South Alabama",
-      "startText": "Dec 16, 2026, 4:30 PM PT",
-      "selection": "South Alabama +5.5",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5.5 -115",
-          "to": "+4 -108"
-        },
-        {
-          "name": "WPH",
-          "from": "+5 -112",
-          "to": "+4 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+5 -112",
-          "to": "+4 -110"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%",
-      "coreId": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_664_1796858676962_23382_message_popup",
-      "capturedAt": "2026-12-09T23:24:36.998Z",
-      "alertTime": "6:25:06 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "664",
-      "market": "Game Spread",
-      "matchup": "Michigan @ Rutgers",
-      "away": "Michigan",
-      "home": "Rutgers",
-      "startText": "Dec 9, 2026, 3:30 PM PT",
-      "selection": "Rutgers +7",
-      "avgMove": "2.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%",
-      "coreId": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_680_1796857847736_62961_message_popup",
-      "capturedAt": "2026-12-09T23:10:47.763Z",
-      "alertTime": "6:11:17 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "680",
-      "market": "Game Moneyline",
-      "matchup": "Western Michigan @ Massachusetts",
-      "away": "Western Michigan",
-      "home": "Massachusetts",
-      "startText": "Dec 9, 2026, 4:00 PM PT",
-      "selection": "Massachusetts -151",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-134",
-          "to": "-151"
-        },
-        {
-          "name": "BetWar",
-          "from": "-134",
-          "to": "-151"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-137",
-          "to": "-154"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%",
-      "coreId": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%"
-    },
-    {
-      "toastId": "sharp_play_live_660_609_1796774282402_56617_message_popup",
-      "capturedAt": "2026-12-08T23:58:02.426Z",
-      "alertTime": "6:58:30 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "609",
-      "market": "Game Spread",
-      "matchup": "Hampton @ Wake Forest",
-      "away": "Hampton",
-      "home": "Wake Forest",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hampton +22.5",
-      "avgMove": "2.37%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -103",
-          "to": "+22.5 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "+22.5 -103",
-          "to": "+22.5 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22 +105",
-          "to": "+22 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%",
-      "coreId": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%"
-    },
-    {
-      "toastId": "sharp_play_live_660_226_1796774074258_67030_message_popup",
-      "capturedAt": "2026-12-08T23:54:34.301Z",
-      "alertTime": "6:55:02 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "226",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Air Force",
-      "away": "UTSA",
-      "home": "Air Force",
-      "startText": "Dec 23, 2026, 2:30 PM PT",
-      "selection": "Air Force -7",
-      "avgMove": "2.72%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -111",
-          "to": "-7.5 -106"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-7 -111",
-          "to": "-7.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-7 -111",
-          "to": "-7.5 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "-7 -111",
-          "to": "-7.5 -110"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-7 -110",
-          "to": "-7.5 -106"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-7 -111",
-          "to": "-7.5 -110"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|226|game spread|air force -7|utsa @ air force|2.72%",
-      "coreId": "college football|226|game spread|air force -7|utsa @ air force|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_647_1796772286522_64997_message_popup",
-      "capturedAt": "2026-12-08T23:24:46.544Z",
-      "alertTime": "6:25:14 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "647",
-      "market": "Game Spread",
-      "matchup": "Long Beach State @ San Jose State",
-      "away": "Long Beach State",
-      "home": "San Jose State",
-      "startText": "Dec 8, 2026, 7:00 PM PT",
-      "selection": "Long Beach State +9",
-      "avgMove": "3.84%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+9 -118",
-          "to": "+8 -112"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+8.5 -110",
-          "to": "+7.5 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "+8.5 -106",
-          "to": "+7.5 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|647|game spread|long beach state +9|long beach state @ san jose state|3.84%",
-      "coreId": "college basketball|647|game spread|long beach state +9|long beach state @ san jose state|3.84%"
-    },
-    {
-      "toastId": "sharp_play_live_660_614_1796772132794_60147_message_popup",
-      "capturedAt": "2026-12-08T23:22:12.817Z",
-      "alertTime": "6:22:40 PM",
-      "profile": "LINES",
-      "sport": "College Basketball",
-      "gameNum": "614",
-      "market": "Game Spread",
-      "matchup": "Fairfield @ Providence",
-      "away": "Fairfield",
-      "home": "Providence",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Providence -23.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-23.5",
-          "to": "-24"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-23.5",
-          "to": "-24.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "-23.5",
-          "to": "-24"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23.5",
-          "to": "-24"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts",
-      "coreId": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_604_1796771643869_50725_message_popup",
-      "capturedAt": "2026-12-08T23:14:03.891Z",
-      "alertTime": "6:14:31 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "604",
-      "market": "Game Spread",
-      "matchup": "Alabama @ Houston",
-      "away": "Alabama",
-      "home": "Houston",
-      "startText": "Dec 8, 2026, 3:30 PM PT",
-      "selection": "Houston -11",
-      "avgMove": "4.33%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11 -110",
-          "to": "-12 -109"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-11 -110",
-          "to": "-12 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11 -112",
-          "to": "-11 -136"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%",
-      "coreId": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%"
-    },
-    {
-      "toastId": "sharp_play_live_660_620_1796769020673_66736_message_popup",
-      "capturedAt": "2026-12-08T22:30:20.696Z",
-      "alertTime": "5:30:48 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "620",
-      "market": "Game Spread",
-      "matchup": "Nebraska Omaha @ Texas Tech",
-      "away": "Nebraska Omaha",
-      "home": "Texas Tech",
-      "startText": "Dec 8, 2026, 4:30 PM PT",
-      "selection": "Texas Tech -32.5",
-      "avgMove": "2.51%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-32.5 -110",
-          "to": "-33 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-32.5 -112",
-          "to": "-33.5 -106"
-        },
-        {
-          "name": "BetUS",
-          "from": "-32.5 -110",
-          "to": "-33 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%",
-      "coreId": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%"
-    },
-    {
-      "toastId": "sharp_play_live_660_622_1796767950190_20577_message_popup",
-      "capturedAt": "2026-12-08T22:12:30.218Z",
-      "alertTime": "5:12:58 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "622",
-      "market": "Game Spread",
-      "matchup": "UTSA @ SMU",
-      "away": "UTSA",
-      "home": "SMU",
-      "startText": "Dec 8, 2026, 5:00 PM PT",
-      "selection": "SMU -18.5",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-18.5 -110",
-          "to": "-19 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-18.5 -102",
-          "to": "-18.5 -114"
-        },
-        {
-          "name": "BetUS",
-          "from": "-18.5 -110",
-          "to": "-19 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%",
-      "coreId": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_615_1796767221600_80284_message_popup",
-      "capturedAt": "2026-12-08T22:00:21.619Z",
-      "alertTime": "5:00:49 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "615",
-      "market": "Game Moneyline",
-      "matchup": "Hofstra @ Columbia",
-      "away": "Hofstra",
-      "home": "Columbia",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hofstra +181",
-      "avgMove": "2.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+181",
-          "to": "+165"
-        },
-        {
-          "name": "BetWar",
-          "from": "+181",
-          "to": "+165"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+177",
-          "to": "+162"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%",
-      "coreId": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_615_1796767220174_75426_message_popup",
-      "capturedAt": "2026-12-08T22:00:20.196Z",
-      "alertTime": "5:00:48 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "615",
-      "market": "Game Spread",
-      "matchup": "Hofstra @ Columbia",
-      "away": "Hofstra",
-      "home": "Columbia",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hofstra +5",
-      "avgMove": "2.87%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "+5 -110",
-          "to": "+4.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+5 -111",
-          "to": "+4 -105"
-        },
-        {
-          "name": "BetUS",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%",
-      "coreId": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%"
-    },
-    {
-      "toastId": "sharp_play_live_660_893_1796690529539_66367_message_popup",
-      "capturedAt": "2026-12-08T00:42:09.564Z",
-      "alertTime": "7:42:35 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "893",
-      "market": "Game Spread",
-      "matchup": "William & Mary @ Mississippi",
-      "away": "William & Mary",
-      "home": "Mississippi",
-      "startText": "Dec 7, 2026, 5:00 PM PT",
-      "selection": "William & Mary +21.5",
-      "avgMove": "2.49%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+21.5 -100",
-          "to": "+21.5 -110"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+21.5 -108",
-          "to": "+21 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "+21.5 -104",
-          "to": "+21 -106"
-        },
-        {
-          "name": "Bone",
-          "from": "+22 -110",
-          "to": "+22 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%",
-      "coreId": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%"
-    },
-    {
-      "toastId": "sharp_play_history_14_233_2026-12-07_12_16_58",
-      "capturedAt": "2026-12-07T23:56:29.606Z",
-      "alertTime": "12:16:58 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "233",
-      "market": "Game Spread",
-      "matchup": "San Diego State @ UNLV",
-      "away": "San Diego State",
-      "home": "UNLV",
-      "startText": "Dec 24, 2026, 4:00 PM PT",
-      "selection": "San Diego State +3",
-      "avgMove": "2.39%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -115",
-          "to": "+2.5 -108"
-        },
-        {
-          "name": "BetUS",
-          "from": "+3 -115",
-          "to": "+2.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -117",
-          "to": "+2.5 -110"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%",
-      "coreId": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%"
-    },
-    {
-      "toastId": "sharp_play_history_13_256_2026-12-07_12_17_29",
-      "capturedAt": "2026-12-07T23:56:29.522Z",
-      "alertTime": "12:17:29 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "256",
-      "market": "Game Spread",
-      "matchup": "Louisville @ Auburn",
-      "away": "Louisville",
-      "home": "Auburn",
-      "startText": "Dec 30, 2026, 8:30 AM PT",
-      "selection": "Auburn -4.5",
-      "avgMove": "3.79%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -102",
-          "to": "-7 -111"
-        },
-        {
-          "name": "BetRivers",
-          "from": "-4.5 -115",
-          "to": "-6.5 -125"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7 -104",
-          "to": "-7 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%",
-      "coreId": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%"
-    },
-    {
-      "toastId": "sharp_play_history_12_220_2026-12-07_12_34_55",
-      "capturedAt": "2026-12-07T23:56:26.561Z",
-      "alertTime": "12:34:55 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "220",
-      "market": "Game Spread",
-      "matchup": "Toledo @ Georgia Southern",
-      "away": "Toledo",
-      "home": "Georgia Southern",
-      "startText": "Dec 22, 2026, 2:00 PM PT",
-      "selection": "Georgia Southern -7",
-      "avgMove": "2.86%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -111",
-          "to": "-7.5 -107"
-        },
-        {
-          "name": "PerHead",
-          "from": "-7 -110",
-          "to": "-7.5 -110"
-        },
-        {
-          "name": "Crypto",
-          "from": "-7 -110",
-          "to": "-7.5 -110"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%",
-      "coreId": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%"
-    },
-    {
-      "toastId": "sharp_play_history_11_232_2026-12-07_12_44_14",
-      "capturedAt": "2026-12-07T23:56:26.481Z",
-      "alertTime": "12:44:14 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "232",
-      "market": "Game Spread",
-      "matchup": "Wyoming @ Tulane",
-      "away": "Wyoming",
-      "home": "Tulane",
-      "startText": "Dec 24, 2026, 11:30 AM PT",
-      "selection": "Tulane +3",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -102",
-          "to": "+3 -113"
-        },
-        {
-          "name": "Bet105",
-          "from": "+3 -103",
-          "to": "+3 -113"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -104",
-          "to": "+3 -115"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%",
-      "coreId": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_10_267_2026-12-07_13_50_23",
-      "capturedAt": "2026-12-07T23:56:26.432Z",
-      "alertTime": "1:50:23 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "267",
-      "market": "Game Spread",
-      "matchup": "Baylor @ Missouri",
-      "away": "Baylor",
-      "home": "Missouri",
-      "startText": "Dec 31, 2026, 4:30 PM PT",
-      "selection": "Baylor +7",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -109",
-          "to": "+6.5 -106"
-        },
-        {
-          "name": "Bet105",
-          "from": "+7 -109",
-          "to": "+7 -121"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+7 -111",
-          "to": "+6.5 -108"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%",
-      "coreId": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_9_290_2026-12-07_13_52_23",
-      "capturedAt": "2026-12-07T23:56:26.019Z",
-      "alertTime": "1:52:23 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "290",
-      "market": "Game Spread",
-      "matchup": "Ohio @ North Dakota State",
-      "away": "Ohio",
-      "home": "North Dakota State",
-      "startText": "Jan 2, 2027, 1:30 PM PT",
-      "selection": "North Dakota State -9.5",
-      "avgMove": "2.36%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9.5 -114",
-          "to": "-10.5 -105"
-        },
-        {
-          "name": "Bracco",
-          "from": "-9.5 -113",
-          "to": "-10.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-9.5 -116",
-          "to": "-10.5 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%",
-      "coreId": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%"
-    },
-    {
-      "toastId": "sharp_play_history_8_214_2026-12-07_14_15_32",
-      "capturedAt": "2026-12-07T23:56:25.828Z",
-      "alertTime": "2:15:32 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "214",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Middle Tennessee St.",
-      "away": "Appalachian State",
-      "home": "Middle Tennessee St.",
-      "startText": "Dec 21, 2026, 8:00 AM PT",
-      "selection": "Middle Tennessee St. +4",
-      "avgMove": "2.3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+4 -110",
-          "to": "+3.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+4 -109",
-          "to": "+3.5 -112"
-        },
-        {
-          "name": "Bet105",
-          "from": "+4 -109",
-          "to": "+4 -121"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%",
-      "coreId": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%"
-    },
-    {
-      "toastId": "sharp_play_history_7_226_2026-12-07_14_30_20",
-      "capturedAt": "2026-12-07T23:56:25.224Z",
-      "alertTime": "2:30:20 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "226",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Air Force",
-      "away": "UTSA",
-      "home": "Air Force",
-      "startText": "Dec 23, 2026, 2:30 PM PT",
-      "selection": "Air Force -7",
-      "avgMove": "2.57%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -104",
-          "to": "-7 -116"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-7 -106",
-          "to": "-7 -118"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-7 +104",
-          "to": "-7 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|226|game spread|air force -7|utsa @ air force|2.57%",
-      "coreId": "college football|226|game spread|air force -7|utsa @ air force|2.57%"
-    },
-    {
-      "toastId": "sharp_play_history_6_515_2026-12-07_14_37_54",
-      "capturedAt": "2026-12-07T23:56:25.160Z",
-      "alertTime": "2:37:54 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "515",
-      "market": "Game Spread",
-      "matchup": "Miami @ Indiana",
-      "away": "Miami",
-      "home": "Indiana",
-      "startText": "Dec 7, 2026, 4:10 PM PT",
-      "selection": "Miami +4",
-      "avgMove": "2.39%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4 -107",
-          "to": "+3.5 -109"
-        },
-        {
-          "name": "4caster",
-          "from": "+5 -124",
-          "to": "+4 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4 -111",
-          "to": "+3.5 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|515|game spread|miami +4|miami @ indiana|2.39%",
-      "coreId": "nba|515|game spread|miami +4|miami @ indiana|2.39%"
-    },
-    {
-      "toastId": "sharp_play_history_5_515_2026-12-07_14_37_56",
-      "capturedAt": "2026-12-07T23:56:23.073Z",
-      "alertTime": "2:37:56 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "515",
-      "market": "Game Moneyline",
-      "matchup": "Miami @ Indiana",
-      "away": "Miami",
-      "home": "Indiana",
-      "startText": "Dec 7, 2026, 4:10 PM PT",
-      "selection": "Miami +141",
-      "avgMove": "2.27%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+141",
-          "to": "+128"
-        },
-        {
-          "name": "Bet105",
-          "from": "+141",
-          "to": "+128"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+136",
-          "to": "+124"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%",
-      "coreId": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%"
-    },
-    {
-      "toastId": "sharp_play_history_4_229_2026-12-07_14_40_25",
-      "capturedAt": "2026-12-07T23:56:23.054Z",
-      "alertTime": "2:40:25 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "229",
-      "market": "Game Moneyline",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "Liberty -130",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-130",
-          "to": "-144"
-        },
-        {
-          "name": "Bet105",
-          "from": "-130",
-          "to": "-144"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-136",
-          "to": "-151"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%",
-      "coreId": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_3_229_2026-12-07_14_40_25",
-      "capturedAt": "2026-12-07T23:56:23.035Z",
-      "alertTime": "2:40:25 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "229",
-      "market": "Game Spread",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "Liberty -2.5",
-      "avgMove": "3.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -109",
-          "to": "-3 -105"
-        },
-        {
-          "name": "Caesars",
-          "from": "-2.5 -114",
-          "to": "-3.5 -103"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-2.5 -114",
-          "to": "-3 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%",
-      "coreId": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%"
-    },
-    {
-      "toastId": "sharp_play_history_2_533_2026-12-07_15_02_33",
-      "capturedAt": "2026-12-07T23:56:23.014Z",
-      "alertTime": "3:02:33 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "533",
-      "market": "Game Spread",
-      "matchup": "San Antonio @ Memphis",
-      "away": "San Antonio",
-      "home": "Memphis",
-      "startText": "Dec 8, 2026, 6:30 PM PT",
-      "selection": "San Antonio -7.5",
-      "avgMove": "2.41%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7.5 -113",
-          "to": "-8.5 -106"
-        },
-        {
-          "name": "ProphetX",
-          "from": "-7.5 -106",
-          "to": "-7.5 -119"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7.5 -118",
-          "to": "-7.5 -130"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%",
-      "coreId": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%"
-    },
-    {
-      "toastId": "sharp_play_history_1_207_2026-12-07_15_13_15",
-      "capturedAt": "2026-12-07T23:56:22.995Z",
-      "alertTime": "3:13:15 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "207",
-      "market": "Game Spread",
-      "matchup": "Texas Tech @ Miami Florida",
-      "away": "Texas Tech",
-      "home": "Miami Florida",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Texas Tech +6.5",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6.5 -102",
-          "to": "+6.5 -111"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+6.5 -102",
-          "to": "+6.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+6.5 -104",
-          "to": "+6.5 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%",
-      "coreId": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%"
-    },
-    {
-      "toastId": "sharp_play_history_0_892_2026-12-07_15_26_20",
-      "capturedAt": "2026-12-07T23:56:22.976Z",
-      "alertTime": "3:26:20 pm",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "892",
-      "market": "Game Spread",
-      "matchup": "Indiana @ Iowa",
-      "away": "Indiana",
-      "home": "Iowa",
-      "startText": "Dec 7, 2026, 4:00 PM PT",
-      "selection": "Iowa -2",
-      "avgMove": "2.23%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2 -106",
-          "to": "-2 -115"
-        },
-        {
-          "name": "Bet105",
-          "from": "-2 -105",
-          "to": "-2 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-2 -104",
-          "to": "-2 -115"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%",
-      "coreId": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%"
-    },
-    {
-      "toastId": "sharp_play_live_660_813_1796603308134_66696_message_popup",
-      "capturedAt": "2026-12-07T00:28:28.165Z",
-      "alertTime": "7:28:52 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "813",
-      "market": "Game Moneyline",
-      "matchup": "Vanderbilt @ California",
-      "away": "Vanderbilt",
-      "home": "California",
-      "startText": "Dec 6, 2026, 5:00 PM PT",
-      "selection": "Vanderbilt -424",
-      "avgMove": "11¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-450",
-          "to": "-461"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-424",
-          "to": "-436"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-464",
-          "to": "-475"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|813|game moneyline|vanderbilt -424|vanderbilt @ california|11¢",
-      "coreId": "college basketball|813|game moneyline|vanderbilt -424|vanderbilt @ california|11¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_66_1796602129886_52153_message_popup",
-      "capturedAt": "2026-12-07T00:08:49.920Z",
-      "alertTime": "7:09:14 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "66",
-      "market": "Game Moneyline",
-      "matchup": "Buffalo @ Seattle",
-      "away": "Buffalo",
-      "home": "Seattle",
-      "startText": "Dec 6, 2026, 5:07 PM PT",
-      "selection": "Seattle +138",
-      "avgMove": "11¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-164",
-          "to": "-153"
-        },
-        {
-          "name": "Bet105",
-          "from": "-165",
-          "to": "-154"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-172",
-          "to": "-160"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢",
-      "coreId": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_810_1796601765000_77074_message_popup",
-      "capturedAt": "2026-12-07T00:02:45.025Z",
-      "alertTime": "7:03:09 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "810",
-      "market": "Game Spread",
-      "matchup": "Tulsa @ Missouri State",
-      "away": "Tulsa",
-      "home": "Missouri State",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Missouri State +11.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5",
-          "to": "-11"
-        },
-        {
-          "name": "Bet105",
-          "from": "-11.5",
-          "to": "-11"
-        },
-        {
-          "name": "Bracco",
-          "from": "-11.5",
-          "to": "-11"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts",
-      "coreId": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_810_1796601761803_89709_message_popup",
-      "capturedAt": "2026-12-07T00:02:41.830Z",
-      "alertTime": "7:03:05 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "810",
-      "market": "Game Moneyline",
-      "matchup": "Tulsa @ Missouri State",
-      "away": "Tulsa",
-      "home": "Missouri State",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Missouri State +460",
-      "avgMove": "66¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-673",
-          "to": "-626"
-        },
-        {
-          "name": "Fanatics",
-          "from": "-800",
-          "to": "-750"
-        },
-        {
-          "name": "HardRock",
-          "from": "-1100",
-          "to": "-1000"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢",
-      "coreId": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_509_1796599962119_18329_message_popup",
-      "capturedAt": "2026-12-06T23:32:42.143Z",
-      "alertTime": "6:33:06 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "509",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Clippers @ Minnesota",
-      "away": "L.A. Clippers",
-      "home": "Minnesota",
-      "startText": "Dec 6, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +200",
-      "avgMove": "13¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-235",
-          "to": "-225"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-223",
-          "to": "-211"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-230",
-          "to": "-215"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-250",
-          "to": "-235"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|509|game moneyline|l.a. clippers +200|l.a. clippers @ minnesota|13¢",
-      "coreId": "nba|509|game moneyline|l.a. clippers +200|l.a. clippers @ minnesota|13¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_509_1796599852983_10780_message_popup",
-      "capturedAt": "2026-12-06T23:30:53.003Z",
-      "alertTime": "6:31:17 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "509",
-      "market": "Game Spread",
-      "matchup": "L.A. Clippers @ Minnesota",
-      "away": "L.A. Clippers",
-      "home": "Minnesota",
-      "startText": "Dec 6, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +6.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-6.5",
-          "to": "-6"
-        },
-        {
-          "name": "BetWar",
-          "from": "-6.5",
-          "to": "-6"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-6.5",
-          "to": "-6"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts",
-      "coreId": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_509_1796599848744_39294_message_popup",
-      "capturedAt": "2026-12-06T23:30:48.766Z",
-      "alertTime": "6:31:12 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "509",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Clippers @ Minnesota",
-      "away": "L.A. Clippers",
-      "home": "Minnesota",
-      "startText": "Dec 6, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +197",
-      "avgMove": "17¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-246",
-          "to": "-227"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-257",
-          "to": "-245"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-258",
-          "to": "-238"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|509|game moneyline|l.a. clippers +197|l.a. clippers @ minnesota|17¢",
-      "coreId": "nba|509|game moneyline|l.a. clippers +197|l.a. clippers @ minnesota|17¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_208_1796599459155_21895_message_popup",
-      "capturedAt": "2026-12-06T23:24:19.176Z",
-      "alertTime": "6:24:43 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "208",
-      "market": "Game Moneyline",
-      "matchup": "Texas Tech @ Miami Florida",
-      "away": "Texas Tech",
-      "home": "Miami Florida",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Miami Florida -242",
-      "avgMove": "10¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-242",
-          "to": "-252"
-        },
-        {
-          "name": "Bet105",
-          "from": "-242",
-          "to": "-252"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-254",
-          "to": "-264"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|208|game moneyline|miami florida -242|texas tech @ miami florida|10¢",
-      "coreId": "college football|208|game moneyline|miami florida -242|texas tech @ miami florida|10¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_205_1796598830453_95816_message_popup",
-      "capturedAt": "2026-12-06T23:13:50.472Z",
-      "alertTime": "6:14:14 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "205",
-      "market": "Game Moneyline",
-      "matchup": "Iowa @ Tennessee",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Iowa +200",
-      "avgMove": "10¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-237",
-          "to": "-227"
-        },
-        {
-          "name": "Bet105",
-          "from": "-237",
-          "to": "-227"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-249",
-          "to": "-238"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢",
-      "coreId": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_205_1796598830342_89326_message_popup",
-      "capturedAt": "2026-12-06T23:13:50.379Z",
-      "alertTime": "6:14:14 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "205",
-      "market": "Game Spread",
-      "matchup": "Iowa @ Tennessee",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Iowa +6.5",
-      "avgMove": "1 pt",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-6.5",
-          "to": "-5.5"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-6.5",
-          "to": "-5.5"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-6",
-          "to": "-5.5"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt",
-      "coreId": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_513_1796598205473_56743_message_popup",
-      "capturedAt": "2026-12-06T23:03:25.494Z",
-      "alertTime": "6:03:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "513",
-      "market": "Game Moneyline",
-      "matchup": "Sacramento @ Denver",
-      "away": "Sacramento",
-      "home": "Denver",
-      "startText": "Dec 6, 2026, 6:10 PM PT",
-      "selection": "Sacramento +667",
-      "avgMove": "14¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-925",
-          "to": "-912"
-        },
-        {
-          "name": "BetWar",
-          "from": "-925",
-          "to": "-912"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1016",
-          "to": "-1001"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|513|game moneyline|sacramento +667|sacramento @ denver|14¢",
-      "coreId": "nba|513|game moneyline|sacramento +667|sacramento @ denver|14¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_514_1796598179433_60405_message_popup",
-      "capturedAt": "2026-12-06T23:02:59.452Z",
-      "alertTime": "6:03:23 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "514",
-      "market": "Game Spread",
-      "matchup": "Sacramento @ Denver",
-      "away": "Sacramento",
-      "home": "Denver",
-      "startText": "Dec 6, 2026, 6:10 PM PT",
-      "selection": "Denver -14",
-      "avgMove": "1 pt",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14",
-          "to": "-15"
-        },
-        {
-          "name": "Bet105",
-          "from": "-14",
-          "to": "-15"
-        },
-        {
-          "name": "Bracco",
-          "from": "-14",
-          "to": "-14.5"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|514|game spread|denver -14|sacramento @ denver|1 pt",
-      "coreId": "nba|514|game spread|denver -14|sacramento @ denver|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_514_1796598170491_60773_message_popup",
-      "capturedAt": "2026-12-06T23:02:50.512Z",
-      "alertTime": "6:03:14 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "514",
-      "market": "Game Moneyline",
-      "matchup": "Sacramento @ Denver",
-      "away": "Sacramento",
-      "home": "Denver",
-      "startText": "Dec 6, 2026, 6:10 PM PT",
-      "selection": "Denver -918",
-      "avgMove": "55¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-842",
-          "to": "-883"
-        },
-        {
-          "name": "Kalshi",
-          "from": "-733",
-          "to": "-809"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-918",
-          "to": "-966"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢",
-      "coreId": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_506_1796597832985_9814_message_popup",
-      "capturedAt": "2026-12-06T22:57:13.004Z",
-      "alertTime": "5:57:37 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "506",
-      "market": "Game Spread",
-      "matchup": "Orlando @ Cleveland",
-      "away": "Orlando",
-      "home": "Cleveland",
-      "startText": "Dec 6, 2026, 3:10 PM PT",
-      "selection": "Cleveland -1",
-      "avgMove": "0.5 pts",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1",
-          "to": "-2"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-1",
-          "to": "-1.5"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1",
-          "to": "-1.5"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts",
-      "coreId": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_813_1796597704508_17771_message_popup",
-      "capturedAt": "2026-12-06T22:55:04.526Z",
-      "alertTime": "5:55:28 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "813",
-      "market": "Game Moneyline",
-      "matchup": "Vanderbilt @ California",
-      "away": "Vanderbilt",
-      "home": "California",
-      "startText": "Dec 6, 2026, 5:00 PM PT",
-      "selection": "Vanderbilt -435",
-      "avgMove": "12¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-438",
-          "to": "-449"
-        },
-        {
-          "name": "BetWar",
-          "from": "-435",
-          "to": "-449"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-452",
-          "to": "-463"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|813|game moneyline|vanderbilt -435|vanderbilt @ california|12¢",
-      "coreId": "college basketball|813|game moneyline|vanderbilt -435|vanderbilt @ california|12¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_812_1796597308993_78009_message_popup",
-      "capturedAt": "2026-12-06T22:48:29.016Z",
-      "alertTime": "5:48:53 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "812",
-      "market": "Game Moneyline",
-      "matchup": "NC State @ Tennessee",
-      "away": "NC State",
-      "home": "Tennessee",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Tennessee -203",
-      "avgMove": "20¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-203",
-          "to": "-223"
-        },
-        {
-          "name": "Bet105",
-          "from": "-203",
-          "to": "-223"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-207",
-          "to": "-228"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢",
-      "coreId": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_789_1796563365152_2648_message_popup",
-      "capturedAt": "2026-12-06T13:22:45.192Z",
-      "alertTime": "8:23:07 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "789",
-      "market": "Game Moneyline",
-      "matchup": "Siena @ Quinnipiac",
-      "away": "Siena",
-      "home": "Quinnipiac",
-      "startText": "Dec 6, 2026, 11:00 AM PT",
-      "selection": "Siena -156",
-      "avgMove": "3.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-169",
-          "to": "-194"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-172",
-          "to": "-198"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-156",
-          "to": "-178"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%",
-      "coreId": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_789_1796563364957_4622_message_popup",
-      "capturedAt": "2026-12-06T13:22:45.016Z",
-      "alertTime": "8:23:07 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "789",
-      "market": "Game Spread",
-      "matchup": "Siena @ Quinnipiac",
-      "away": "Siena",
-      "home": "Quinnipiac",
-      "startText": "Dec 6, 2026, 11:00 AM PT",
-      "selection": "Siena -3.5",
-      "avgMove": "3.7%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3.5 -109",
-          "to": "-4.5 -105"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-3.5 -110",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-3.5 -110",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-3.5 -106",
-          "to": "-4.5 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%",
-      "coreId": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%"
-    },
-    {
-      "toastId": "sharp_play_live_660_812_1796563033087_7474_message_popup",
-      "capturedAt": "2026-12-06T13:17:13.144Z",
-      "alertTime": "8:17:34 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "812",
-      "market": "Game Spread",
-      "matchup": "NC State @ Tennessee",
-      "away": "NC State",
-      "home": "Tennessee",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Tennessee -5",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5 +102",
-          "to": "-5 -108"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-5 -101",
-          "to": "-5 -110"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-5 +109",
-          "to": "-5 +100"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%",
-      "coreId": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_794_1796556715801_43571_message_popup",
-      "capturedAt": "2026-12-06T11:31:55.826Z",
-      "alertTime": "6:32:18 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "794",
-      "market": "Game Spread",
-      "matchup": "Little Rock @ Arkansas State",
-      "away": "Little Rock",
-      "home": "Arkansas State",
-      "startText": "Dec 6, 2026, 12:00 PM PT",
-      "selection": "Arkansas State -10",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-10.5 -106",
-          "to": "-11 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-10.5 -108",
-          "to": "-10.5 -125"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%",
-      "coreId": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%"
-    },
-    {
-      "toastId": "sharp_play_live_660_738_1796519219903_38568_message_popup",
-      "capturedAt": "2026-12-06T01:06:59.928Z",
-      "alertTime": "8:07:22 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "738",
-      "market": "Game Moneyline",
-      "matchup": "Weber State @ Southern Utah",
-      "away": "Weber State",
-      "home": "Southern Utah",
-      "startText": "Dec 5, 2026, 5:30 PM PT",
-      "selection": "Southern Utah -195",
-      "avgMove": "2.89%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-170",
-          "to": "-195"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-176",
-          "to": "-200"
-        },
-        {
-          "name": "Bet105",
-          "from": "-176",
-          "to": "-200"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|738|game moneyline|southern utah -195|weber state @ southern utah|2.89%",
-      "coreId": "college basketball|738|game moneyline|southern utah -195|weber state @ southern utah|2.89%"
-    },
-    {
-      "toastId": "sharp_play_live_660_738_1796519213694_378_message_popup",
-      "capturedAt": "2026-12-06T01:06:53.719Z",
-      "alertTime": "8:07:15 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "738",
-      "market": "Game Spread",
-      "matchup": "Weber State @ Southern Utah",
-      "away": "Weber State",
-      "home": "Southern Utah",
-      "startText": "Dec 5, 2026, 5:30 PM PT",
-      "selection": "Southern Utah -4",
-      "avgMove": "2.41%",
-      "booksHeading": "7 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -103",
-          "to": "-4.5 -109"
-        },
-        {
-          "name": "PerHead",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "YouWager",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "DS",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "PlayCR",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|738|game spread|southern utah -4|weber state @ southern utah|2.41%",
-      "coreId": "college basketball|738|game spread|southern utah -4|weber state @ southern utah|2.41%"
-    },
-    {
-      "toastId": "sharp_play_live_660_736_1796518487418_41158_message_popup",
-      "capturedAt": "2026-12-06T00:54:47.442Z",
-      "alertTime": "7:55:09 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "736",
-      "market": "Game Spread",
-      "matchup": "Southern Miss @ Oregon State",
-      "away": "Southern Miss",
-      "home": "Oregon State",
-      "startText": "Dec 5, 2026, 5:30 PM PT",
-      "selection": "Oregon State -17.5",
-      "avgMove": "2.04%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-17.5 -112",
-          "to": "-18 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-18 -110",
-          "to": "-18.5 -108"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-18 -110",
-          "to": "-18.5 -108"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|736|game spread|oregon state -17.5|southern miss @ oregon state|2.04%",
-      "coreId": "college basketball|736|game spread|oregon state -17.5|southern miss @ oregon state|2.04%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1796515321538_46077_message_popup",
-      "capturedAt": "2026-12-06T00:02:01.565Z",
-      "alertTime": "7:02:23 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Moneyline",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -250",
-      "avgMove": "3.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-198",
-          "to": "-229"
-        },
-        {
-          "name": "Fanatics",
-          "from": "-205",
-          "to": "-250"
-        },
-        {
-          "name": "STN Sports",
-          "from": "-190",
-          "to": "-220"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%",
-      "coreId": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_45_1796514751388_7287_message_popup",
-      "capturedAt": "2026-12-05T23:52:31.415Z",
-      "alertTime": "6:52:53 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "45",
-      "market": "Game Moneyline",
-      "matchup": "Colorado @ NY Rangers",
-      "away": "Colorado",
-      "home": "NY Rangers",
-      "startText": "Dec 5, 2026, 4:07 PM PT",
-      "selection": "Colorado -155",
-      "avgMove": "2.27%",
-      "booksHeading": "10 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-150",
-          "to": "-164"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "BetUS",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "LowVig",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "VSO247",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "DS",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "DSS",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "Tico",
-          "from": "-156",
-          "to": "-172"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%",
-      "coreId": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%"
-    },
-    {
-      "toastId": "sharp_play_live_660_720_1796514253570_50267_message_popup",
-      "capturedAt": "2026-12-05T23:44:13.597Z",
-      "alertTime": "6:44:35 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "720",
-      "market": "Game Moneyline",
-      "matchup": "South Dakota State @ Abilene Christian",
-      "away": "South Dakota State",
-      "home": "Abilene Christian",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Abilene Christian -132",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-120",
-          "to": "-132"
-        },
-        {
-          "name": "Bet105",
-          "from": "-120",
-          "to": "-132"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-122",
-          "to": "-134"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|720|game moneyline|abilene christian -132|south dakota state @ abilene christian|2.24%",
-      "coreId": "college basketball|720|game moneyline|abilene christian -132|south dakota state @ abilene christian|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1796513741926_14284_message_popup",
-      "capturedAt": "2026-12-05T23:35:41.948Z",
-      "alertTime": "6:36:04 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Moneyline",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -232",
-      "avgMove": "2.25%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-210",
-          "to": "-235"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-209",
-          "to": "-232"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-213",
-          "to": "-238"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%",
-      "coreId": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1796513741822_91104_message_popup",
-      "capturedAt": "2026-12-05T23:35:41.846Z",
-      "alertTime": "6:36:04 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -4.5",
-      "avgMove": "2.57%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4.5 -112",
-          "to": "-5 -112"
-        },
-        {
-          "name": "BetWar",
-          "from": "-4.5 -108",
-          "to": "-5 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4.5 -114",
-          "to": "-4.5 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|718|game spread|wichita state -4.5|boise state @ wichita state|2.57%",
-      "coreId": "college basketball|718|game spread|wichita state -4.5|boise state @ wichita state|2.57%"
-    },
-    {
-      "toastId": "sharp_play_live_660_714_1796511510213_82765_message_popup",
-      "capturedAt": "2026-12-05T22:58:30.233Z",
-      "alertTime": "5:58:52 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "714",
-      "market": "Game Spread",
-      "matchup": "UMKC @ Duquesne",
-      "away": "UMKC",
-      "home": "Duquesne",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Duquesne -10",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -104",
-          "to": "-10 -113"
-        },
-        {
-          "name": "BetWar",
-          "from": "-10 -102",
-          "to": "-10 -113"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-10 +104",
-          "to": "-10 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%",
-      "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_713_1796508173846_65982_message_popup",
-      "capturedAt": "2026-12-05T22:02:53.881Z",
-      "alertTime": "5:03:15 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "713",
-      "market": "Game Spread",
-      "matchup": "UMKC @ Duquesne",
-      "away": "UMKC",
-      "home": "Duquesne",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "UMKC +10.5",
-      "avgMove": "2.54%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -115",
-          "to": "+9.5 -108"
-        },
-        {
-          "name": "VSO247",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
-        },
-        {
-          "name": "IAS",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%",
-      "coreId": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%"
-    },
-    {
-      "toastId": "sharp_play_live_660_697_1796508134391_66071_message_popup",
-      "capturedAt": "2026-12-05T22:02:14.424Z",
-      "alertTime": "5:02:36 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "697",
-      "market": "Game Spread",
-      "matchup": "Idaho @ Portland State",
-      "away": "Idaho",
-      "home": "Portland State",
-      "startText": "Dec 5, 2026, 2:00 PM PT",
-      "selection": "Idaho +7.5",
-      "avgMove": "2.34%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7.5 -114",
-          "to": "+7 -113"
-        },
-        {
-          "name": "Fanatics",
-          "from": "+8.5 -125",
-          "to": "+7.5 -120"
-        },
-        {
-          "name": "Polymarket",
-          "from": "+7.5 -108",
-          "to": "+7.5 -133"
-        },
-        {
-          "name": "JConsensusUS",
-          "from": "+8.5 -125",
-          "to": "+7.5 -115"
-        },
-        {
-          "name": "STN Sports",
-          "from": "+7.5 -108",
-          "to": "+7.5 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%",
-      "coreId": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%"
-    },
-    {
-      "toastId": "sharp_play_live_660_714_1796507572824_52166_message_popup",
-      "capturedAt": "2026-12-05T21:52:52.864Z",
-      "alertTime": "4:53:15 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "714",
-      "market": "Game Spread",
-      "matchup": "UMKC @ Duquesne",
-      "away": "UMKC",
-      "home": "Duquesne",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Duquesne -10",
-      "avgMove": "2.47%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -111",
-          "to": "-11 -103"
-        },
-        {
-          "name": "BetUS",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%",
-      "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%"
-    },
-    {
-      "toastId": "sharp_play_live_660_308915_1796486197072_51550_message_popup",
-      "capturedAt": "2026-12-05T15:56:37.099Z",
-      "alertTime": "10:56:58 AM",
-      "profile": "DEFAULT",
-      "sport": "FCS",
-      "gameNum": "308915",
-      "market": "Game Spread",
-      "matchup": "Lehigh @ Stephen F. Austin",
-      "away": "Lehigh",
-      "home": "Stephen F. Austin",
-      "startText": "Dec 5, 2026, 11:00 AM PT",
-      "selection": "Lehigh +17.5",
-      "avgMove": "3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "+17.5 -106",
-          "to": "+17.5 -116"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+17.5 -115",
-          "to": "+17.5 -141"
-        },
-        {
-          "name": "Fanduel",
-          "from": "+17.5 -105",
-          "to": "+17.5 -115"
-        }
-      ],
-      "league": "92",
-      "source": "toast",
-      "id": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%",
-      "coreId": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%"
-    },
-    {
-      "toastId": "sharp_play_live_660_645_1796485298779_71303_message_popup",
-      "capturedAt": "2026-12-05T15:41:38.805Z",
-      "alertTime": "10:41:59 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "645",
-      "market": "Game Spread",
-      "matchup": "Nebraska Omaha @ Lindenwood",
-      "away": "Nebraska Omaha",
-      "home": "Lindenwood",
-      "startText": "Dec 5, 2026, 11:00 AM PT",
-      "selection": "Nebraska Omaha -1",
-      "avgMove": "2.58%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1.5 -104",
-          "to": "-1.5 -116"
-        },
-        {
-          "name": "BetSTS",
-          "from": "0 -110",
-          "to": "-1.5 -110"
-        },
-        {
-          "name": "4caster",
-          "from": "-1 +101",
-          "to": "-1.5 -101"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%",
-      "coreId": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%"
-    },
-    {
-      "toastId": "sharp_play_live_660_658_1796485093966_3956_message_popup",
-      "capturedAt": "2026-12-05T15:38:13.992Z",
-      "alertTime": "10:38:32 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "658",
-      "market": "Game Spread",
-      "matchup": "Drake @ Michigan State",
-      "away": "Drake",
-      "home": "Michigan State",
-      "startText": "Dec 5, 2026, 11:30 AM PT",
-      "selection": "Michigan State -23",
-      "avgMove": "3.5%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-23 -115",
-          "to": "-24 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23 -111",
-          "to": "-24 -107"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-23 -110",
-          "to": "-24 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%",
-      "coreId": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%"
-    },
-    {
-      "toastId": "sharp_play_live_660_727_1796485022155_35799_message_popup",
-      "capturedAt": "2026-12-05T15:37:02.187Z",
-      "alertTime": "10:37:23 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "727",
-      "market": "Game Spread",
-      "matchup": "Purdue @ Iowa State",
-      "away": "Purdue",
-      "home": "Iowa State",
-      "startText": "Dec 5, 2026, 5:00 PM PT",
-      "selection": "Purdue +9.5",
-      "avgMove": "3.42%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+9.5 -105",
-          "to": "+9 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+9.5 -106",
-          "to": "+9 -111"
-        },
-        {
-          "name": "Caesars",
-          "from": "+9.5 -110",
-          "to": "+9 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%",
-      "coreId": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_728_1796484463044_62021_message_popup",
-      "capturedAt": "2026-12-05T15:27:43.076Z",
-      "alertTime": "10:28:03 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "728",
-      "market": "Game Spread",
-      "matchup": "Purdue @ Iowa State",
-      "away": "Purdue",
-      "home": "Iowa State",
-      "startText": "Dec 5, 2026, 5:00 PM PT",
-      "selection": "Iowa State -8.5",
-      "avgMove": "2.81%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-8.5 -110",
-          "to": "-9 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-8.5 -109",
-          "to": "-9 -111"
-        },
-        {
-          "name": "WPH",
-          "from": "-8.5 -110",
-          "to": "-9 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|728|game spread|iowa state -8.5|purdue @ iowa state|2.81%",
-      "coreId": "college basketball|728|game spread|iowa state -8.5|purdue @ iowa state|2.81%"
-    },
-    {
-      "toastId": "sharp_play_live_660_717_1796484174496_46444_message_popup",
-      "capturedAt": "2026-12-05T15:22:54.517Z",
-      "alertTime": "10:23:15 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "717",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Boise State +5",
-      "avgMove": "2.34%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4.5 -104",
-          "to": "+4.5 -116"
-        },
-        {
-          "name": "Caesars",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%",
-      "coreId": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%"
-    },
-    {
-      "id": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
-      "coreId": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
-      "toastId": "sharp_play_live_660_616_1796482082614_28789_message_popup",
-      "capturedAt": "2026-12-05T14:48:02.639Z",
-      "alertTime": "9:48:23 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "616",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Kentucky",
-      "away": "Appalachian State",
-      "home": "Kentucky",
-      "startText": "Dec 5, 2026, 10:00 AM PT",
-      "selection": "Kentucky -17",
-      "avgMove": "2.49%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-17 -113",
-          "to": "-18 -105"
-        },
-        {
-          "name": "Caesars",
-          "from": "-17 -110",
-          "to": "-17.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-17 -110",
-          "to": "-17.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
-      "coreId": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
-      "toastId": "sharp_play_live_660_711_1796482020881_57341_message_popup",
-      "capturedAt": "2026-12-05T14:47:00.905Z",
-      "alertTime": "9:47:21 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "711",
-      "market": "Game Spread",
-      "matchup": "Montana @ Utah State",
-      "away": "Montana",
-      "home": "Utah State",
-      "startText": "Dec 5, 2026, 3:30 PM PT",
-      "selection": "Montana +25.5",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+25.5 -111",
-          "to": "+24.5 -107"
-        },
-        {
-          "name": "WPH",
-          "from": "+25.5 -110",
-          "to": "+25 -110"
-        },
-        {
-          "name": "4caster",
-          "from": "+25.5 +102",
-          "to": "+25.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
-      "coreId": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
-      "toastId": "sharp_play_live_660_718_1796481517156_35727_message_popup",
-      "capturedAt": "2026-12-05T14:38:37.179Z",
-      "alertTime": "9:38:58 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -5.5",
-      "avgMove": "3.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-5.5 +112",
-          "to": "-5.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -111",
-          "to": "-4.5 -112"
-        },
-        {
-          "name": "Caesars",
-          "from": "-4 -110",
-          "to": "-4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
-      "coreId": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
-      "toastId": "sharp_play_live_660_601_1796481379668_50619_message_popup",
-      "capturedAt": "2026-12-05T14:36:19.697Z",
-      "alertTime": "9:36:38 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "601",
-      "market": "Game Spread",
-      "matchup": "Memphis @ Baylor",
-      "away": "Memphis",
-      "home": "Baylor",
-      "startText": "Dec 5, 2026, 9:00 AM PT",
-      "selection": "Memphis +10.5",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+10.5 -110",
-          "to": "+10 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -106",
-          "to": "+10 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
+      "reason": "Tix 76% + $ 74% on fav",
+      "result": "L",
+      "profit": -1.0,
+      "awayScore": 3.0,
+      "homeScore": 6.0,
+      "gradedAt": "2026-12-10T05:53:24.150794Z",
+      "gradeSource": "espn",
+      "gradeDetail": "Final",
+      "espnEventId": "401892893",
+      "espnAway": "San Jose Sharks",
+      "espnHome": "Los Angeles Kings"
     }
   ]
 }
