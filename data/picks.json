@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:43:04.768Z",
+  "updatedAt": "2026-12-10T22:44:01.897Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41363,6 +41363,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_223_1796942638611_21661_message_popup",
+      "capturedAt": "2026-12-10T22:43:58.631Z",
+      "alertTime": "5:44:30 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "223",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ Jacksonville State",
+      "away": "UL Lafayette",
+      "home": "Jacksonville State",
+      "startText": "Dec 23, 2026, 11:00 AM PT",
+      "selection": "UL Lafayette +1",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1 -111",
+          "to": "-1 -109"
+        },
+        {
+          "name": "WPH",
+          "from": "+1 -111",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1 -113",
+          "to": "-1 -111"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|223|game spread|ul lafayette +1|ul lafayette @ jacksonville state|2.24%",
+      "coreId": "college football|223|game spread|ul lafayette +1|ul lafayette @ jacksonville state|2.24%"
+    },
+    {
+      "toastId": "sharp_play_live_660_223_1796942637144_61904_message_popup",
+      "capturedAt": "2026-12-10T22:43:57.167Z",
+      "alertTime": "5:44:28 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "223",
+      "market": "Game Moneyline",
+      "matchup": "UL Lafayette @ Jacksonville State",
+      "away": "UL Lafayette",
+      "home": "Jacksonville State",
+      "startText": "Dec 23, 2026, 11:00 AM PT",
+      "selection": "UL Lafayette +105",
+      "avgMove": "2.19%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+100",
+          "to": "-109"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-104",
+          "to": "-114"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+105",
+          "to": "-104"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|223|game moneyline|ul lafayette +105|ul lafayette @ jacksonville state|2.19%",
+      "coreId": "college football|223|game moneyline|ul lafayette +105|ul lafayette @ jacksonville state|2.19%"
+    },
     {
       "toastId": "sharp_play_live_660_715_1796925614128_46376_message_popup",
       "capturedAt": "2026-12-10T18:00:14.153Z",
