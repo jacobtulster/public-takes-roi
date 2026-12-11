@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:23:12.622Z",
+  "updatedAt": "2026-12-11T23:24:22.626Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42390,6 +42390,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_525_1797031458838_73364_message_popup",
+      "capturedAt": "2026-12-11T23:24:18.872Z",
+      "alertTime": "6:24:52 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "525",
+      "market": "Game Moneyline",
+      "matchup": "Atlanta @ Portland",
+      "away": "Atlanta",
+      "home": "Portland",
+      "startText": "Dec 12, 2026, 7:10 PM PT",
+      "selection": "Atlanta +130",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+122",
+          "to": "+112"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+118",
+          "to": "+108"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+130",
+          "to": "+119"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%",
+      "coreId": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%"
+    },
+    {
       "toastId": "sharp_play_live_660_895_1797027426507_69647_message_popup",
       "capturedAt": "2026-12-11T22:17:06.544Z",
       "alertTime": "5:17:39 PM",
@@ -45451,43 +45488,6 @@
       "source": "toast",
       "id": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%",
       "coreId": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%"
-    },
-    {
-      "toastId": "sharp_play_live_660_658_1796485093966_3956_message_popup",
-      "capturedAt": "2026-12-05T15:38:13.992Z",
-      "alertTime": "10:38:32 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "658",
-      "market": "Game Spread",
-      "matchup": "Drake @ Michigan State",
-      "away": "Drake",
-      "home": "Michigan State",
-      "startText": "Dec 5, 2026, 11:30 AM PT",
-      "selection": "Michigan State -23",
-      "avgMove": "3.5%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-23 -115",
-          "to": "-24 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23 -111",
-          "to": "-24 -107"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-23 -110",
-          "to": "-24 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%",
-      "coreId": "college basketball|658|game spread|michigan state -23|drake @ michigan state|3.5%"
     }
   ]
 }
