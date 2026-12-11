@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:10:27.072Z",
+  "updatedAt": "2026-12-11T21:15:30.210Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41856,9 +41856,9 @@
       "market": "spread",
       "line": 11,
       "price": -104,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 79,
-      "reason": "Tix 92% + $ 79% on fav",
+      "reason": "Tix 91% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-11T21:06:44.787Z"
     },
     {
@@ -41880,9 +41880,9 @@
       "market": "ml",
       "line": 519,
       "price": 519,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 79,
-      "reason": "Tix 92% + $ 79% on fav",
+      "reason": "Tix 91% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-11T21:06:44.788Z"
     },
     {
@@ -41905,8 +41905,9 @@
       "line": 2,
       "price": -113,
       "tixFav": 90,
-      "monFav": 96,
-      "reason": "Tix 90% + $ 96% on fav"
+      "monFav": 97,
+      "reason": "Tix 90% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-11T21:14:28.809Z"
     },
     {
       "pickKey": "m|887|tennessee_at_purdue|DOG|home|ml",
@@ -41928,8 +41929,9 @@
       "line": 107,
       "price": 107,
       "tixFav": 90,
-      "monFav": 96,
-      "reason": "Tix 90% + $ 96% on fav"
+      "monFav": 97,
+      "reason": "Tix 90% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-11T21:14:28.811Z"
     },
     {
       "pickKey": "m|889|grand_canyon_at_memphis|DOG|away|spread",
@@ -41950,9 +41952,10 @@
       "market": "spread",
       "line": 2,
       "price": -108,
-      "tixFav": 75,
-      "monFav": 87,
-      "reason": "Tix 75% + $ 87% on fav"
+      "tixFav": 76,
+      "monFav": 88,
+      "reason": "Tix 76% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-11T21:14:28.814Z"
     },
     {
       "pickKey": "m|889|grand_canyon_at_memphis|DOG|away|ml",
@@ -41973,9 +41976,10 @@
       "market": "ml",
       "line": 114,
       "price": 114,
-      "tixFav": 75,
-      "monFav": 87,
-      "reason": "Tix 75% + $ 87% on fav"
+      "tixFav": 76,
+      "monFav": 88,
+      "reason": "Tix 76% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-11T21:14:28.815Z"
     },
     {
       "pickKey": "m|49|ny_islanders_at_carolina|DOG|away|ml",
@@ -42026,6 +42030,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_888_1797023428277_88794_message_popup",
+      "capturedAt": "2026-12-11T21:10:28.308Z",
+      "alertTime": "4:11:01 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "888",
+      "market": "Game Moneyline",
+      "matchup": "Tennessee @ Purdue",
+      "away": "Tennessee",
+      "home": "Purdue",
+      "startText": "Dec 11, 2026, 5:00 PM PT",
+      "selection": "Purdue +129",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+140",
+          "to": "+126"
+        },
+        {
+          "name": "Bet105",
+          "from": "+140",
+          "to": "+126"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+137",
+          "to": "+123"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%",
+      "coreId": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%"
+    },
     {
       "toastId": "sharp_play_live_660_888_1797023422133_78394_message_popup",
       "capturedAt": "2026-12-11T21:10:22.162Z",
@@ -45079,43 +45120,6 @@
           "name": "4caster",
           "from": "+25.5 +102",
           "to": "+25.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
-      "coreId": "college basketball|718|game spread|wichita state -5.5|boise state @ wichita state|3.17%",
-      "toastId": "sharp_play_live_660_718_1796481517156_35727_message_popup",
-      "capturedAt": "2026-12-05T14:38:37.179Z",
-      "alertTime": "9:38:58 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -5.5",
-      "avgMove": "3.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-5.5 +112",
-          "to": "-5.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -111",
-          "to": "-4.5 -112"
-        },
-        {
-          "name": "Caesars",
-          "from": "-4 -110",
-          "to": "-4.5 -110"
         }
       ],
       "league": "4",
