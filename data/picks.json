@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:56:39.534Z",
+  "updatedAt": "2026-12-11T00:00:37.707Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -40493,8 +40493,8 @@
       "line": -4.5,
       "price": -102,
       "tixFav": 33,
-      "monFav": 24,
-      "reason": "Tix 33% + $ 24% on fav (<50)",
+      "monFav": 23,
+      "reason": "Tix 33% + $ 23% on fav (<50)",
       "leanUpdatedAt": "2026-12-10T16:39:56.255Z"
     },
     {
@@ -40517,8 +40517,8 @@
       "line": -214,
       "price": -214,
       "tixFav": 33,
-      "monFav": 24,
-      "reason": "Tix 33% + $ 24% on fav (<50)",
+      "monFav": 23,
+      "reason": "Tix 33% + $ 23% on fav (<50)",
       "leanUpdatedAt": "2026-12-10T16:39:56.256Z"
     },
     {
@@ -40541,8 +40541,8 @@
       "line": 8,
       "price": -105,
       "tixFav": 86,
-      "monFav": 72,
-      "reason": "Tix 86% + $ 72% on fav",
+      "monFav": 73,
+      "reason": "Tix 86% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-10T16:32:40.125Z"
     },
     {
@@ -40565,8 +40565,8 @@
       "line": 257,
       "price": 257,
       "tixFav": 86,
-      "monFav": 72,
-      "reason": "Tix 86% + $ 72% on fav",
+      "monFav": 73,
+      "reason": "Tix 86% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-10T16:32:40.127Z"
     },
     {
@@ -40925,8 +40925,8 @@
       "line": 1.5,
       "price": -132,
       "tixFav": 93,
-      "monFav": 92,
-      "reason": "Tix 93% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 93% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-10T16:33:10.149Z"
     },
     {
@@ -40949,8 +40949,8 @@
       "line": 153,
       "price": 153,
       "tixFav": 89,
-      "monFav": 85,
-      "reason": "Tix 89% + $ 85% on fav",
+      "monFav": 89,
+      "reason": "Tix 89% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-10T16:51:04.142Z"
     },
     {
@@ -41021,8 +41021,8 @@
       "line": 1.5,
       "price": -106,
       "tixFav": 97,
-      "monFav": 99,
-      "reason": "Tix 97% + $ 99% on fav",
+      "monFav": 98,
+      "reason": "Tix 97% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-10T17:27:27.344Z"
     },
     {
@@ -41164,9 +41164,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -144,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 87,
-      "reason": "Tix 82% + $ 87% on fav",
+      "reason": "Tix 83% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-10T21:38:43.825Z"
     },
     {
@@ -41285,8 +41285,8 @@
       "line": -162,
       "price": -162,
       "tixFav": 35,
-      "monFav": 30,
-      "reason": "Tix 35% + $ 30% on fav (<50)",
+      "monFav": 28,
+      "reason": "Tix 35% + $ 28% on fav (<50)",
       "leanUpdatedAt": "2026-12-10T21:51:57.381Z"
     },
     {
@@ -41309,8 +41309,8 @@
       "line": 113,
       "price": 113,
       "tixFav": 87,
-      "monFav": 94,
-      "reason": "Tix 87% + $ 94% on fav",
+      "monFav": 91,
+      "reason": "Tix 87% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-10T22:00:45.384Z"
     },
     {
@@ -41381,8 +41381,55 @@
       "line": 1.5,
       "price": -142,
       "tixFav": 88,
-      "monFav": 97,
-      "reason": "Tix 88% + $ 97% on fav"
+      "monFav": 98,
+      "reason": "Tix 88% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-10T23:59:26.772Z"
+    },
+    {
+      "pickKey": "m|539|new_york_at_charlotte|DOG|home|spread",
+      "matchupId": "539|new_york_at_charlotte|DOG|home|spread",
+      "loggedAt": "2026-12-10T23:59:06.752Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 10th",
+      "away": "New York",
+      "home": "Charlotte",
+      "kick": "19:10",
+      "startAt": "2026-12-11T00:10:00.000Z",
+      "gameNumber": 539,
+      "takeRole": "DOG",
+      "takeTeam": "Charlotte",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -108,
+      "tixFav": 80,
+      "monFav": 85,
+      "reason": "Tix 80% + $ 85% on fav"
+    },
+    {
+      "pickKey": "m|539|new_york_at_charlotte|DOG|home|ml",
+      "matchupId": "539|new_york_at_charlotte|DOG|home|ml",
+      "loggedAt": "2026-12-10T23:59:06.753Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 10th",
+      "away": "New York",
+      "home": "Charlotte",
+      "kick": "19:10",
+      "startAt": "2026-12-11T00:10:00.000Z",
+      "gameNumber": 539,
+      "takeRole": "DOG",
+      "takeTeam": "Charlotte",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 147,
+      "price": 147,
+      "tixFav": 80,
+      "monFav": 85,
+      "reason": "Tix 80% + $ 85% on fav"
     }
   ],
   "sharpPlays": [
