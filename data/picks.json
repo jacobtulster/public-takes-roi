@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:27:59.033Z",
+  "updatedAt": "2026-12-11T21:31:47.647Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42034,6 +42034,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_236_1797024703758_99767_message_popup",
+      "capturedAt": "2026-12-11T21:31:43.782Z",
+      "alertTime": "4:32:17 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "236",
+      "market": "Game Moneyline",
+      "matchup": "Virginia @ Northwestern",
+      "away": "Virginia",
+      "home": "Northwestern",
+      "startText": "Dec 26, 2026, 9:00 AM PT",
+      "selection": "Northwestern -118",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-108",
+          "to": "-118"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-108",
+          "to": "-118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-113",
+          "to": "-124"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%",
+      "coreId": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%"
+    },
+    {
+      "toastId": "sharp_play_live_660_236_1797024703675_26350_message_popup",
+      "capturedAt": "2026-12-11T21:31:43.698Z",
+      "alertTime": "4:32:17 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "236",
+      "market": "Game Spread",
+      "matchup": "Virginia @ Northwestern",
+      "away": "Virginia",
+      "home": "Northwestern",
+      "startText": "Dec 26, 2026, 9:00 AM PT",
+      "selection": "Northwestern -1",
+      "avgMove": "2.19%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -102",
+          "to": "-1 -112"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-1 -102",
+          "to": "-1 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 -104",
+          "to": "-1 -114"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|236|game spread|northwestern -1|virginia @ northwestern|2.19%",
+      "coreId": "college football|236|game spread|northwestern -1|virginia @ northwestern|2.19%"
+    },
+    {
       "toastId": "sharp_play_live_660_265_1797024475732_88224_message_popup",
       "capturedAt": "2026-12-11T21:27:55.751Z",
       "alertTime": "4:28:29 PM",
@@ -45053,80 +45127,6 @@
       "source": "toast",
       "id": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%",
       "coreId": "college basketball|727|game spread|purdue +9.5|purdue @ iowa state|3.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_728_1796484463044_62021_message_popup",
-      "capturedAt": "2026-12-05T15:27:43.076Z",
-      "alertTime": "10:28:03 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "728",
-      "market": "Game Spread",
-      "matchup": "Purdue @ Iowa State",
-      "away": "Purdue",
-      "home": "Iowa State",
-      "startText": "Dec 5, 2026, 5:00 PM PT",
-      "selection": "Iowa State -8.5",
-      "avgMove": "2.81%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-8.5 -110",
-          "to": "-9 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-8.5 -109",
-          "to": "-9 -111"
-        },
-        {
-          "name": "WPH",
-          "from": "-8.5 -110",
-          "to": "-9 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|728|game spread|iowa state -8.5|purdue @ iowa state|2.81%",
-      "coreId": "college basketball|728|game spread|iowa state -8.5|purdue @ iowa state|2.81%"
-    },
-    {
-      "toastId": "sharp_play_live_660_717_1796484174496_46444_message_popup",
-      "capturedAt": "2026-12-05T15:22:54.517Z",
-      "alertTime": "10:23:15 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "717",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Boise State +5",
-      "avgMove": "2.34%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4.5 -104",
-          "to": "+4.5 -116"
-        },
-        {
-          "name": "Caesars",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%",
-      "coreId": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%"
     }
   ]
 }
