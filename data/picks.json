@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:23:15.785Z",
+  "updatedAt": "2026-12-11T21:27:59.033Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41810,9 +41810,9 @@
       "market": "spread",
       "line": -2,
       "price": -104,
-      "tixFav": 31,
-      "monFav": 40,
-      "reason": "Tix 31% + $ 40% on fav (<50)",
+      "tixFav": 30,
+      "monFav": 41,
+      "reason": "Tix 30% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-11T21:19:06.769Z"
     },
     {
@@ -41834,9 +41834,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 31,
-      "monFav": 40,
-      "reason": "Tix 31% + $ 40% on fav (<50)",
+      "tixFav": 30,
+      "monFav": 41,
+      "reason": "Tix 30% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-11T21:19:06.770Z"
     },
     {
@@ -42002,9 +42002,9 @@
       "market": "ml",
       "line": 326,
       "price": 326,
-      "tixFav": 94,
-      "monFav": 79,
-      "reason": "Tix 94% + $ 79% on fav",
+      "tixFav": 95,
+      "monFav": 83,
+      "reason": "Tix 95% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-11T21:04:06.780Z"
     },
     {
@@ -42026,13 +42026,87 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 33,
-      "monFav": 30,
-      "reason": "Tix 33% + $ 30% on fav (<50)",
+      "tixFav": 34,
+      "monFav": 40,
+      "reason": "Tix 34% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-11T21:19:26.815Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_265_1797024475732_88224_message_popup",
+      "capturedAt": "2026-12-11T21:27:55.751Z",
+      "alertTime": "4:28:29 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "265",
+      "market": "Game Moneyline",
+      "matchup": "USC @ Mississippi",
+      "away": "USC",
+      "home": "Mississippi",
+      "startText": "Dec 31, 2026, 12:45 PM PT",
+      "selection": "USC -101",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-106",
+          "to": "-116"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-111",
+          "to": "-121"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-101",
+          "to": "-110"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|265|game moneyline|usc -101|usc @ mississippi|2.12%",
+      "coreId": "college football|265|game moneyline|usc -101|usc @ mississippi|2.12%"
+    },
+    {
+      "toastId": "sharp_play_live_660_265_1797024475656_98966_message_popup",
+      "capturedAt": "2026-12-11T21:27:55.678Z",
+      "alertTime": "4:28:29 PM",
+      "profile": "DEFAULT",
+      "sport": "College Football",
+      "gameNum": "265",
+      "market": "Game Spread",
+      "matchup": "USC @ Mississippi",
+      "away": "USC",
+      "home": "Mississippi",
+      "startText": "Dec 31, 2026, 12:45 PM PT",
+      "selection": "USC +1",
+      "avgMove": "2.03%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -101",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+1 -116",
+          "to": "+1 -126"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+1 -105",
+          "to": "+1 -114"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "college football|265|game spread|usc +1|usc @ mississippi|2.03%",
+      "coreId": "college football|265|game spread|usc +1|usc @ mississippi|2.03%"
+    },
     {
       "toastId": "sharp_play_live_660_888_1797023428277_88794_message_popup",
       "capturedAt": "2026-12-11T21:10:28.308Z",
@@ -45053,80 +45127,6 @@
       "source": "toast",
       "id": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%",
       "coreId": "college basketball|717|game spread|boise state +5|boise state @ wichita state|2.34%"
-    },
-    {
-      "id": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
-      "coreId": "college basketball|616|game spread|kentucky -17|appalachian state @ kentucky|2.49%",
-      "toastId": "sharp_play_live_660_616_1796482082614_28789_message_popup",
-      "capturedAt": "2026-12-05T14:48:02.639Z",
-      "alertTime": "9:48:23 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "616",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Kentucky",
-      "away": "Appalachian State",
-      "home": "Kentucky",
-      "startText": "Dec 5, 2026, 10:00 AM PT",
-      "selection": "Kentucky -17",
-      "avgMove": "2.49%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-17 -113",
-          "to": "-18 -105"
-        },
-        {
-          "name": "Caesars",
-          "from": "-17 -110",
-          "to": "-17.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-17 -110",
-          "to": "-17.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
-      "coreId": "college basketball|711|game spread|montana +25.5|montana @ utah state|3.1%",
-      "toastId": "sharp_play_live_660_711_1796482020881_57341_message_popup",
-      "capturedAt": "2026-12-05T14:47:00.905Z",
-      "alertTime": "9:47:21 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "711",
-      "market": "Game Spread",
-      "matchup": "Montana @ Utah State",
-      "away": "Montana",
-      "home": "Utah State",
-      "startText": "Dec 5, 2026, 3:30 PM PT",
-      "selection": "Montana +25.5",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+25.5 -111",
-          "to": "+24.5 -107"
-        },
-        {
-          "name": "WPH",
-          "from": "+25.5 -110",
-          "to": "+25 -110"
-        },
-        {
-          "name": "4caster",
-          "from": "+25.5 +102",
-          "to": "+25.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
     }
   ]
 }
