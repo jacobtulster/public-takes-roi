@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:54:06.523Z",
+  "updatedAt": "2026-12-11T21:56:16.855Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -41907,8 +41907,8 @@
       "line": 2,
       "price": -113,
       "tixFav": 90,
-      "monFav": 97,
-      "reason": "Tix 90% + $ 97% on fav",
+      "monFav": 98,
+      "reason": "Tix 90% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-11T21:14:28.809Z"
     },
     {
@@ -41931,8 +41931,8 @@
       "line": 107,
       "price": 107,
       "tixFav": 90,
-      "monFav": 97,
-      "reason": "Tix 90% + $ 97% on fav",
+      "monFav": 98,
+      "reason": "Tix 90% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-11T21:14:28.811Z"
     },
     {
@@ -42030,6 +42030,52 @@
       "monFav": 11,
       "reason": "Tix 37% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-11T21:19:26.815Z"
+    },
+    {
+      "pickKey": "m|895|northern_iowa_at_uc_irvine|DOG|away|spread",
+      "matchupId": "895|northern_iowa_at_uc_irvine|DOG|away|spread",
+      "loggedAt": "2026-12-11T21:55:15.732Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 11th",
+      "away": "Northern Iowa",
+      "home": "UC Irvine",
+      "kick": "22:00",
+      "startAt": "2026-12-12T03:00:00.000Z",
+      "gameNumber": 895,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Iowa",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11.5,
+      "price": -109,
+      "tixFav": 70,
+      "monFav": 97,
+      "reason": "Tix 70% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|895|northern_iowa_at_uc_irvine|DOG|away|ml",
+      "matchupId": "895|northern_iowa_at_uc_irvine|DOG|away|ml",
+      "loggedAt": "2026-12-11T21:55:15.733Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 11th",
+      "away": "Northern Iowa",
+      "home": "UC Irvine",
+      "kick": "22:00",
+      "startAt": "2026-12-12T03:00:00.000Z",
+      "gameNumber": 895,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Iowa",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 508,
+      "price": 508,
+      "tixFav": 70,
+      "monFav": 97,
+      "reason": "Tix 70% + $ 97% on fav"
     }
   ],
   "sharpPlays": [
