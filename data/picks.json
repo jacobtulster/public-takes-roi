@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:07:45.532Z",
+  "updatedAt": "2026-12-11T21:10:27.072Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42027,6 +42027,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_888_1797023422133_78394_message_popup",
+      "capturedAt": "2026-12-11T21:10:22.162Z",
+      "alertTime": "4:10:55 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "888",
+      "market": "Game Spread",
+      "matchup": "Tennessee @ Purdue",
+      "away": "Tennessee",
+      "home": "Purdue",
+      "startText": "Dec 11, 2026, 5:00 PM PT",
+      "selection": "Purdue +2.5",
+      "avgMove": "2.85%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+3 -104",
+          "to": "+3 -118"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+2.5 +104",
+          "to": "+2.5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+2.5 +104",
+          "to": "+2.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%",
+      "coreId": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%"
+    },
+    {
       "toastId": "sharp_play_live_660_223_1796942638611_21661_message_popup",
       "capturedAt": "2026-12-10T22:43:58.631Z",
       "alertTime": "5:44:30 PM",
@@ -45079,43 +45116,6 @@
           "name": "Caesars",
           "from": "-4 -110",
           "to": "-4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast"
-    },
-    {
-      "id": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
-      "coreId": "college basketball|601|game spread|memphis +10.5|memphis @ baylor|3.1%",
-      "toastId": "sharp_play_live_660_601_1796481379668_50619_message_popup",
-      "capturedAt": "2026-12-05T14:36:19.697Z",
-      "alertTime": "9:36:38 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "601",
-      "market": "Game Spread",
-      "matchup": "Memphis @ Baylor",
-      "away": "Memphis",
-      "home": "Baylor",
-      "startText": "Dec 5, 2026, 9:00 AM PT",
-      "selection": "Memphis +10.5",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+10.5 -110",
-          "to": "+10 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -106",
-          "to": "+10 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
         }
       ],
       "league": "4",
