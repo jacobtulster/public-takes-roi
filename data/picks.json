@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:19:58.667Z",
+  "updatedAt": "2026-12-12T14:20:05.765Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44599,6 +44599,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_704_1797085201989_40918_message_popup",
+      "capturedAt": "2026-12-12T14:20:02.024Z",
+      "alertTime": "9:20:37 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "704",
+      "market": "Game Moneyline",
+      "matchup": "Saint Mary's CA @ New Mexico",
+      "away": "Saint Mary's CA",
+      "home": "New Mexico",
+      "startText": "Dec 12, 2026, 3:30 PM PT",
+      "selection": "New Mexico -258",
+      "avgMove": "2.04%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-232",
+          "to": "-258"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-238",
+          "to": "-264"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-238",
+          "to": "-264"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%",
+      "coreId": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%"
+    },
+    {
       "toastId": "sharp_play_live_660_667_1797085194998_93177_message_popup",
       "capturedAt": "2026-12-12T14:19:55.030Z",
       "alertTime": "9:20:30 AM",
@@ -47605,43 +47642,6 @@
       "source": "toast",
       "id": "college football|208|game moneyline|miami florida -242|texas tech @ miami florida|10¢",
       "coreId": "college football|208|game moneyline|miami florida -242|texas tech @ miami florida|10¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_205_1796598830453_95816_message_popup",
-      "capturedAt": "2026-12-06T23:13:50.472Z",
-      "alertTime": "6:14:14 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "205",
-      "market": "Game Moneyline",
-      "matchup": "Iowa @ Tennessee",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Iowa +200",
-      "avgMove": "10¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-237",
-          "to": "-227"
-        },
-        {
-          "name": "Bet105",
-          "from": "-237",
-          "to": "-227"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-249",
-          "to": "-238"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢",
-      "coreId": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢"
     }
   ]
 }
