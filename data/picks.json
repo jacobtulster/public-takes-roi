@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:13:40.266Z",
+  "updatedAt": "2026-12-12T14:14:34.296Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42668,7 +42668,7 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 3,
@@ -42692,7 +42692,7 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 120,
@@ -43306,7 +43306,7 @@
       "takeRole": "FAV",
       "takeTeam": "Georgetown",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -2,
@@ -43330,7 +43330,7 @@
       "takeRole": "FAV",
       "takeTeam": "Georgetown",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -133,
@@ -44593,6 +44593,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_645_1797084870712_95333_message_popup",
+      "capturedAt": "2026-12-12T14:14:30.740Z",
+      "alertTime": "9:15:05 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "645",
+      "market": "Game Spread",
+      "matchup": "Tennessee Tech @ Arizona",
+      "away": "Tennessee Tech",
+      "home": "Arizona",
+      "startText": "Dec 12, 2026, 11:30 AM PT",
+      "selection": "Tennessee Tech +23.5",
+      "avgMove": "2.98%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+24.5 -111",
+          "to": "+23.5 -105"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+24.5 -115",
+          "to": "+23.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+23.5 +106",
+          "to": "+23.5 -107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%",
+      "coreId": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%"
+    },
     {
       "toastId": "sharp_play_live_660_636_1797084816934_81352_message_popup",
       "capturedAt": "2026-12-12T14:13:36.960Z",
@@ -47600,43 +47637,6 @@
       "source": "toast",
       "id": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%",
       "coreId": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%"
-    },
-    {
-      "toastId": "sharp_play_live_660_738_1796519219903_38568_message_popup",
-      "capturedAt": "2026-12-06T01:06:59.928Z",
-      "alertTime": "8:07:22 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "738",
-      "market": "Game Moneyline",
-      "matchup": "Weber State @ Southern Utah",
-      "away": "Weber State",
-      "home": "Southern Utah",
-      "startText": "Dec 5, 2026, 5:30 PM PT",
-      "selection": "Southern Utah -195",
-      "avgMove": "2.89%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-170",
-          "to": "-195"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-176",
-          "to": "-200"
-        },
-        {
-          "name": "Bet105",
-          "from": "-176",
-          "to": "-200"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|738|game moneyline|southern utah -195|weber state @ southern utah|2.89%",
-      "coreId": "college basketball|738|game moneyline|southern utah -195|weber state @ southern utah|2.89%"
     }
   ]
 }
