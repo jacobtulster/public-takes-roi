@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:15:30.754Z",
+  "updatedAt": "2026-12-12T14:15:46.795Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44594,6 +44594,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_693_1797084943679_6684_message_popup",
+      "capturedAt": "2026-12-12T14:15:43.710Z",
+      "alertTime": "9:16:18 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "693",
+      "market": "Game Moneyline",
+      "matchup": "Montana @ Cal Poly SLO",
+      "away": "Montana",
+      "home": "Cal Poly SLO",
+      "startText": "Dec 12, 2026, 2:30 PM PT",
+      "selection": "Montana +174",
+      "avgMove": "2.04%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+178",
+          "to": "+162"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+174",
+          "to": "+159"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+174",
+          "to": "+159"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%",
+      "coreId": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%"
+    },
+    {
       "toastId": "sharp_play_live_660_732_1797084927086_11411_message_popup",
       "capturedAt": "2026-12-12T14:15:27.117Z",
       "alertTime": "9:16:02 AM",
@@ -47600,43 +47637,6 @@
       "source": "toast",
       "id": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%",
       "coreId": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%"
-    },
-    {
-      "toastId": "sharp_play_live_660_812_1796563033087_7474_message_popup",
-      "capturedAt": "2026-12-06T13:17:13.144Z",
-      "alertTime": "8:17:34 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "812",
-      "market": "Game Spread",
-      "matchup": "NC State @ Tennessee",
-      "away": "NC State",
-      "home": "Tennessee",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Tennessee -5",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5 +102",
-          "to": "-5 -108"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-5 -101",
-          "to": "-5 -110"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-5 +109",
-          "to": "-5 +100"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%",
-      "coreId": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%"
     }
   ]
 }
