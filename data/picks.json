@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:03:28.991Z",
+  "updatedAt": "2026-12-12T03:16:27.982Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43033,6 +43033,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_682_1797045384292_74650_message_popup",
+      "capturedAt": "2026-12-12T03:16:24.314Z",
+      "alertTime": "10:16:57 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "682",
+      "market": "Game Spread",
+      "matchup": "Northwestern @ Michigan",
+      "away": "Northwestern",
+      "home": "Michigan",
+      "startText": "Dec 12, 2026, 1:30 PM PT",
+      "selection": "Michigan -16.5",
+      "avgMove": "2.99%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-16.5 -114",
+          "to": "-17.5 -106"
+        },
+        {
+          "name": "BetWar",
+          "from": "-16.5 -110",
+          "to": "-17.5 -104"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-16.5 -116",
+          "to": "-17 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%",
+      "coreId": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%"
+    },
+    {
       "toastId": "sharp_play_live_660_651_1797044539259_80245_message_popup",
       "capturedAt": "2026-12-12T03:02:19.291Z",
       "alertTime": "10:02:52 PM",
@@ -46084,43 +46121,6 @@
       "source": "toast",
       "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%",
       "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_713_1796508173846_65982_message_popup",
-      "capturedAt": "2026-12-05T22:02:53.881Z",
-      "alertTime": "5:03:15 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "713",
-      "market": "Game Spread",
-      "matchup": "UMKC @ Duquesne",
-      "away": "UMKC",
-      "home": "Duquesne",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "UMKC +10.5",
-      "avgMove": "2.54%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -115",
-          "to": "+9.5 -108"
-        },
-        {
-          "name": "VSO247",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
-        },
-        {
-          "name": "IAS",
-          "from": "+10.5 -110",
-          "to": "+10 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%",
-      "coreId": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%"
     }
   ]
 }
