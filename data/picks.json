@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:39:56.914Z",
+  "updatedAt": "2026-12-12T23:43:00.386Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45392,6 +45392,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_70_1797118977090_40257_message_popup",
+      "capturedAt": "2026-12-12T23:42:57.127Z",
+      "alertTime": "6:43:32 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "70",
+      "market": "Game Moneyline",
+      "matchup": "Florida @ Detroit",
+      "away": "Florida",
+      "home": "Detroit",
+      "startText": "Dec 12, 2026, 4:07 PM PT",
+      "selection": "Detroit +145",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+159",
+          "to": "+145"
+        },
+        {
+          "name": "Bet105",
+          "from": "+158",
+          "to": "+144"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+152",
+          "to": "+139"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%",
+      "coreId": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_718_1797087505489_94755_message_popup",
       "capturedAt": "2026-12-12T14:58:25.523Z",
       "alertTime": "9:59:00 AM",
@@ -48393,48 +48430,6 @@
       "source": "toast",
       "id": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢",
       "coreId": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_509_1796599962119_18329_message_popup",
-      "capturedAt": "2026-12-06T23:32:42.143Z",
-      "alertTime": "6:33:06 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "509",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Clippers @ Minnesota",
-      "away": "L.A. Clippers",
-      "home": "Minnesota",
-      "startText": "Dec 6, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +200",
-      "avgMove": "13¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-235",
-          "to": "-225"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-223",
-          "to": "-211"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-230",
-          "to": "-215"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-250",
-          "to": "-235"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|509|game moneyline|l.a. clippers +200|l.a. clippers @ minnesota|13¢",
-      "coreId": "nba|509|game moneyline|l.a. clippers +200|l.a. clippers @ minnesota|13¢"
     }
   ]
 }
