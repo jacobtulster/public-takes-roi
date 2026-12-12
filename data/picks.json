@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:49:48.989Z",
+  "updatedAt": "2026-12-12T23:49:57.574Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45365,7 +45365,7 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:49:32.241Z"
+      "leanUpdatedAt": "2026-12-12T23:49:50.212Z"
     },
     {
       "pickKey": "m|729|central_arkansas_at_colorado|DOG|away|ml",
@@ -45389,10 +45389,52 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:49:32.242Z"
+      "leanUpdatedAt": "2026-12-12T23:49:50.214Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_714_1797119394444_4719_message_popup",
+      "capturedAt": "2026-12-12T23:49:54.468Z",
+      "alertTime": "6:50:29 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "714",
+      "market": "Game Spread",
+      "matchup": "South Florida @ Dayton",
+      "away": "South Florida",
+      "home": "Dayton",
+      "startText": "Dec 12, 2026, 4:00 PM PT",
+      "selection": "Dayton -2.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-2.5",
+          "to": "-3"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-2.5",
+          "to": "-3.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5",
+          "to": "-3.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-2.5",
+          "to": "-3.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt",
+      "coreId": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_519_1797119385853_27031_message_popup",
       "capturedAt": "2026-12-12T23:49:45.876Z",
@@ -48420,43 +48462,6 @@
       "source": "toast",
       "id": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%",
       "coreId": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%"
-    },
-    {
-      "toastId": "sharp_play_history_0_892_2026-12-07_15_26_20",
-      "capturedAt": "2026-12-07T23:56:22.976Z",
-      "alertTime": "3:26:20 pm",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "892",
-      "market": "Game Spread",
-      "matchup": "Indiana @ Iowa",
-      "away": "Indiana",
-      "home": "Iowa",
-      "startText": "Dec 7, 2026, 4:00 PM PT",
-      "selection": "Iowa -2",
-      "avgMove": "2.23%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2 -106",
-          "to": "-2 -115"
-        },
-        {
-          "name": "Bet105",
-          "from": "-2 -105",
-          "to": "-2 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-2 -104",
-          "to": "-2 -115"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%",
-      "coreId": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%"
     }
   ]
 }
