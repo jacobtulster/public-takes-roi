@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:48:43.320Z",
+  "updatedAt": "2026-12-12T23:49:31.116Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45365,7 +45365,7 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:47:42.120Z"
+      "leanUpdatedAt": "2026-12-12T23:48:44.523Z"
     },
     {
       "pickKey": "m|729|central_arkansas_at_colorado|DOG|away|ml",
@@ -45389,10 +45389,47 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:47:42.121Z"
+      "leanUpdatedAt": "2026-12-12T23:48:44.525Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_714_1797119367817_1520_message_popup",
+      "capturedAt": "2026-12-12T23:49:27.840Z",
+      "alertTime": "6:50:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "714",
+      "market": "Game Moneyline",
+      "matchup": "South Florida @ Dayton",
+      "away": "South Florida",
+      "home": "Dayton",
+      "startText": "Dec 12, 2026, 4:00 PM PT",
+      "selection": "Dayton -145",
+      "avgMove": "2.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-153",
+          "to": "-170"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-156",
+          "to": "-174"
+        },
+        {
+          "name": "DSS",
+          "from": "-130",
+          "to": "-145"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%",
+      "coreId": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%"
+    },
     {
       "toastId": "sharp_play_live_660_730_1797119261743_12788_message_popup",
       "capturedAt": "2026-12-12T23:47:41.769Z",
@@ -48420,43 +48457,6 @@
       "source": "toast",
       "id": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢",
       "coreId": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_810_1796601765000_77074_message_popup",
-      "capturedAt": "2026-12-07T00:02:45.025Z",
-      "alertTime": "7:03:09 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "810",
-      "market": "Game Spread",
-      "matchup": "Tulsa @ Missouri State",
-      "away": "Tulsa",
-      "home": "Missouri State",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Missouri State +11.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5",
-          "to": "-11"
-        },
-        {
-          "name": "Bet105",
-          "from": "-11.5",
-          "to": "-11"
-        },
-        {
-          "name": "Bracco",
-          "from": "-11.5",
-          "to": "-11"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts",
-      "coreId": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts"
     }
   ]
 }
