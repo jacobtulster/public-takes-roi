@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:14:34.296Z",
+  "updatedAt": "2026-12-12T14:15:30.754Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43306,7 +43306,7 @@
       "takeRole": "FAV",
       "takeTeam": "Georgetown",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -2,
@@ -43330,7 +43330,7 @@
       "takeRole": "FAV",
       "takeTeam": "Georgetown",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -133,
@@ -44593,6 +44593,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_732_1797084927086_11411_message_popup",
+      "capturedAt": "2026-12-12T14:15:27.117Z",
+      "alertTime": "9:16:02 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "732",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Nevada",
+      "away": "Sam Houston St.",
+      "home": "Nevada",
+      "startText": "Dec 12, 2026, 7:00 PM PT",
+      "selection": "Nevada -13.5",
+      "avgMove": "3.32%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14 -109",
+          "to": "-14.5 -114"
+        },
+        {
+          "name": "theScore",
+          "from": "-13.5 -115",
+          "to": "-14.5 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-14 -110",
+          "to": "-14 -129"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%",
+      "coreId": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%"
+    },
     {
       "toastId": "sharp_play_live_660_645_1797084870712_95333_message_popup",
       "capturedAt": "2026-12-12T14:14:30.740Z",
@@ -47600,43 +47637,6 @@
       "source": "toast",
       "id": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%",
       "coreId": "college basketball|812|game spread|tennessee -5|nc state @ tennessee|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_794_1796556715801_43571_message_popup",
-      "capturedAt": "2026-12-06T11:31:55.826Z",
-      "alertTime": "6:32:18 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "794",
-      "market": "Game Spread",
-      "matchup": "Little Rock @ Arkansas State",
-      "away": "Little Rock",
-      "home": "Arkansas State",
-      "startText": "Dec 6, 2026, 12:00 PM PT",
-      "selection": "Arkansas State -10",
-      "avgMove": "3.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-10.5 -106",
-          "to": "-11 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-10.5 -108",
-          "to": "-10.5 -125"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%",
-      "coreId": "college basketball|794|game spread|arkansas state -10|little rock @ arkansas state|3.1%"
     }
   ]
 }
