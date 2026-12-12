@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:06:53.196Z",
+  "updatedAt": "2026-12-12T14:09:03.718Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42673,9 +42673,9 @@
       "market": "spread",
       "line": 3,
       "price": -115,
-      "tixFav": 79,
+      "tixFav": 77,
       "monFav": 72,
-      "reason": "Tix 79% + $ 72% on fav",
+      "reason": "Tix 77% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.443Z"
     },
     {
@@ -42697,9 +42697,9 @@
       "market": "ml",
       "line": 120,
       "price": 120,
-      "tixFav": 79,
+      "tixFav": 77,
       "monFav": 72,
-      "reason": "Tix 79% + $ 72% on fav",
+      "reason": "Tix 77% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.444Z"
     },
     {
@@ -42721,9 +42721,9 @@
       "market": "spread",
       "line": 6,
       "price": -110,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 81,
-      "reason": "Tix 77% + $ 81% on fav",
+      "reason": "Tix 78% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.445Z"
     },
     {
@@ -42745,9 +42745,9 @@
       "market": "ml",
       "line": 190,
       "price": 190,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 81,
-      "reason": "Tix 77% + $ 81% on fav",
+      "reason": "Tix 78% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.447Z"
     },
     {
@@ -43097,8 +43097,8 @@
       "line": -133,
       "price": -133,
       "tixFav": 8,
-      "monFav": 29,
-      "reason": "Tix 8% + $ 29% on fav (<50)",
+      "monFav": 35,
+      "reason": "Tix 8% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T13:37:22.543Z"
     },
     {
@@ -43167,9 +43167,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 96,
-      "reason": "Tix 74% + $ 96% on fav",
+      "reason": "Tix 75% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.434Z"
     },
     {
@@ -43191,9 +43191,9 @@
       "market": "ml",
       "line": 130,
       "price": 130,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 96,
-      "reason": "Tix 74% + $ 96% on fav",
+      "reason": "Tix 75% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.436Z"
     },
     {
@@ -44071,9 +44071,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -138,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 93,
-      "reason": "Tix 92% + $ 93% on fav",
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-12T13:59:42.497Z"
     },
     {
@@ -44095,9 +44095,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 83,
+      "tixFav": 81,
       "monFav": 96,
-      "reason": "Tix 83% + $ 96% on fav",
+      "reason": "Tix 81% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T13:45:06.468Z"
     },
     {
@@ -44167,9 +44167,9 @@
       "market": "ml",
       "line": 122,
       "price": 122,
-      "tixFav": 85,
-      "monFav": 79,
-      "reason": "Tix 85% + $ 79% on fav",
+      "tixFav": 83,
+      "monFav": 75,
+      "reason": "Tix 83% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-12T13:45:12.486Z"
     },
     {
@@ -44425,10 +44425,33 @@
       "market": "ml",
       "line": 175,
       "price": 175,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 83,
-      "reason": "Tix 90% + $ 83% on fav",
+      "reason": "Tix 89% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-12T13:59:42.494Z"
+    },
+    {
+      "pickKey": "m|59|new_jersey_at_boston|FAV|away|ml",
+      "matchupId": "59|new_jersey_at_boston|FAV|away|ml",
+      "loggedAt": "2026-12-12T14:07:54.528Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, December 12th",
+      "away": "New Jersey",
+      "home": "Boston",
+      "kick": "13:07",
+      "startAt": "2026-12-12T18:07:00.000Z",
+      "gameNumber": 59,
+      "takeRole": "FAV",
+      "takeTeam": "New Jersey",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -149,
+      "price": -149,
+      "tixFav": 36,
+      "monFav": 40,
+      "reason": "Tix 36% + $ 40% on fav (<50)"
     }
   ],
   "sharpPlays": [
