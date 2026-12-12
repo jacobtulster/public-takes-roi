@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:49:02.581Z",
+  "updatedAt": "2026-12-12T13:51:11.388Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43640,9 +43640,10 @@
       "market": "spread",
       "line": -1,
       "price": -101,
-      "tixFav": 81,
-      "monFav": 98,
-      "reason": "Tix 81% + $ 98% on fav"
+      "tixFav": 19,
+      "monFav": 2,
+      "reason": "Tix 19% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T13:50:10.590Z"
     },
     {
       "pickKey": "m|647|ohio_state_at_notre_dame|DOG|away|ml",
@@ -43663,9 +43664,10 @@
       "market": "ml",
       "line": -106,
       "price": -106,
-      "tixFav": 81,
-      "monFav": 98,
-      "reason": "Tix 81% + $ 98% on fav"
+      "tixFav": 19,
+      "monFav": 2,
+      "reason": "Tix 19% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T13:50:10.592Z"
     },
     {
       "pickKey": "m|649|florida_state_at_texas_a_m|DOG|away|spread",
@@ -44348,6 +44350,52 @@
       "tixFav": 88,
       "monFav": 75,
       "reason": "Tix 88% + $ 75% on fav"
+    },
+    {
+      "pickKey": "m|733|gonzaga_at_creighton|FAV|home|spread",
+      "matchupId": "733|gonzaga_at_creighton|FAV|home|spread",
+      "loggedAt": "2026-12-12T13:49:46.487Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Gonzaga",
+      "home": "Creighton",
+      "kick": "22:00",
+      "startAt": "2026-12-13T03:00:00.000Z",
+      "gameNumber": 733,
+      "takeRole": "FAV",
+      "takeTeam": "Creighton",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1,
+      "price": -104,
+      "tixFav": 27,
+      "monFav": 38,
+      "reason": "Tix 27% + $ 38% on fav (<50)"
+    },
+    {
+      "pickKey": "m|733|gonzaga_at_creighton|FAV|home|ml",
+      "matchupId": "733|gonzaga_at_creighton|FAV|home|ml",
+      "loggedAt": "2026-12-12T13:49:46.488Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Gonzaga",
+      "home": "Creighton",
+      "kick": "22:00",
+      "startAt": "2026-12-13T03:00:00.000Z",
+      "gameNumber": 733,
+      "takeRole": "FAV",
+      "takeTeam": "Creighton",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -109,
+      "price": -109,
+      "tixFav": 27,
+      "monFav": 38,
+      "reason": "Tix 27% + $ 38% on fav (<50)"
     }
   ],
   "sharpPlays": [
