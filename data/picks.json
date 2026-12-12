@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:51:23.946Z",
+  "updatedAt": "2026-12-12T02:57:34.533Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42412,6 +42412,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_663_1797044250811_85870_message_popup",
+      "capturedAt": "2026-12-12T02:57:30.838Z",
+      "alertTime": "9:58:04 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "663",
+      "market": "Game Moneyline",
+      "matchup": "Louisville @ Kentucky",
+      "away": "Louisville",
+      "home": "Kentucky",
+      "startText": "Dec 12, 2026, 1:00 PM PT",
+      "selection": "Louisville -121",
+      "avgMove": "2.48%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-132",
+          "to": "-147"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-133",
+          "to": "-148"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-121",
+          "to": "-134"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%",
+      "coreId": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%"
+    },
+    {
       "toastId": "sharp_play_live_660_892_1797036824969_83540_message_popup",
       "capturedAt": "2026-12-12T00:53:44.993Z",
       "alertTime": "7:54:18 PM",
@@ -45473,43 +45510,6 @@
       "source": "toast",
       "id": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%",
       "coreId": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%"
-    },
-    {
-      "toastId": "sharp_play_live_660_714_1796507572824_52166_message_popup",
-      "capturedAt": "2026-12-05T21:52:52.864Z",
-      "alertTime": "4:53:15 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "714",
-      "market": "Game Spread",
-      "matchup": "UMKC @ Duquesne",
-      "away": "UMKC",
-      "home": "Duquesne",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Duquesne -10",
-      "avgMove": "2.47%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -111",
-          "to": "-11 -103"
-        },
-        {
-          "name": "BetUS",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%",
-      "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%"
     }
   ]
 }
