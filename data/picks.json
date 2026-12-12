@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:52:10.404Z",
+  "updatedAt": "2026-12-12T00:53:47.955Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42390,6 +42390,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_892_1797036824969_83540_message_popup",
+      "capturedAt": "2026-12-12T00:53:44.993Z",
+      "alertTime": "7:54:18 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "892",
+      "market": "Game Spread",
+      "matchup": "Wichita State @ Kansas State",
+      "away": "Wichita State",
+      "home": "Kansas State",
+      "startText": "Dec 11, 2026, 5:30 PM PT",
+      "selection": "Kansas State +6",
+      "avgMove": "2.05%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6.5 -101",
+          "to": "+6.5 -110"
+        },
+        {
+          "name": "Bone",
+          "from": "+7 -105",
+          "to": "+6.5 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+6 +108",
+          "to": "+6 -101"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%",
+      "coreId": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%"
+    },
+    {
       "toastId": "sharp_play_live_660_520_1797035606094_72811_message_popup",
       "capturedAt": "2026-12-12T00:33:26.118Z",
       "alertTime": "7:33:59 PM",
@@ -45451,43 +45488,6 @@
       "source": "toast",
       "id": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%",
       "coreId": "college basketball|714|game spread|duquesne -10|umkc @ duquesne|2.47%"
-    },
-    {
-      "toastId": "sharp_play_live_660_308915_1796486197072_51550_message_popup",
-      "capturedAt": "2026-12-05T15:56:37.099Z",
-      "alertTime": "10:56:58 AM",
-      "profile": "DEFAULT",
-      "sport": "FCS",
-      "gameNum": "308915",
-      "market": "Game Spread",
-      "matchup": "Lehigh @ Stephen F. Austin",
-      "away": "Lehigh",
-      "home": "Stephen F. Austin",
-      "startText": "Dec 5, 2026, 11:00 AM PT",
-      "selection": "Lehigh +17.5",
-      "avgMove": "3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "+17.5 -106",
-          "to": "+17.5 -116"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+17.5 -115",
-          "to": "+17.5 -141"
-        },
-        {
-          "name": "Fanduel",
-          "from": "+17.5 -105",
-          "to": "+17.5 -115"
-        }
-      ],
-      "league": "92",
-      "source": "toast",
-      "id": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%",
-      "coreId": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%"
     }
   ]
 }
