@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:20:31.929Z",
+  "updatedAt": "2026-12-12T14:25:18.610Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42721,9 +42721,9 @@
       "market": "spread",
       "line": 6,
       "price": -110,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 81,
-      "reason": "Tix 79% + $ 81% on fav",
+      "reason": "Tix 80% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.445Z"
     },
     {
@@ -42745,9 +42745,9 @@
       "market": "ml",
       "line": 190,
       "price": 190,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 81,
-      "reason": "Tix 79% + $ 81% on fav",
+      "reason": "Tix 80% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.447Z"
     },
     {
@@ -43097,8 +43097,8 @@
       "line": -133,
       "price": -133,
       "tixFav": 8,
-      "monFav": 35,
-      "reason": "Tix 8% + $ 35% on fav (<50)",
+      "monFav": 39,
+      "reason": "Tix 8% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T13:37:22.543Z"
     },
     {
@@ -43216,8 +43216,8 @@
       "line": -3,
       "price": -108,
       "tixFav": 28,
-      "monFav": 7,
-      "reason": "Tix 28% + $ 7% on fav (<50)",
+      "monFav": 9,
+      "reason": "Tix 28% + $ 9% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T13:59:30.411Z"
     },
     {
@@ -43240,8 +43240,8 @@
       "line": -143,
       "price": -143,
       "tixFav": 28,
-      "monFav": 7,
-      "reason": "Tix 28% + $ 7% on fav (<50)",
+      "monFav": 9,
+      "reason": "Tix 28% + $ 9% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T13:59:30.412Z"
     },
     {
@@ -44073,9 +44073,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -138,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 94,
-      "reason": "Tix 91% + $ 94% on fav",
+      "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-12T13:59:42.497Z"
     },
     {
@@ -44212,7 +44212,7 @@
       "takeRole": "DOG",
       "takeTeam": "Tulane",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 4,
@@ -44236,7 +44236,7 @@
       "takeRole": "DOG",
       "takeTeam": "Tulane",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 144,
@@ -44284,14 +44284,15 @@
       "takeRole": "DOG",
       "takeTeam": "Central Michigan",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 6.5,
       "price": -109,
       "tixFav": 82,
       "monFav": 99,
-      "reason": "Tix 82% + $ 99% on fav"
+      "reason": "Tix 82% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-12T14:20:56.443Z"
     },
     {
       "pickKey": "m|625|central_michigan_at_eastern_michigan|DOG|away|ml",
@@ -44307,14 +44308,15 @@
       "takeRole": "DOG",
       "takeTeam": "Central Michigan",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 228,
       "price": 228,
       "tixFav": 82,
       "monFav": 99,
-      "reason": "Tix 82% + $ 99% on fav"
+      "reason": "Tix 82% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-12T14:20:56.446Z"
     },
     {
       "pickKey": "m|715|massachusetts_at_kent_state|DOG|away|spread",
@@ -44429,9 +44431,9 @@
       "market": "ml",
       "line": 175,
       "price": 175,
-      "tixFav": 89,
-      "monFav": 83,
-      "reason": "Tix 89% + $ 83% on fav",
+      "tixFav": 90,
+      "monFav": 84,
+      "reason": "Tix 90% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-12T13:59:42.494Z"
     },
     {
@@ -44453,9 +44455,9 @@
       "market": "ml",
       "line": -149,
       "price": -149,
-      "tixFav": 35,
+      "tixFav": 36,
       "monFav": 40,
-      "reason": "Tix 35% + $ 40% on fav (<50)",
+      "reason": "Tix 36% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T14:16:22.484Z"
     },
     {
@@ -44479,7 +44481,8 @@
       "price": -112,
       "tixFav": 83,
       "monFav": 77,
-      "reason": "Tix 83% + $ 77% on fav"
+      "reason": "Tix 83% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-12T14:24:44.441Z"
     },
     {
       "pickKey": "m|635|hofstra_at_quinnipiac|DOG|home|ml",
@@ -44502,7 +44505,8 @@
       "price": 125,
       "tixFav": 83,
       "monFav": 77,
-      "reason": "Tix 83% + $ 77% on fav"
+      "reason": "Tix 83% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-12T14:24:44.443Z"
     },
     {
       "pickKey": "m|651|uc_riverside_at_california|DOG|away|spread",
@@ -44595,9 +44599,92 @@
       "tixFav": 40,
       "monFav": 2,
       "reason": "Tix 40% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|513|charlotte_at_washington|FAV|away|spread",
+      "matchupId": "513|charlotte_at_washington|FAV|away|spread",
+      "loggedAt": "2026-12-12T14:24:56.408Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 12th",
+      "away": "Charlotte",
+      "home": "Washington",
+      "kick": "19:10",
+      "startAt": "2026-12-13T00:10:00.000Z",
+      "gameNumber": 513,
+      "takeRole": "FAV",
+      "takeTeam": "Charlotte",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -113,
+      "tixFav": 37,
+      "monFav": 35,
+      "reason": "Tix 37% + $ 35% on fav (<50)"
+    },
+    {
+      "pickKey": "m|513|charlotte_at_washington|FAV|away|ml",
+      "matchupId": "513|charlotte_at_washington|FAV|away|ml",
+      "loggedAt": "2026-12-12T14:24:56.409Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 12th",
+      "away": "Charlotte",
+      "home": "Washington",
+      "kick": "19:10",
+      "startAt": "2026-12-13T00:10:00.000Z",
+      "gameNumber": 513,
+      "takeRole": "FAV",
+      "takeTeam": "Charlotte",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -108,
+      "price": -108,
+      "tixFav": 37,
+      "monFav": 35,
+      "reason": "Tix 37% + $ 35% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_514_1797085514954_31019_message_popup",
+      "capturedAt": "2026-12-12T14:25:14.985Z",
+      "alertTime": "9:25:49 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "514",
+      "market": "Game Spread",
+      "matchup": "Charlotte @ Washington",
+      "away": "Charlotte",
+      "home": "Washington",
+      "startText": "Dec 12, 2026, 4:10 PM PT",
+      "selection": "Washington +1.5",
+      "avgMove": "2.86%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -110",
+          "to": "-1 -104"
+        },
+        {
+          "name": "BetUS",
+          "from": "+1.5 -110",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 +102",
+          "to": "-1 -109"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%",
+      "coreId": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%"
+    },
     {
       "toastId": "sharp_play_live_660_632_1797085228656_47065_message_popup",
       "capturedAt": "2026-12-12T14:20:28.692Z",
@@ -47605,43 +47692,6 @@
       "source": "toast",
       "id": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts",
       "coreId": "nba|509|game spread|l.a. clippers +6.5|l.a. clippers @ minnesota|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_509_1796599848744_39294_message_popup",
-      "capturedAt": "2026-12-06T23:30:48.766Z",
-      "alertTime": "6:31:12 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "509",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Clippers @ Minnesota",
-      "away": "L.A. Clippers",
-      "home": "Minnesota",
-      "startText": "Dec 6, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +197",
-      "avgMove": "17¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-246",
-          "to": "-227"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-257",
-          "to": "-245"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-258",
-          "to": "-238"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|509|game moneyline|l.a. clippers +197|l.a. clippers @ minnesota|17¢",
-      "coreId": "nba|509|game moneyline|l.a. clippers +197|l.a. clippers @ minnesota|17¢"
     }
   ]
 }
