@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:52:43.040Z",
+  "updatedAt": "2026-12-12T23:54:17.092Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44732,9 +44732,9 @@
       "market": "spread",
       "line": 6,
       "price": -116,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 87,
-      "reason": "Tix 89% + $ 87% on fav",
+      "reason": "Tix 88% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-12T14:44:16.480Z"
     },
     {
@@ -44756,9 +44756,9 @@
       "market": "ml",
       "line": 200,
       "price": 200,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 87,
-      "reason": "Tix 89% + $ 87% on fav",
+      "reason": "Tix 88% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-12T14:44:16.481Z"
     },
     {
@@ -45362,9 +45362,9 @@
       "market": "spread",
       "line": 11,
       "price": -113,
-      "tixFav": 93,
+      "tixFav": 94,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav",
+      "reason": "Tix 94% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T23:52:34.229Z"
     },
     {
@@ -45386,10 +45386,56 @@
       "market": "ml",
       "line": 468,
       "price": 468,
-      "tixFav": 93,
+      "tixFav": 94,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav",
+      "reason": "Tix 94% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T23:52:34.230Z"
+    },
+    {
+      "pickKey": "m|725|yale_at_uc_santa_barbara|DOG|away|spread",
+      "matchupId": "725|yale_at_uc_santa_barbara|DOG|away|spread",
+      "loggedAt": "2026-12-12T23:52:50.120Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Yale",
+      "home": "UC Santa Barbara",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 725,
+      "takeRole": "DOG",
+      "takeTeam": "Yale",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -107,
+      "tixFav": 98,
+      "monFav": 91,
+      "reason": "Tix 98% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|725|yale_at_uc_santa_barbara|DOG|away|ml",
+      "matchupId": "725|yale_at_uc_santa_barbara|DOG|away|ml",
+      "loggedAt": "2026-12-12T23:52:50.121Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Yale",
+      "home": "UC Santa Barbara",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 725,
+      "takeRole": "DOG",
+      "takeTeam": "Yale",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 268,
+      "price": 268,
+      "tixFav": 98,
+      "monFav": 91,
+      "reason": "Tix 98% + $ 91% on fav"
     }
   ],
   "sharpPlays": [
