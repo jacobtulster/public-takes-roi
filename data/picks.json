@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:15:46.795Z",
+  "updatedAt": "2026-12-12T14:16:47.790Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42673,9 +42673,9 @@
       "market": "spread",
       "line": 3,
       "price": -115,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 72,
-      "reason": "Tix 77% + $ 72% on fav",
+      "reason": "Tix 78% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.443Z"
     },
     {
@@ -42697,9 +42697,9 @@
       "market": "ml",
       "line": 120,
       "price": 120,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 72,
-      "reason": "Tix 77% + $ 72% on fav",
+      "reason": "Tix 78% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.444Z"
     },
     {
@@ -42721,9 +42721,9 @@
       "market": "spread",
       "line": 6,
       "price": -110,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 81,
-      "reason": "Tix 78% + $ 81% on fav",
+      "reason": "Tix 79% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.445Z"
     },
     {
@@ -42745,9 +42745,9 @@
       "market": "ml",
       "line": 190,
       "price": 190,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 81,
-      "reason": "Tix 78% + $ 81% on fav",
+      "reason": "Tix 79% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.447Z"
     },
     {
@@ -43402,7 +43402,7 @@
       "takeRole": "DOG",
       "takeTeam": "Old Dominion",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 11,
@@ -43426,7 +43426,7 @@
       "takeRole": "DOG",
       "takeTeam": "Old Dominion",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 492,
@@ -44072,8 +44072,8 @@
       "line": 1.5,
       "price": -138,
       "tixFav": 91,
-      "monFav": 93,
-      "reason": "Tix 91% + $ 93% on fav",
+      "monFav": 94,
+      "reason": "Tix 91% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-12T13:59:42.497Z"
     },
     {
@@ -44144,8 +44144,8 @@
       "line": 166,
       "price": 166,
       "tixFav": 87,
-      "monFav": 74,
-      "reason": "Tix 87% + $ 74% on fav",
+      "monFav": 75,
+      "reason": "Tix 87% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-12T13:45:06.474Z"
     },
     {
@@ -44449,9 +44449,10 @@
       "market": "ml",
       "line": -149,
       "price": -149,
-      "tixFav": 36,
+      "tixFav": 35,
       "monFav": 40,
-      "reason": "Tix 36% + $ 40% on fav (<50)"
+      "reason": "Tix 35% + $ 40% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:16:22.484Z"
     },
     {
       "pickKey": "m|635|hofstra_at_quinnipiac|DOG|home|spread",
@@ -44593,6 +44594,53 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_689_1797085004540_60645_message_popup",
+      "capturedAt": "2026-12-12T14:16:44.578Z",
+      "alertTime": "9:17:19 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "689",
+      "market": "Game Spread",
+      "matchup": "Missouri State @ Tarleton State",
+      "away": "Missouri State",
+      "home": "Tarleton State",
+      "startText": "Dec 12, 2026, 2:00 PM PT",
+      "selection": "Missouri State +7",
+      "avgMove": "2.4%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+7 -110",
+          "to": "+6 -104"
+        },
+        {
+          "name": "Caesars",
+          "from": "+7.5 -110",
+          "to": "+7 -110"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+7.5 -112",
+          "to": "+7 -112"
+        },
+        {
+          "name": "BetWar",
+          "from": "+7.5 -110",
+          "to": "+7 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+7.5 -112",
+          "to": "+7 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%",
+      "coreId": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%"
+    },
     {
       "toastId": "sharp_play_live_660_693_1797084943679_6684_message_popup",
       "capturedAt": "2026-12-12T14:15:43.710Z",
@@ -47590,53 +47638,6 @@
       "source": "toast",
       "id": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%",
       "coreId": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_789_1796563364957_4622_message_popup",
-      "capturedAt": "2026-12-06T13:22:45.016Z",
-      "alertTime": "8:23:07 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "789",
-      "market": "Game Spread",
-      "matchup": "Siena @ Quinnipiac",
-      "away": "Siena",
-      "home": "Quinnipiac",
-      "startText": "Dec 6, 2026, 11:00 AM PT",
-      "selection": "Siena -3.5",
-      "avgMove": "3.7%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3.5 -109",
-          "to": "-4.5 -105"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-3.5 -110",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-3.5 -110",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-3.5 -110",
-          "to": "-4 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-3.5 -106",
-          "to": "-4.5 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%",
-      "coreId": "college basketball|789|game spread|siena -3.5|siena @ quinnipiac|3.7%"
     }
   ]
 }
