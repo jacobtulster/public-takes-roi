@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:17:50.810Z",
+  "updatedAt": "2026-12-12T14:18:09.177Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43450,7 +43450,7 @@
       "takeRole": "DOG",
       "takeTeam": "Temple",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 3,
@@ -43474,7 +43474,7 @@
       "takeRole": "DOG",
       "takeTeam": "Temple",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 121,
@@ -43980,7 +43980,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:17:44.507Z"
+      "leanUpdatedAt": "2026-12-12T14:17:52.486Z"
     },
     {
       "pickKey": "m|725|yale_at_uc_santa_barbara|FAV|home|ml",
@@ -44004,7 +44004,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:17:44.509Z"
+      "leanUpdatedAt": "2026-12-12T14:17:52.488Z"
     },
     {
       "pickKey": "m|61|winnipeg_at_minnesota|DOG|away|spread",
@@ -44596,6 +44596,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_650_1797085085944_39313_message_popup",
+      "capturedAt": "2026-12-12T14:18:05.977Z",
+      "alertTime": "9:18:40 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "650",
+      "market": "Game Moneyline",
+      "matchup": "Florida State @ Texas A&M",
+      "away": "Florida State",
+      "home": "Texas A&M",
+      "startText": "Dec 12, 2026, 12:00 PM PT",
+      "selection": "Texas A&M -252",
+      "avgMove": "2.06%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-227",
+          "to": "-252"
+        },
+        {
+          "name": "BetWar",
+          "from": "-227",
+          "to": "-252"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-232",
+          "to": "-258"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|650|game moneyline|texas a&m -252|florida state @ texas a&m|2.06%",
+      "coreId": "ncaam|650|game moneyline|texas a&m -252|florida state @ texas a&m|2.06%"
+    },
     {
       "toastId": "sharp_play_live_660_647_1797085067342_80780_message_popup",
       "capturedAt": "2026-12-12T14:17:47.373Z",
@@ -47603,43 +47640,6 @@
       "source": "toast",
       "id": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢",
       "coreId": "nba|514|game moneyline|denver -918|sacramento @ denver|55¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_506_1796597832985_9814_message_popup",
-      "capturedAt": "2026-12-06T22:57:13.004Z",
-      "alertTime": "5:57:37 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "506",
-      "market": "Game Spread",
-      "matchup": "Orlando @ Cleveland",
-      "away": "Orlando",
-      "home": "Cleveland",
-      "startText": "Dec 6, 2026, 3:10 PM PT",
-      "selection": "Cleveland -1",
-      "avgMove": "0.5 pts",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1",
-          "to": "-2"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-1",
-          "to": "-1.5"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1",
-          "to": "-1.5"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts",
-      "coreId": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts"
     }
   ]
 }
