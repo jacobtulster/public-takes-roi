@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:26:24.415Z",
+  "updatedAt": "2026-12-12T00:33:29.325Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42390,6 +42390,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_520_1797035606094_72811_message_popup",
+      "capturedAt": "2026-12-12T00:33:26.118Z",
+      "alertTime": "7:33:59 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "520",
+      "market": "Game Moneyline",
+      "matchup": "New York @ Miami",
+      "away": "New York",
+      "home": "Miami",
+      "startText": "Dec 12, 2026, 5:40 PM PT",
+      "selection": "Miami -140",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-128",
+          "to": "-140"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-133",
+          "to": "-145"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-121",
+          "to": "-132"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|520|game moneyline|miami -140|new york @ miami|2.09%",
+      "coreId": "nba|520|game moneyline|miami -140|new york @ miami|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_525_1797031458838_73364_message_popup",
       "capturedAt": "2026-12-11T23:24:18.872Z",
       "alertTime": "6:24:52 PM",
@@ -45451,43 +45488,6 @@
       "source": "toast",
       "id": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%",
       "coreId": "fcs|308915|game spread|lehigh +17.5|lehigh @ stephen f. austin|3%"
-    },
-    {
-      "toastId": "sharp_play_live_660_645_1796485298779_71303_message_popup",
-      "capturedAt": "2026-12-05T15:41:38.805Z",
-      "alertTime": "10:41:59 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "645",
-      "market": "Game Spread",
-      "matchup": "Nebraska Omaha @ Lindenwood",
-      "away": "Nebraska Omaha",
-      "home": "Lindenwood",
-      "startText": "Dec 5, 2026, 11:00 AM PT",
-      "selection": "Nebraska Omaha -1",
-      "avgMove": "2.58%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1.5 -104",
-          "to": "-1.5 -116"
-        },
-        {
-          "name": "BetSTS",
-          "from": "0 -110",
-          "to": "-1.5 -110"
-        },
-        {
-          "name": "4caster",
-          "from": "-1 +101",
-          "to": "-1.5 -101"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%",
-      "coreId": "college basketball|645|game spread|nebraska omaha -1|nebraska omaha @ lindenwood|2.58%"
     }
   ]
 }
