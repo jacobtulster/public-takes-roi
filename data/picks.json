@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:48:55.563Z",
+  "updatedAt": "2026-12-12T13:49:02.581Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44352,6 +44352,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_671_1797083339279_9193_message_popup",
+      "capturedAt": "2026-12-12T13:48:59.304Z",
+      "alertTime": "8:49:34 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "671",
+      "market": "Game Moneyline",
+      "matchup": "San Francisco @ Fresno State",
+      "away": "San Francisco",
+      "home": "Fresno State",
+      "startText": "Dec 12, 2026, 1:30 PM PT",
+      "selection": "San Francisco +120",
+      "avgMove": "3.61%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+122",
+          "to": "+105"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+120",
+          "to": "+103"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+120",
+          "to": "+103"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%",
+      "coreId": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%"
+    },
+    {
+      "toastId": "sharp_play_live_660_671_1797083339193_99717_message_popup",
+      "capturedAt": "2026-12-12T13:48:59.220Z",
+      "alertTime": "8:49:34 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "671",
+      "market": "Game Spread",
+      "matchup": "San Francisco @ Fresno State",
+      "away": "San Francisco",
+      "home": "Fresno State",
+      "startText": "Dec 12, 2026, 1:30 PM PT",
+      "selection": "San Francisco +2.5",
+      "avgMove": "2.16%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+3 -117",
+          "to": "+3 -128"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+2.5 -116",
+          "to": "+1.5 -106"
+        },
+        {
+          "name": "DS",
+          "from": "+2 -105",
+          "to": "+2 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%",
+      "coreId": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%"
+    },
+    {
       "toastId": "sharp_play_live_660_694_1797083129772_65402_message_popup",
       "capturedAt": "2026-12-12T13:45:29.795Z",
       "alertTime": "8:46:04 AM",
@@ -47376,80 +47450,6 @@
       "source": "toast",
       "id": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%",
       "coreId": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%"
-    },
-    {
-      "toastId": "sharp_play_live_660_720_1796514253570_50267_message_popup",
-      "capturedAt": "2026-12-05T23:44:13.597Z",
-      "alertTime": "6:44:35 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "720",
-      "market": "Game Moneyline",
-      "matchup": "South Dakota State @ Abilene Christian",
-      "away": "South Dakota State",
-      "home": "Abilene Christian",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Abilene Christian -132",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-120",
-          "to": "-132"
-        },
-        {
-          "name": "Bet105",
-          "from": "-120",
-          "to": "-132"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-122",
-          "to": "-134"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|720|game moneyline|abilene christian -132|south dakota state @ abilene christian|2.24%",
-      "coreId": "college basketball|720|game moneyline|abilene christian -132|south dakota state @ abilene christian|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1796513741926_14284_message_popup",
-      "capturedAt": "2026-12-05T23:35:41.948Z",
-      "alertTime": "6:36:04 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Moneyline",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -232",
-      "avgMove": "2.25%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-210",
-          "to": "-235"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-209",
-          "to": "-232"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-213",
-          "to": "-238"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%",
-      "coreId": "college basketball|718|game moneyline|wichita state -232|boise state @ wichita state|2.25%"
     }
   ]
 }
