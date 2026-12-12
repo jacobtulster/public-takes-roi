@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:16:47.790Z",
+  "updatedAt": "2026-12-12T14:17:00.784Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43972,14 +43972,15 @@
       "takeRole": "FAV",
       "takeTeam": "UC Santa Barbara",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -7.5,
       "price": -113,
       "tixFav": 29,
       "monFav": 44,
-      "reason": "Tix 29% + $ 44% on fav (<50)"
+      "reason": "Tix 29% + $ 44% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:16:50.494Z"
     },
     {
       "pickKey": "m|725|yale_at_uc_santa_barbara|FAV|home|ml",
@@ -43995,14 +43996,15 @@
       "takeRole": "FAV",
       "takeTeam": "UC Santa Barbara",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -335,
       "price": -335,
       "tixFav": 29,
       "monFav": 44,
-      "reason": "Tix 29% + $ 44% on fav (<50)"
+      "reason": "Tix 29% + $ 44% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:16:50.496Z"
     },
     {
       "pickKey": "m|61|winnipeg_at_minnesota|DOG|away|spread",
@@ -44594,6 +44596,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_308938_1797085017502_85692_message_popup",
+      "capturedAt": "2026-12-12T14:16:57.537Z",
+      "alertTime": "9:17:32 AM",
+      "profile": "DEFAULT",
+      "sport": "FCS",
+      "gameNum": "308938",
+      "market": "Game Spread",
+      "matchup": "South Dakota @ Tarleton State",
+      "away": "South Dakota",
+      "home": "Tarleton State",
+      "startText": "Dec 12, 2026, 4:45 PM PT",
+      "selection": "Tarleton State -7",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7 -109",
+          "to": "-7 -119"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-7 -110",
+          "to": "-7 -120"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-7 +100",
+          "to": "-7 -109"
+        }
+      ],
+      "league": "92",
+      "source": "toast",
+      "id": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%",
+      "coreId": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%"
+    },
     {
       "toastId": "sharp_play_live_660_689_1797085004540_60645_message_popup",
       "capturedAt": "2026-12-12T14:16:44.578Z",
@@ -47601,43 +47640,6 @@
       "source": "toast",
       "id": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢",
       "coreId": "college basketball|812|game moneyline|tennessee -203|nc state @ tennessee|20¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_789_1796563365152_2648_message_popup",
-      "capturedAt": "2026-12-06T13:22:45.192Z",
-      "alertTime": "8:23:07 AM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "789",
-      "market": "Game Moneyline",
-      "matchup": "Siena @ Quinnipiac",
-      "away": "Siena",
-      "home": "Quinnipiac",
-      "startText": "Dec 6, 2026, 11:00 AM PT",
-      "selection": "Siena -156",
-      "avgMove": "3.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-169",
-          "to": "-194"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-172",
-          "to": "-198"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-156",
-          "to": "-178"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%",
-      "coreId": "college basketball|789|game moneyline|siena -156|siena @ quinnipiac|3.05%"
     }
   ]
 }
