@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:43:23.519Z",
+  "updatedAt": "2026-12-12T14:45:17.205Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43934,14 +43934,15 @@
       "takeRole": "FAV",
       "takeTeam": "Dayton",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -2,
       "price": -111,
       "tixFav": 33,
       "monFav": 23,
-      "reason": "Tix 33% + $ 23% on fav (<50)"
+      "reason": "Tix 33% + $ 23% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:43:54.478Z"
     },
     {
       "pickKey": "m|713|south_florida_at_dayton|FAV|home|ml",
@@ -43957,14 +43958,15 @@
       "takeRole": "FAV",
       "takeTeam": "Dayton",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -134,
       "price": -134,
       "tixFav": 33,
       "monFav": 23,
-      "reason": "Tix 33% + $ 23% on fav (<50)"
+      "reason": "Tix 33% + $ 23% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:43:54.480Z"
     },
     {
       "pickKey": "m|725|yale_at_uc_santa_barbara|FAV|home|spread",
@@ -44347,7 +44349,8 @@
       "price": -116,
       "tixFav": 88,
       "monFav": 75,
-      "reason": "Tix 88% + $ 75% on fav"
+      "reason": "Tix 88% + $ 75% on fav",
+      "leanUpdatedAt": "2026-12-12T14:44:16.480Z"
     },
     {
       "pickKey": "m|715|massachusetts_at_kent_state|DOG|away|ml",
@@ -44370,7 +44373,8 @@
       "price": 200,
       "tixFav": 88,
       "monFav": 75,
-      "reason": "Tix 88% + $ 75% on fav"
+      "reason": "Tix 88% + $ 75% on fav",
+      "leanUpdatedAt": "2026-12-12T14:44:16.481Z"
     },
     {
       "pickKey": "m|733|gonzaga_at_creighton|FAV|home|spread",
