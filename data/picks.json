@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:00:00.651Z",
+  "updatedAt": "2026-12-12T03:02:22.404Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43033,6 +43033,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_651_1797044539259_80245_message_popup",
+      "capturedAt": "2026-12-12T03:02:19.291Z",
+      "alertTime": "10:02:52 PM",
+      "profile": "DEFAULT",
+      "sport": "College Basketball",
+      "gameNum": "651",
+      "market": "Game Spread",
+      "matchup": "UC Riverside @ California",
+      "away": "UC Riverside",
+      "home": "California",
+      "startText": "Dec 12, 2026, 12:00 PM PT",
+      "selection": "UC Riverside +17",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+17 -102",
+          "to": "+17 -113"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+17 -103",
+          "to": "+17 -114"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+17 +107",
+          "to": "+17 -104"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%",
+      "coreId": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%"
+    },
+    {
       "toastId": "sharp_play_live_660_663_1797044250811_85870_message_popup",
       "capturedAt": "2026-12-12T02:57:30.838Z",
       "alertTime": "9:58:04 PM",
@@ -46084,53 +46121,6 @@
       "source": "toast",
       "id": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%",
       "coreId": "college basketball|713|game spread|umkc +10.5|umkc @ duquesne|2.54%"
-    },
-    {
-      "toastId": "sharp_play_live_660_697_1796508134391_66071_message_popup",
-      "capturedAt": "2026-12-05T22:02:14.424Z",
-      "alertTime": "5:02:36 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "697",
-      "market": "Game Spread",
-      "matchup": "Idaho @ Portland State",
-      "away": "Idaho",
-      "home": "Portland State",
-      "startText": "Dec 5, 2026, 2:00 PM PT",
-      "selection": "Idaho +7.5",
-      "avgMove": "2.34%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7.5 -114",
-          "to": "+7 -113"
-        },
-        {
-          "name": "Fanatics",
-          "from": "+8.5 -125",
-          "to": "+7.5 -120"
-        },
-        {
-          "name": "Polymarket",
-          "from": "+7.5 -108",
-          "to": "+7.5 -133"
-        },
-        {
-          "name": "JConsensusUS",
-          "from": "+8.5 -125",
-          "to": "+7.5 -115"
-        },
-        {
-          "name": "STN Sports",
-          "from": "+7.5 -108",
-          "to": "+7.5 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%",
-      "coreId": "college basketball|697|game spread|idaho +7.5|idaho @ portland state|2.34%"
     }
   ]
 }
