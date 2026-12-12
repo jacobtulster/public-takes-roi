@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:04:35.578Z",
+  "updatedAt": "2026-12-12T14:06:53.196Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43354,7 +43354,7 @@
       "takeRole": "DOG",
       "takeTeam": "Central Florida",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 12.5,
@@ -43378,7 +43378,7 @@
       "takeRole": "DOG",
       "takeTeam": "Central Florida",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 637,
@@ -44432,6 +44432,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_610_1797084352133_40884_message_popup",
+      "capturedAt": "2026-12-12T14:05:52.161Z",
+      "alertTime": "9:06:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "610",
+      "market": "Game Spread",
+      "matchup": "Central Florida @ Indiana",
+      "away": "Central Florida",
+      "home": "Indiana",
+      "startText": "Dec 12, 2026, 9:00 AM PT",
+      "selection": "Indiana -12.5",
+      "avgMove": "3.02%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-12.5 -112",
+          "to": "-13.5 -108"
+        },
+        {
+          "name": "WPH",
+          "from": "-12.5 -110",
+          "to": "-13 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-12.5 -114",
+          "to": "-13 -122"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|610|game spread|indiana -12.5|central florida @ indiana|3.02%",
+      "coreId": "ncaam|610|game spread|indiana -12.5|central florida @ indiana|3.02%"
+    },
     {
       "toastId": "sharp_play_live_660_686_1797084271676_10886_message_popup",
       "capturedAt": "2026-12-12T14:04:31.704Z",
@@ -47459,43 +47496,6 @@
       "source": "toast",
       "id": "college basketball|736|game spread|oregon state -17.5|southern miss @ oregon state|2.04%",
       "coreId": "college basketball|736|game spread|oregon state -17.5|southern miss @ oregon state|2.04%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1796515321538_46077_message_popup",
-      "capturedAt": "2026-12-06T00:02:01.565Z",
-      "alertTime": "7:02:23 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "718",
-      "market": "Game Moneyline",
-      "matchup": "Boise State @ Wichita State",
-      "away": "Boise State",
-      "home": "Wichita State",
-      "startText": "Dec 5, 2026, 4:00 PM PT",
-      "selection": "Wichita State -250",
-      "avgMove": "3.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-198",
-          "to": "-229"
-        },
-        {
-          "name": "Fanatics",
-          "from": "-205",
-          "to": "-250"
-        },
-        {
-          "name": "STN Sports",
-          "from": "-190",
-          "to": "-220"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%",
-      "coreId": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%"
     }
   ]
 }
