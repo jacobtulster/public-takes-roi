@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:47:18.850Z",
+  "updatedAt": "2026-12-12T23:48:43.320Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45357,14 +45357,15 @@
       "takeRole": "DOG",
       "takeTeam": "Central Arkansas",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 11,
       "price": -113,
       "tixFav": 93,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav"
+      "reason": "Tix 93% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-12T23:47:42.120Z"
     },
     {
       "pickKey": "m|729|central_arkansas_at_colorado|DOG|away|ml",
@@ -45380,17 +45381,80 @@
       "takeRole": "DOG",
       "takeTeam": "Central Arkansas",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 468,
       "price": 468,
       "tixFav": 93,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav"
+      "reason": "Tix 93% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-12T23:47:42.121Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_730_1797119261743_12788_message_popup",
+      "capturedAt": "2026-12-12T23:47:41.769Z",
+      "alertTime": "6:48:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "730",
+      "market": "Game Spread",
+      "matchup": "Central Arkansas @ Colorado",
+      "away": "Central Arkansas",
+      "home": "Colorado",
+      "startText": "Dec 12, 2026, 6:00 PM PT",
+      "selection": "Colorado -11",
+      "avgMove": "2.72%",
+      "booksHeading": "8 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11 -103",
+          "to": "-11 -112"
+        },
+        {
+          "name": "Caesars",
+          "from": "-10.5 -110",
+          "to": "-11.5 -110"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-10.5 -115",
+          "to": "-11.5 -105"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "-10.5 -105",
+          "to": "-11 -104"
+        },
+        {
+          "name": "LowVig",
+          "from": "-10.5 -111",
+          "to": "-11.5 -101"
+        },
+        {
+          "name": "VSO247",
+          "from": "-10.5 -115",
+          "to": "-11.5 -105"
+        },
+        {
+          "name": "IAS",
+          "from": "-10.5 -110",
+          "to": "-11.5 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "-10.5 -105",
+          "to": "-11 -104"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%",
+      "coreId": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%"
+    },
     {
       "toastId": "sharp_play_live_660_70_1797118977090_40257_message_popup",
       "capturedAt": "2026-12-12T23:42:57.127Z",
@@ -48393,43 +48457,6 @@
       "source": "toast",
       "id": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts",
       "coreId": "college basketball|810|game spread|missouri state +11.5|tulsa @ missouri state|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_810_1796601761803_89709_message_popup",
-      "capturedAt": "2026-12-07T00:02:41.830Z",
-      "alertTime": "7:03:05 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "810",
-      "market": "Game Moneyline",
-      "matchup": "Tulsa @ Missouri State",
-      "away": "Tulsa",
-      "home": "Missouri State",
-      "startText": "Dec 6, 2026, 4:00 PM PT",
-      "selection": "Missouri State +460",
-      "avgMove": "66¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-673",
-          "to": "-626"
-        },
-        {
-          "name": "Fanatics",
-          "from": "-800",
-          "to": "-750"
-        },
-        {
-          "name": "HardRock",
-          "from": "-1100",
-          "to": "-1000"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢",
-      "coreId": "college basketball|810|game moneyline|missouri state +460|tulsa @ missouri state|66¢"
     }
   ]
 }
