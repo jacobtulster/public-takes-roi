@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:18:56.825Z",
+  "updatedAt": "2026-12-12T14:19:58.667Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42716,7 +42716,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 6,
@@ -42740,7 +42740,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 190,
@@ -42980,8 +42980,8 @@
       "line": 1,
       "price": -107,
       "tixFav": 71,
-      "monFav": 91,
-      "reason": "Tix 71% + $ 91% on fav",
+      "monFav": 90,
+      "reason": "Tix 71% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-12T13:36:16.356Z"
     },
     {
@@ -43004,8 +43004,8 @@
       "line": -101,
       "price": -101,
       "tixFav": 71,
-      "monFav": 91,
-      "reason": "Tix 71% + $ 91% on fav",
+      "monFav": 90,
+      "reason": "Tix 71% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-12T13:36:16.358Z"
     },
     {
@@ -43360,8 +43360,8 @@
       "line": 12.5,
       "price": -103,
       "tixFav": 78,
-      "monFav": 90,
-      "reason": "Tix 78% + $ 90% on fav",
+      "monFav": 91,
+      "reason": "Tix 78% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-12T13:47:32.434Z"
     },
     {
@@ -43384,8 +43384,8 @@
       "line": 637,
       "price": 637,
       "tixFav": 78,
-      "monFav": 90,
-      "reason": "Tix 78% + $ 90% on fav",
+      "monFav": 91,
+      "reason": "Tix 78% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-12T13:47:32.437Z"
     },
     {
@@ -43455,9 +43455,9 @@
       "market": "spread",
       "line": 3,
       "price": -118,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 94,
-      "reason": "Tix 83% + $ 94% on fav",
+      "reason": "Tix 84% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-12T13:47:16.448Z"
     },
     {
@@ -43479,9 +43479,9 @@
       "market": "ml",
       "line": 121,
       "price": 121,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 94,
-      "reason": "Tix 83% + $ 94% on fav",
+      "reason": "Tix 84% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-12T13:47:16.450Z"
     },
     {
@@ -43503,9 +43503,9 @@
       "market": "spread",
       "line": 30,
       "price": -112,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 77,
-      "reason": "Tix 72% + $ 77% on fav",
+      "reason": "Tix 73% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-12T13:40:44.436Z"
     },
     {
@@ -44381,9 +44381,10 @@
       "market": "spread",
       "line": -1,
       "price": -104,
-      "tixFav": 27,
+      "tixFav": 26,
       "monFav": 38,
-      "reason": "Tix 27% + $ 38% on fav (<50)"
+      "reason": "Tix 26% + $ 38% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:19:22.503Z"
     },
     {
       "pickKey": "m|733|gonzaga_at_creighton|FAV|home|ml",
@@ -44404,9 +44405,10 @@
       "market": "ml",
       "line": -109,
       "price": -109,
-      "tixFav": 27,
+      "tixFav": 26,
       "monFav": 38,
-      "reason": "Tix 27% + $ 38% on fav (<50)"
+      "reason": "Tix 26% + $ 38% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T14:19:22.504Z"
     },
     {
       "pickKey": "m|61|winnipeg_at_minnesota|DOG|away|ml",
@@ -44596,6 +44598,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_667_1797085194998_93177_message_popup",
+      "capturedAt": "2026-12-12T14:19:55.030Z",
+      "alertTime": "9:20:30 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "667",
+      "market": "Game Spread",
+      "matchup": "Indiana State @ Oregon",
+      "away": "Indiana State",
+      "home": "Oregon",
+      "startText": "Dec 12, 2026, 1:00 PM PT",
+      "selection": "Indiana State +20",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+20 -104",
+          "to": "+20 -116"
+        },
+        {
+          "name": "BetWar",
+          "from": "+20 -104",
+          "to": "+20 -113"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+20 -106",
+          "to": "+20 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%",
+      "coreId": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%"
+    },
     {
       "toastId": "sharp_play_live_660_657_1797085133628_7468_message_popup",
       "capturedAt": "2026-12-12T14:18:53.659Z",
@@ -47603,43 +47642,6 @@
       "source": "toast",
       "id": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢",
       "coreId": "college football|205|game moneyline|iowa +200|iowa @ tennessee|10¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_205_1796598830342_89326_message_popup",
-      "capturedAt": "2026-12-06T23:13:50.379Z",
-      "alertTime": "6:14:14 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "205",
-      "market": "Game Spread",
-      "matchup": "Iowa @ Tennessee",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Iowa +6.5",
-      "avgMove": "1 pt",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-6.5",
-          "to": "-5.5"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-6.5",
-          "to": "-5.5"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-6",
-          "to": "-5.5"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt",
-      "coreId": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt"
     }
   ]
 }
