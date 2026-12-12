@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:38:50.835Z",
+  "updatedAt": "2026-12-12T13:42:01.704Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42764,14 +42764,15 @@
       "takeRole": "DOG",
       "takeTeam": "Georgia Tech",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 23.5,
       "price": -110,
-      "tixFav": 86,
-      "monFav": 95,
-      "reason": "Tix 86% + $ 95% on fav"
+      "tixFav": 70,
+      "monFav": 91,
+      "reason": "Tix 70% + $ 91% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:38.436Z"
     },
     {
       "pickKey": "m|605|wisconsin_at_villanova|DOG|away|spread",
@@ -42976,9 +42977,9 @@
       "market": "spread",
       "line": 1,
       "price": -107,
-      "tixFav": 81,
+      "tixFav": 73,
       "monFav": 90,
-      "reason": "Tix 81% + $ 90% on fav",
+      "reason": "Tix 73% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-12T13:36:16.356Z"
     },
     {
@@ -43000,9 +43001,9 @@
       "market": "ml",
       "line": -101,
       "price": -101,
-      "tixFav": 81,
+      "tixFav": 73,
       "monFav": 90,
-      "reason": "Tix 81% + $ 90% on fav",
+      "reason": "Tix 73% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-12T13:36:16.358Z"
     },
     {
@@ -43159,7 +43160,7 @@
       "takeRole": "DOG",
       "takeTeam": "Orlando",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 3.5,
@@ -43183,7 +43184,7 @@
       "takeRole": "DOG",
       "takeTeam": "Orlando",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 130,
@@ -43304,9 +43305,10 @@
       "market": "spread",
       "line": -2,
       "price": -109,
-      "tixFav": 41,
+      "tixFav": 39,
       "monFav": 18,
-      "reason": "Tix 41% + $ 18% on fav (<50)"
+      "reason": "Tix 39% + $ 18% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T13:40:38.434Z"
     },
     {
       "pickKey": "m|601|north_carolina_at_georgetown|FAV|home|ml",
@@ -43327,9 +43329,10 @@
       "market": "ml",
       "line": -133,
       "price": -133,
-      "tixFav": 41,
+      "tixFav": 39,
       "monFav": 18,
-      "reason": "Tix 41% + $ 18% on fav (<50)"
+      "reason": "Tix 39% + $ 18% on fav (<50)",
+      "leanUpdatedAt": "2026-12-12T13:40:38.435Z"
     },
     {
       "pickKey": "m|609|central_florida_at_indiana|DOG|away|spread",
@@ -43488,9 +43491,10 @@
       "market": "spread",
       "line": 30,
       "price": -112,
-      "tixFav": 77,
+      "tixFav": 75,
       "monFav": 77,
-      "reason": "Tix 77% + $ 77% on fav"
+      "reason": "Tix 75% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:44.436Z"
     },
     {
       "pickKey": "m|629|merrimack_at_michigan_state|DOG|away|spread",
@@ -43535,8 +43539,9 @@
       "line": 7,
       "price": -110,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav"
+      "monFav": 74,
+      "reason": "Tix 88% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:18.463Z"
     },
     {
       "pickKey": "m|639|ipfw_at_buffalo|DOG|away|ml",
@@ -43558,8 +43563,9 @@
       "line": 243,
       "price": 243,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav"
+      "monFav": 74,
+      "reason": "Tix 88% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:18.466Z"
     },
     {
       "pickKey": "m|641|oklahoma_state_at_oklahoma|FAV|away|spread",
@@ -43672,9 +43678,10 @@
       "market": "spread",
       "line": 5.5,
       "price": -103,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 79,
-      "reason": "Tix 86% + $ 79% on fav"
+      "reason": "Tix 87% + $ 79% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:50.498Z"
     },
     {
       "pickKey": "m|649|florida_state_at_texas_a_m|DOG|away|ml",
@@ -43695,9 +43702,10 @@
       "market": "ml",
       "line": 204,
       "price": 204,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 79,
-      "reason": "Tix 86% + $ 79% on fav"
+      "reason": "Tix 87% + $ 79% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:50.500Z"
     },
     {
       "pickKey": "m|675|clemson_at_tcu|DOG|away|spread",
@@ -43810,9 +43818,10 @@
       "market": "spread",
       "line": 7.5,
       "price": -110,
-      "tixFav": 74,
-      "monFav": 98,
-      "reason": "Tix 74% + $ 98% on fav"
+      "tixFav": 98,
+      "monFav": 80,
+      "reason": "Tix 98% + $ 80% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:38.471Z"
     },
     {
       "pickKey": "m|689|missouri_state_at_tarleton_state|DOG|away|ml",
@@ -43833,9 +43842,10 @@
       "market": "ml",
       "line": 270,
       "price": 270,
-      "tixFav": 74,
-      "monFav": 98,
-      "reason": "Tix 74% + $ 98% on fav"
+      "tixFav": 98,
+      "monFav": 80,
+      "reason": "Tix 98% + $ 80% on fav",
+      "leanUpdatedAt": "2026-12-12T13:40:38.473Z"
     },
     {
       "pickKey": "m|707|nebraska_at_missouri|DOG|home|spread",
@@ -43856,9 +43866,10 @@
       "market": "spread",
       "line": 5.5,
       "price": -116,
-      "tixFav": 73,
+      "tixFav": 85,
       "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav"
+      "reason": "Tix 85% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-12T13:41:00.559Z"
     },
     {
       "pickKey": "m|707|nebraska_at_missouri|DOG|home|ml",
@@ -43879,9 +43890,10 @@
       "market": "ml",
       "line": 179,
       "price": 179,
-      "tixFav": 73,
+      "tixFav": 85,
       "monFav": 90,
-      "reason": "Tix 73% + $ 90% on fav"
+      "reason": "Tix 85% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-12T13:41:00.560Z"
     },
     {
       "pickKey": "m|713|south_florida_at_dayton|FAV|home|spread",
@@ -44160,6 +44172,52 @@
       "tixFav": 94,
       "monFav": 99,
       "reason": "Tix 94% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|637|rhode_island_sc_at_tulane|DOG|home|spread",
+      "matchupId": "637|rhode_island_sc_at_tulane|DOG|home|spread",
+      "loggedAt": "2026-12-12T13:40:44.436Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Rhode Island SC",
+      "home": "Tulane",
+      "kick": "14:00",
+      "startAt": "2026-12-12T19:00:00.000Z",
+      "gameNumber": 637,
+      "takeRole": "DOG",
+      "takeTeam": "Tulane",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -114,
+      "tixFav": 74,
+      "monFav": 99,
+      "reason": "Tix 74% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|637|rhode_island_sc_at_tulane|DOG|home|ml",
+      "matchupId": "637|rhode_island_sc_at_tulane|DOG|home|ml",
+      "loggedAt": "2026-12-12T13:40:44.438Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Rhode Island SC",
+      "home": "Tulane",
+      "kick": "14:00",
+      "startAt": "2026-12-12T19:00:00.000Z",
+      "gameNumber": 637,
+      "takeRole": "DOG",
+      "takeTeam": "Tulane",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 144,
+      "price": 144,
+      "tixFav": 74,
+      "monFav": 99,
+      "reason": "Tix 74% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
