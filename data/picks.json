@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:49:31.116Z",
+  "updatedAt": "2026-12-12T23:49:48.989Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45365,7 +45365,7 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:48:44.523Z"
+      "leanUpdatedAt": "2026-12-12T23:49:32.241Z"
     },
     {
       "pickKey": "m|729|central_arkansas_at_colorado|DOG|away|ml",
@@ -45389,10 +45389,84 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:48:44.525Z"
+      "leanUpdatedAt": "2026-12-12T23:49:32.242Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_519_1797119385853_27031_message_popup",
+      "capturedAt": "2026-12-12T23:49:45.876Z",
+      "alertTime": "6:50:21 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "519",
+      "market": "Game Moneyline",
+      "matchup": "New York @ Miami",
+      "away": "New York",
+      "home": "Miami",
+      "startText": "Dec 12, 2026, 5:40 PM PT",
+      "selection": "New York +101",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+109",
+          "to": "-100"
+        },
+        {
+          "name": "WPH",
+          "from": "+101",
+          "to": "-110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+104",
+          "to": "-105"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|519|game moneyline|new york +101|new york @ miami|2.24%",
+      "coreId": "nba|519|game moneyline|new york +101|new york @ miami|2.24%"
+    },
+    {
+      "toastId": "sharp_play_live_660_519_1797119385394_4811_message_popup",
+      "capturedAt": "2026-12-12T23:49:45.419Z",
+      "alertTime": "6:50:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "519",
+      "market": "Game Spread",
+      "matchup": "New York @ Miami",
+      "away": "New York",
+      "home": "Miami",
+      "startText": "Dec 12, 2026, 5:40 PM PT",
+      "selection": "New York +2.5",
+      "avgMove": "2.65%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+2.5 -110",
+          "to": "+1.5 -104"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+2.5 -110",
+          "to": "+1.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+2.5 -115",
+          "to": "+1.5 -109"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|519|game spread|new york +2.5|new york @ miami|2.65%",
+      "coreId": "nba|519|game spread|new york +2.5|new york @ miami|2.65%"
+    },
     {
       "toastId": "sharp_play_live_660_714_1797119367817_1520_message_popup",
       "capturedAt": "2026-12-12T23:49:27.840Z",
@@ -48383,80 +48457,6 @@
       "source": "toast",
       "id": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%",
       "coreId": "college basketball|892|game spread|iowa -2|indiana @ iowa|2.23%"
-    },
-    {
-      "toastId": "sharp_play_live_660_813_1796603308134_66696_message_popup",
-      "capturedAt": "2026-12-07T00:28:28.165Z",
-      "alertTime": "7:28:52 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "813",
-      "market": "Game Moneyline",
-      "matchup": "Vanderbilt @ California",
-      "away": "Vanderbilt",
-      "home": "California",
-      "startText": "Dec 6, 2026, 5:00 PM PT",
-      "selection": "Vanderbilt -424",
-      "avgMove": "11¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-450",
-          "to": "-461"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-424",
-          "to": "-436"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-464",
-          "to": "-475"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|813|game moneyline|vanderbilt -424|vanderbilt @ california|11¢",
-      "coreId": "college basketball|813|game moneyline|vanderbilt -424|vanderbilt @ california|11¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_66_1796602129886_52153_message_popup",
-      "capturedAt": "2026-12-07T00:08:49.920Z",
-      "alertTime": "7:09:14 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "66",
-      "market": "Game Moneyline",
-      "matchup": "Buffalo @ Seattle",
-      "away": "Buffalo",
-      "home": "Seattle",
-      "startText": "Dec 6, 2026, 5:07 PM PT",
-      "selection": "Seattle +138",
-      "avgMove": "11¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-164",
-          "to": "-153"
-        },
-        {
-          "name": "Bet105",
-          "from": "-165",
-          "to": "-154"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-172",
-          "to": "-160"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢",
-      "coreId": "nhl|66|game moneyline|seattle +138|buffalo @ seattle|11¢"
     }
   ]
 }
