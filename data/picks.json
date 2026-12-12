@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:51:31.014Z",
+  "updatedAt": "2026-12-12T23:52:43.040Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45365,7 +45365,7 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:49:58.674Z"
+      "leanUpdatedAt": "2026-12-12T23:52:34.229Z"
     },
     {
       "pickKey": "m|729|central_arkansas_at_colorado|DOG|away|ml",
@@ -45389,10 +45389,47 @@
       "tixFav": 93,
       "monFav": 96,
       "reason": "Tix 93% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-12T23:49:58.675Z"
+      "leanUpdatedAt": "2026-12-12T23:52:34.230Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_731_1797119560152_696_message_popup",
+      "capturedAt": "2026-12-12T23:52:40.182Z",
+      "alertTime": "6:53:15 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "731",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Nevada",
+      "away": "Sam Houston St.",
+      "home": "Nevada",
+      "startText": "Dec 12, 2026, 7:00 PM PT",
+      "selection": "Sam Houston St. +15",
+      "avgMove": "3.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+15 -118",
+          "to": "+14 -110"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+15 -118",
+          "to": "+14 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+14.5 -108",
+          "to": "+14 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%",
+      "coreId": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%"
+    },
     {
       "toastId": "sharp_play_live_660_714_1797119394444_4719_message_popup",
       "capturedAt": "2026-12-12T23:49:54.468Z",
@@ -48425,43 +48462,6 @@
       "source": "toast",
       "id": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%",
       "coreId": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%"
-    },
-    {
-      "toastId": "sharp_play_history_1_207_2026-12-07_15_13_15",
-      "capturedAt": "2026-12-07T23:56:22.995Z",
-      "alertTime": "3:13:15 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "207",
-      "market": "Game Spread",
-      "matchup": "Texas Tech @ Miami Florida",
-      "away": "Texas Tech",
-      "home": "Miami Florida",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Texas Tech +6.5",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6.5 -102",
-          "to": "+6.5 -111"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+6.5 -102",
-          "to": "+6.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+6.5 -104",
-          "to": "+6.5 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%",
-      "coreId": "college football|207|game spread|texas tech +6.5|texas tech @ miami florida|2.09%"
     }
   ]
 }
