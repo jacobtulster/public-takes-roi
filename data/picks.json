@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:18:21.691Z",
+  "updatedAt": "2026-12-12T14:18:56.825Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42716,7 +42716,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 6,
@@ -42740,7 +42740,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 190,
@@ -43162,7 +43162,7 @@
       "takeRole": "DOG",
       "takeTeam": "Orlando",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 3.5,
@@ -43186,7 +43186,7 @@
       "takeRole": "DOG",
       "takeTeam": "Orlando",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 130,
@@ -43836,8 +43836,8 @@
       "line": 7.5,
       "price": -110,
       "tixFav": 97,
-      "monFav": 98,
-      "reason": "Tix 97% + $ 98% on fav",
+      "monFav": 99,
+      "reason": "Tix 97% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-12T13:40:38.471Z"
     },
     {
@@ -43860,8 +43860,8 @@
       "line": 270,
       "price": 270,
       "tixFav": 97,
-      "monFav": 98,
-      "reason": "Tix 97% + $ 98% on fav",
+      "monFav": 99,
+      "reason": "Tix 97% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-12T13:40:38.473Z"
     },
     {
@@ -43980,7 +43980,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:18:10.502Z"
+      "leanUpdatedAt": "2026-12-12T14:18:22.915Z"
     },
     {
       "pickKey": "m|725|yale_at_uc_santa_barbara|FAV|home|ml",
@@ -44004,7 +44004,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:18:10.503Z"
+      "leanUpdatedAt": "2026-12-12T14:18:22.917Z"
     },
     {
       "pickKey": "m|61|winnipeg_at_minnesota|DOG|away|spread",
@@ -44596,6 +44596,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_657_1797085133628_7468_message_popup",
+      "capturedAt": "2026-12-12T14:18:53.659Z",
+      "alertTime": "9:19:28 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "657",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ Oral Roberts",
+      "away": "UL Lafayette",
+      "home": "Oral Roberts",
+      "startText": "Dec 12, 2026, 12:00 PM PT",
+      "selection": "UL Lafayette +6",
+      "avgMove": "2.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6 -110",
+          "to": "+5.5 -111"
+        },
+        {
+          "name": "Bet105",
+          "from": "+6 -110",
+          "to": "+5.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+6 -112",
+          "to": "+5.5 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|657|game spread|ul lafayette +6|ul lafayette @ oral roberts|2.41%",
+      "coreId": "ncaam|657|game spread|ul lafayette +6|ul lafayette @ oral roberts|2.41%"
+    },
     {
       "toastId": "sharp_play_live_660_655_1797085093400_95689_message_popup",
       "capturedAt": "2026-12-12T14:18:13.436Z",
@@ -47603,43 +47640,6 @@
       "source": "toast",
       "id": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt",
       "coreId": "college football|205|game spread|iowa +6.5|iowa @ tennessee|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_513_1796598205473_56743_message_popup",
-      "capturedAt": "2026-12-06T23:03:25.494Z",
-      "alertTime": "6:03:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "513",
-      "market": "Game Moneyline",
-      "matchup": "Sacramento @ Denver",
-      "away": "Sacramento",
-      "home": "Denver",
-      "startText": "Dec 6, 2026, 6:10 PM PT",
-      "selection": "Sacramento +667",
-      "avgMove": "14¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-925",
-          "to": "-912"
-        },
-        {
-          "name": "BetWar",
-          "from": "-925",
-          "to": "-912"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1016",
-          "to": "-1001"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|513|game moneyline|sacramento +667|sacramento @ denver|14¢",
-      "coreId": "nba|513|game moneyline|sacramento +667|sacramento @ denver|14¢"
     }
   ]
 }
