@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:17:43.235Z",
+  "updatedAt": "2026-12-12T14:17:50.810Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43980,7 +43980,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:17:02.489Z"
+      "leanUpdatedAt": "2026-12-12T14:17:44.507Z"
     },
     {
       "pickKey": "m|725|yale_at_uc_santa_barbara|FAV|home|ml",
@@ -44004,7 +44004,7 @@
       "tixFav": 29,
       "monFav": 44,
       "reason": "Tix 29% + $ 44% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T14:17:02.491Z"
+      "leanUpdatedAt": "2026-12-12T14:17:44.509Z"
     },
     {
       "pickKey": "m|61|winnipeg_at_minnesota|DOG|away|spread",
@@ -44596,6 +44596,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_647_1797085067342_80780_message_popup",
+      "capturedAt": "2026-12-12T14:17:47.373Z",
+      "alertTime": "9:18:22 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "647",
+      "market": "Game Spread",
+      "matchup": "Ohio State @ Notre Dame",
+      "away": "Ohio State",
+      "home": "Notre Dame",
+      "startText": "Dec 12, 2026, 11:30 AM PT",
+      "selection": "Ohio State -1",
+      "avgMove": "2.68%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -103",
+          "to": "-1 -116"
+        },
+        {
+          "name": "BetWar",
+          "from": "-1 -101",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 -105",
+          "to": "-1 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|647|game spread|ohio state -1|ohio state @ notre dame|2.68%",
+      "coreId": "ncaam|647|game spread|ohio state -1|ohio state @ notre dame|2.68%"
+    },
     {
       "toastId": "sharp_play_live_660_647_1797085059778_3726_message_popup",
       "capturedAt": "2026-12-12T14:17:39.807Z",
@@ -47603,43 +47640,6 @@
       "source": "toast",
       "id": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts",
       "coreId": "nba|506|game spread|cleveland -1|orlando @ cleveland|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_813_1796597704508_17771_message_popup",
-      "capturedAt": "2026-12-06T22:55:04.526Z",
-      "alertTime": "5:55:28 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "813",
-      "market": "Game Moneyline",
-      "matchup": "Vanderbilt @ California",
-      "away": "Vanderbilt",
-      "home": "California",
-      "startText": "Dec 6, 2026, 5:00 PM PT",
-      "selection": "Vanderbilt -435",
-      "avgMove": "12¢",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-438",
-          "to": "-449"
-        },
-        {
-          "name": "BetWar",
-          "from": "-435",
-          "to": "-449"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-452",
-          "to": "-463"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|813|game moneyline|vanderbilt -435|vanderbilt @ california|12¢",
-      "coreId": "college basketball|813|game moneyline|vanderbilt -435|vanderbilt @ california|12¢"
     }
   ]
 }
