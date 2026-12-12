@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:03:55.384Z",
+  "updatedAt": "2026-12-12T14:04:35.578Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44433,6 +44433,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_686_1797084271676_10886_message_popup",
+      "capturedAt": "2026-12-12T14:04:31.704Z",
+      "alertTime": "9:05:06 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "686",
+      "market": "Game Moneyline",
+      "matchup": "Utah Valley @ Pacific",
+      "away": "Utah Valley",
+      "home": "Pacific",
+      "startText": "Dec 12, 2026, 2:00 PM PT",
+      "selection": "Pacific -170",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-156",
+          "to": "-171"
+        },
+        {
+          "name": "ISI Sports",
+          "from": "-150",
+          "to": "-170"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-144",
+          "to": "-157"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%",
+      "coreId": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%"
+    },
+    {
       "toastId": "sharp_play_live_660_671_1797083339279_9193_message_popup",
       "capturedAt": "2026-12-12T13:48:59.304Z",
       "alertTime": "8:49:34 AM",
@@ -47459,78 +47496,6 @@
       "source": "toast",
       "id": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%",
       "coreId": "college basketball|718|game moneyline|wichita state -250|boise state @ wichita state|3.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_45_1796514751388_7287_message_popup",
-      "capturedAt": "2026-12-05T23:52:31.415Z",
-      "alertTime": "6:52:53 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "45",
-      "market": "Game Moneyline",
-      "matchup": "Colorado @ NY Rangers",
-      "away": "Colorado",
-      "home": "NY Rangers",
-      "startText": "Dec 5, 2026, 4:07 PM PT",
-      "selection": "Colorado -155",
-      "avgMove": "2.27%",
-      "booksHeading": "10 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-150",
-          "to": "-164"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "BetUS",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-155",
-          "to": "-170"
-        },
-        {
-          "name": "LowVig",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "VSO247",
-          "from": "-156",
-          "to": "-172"
-        },
-        {
-          "name": "DS",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "DSS",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "Tico",
-          "from": "-156",
-          "to": "-172"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%",
-      "coreId": "nhl|45|game moneyline|colorado -155|colorado @ ny rangers|2.27%"
     }
   ]
 }
