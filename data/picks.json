@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:00:32.909Z",
+  "updatedAt": "2026-12-13T01:04:01.427Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44541,8 +44541,8 @@
       "line": 166,
       "price": 166,
       "tixFav": 93,
-      "monFav": 99,
-      "reason": "Tix 93% + $ 99% on fav",
+      "monFav": 98,
+      "reason": "Tix 93% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-12T13:45:06.474Z"
     },
     {
@@ -44589,8 +44589,8 @@
       "line": 1.5,
       "price": -115,
       "tixFav": 96,
-      "monFav": 95,
-      "reason": "Tix 96% + $ 95% on fav",
+      "monFav": 96,
+      "reason": "Tix 96% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-12T13:45:12.488Z"
     },
     {
@@ -45600,6 +45600,73 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_724_1797123837423_25411_message_popup",
+      "capturedAt": "2026-12-13T01:03:57.477Z",
+      "alertTime": "8:04:32 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "724",
+      "market": "Game Spread",
+      "matchup": "Southern Illinois @ Little Rock",
+      "away": "Southern Illinois",
+      "home": "Little Rock",
+      "startText": "Dec 12, 2026, 5:00 PM PT",
+      "selection": "Little Rock +3.5",
+      "avgMove": "3.36%",
+      "booksHeading": "9 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+3.5 -109",
+          "to": "+2.5 -108"
+        },
+        {
+          "name": "ISI Sports",
+          "from": "+4 -115",
+          "to": "+3.5 -120"
+        },
+        {
+          "name": "Fanduel",
+          "from": "+3.5 -118",
+          "to": "+2.5 -114"
+        },
+        {
+          "name": "Fanatics",
+          "from": "+2.5 -115",
+          "to": "+2.5 -125"
+        },
+        {
+          "name": "HardRock",
+          "from": "+2.5 -105",
+          "to": "+2.5 -120"
+        },
+        {
+          "name": "BallyBet",
+          "from": "+3.5 -110",
+          "to": "+2.5 -127"
+        },
+        {
+          "name": "Polymarket",
+          "from": "+3.5 -122",
+          "to": "+3.5 -133"
+        },
+        {
+          "name": "JConsensusUS",
+          "from": "+2.5 -115",
+          "to": "+2.5 -125"
+        },
+        {
+          "name": "Boomers",
+          "from": "+3.5 -115",
+          "to": "+2.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|724|game spread|little rock +3.5|southern illinois @ little rock|3.36%",
+      "coreId": "ncaam|724|game spread|little rock +3.5|southern illinois @ little rock|3.36%"
+    },
     {
       "toastId": "sharp_play_live_660_732_1797121648685_32482_message_popup",
       "capturedAt": "2026-12-13T00:27:28.717Z",
@@ -48697,43 +48764,6 @@
       "source": "toast",
       "id": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%",
       "coreId": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_3_229_2026-12-07_14_40_25",
-      "capturedAt": "2026-12-07T23:56:23.035Z",
-      "alertTime": "2:40:25 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "229",
-      "market": "Game Spread",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "Liberty -2.5",
-      "avgMove": "3.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -109",
-          "to": "-3 -105"
-        },
-        {
-          "name": "Caesars",
-          "from": "-2.5 -114",
-          "to": "-3.5 -103"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-2.5 -114",
-          "to": "-3 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%",
-      "coreId": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%"
     }
   ]
 }
