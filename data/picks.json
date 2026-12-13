@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:45:31.249Z",
+  "updatedAt": "2026-12-13T16:48:23.548Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46818,9 +46818,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -107,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 95,
-      "reason": "Tix 87% + $ 95% on fav",
+      "reason": "Tix 88% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.515Z"
     },
     {
@@ -46842,9 +46842,9 @@
       "market": "ml",
       "line": 199,
       "price": 199,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 95,
-      "reason": "Tix 87% + $ 95% on fav",
+      "reason": "Tix 88% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.516Z"
     },
     {
@@ -47225,9 +47225,9 @@
       "market": "spread",
       "line": 27.5,
       "price": -112,
-      "tixFav": 73,
-      "monFav": 97,
-      "reason": "Tix 73% + $ 97% on fav",
+      "tixFav": 74,
+      "monFav": 82,
+      "reason": "Tix 74% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-13T14:38:15.524Z"
     },
     {
@@ -47369,9 +47369,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -114,
-      "tixFav": 91,
+      "tixFav": 84,
       "monFav": 81,
-      "reason": "Tix 91% + $ 81% on fav",
+      "reason": "Tix 84% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-13T16:38:48.559Z"
     },
     {
@@ -47393,10 +47393,56 @@
       "market": "ml",
       "line": 131,
       "price": 131,
-      "tixFav": 91,
+      "tixFav": 84,
       "monFav": 81,
-      "reason": "Tix 91% + $ 81% on fav",
+      "reason": "Tix 84% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-13T16:38:48.560Z"
+    },
+    {
+      "pickKey": "m|759|north_dakota_state_at_illinois_state|DOG|away|spread",
+      "matchupId": "759|north_dakota_state_at_illinois_state|DOG|away|spread",
+      "loggedAt": "2026-12-13T16:47:22.536Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "North Dakota State",
+      "home": "Illinois State",
+      "kick": "17:00",
+      "startAt": "2026-12-13T22:00:00.000Z",
+      "gameNumber": 759,
+      "takeRole": "DOG",
+      "takeTeam": "North Dakota State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 14,
+      "price": -115,
+      "tixFav": 75,
+      "monFav": 94,
+      "reason": "Tix 75% + $ 94% on fav"
+    },
+    {
+      "pickKey": "m|759|north_dakota_state_at_illinois_state|DOG|away|ml",
+      "matchupId": "759|north_dakota_state_at_illinois_state|DOG|away|ml",
+      "loggedAt": "2026-12-13T16:47:22.538Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "North Dakota State",
+      "home": "Illinois State",
+      "kick": "17:00",
+      "startAt": "2026-12-13T22:00:00.000Z",
+      "gameNumber": 759,
+      "takeRole": "DOG",
+      "takeTeam": "North Dakota State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 667,
+      "price": 667,
+      "tixFav": 75,
+      "monFav": 94,
+      "reason": "Tix 75% + $ 94% on fav"
     }
   ],
   "sharpPlays": [
