@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:14:32.525Z",
+  "updatedAt": "2026-12-13T14:15:38.023Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46818,9 +46818,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -107,
-      "tixFav": 95,
+      "tixFav": 90,
       "monFav": 72,
-      "reason": "Tix 95% + $ 72% on fav",
+      "reason": "Tix 90% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.515Z"
     },
     {
@@ -46842,9 +46842,9 @@
       "market": "ml",
       "line": 199,
       "price": 199,
-      "tixFav": 95,
+      "tixFav": 90,
       "monFav": 72,
-      "reason": "Tix 95% + $ 72% on fav",
+      "reason": "Tix 90% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.516Z"
     },
     {
@@ -47206,6 +47206,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_759_1797171334778_92116_message_popup",
+      "capturedAt": "2026-12-13T14:15:34.806Z",
+      "alertTime": "9:16:11 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "759",
+      "market": "Game Spread",
+      "matchup": "North Dakota State @ Illinois State",
+      "away": "North Dakota State",
+      "home": "Illinois State",
+      "startText": "Dec 13, 2026, 2:00 PM PT",
+      "selection": "North Dakota State +13.5",
+      "avgMove": "2.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+13 -105",
+          "to": "+13 -117"
+        },
+        {
+          "name": "WPH",
+          "from": "+13.5 -110",
+          "to": "+13 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+13 -107",
+          "to": "+13 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%",
+      "coreId": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%"
+    },
     {
       "toastId": "sharp_play_live_660_751_1797171269315_28160_message_popup",
       "capturedAt": "2026-12-13T14:14:29.340Z",
@@ -50433,43 +50470,6 @@
       "source": "toast",
       "id": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts",
       "coreId": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_604_1796771643869_50725_message_popup",
-      "capturedAt": "2026-12-08T23:14:03.891Z",
-      "alertTime": "6:14:31 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "604",
-      "market": "Game Spread",
-      "matchup": "Alabama @ Houston",
-      "away": "Alabama",
-      "home": "Houston",
-      "startText": "Dec 8, 2026, 3:30 PM PT",
-      "selection": "Houston -11",
-      "avgMove": "4.33%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11 -110",
-          "to": "-12 -109"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-11 -110",
-          "to": "-12 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11 -112",
-          "to": "-11 -136"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%",
-      "coreId": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%"
     }
   ]
 }
