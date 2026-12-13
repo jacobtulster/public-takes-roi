@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:58:59.115Z",
+  "updatedAt": "2026-12-13T02:01:17.984Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46109,6 +46109,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_729_1797127274721_709_message_popup",
+      "capturedAt": "2026-12-13T02:01:14.756Z",
+      "alertTime": "9:01:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "729",
+      "market": "Game Spread",
+      "matchup": "Central Arkansas @ Colorado",
+      "away": "Central Arkansas",
+      "home": "Colorado",
+      "startText": "Dec 12, 2026, 6:00 PM PT",
+      "selection": "Central Arkansas +12",
+      "avgMove": "3.17%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+12 -108",
+          "to": "+12 -120"
+        },
+        {
+          "name": "Caesars",
+          "from": "+13.5 -110",
+          "to": "+12.5 -120"
+        },
+        {
+          "name": "HardRock",
+          "from": "+14.5 -155",
+          "to": "+12.5 -115"
+        },
+        {
+          "name": "STN Sports",
+          "from": "+13.5 -122",
+          "to": "+12.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%",
+      "coreId": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%"
+    },
+    {
       "toastId": "sharp_play_live_660_730_1797126548557_21826_message_popup",
       "capturedAt": "2026-12-13T01:49:08.608Z",
       "alertTime": "8:49:43 PM",
@@ -49300,43 +49342,6 @@
       "source": "toast",
       "id": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%",
       "coreId": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%"
-    },
-    {
-      "toastId": "sharp_play_history_7_226_2026-12-07_14_30_20",
-      "capturedAt": "2026-12-07T23:56:25.224Z",
-      "alertTime": "2:30:20 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "226",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Air Force",
-      "away": "UTSA",
-      "home": "Air Force",
-      "startText": "Dec 23, 2026, 2:30 PM PT",
-      "selection": "Air Force -7",
-      "avgMove": "2.57%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -104",
-          "to": "-7 -116"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-7 -106",
-          "to": "-7 -118"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-7 +104",
-          "to": "-7 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|226|game spread|air force -7|utsa @ air force|2.57%",
-      "coreId": "college football|226|game spread|air force -7|utsa @ air force|2.57%"
     }
   ]
 }
