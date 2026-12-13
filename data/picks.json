@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:19:46.197Z",
+  "updatedAt": "2026-12-13T15:23:10.233Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46149,8 +46149,8 @@
       "line": -2.5,
       "price": -105,
       "tixFav": 41,
-      "monFav": 40,
-      "reason": "Tix 41% + $ 40% on fav (<50)",
+      "monFav": 41,
+      "reason": "Tix 41% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.097Z"
     },
     {
@@ -46173,8 +46173,8 @@
       "line": -135,
       "price": -135,
       "tixFav": 41,
-      "monFav": 40,
-      "reason": "Tix 41% + $ 40% on fav (<50)",
+      "monFav": 41,
+      "reason": "Tix 41% + $ 41% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.098Z"
     },
     {
@@ -46197,8 +46197,8 @@
       "line": 2.5,
       "price": 110,
       "tixFav": 82,
-      "monFav": 77,
-      "reason": "Tix 82% + $ 77% on fav",
+      "monFav": 76,
+      "reason": "Tix 82% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.546Z"
     },
     {
@@ -46221,8 +46221,8 @@
       "line": 141,
       "price": 141,
       "tixFav": 82,
-      "monFav": 77,
-      "reason": "Tix 82% + $ 77% on fav",
+      "monFav": 76,
+      "reason": "Tix 82% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.548Z"
     },
     {
@@ -46245,8 +46245,8 @@
       "line": 3.5,
       "price": -122,
       "tixFav": 79,
-      "monFav": 78,
-      "reason": "Tix 79% + $ 78% on fav",
+      "monFav": 77,
+      "reason": "Tix 79% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.103Z"
     },
     {
@@ -46269,8 +46269,8 @@
       "line": 148,
       "price": 148,
       "tixFav": 79,
-      "monFav": 78,
-      "reason": "Tix 79% + $ 78% on fav",
+      "monFav": 77,
+      "reason": "Tix 79% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.104Z"
     },
     {
@@ -46436,9 +46436,9 @@
       "market": "spread",
       "line": -10,
       "price": 109,
-      "tixFav": 32,
-      "monFav": 23,
-      "reason": "Tix 32% + $ 23% on fav (<50)",
+      "tixFav": 31,
+      "monFav": 22,
+      "reason": "Tix 31% + $ 22% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.115Z"
     },
     {
@@ -46460,9 +46460,9 @@
       "market": "ml",
       "line": -432,
       "price": -432,
-      "tixFav": 32,
-      "monFav": 23,
-      "reason": "Tix 32% + $ 23% on fav (<50)",
+      "tixFav": 31,
+      "monFav": 22,
+      "reason": "Tix 31% + $ 22% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.116Z"
     },
     {
@@ -46674,9 +46674,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -104,
-      "tixFav": 95,
+      "tixFav": 94,
       "monFav": 93,
-      "reason": "Tix 95% + $ 93% on fav",
+      "reason": "Tix 94% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-13T13:30:19.508Z"
     },
     {
@@ -46698,9 +46698,9 @@
       "market": "ml",
       "line": 344,
       "price": 344,
-      "tixFav": 95,
+      "tixFav": 94,
       "monFav": 93,
-      "reason": "Tix 95% + $ 93% on fav",
+      "reason": "Tix 94% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-13T13:30:19.509Z"
     },
     {
@@ -47299,6 +47299,52 @@
       "tixFav": 86,
       "monFav": 84,
       "reason": "Tix 86% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|537|boston_at_brooklyn|DOG|home|spread",
+      "matchupId": "537|boston_at_brooklyn|DOG|home|spread",
+      "loggedAt": "2026-12-13T15:22:09.497Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 13th",
+      "away": "Boston",
+      "home": "Brooklyn",
+      "kick": "15:10",
+      "startAt": "2026-12-13T20:10:00.000Z",
+      "gameNumber": 537,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8.5,
+      "price": -103,
+      "tixFav": 70,
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav"
+    },
+    {
+      "pickKey": "m|537|boston_at_brooklyn|DOG|home|ml",
+      "matchupId": "537|boston_at_brooklyn|DOG|home|ml",
+      "loggedAt": "2026-12-13T15:22:09.499Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 13th",
+      "away": "Boston",
+      "home": "Brooklyn",
+      "kick": "15:10",
+      "startAt": "2026-12-13T20:10:00.000Z",
+      "gameNumber": 537,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 259,
+      "price": 259,
+      "tixFav": 70,
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
