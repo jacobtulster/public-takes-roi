@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:25:44.895Z",
+  "updatedAt": "2026-12-13T00:27:32.277Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45505,6 +45505,108 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_732_1797121648685_32482_message_popup",
+      "capturedAt": "2026-12-13T00:27:28.717Z",
+      "alertTime": "7:28:02 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "732",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Nevada",
+      "away": "Sam Houston St.",
+      "home": "Nevada",
+      "startText": "Dec 12, 2026, 7:00 PM PT",
+      "selection": "Nevada -13.5",
+      "avgMove": "3.06%",
+      "booksHeading": "16 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "Buckeye",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-13.5 -110",
+          "to": "-14.5 -106"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-13.5 -112",
+          "to": "-14.5 -112"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-13.5 -108",
+          "to": "-14.5 -108"
+        },
+        {
+          "name": "BetWar",
+          "from": "-13.5 -108",
+          "to": "-14 -110"
+        },
+        {
+          "name": "Horizon",
+          "from": "-13.5 -110",
+          "to": "-14.5 -110"
+        },
+        {
+          "name": "VSO247",
+          "from": "-14.5 -110",
+          "to": "-15 -110"
+        },
+        {
+          "name": "IAS",
+          "from": "-14.5 -110",
+          "to": "-15 -110"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "BPho",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        },
+        {
+          "name": "PlayCR",
+          "from": "-13.5 -110",
+          "to": "-14 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.06%",
+      "coreId": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.06%"
+    },
+    {
       "toastId": "sharp_play_live_660_731_1797119560152_696_message_popup",
       "capturedAt": "2026-12-12T23:52:40.182Z",
       "alertTime": "6:53:15 PM",
@@ -48536,43 +48638,6 @@
       "source": "toast",
       "id": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%",
       "coreId": "college football|229|game spread|liberty -2.5|liberty @ new mexico|3.43%"
-    },
-    {
-      "toastId": "sharp_play_history_2_533_2026-12-07_15_02_33",
-      "capturedAt": "2026-12-07T23:56:23.014Z",
-      "alertTime": "3:02:33 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "533",
-      "market": "Game Spread",
-      "matchup": "San Antonio @ Memphis",
-      "away": "San Antonio",
-      "home": "Memphis",
-      "startText": "Dec 8, 2026, 6:30 PM PT",
-      "selection": "San Antonio -7.5",
-      "avgMove": "2.41%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7.5 -113",
-          "to": "-8.5 -106"
-        },
-        {
-          "name": "ProphetX",
-          "from": "-7.5 -106",
-          "to": "-7.5 -119"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7.5 -118",
-          "to": "-7.5 -130"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%",
-      "coreId": "nba|533|game spread|san antonio -7.5|san antonio @ memphis|2.41%"
     }
   ]
 }
