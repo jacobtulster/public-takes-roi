@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:48:57.196Z",
+  "updatedAt": "2026-12-13T01:50:04.990Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46109,6 +46109,103 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_730_1797126548557_21826_message_popup",
+      "capturedAt": "2026-12-13T01:49:08.608Z",
+      "alertTime": "8:49:43 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "730",
+      "market": "Game Spread",
+      "matchup": "Central Arkansas @ Colorado",
+      "away": "Central Arkansas",
+      "home": "Colorado",
+      "startText": "Dec 12, 2026, 6:00 PM PT",
+      "selection": "Colorado -12.5",
+      "avgMove": "2.68%",
+      "booksHeading": "15 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "Buckeye",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-12.5 -101",
+          "to": "-12.5 -111"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-12 -110",
+          "to": "-13 -110"
+        },
+        {
+          "name": "BetUS",
+          "from": "-12 -110",
+          "to": "-13 -110"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-12 -106",
+          "to": "-13 -106"
+        },
+        {
+          "name": "Novig",
+          "from": "-11.5 +100",
+          "to": "-12.5 +106"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "Bet365",
+          "from": "-11.5 -104",
+          "to": "-12.5 -104"
+        },
+        {
+          "name": "Bone",
+          "from": "-11.5 -117",
+          "to": "-11.5 -127"
+        },
+        {
+          "name": "BPho",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|730|game spread|colorado -12.5|central arkansas @ colorado|2.68%",
+      "coreId": "ncaam|730|game spread|colorado -12.5|central arkansas @ colorado|2.68%"
+    },
+    {
       "toastId": "sharp_play_live_660_539_1797126238565_67000_message_popup",
       "capturedAt": "2026-12-13T01:43:58.612Z",
       "alertTime": "8:44:34 PM",
@@ -49240,43 +49337,6 @@
       "source": "toast",
       "id": "college football|226|game spread|air force -7|utsa @ air force|2.57%",
       "coreId": "college football|226|game spread|air force -7|utsa @ air force|2.57%"
-    },
-    {
-      "toastId": "sharp_play_history_6_515_2026-12-07_14_37_54",
-      "capturedAt": "2026-12-07T23:56:25.160Z",
-      "alertTime": "2:37:54 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "515",
-      "market": "Game Spread",
-      "matchup": "Miami @ Indiana",
-      "away": "Miami",
-      "home": "Indiana",
-      "startText": "Dec 7, 2026, 4:10 PM PT",
-      "selection": "Miami +4",
-      "avgMove": "2.39%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4 -107",
-          "to": "+3.5 -109"
-        },
-        {
-          "name": "4caster",
-          "from": "+5 -124",
-          "to": "+4 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4 -111",
-          "to": "+3.5 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|515|game spread|miami +4|miami @ indiana|2.39%",
-      "coreId": "nba|515|game spread|miami +4|miami @ indiana|2.39%"
     }
   ]
 }
