@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:40:39.947Z",
+  "updatedAt": "2026-12-13T01:44:02.195Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45649,6 +45649,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_539_1797126238565_67000_message_popup",
+      "capturedAt": "2026-12-13T01:43:58.612Z",
+      "alertTime": "8:44:34 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "539",
+      "market": "Game Spread",
+      "matchup": "Toronto @ Oklahoma City",
+      "away": "Toronto",
+      "home": "Oklahoma City",
+      "startText": "Dec 13, 2026, 12:40 PM PT",
+      "selection": "Toronto +4.5",
+      "avgMove": "2.35%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+4.5 -107",
+          "to": "+4 -109"
+        },
+        {
+          "name": "Bet105",
+          "from": "+4.5 -107",
+          "to": "+4 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+4.5 -111",
+          "to": "+4 -113"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|539|game spread|toronto +4.5|toronto @ oklahoma city|2.35%",
+      "coreId": "nba|539|game spread|toronto +4.5|toronto @ oklahoma city|2.35%"
+    },
+    {
       "toastId": "sharp_play_live_660_727_1797125281074_64432_message_popup",
       "capturedAt": "2026-12-13T01:28:01.148Z",
       "alertTime": "8:28:36 PM",
@@ -48780,43 +48817,6 @@
       "source": "toast",
       "id": "nba|515|game spread|miami +4|miami @ indiana|2.39%",
       "coreId": "nba|515|game spread|miami +4|miami @ indiana|2.39%"
-    },
-    {
-      "toastId": "sharp_play_history_5_515_2026-12-07_14_37_56",
-      "capturedAt": "2026-12-07T23:56:23.073Z",
-      "alertTime": "2:37:56 pm",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "515",
-      "market": "Game Moneyline",
-      "matchup": "Miami @ Indiana",
-      "away": "Miami",
-      "home": "Indiana",
-      "startText": "Dec 7, 2026, 4:10 PM PT",
-      "selection": "Miami +141",
-      "avgMove": "2.27%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+141",
-          "to": "+128"
-        },
-        {
-          "name": "Bet105",
-          "from": "+141",
-          "to": "+128"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+136",
-          "to": "+124"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%",
-      "coreId": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%"
     }
   ]
 }
