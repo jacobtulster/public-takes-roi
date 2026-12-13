@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:39:30.748Z",
+  "updatedAt": "2026-12-13T02:45:19.681Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -43250,7 +43250,16 @@
       "tixFav": 37,
       "monFav": 8,
       "reason": "Tix 37% + $ 8% on fav (<50)",
-      "leanUpdatedAt": "2026-12-12T13:37:22.543Z"
+      "leanUpdatedAt": "2026-12-12T13:37:22.543Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 1,
+      "homeScore": 0,
+      "gradedAt": "2026-12-13T02:44:04.355Z",
+      "gradeSource": "espn",
+      "espnEventId": "401892915",
+      "espnAway": "Edmonton Oilers",
+      "espnHome": "Ottawa Senators"
     },
     {
       "pickKey": "m|79|nashville_at_seattle|DOG|home|ml",
@@ -45716,9 +45725,9 @@
       "market": "spread",
       "line": -10.5,
       "price": -101,
-      "tixFav": 28,
+      "tixFav": 22,
       "monFav": 26,
-      "reason": "Tix 28% + $ 26% on fav (<50)",
+      "reason": "Tix 22% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T01:20:44.140Z"
     },
     {
@@ -45740,9 +45749,9 @@
       "market": "ml",
       "line": -572,
       "price": -572,
-      "tixFav": 28,
+      "tixFav": 22,
       "monFav": 26,
-      "reason": "Tix 28% + $ 26% on fav (<50)",
+      "reason": "Tix 22% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T01:20:44.142Z"
     },
     {
@@ -46221,6 +46230,78 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_732_1797129855660_31433_message_popup",
+      "capturedAt": "2026-12-13T02:44:15.700Z",
+      "alertTime": "9:44:51 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "732",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Nevada",
+      "away": "Sam Houston St.",
+      "home": "Nevada",
+      "startText": "Dec 12, 2026, 7:00 PM PT",
+      "selection": "Nevada -15.5",
+      "avgMove": "2.65%",
+      "booksHeading": "10 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-15 -105",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-15.5 -109",
+          "to": "-16.5 -109"
+        },
+        {
+          "name": "BetUS",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "PerHead",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "UCA",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "ProphetX",
+          "from": "-13.5 -134",
+          "to": "-14.5 -134"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "Crypto",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        },
+        {
+          "name": "ResortsWorld",
+          "from": "-15 -105",
+          "to": "-15 -115"
+        },
+        {
+          "name": "PlayCR",
+          "from": "-15 -110",
+          "to": "-15.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|732|game spread|nevada -15.5|sam houston st. @ nevada|2.65%",
+      "coreId": "ncaam|732|game spread|nevada -15.5|sam houston st. @ nevada|2.65%"
+    },
     {
       "toastId": "sharp_play_live_660_108_1797127302400_95474_message_popup",
       "capturedAt": "2026-12-13T02:01:42.445Z",
@@ -49418,43 +49499,6 @@
       "source": "toast",
       "id": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%",
       "coreId": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_10_267_2026-12-07_13_50_23",
-      "capturedAt": "2026-12-07T23:56:26.432Z",
-      "alertTime": "1:50:23 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "267",
-      "market": "Game Spread",
-      "matchup": "Baylor @ Missouri",
-      "away": "Baylor",
-      "home": "Missouri",
-      "startText": "Dec 31, 2026, 4:30 PM PT",
-      "selection": "Baylor +7",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -109",
-          "to": "+6.5 -106"
-        },
-        {
-          "name": "Bet105",
-          "from": "+7 -109",
-          "to": "+7 -121"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+7 -111",
-          "to": "+6.5 -108"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%",
-      "coreId": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%"
     }
   ]
 }
