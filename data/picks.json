@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:39:37.311Z",
+  "updatedAt": "2026-12-13T00:41:40.929Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45403,8 +45403,8 @@
       "line": 11,
       "price": -113,
       "tixFav": 94,
-      "monFav": 96,
-      "reason": "Tix 94% + $ 96% on fav",
+      "monFav": 97,
+      "reason": "Tix 94% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-12T23:52:34.229Z"
     },
     {
@@ -45427,8 +45427,8 @@
       "line": 468,
       "price": 468,
       "tixFav": 94,
-      "monFav": 96,
-      "reason": "Tix 94% + $ 96% on fav",
+      "monFav": 97,
+      "reason": "Tix 94% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-12T23:52:34.230Z"
     },
     {
@@ -45450,9 +45450,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -107,
-      "tixFav": 97,
-      "monFav": 87,
-      "reason": "Tix 97% + $ 87% on fav",
+      "tixFav": 96,
+      "monFav": 85,
+      "reason": "Tix 96% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-13T00:14:10.120Z"
     },
     {
@@ -45474,9 +45474,9 @@
       "market": "ml",
       "line": 268,
       "price": 268,
-      "tixFav": 97,
-      "monFav": 87,
-      "reason": "Tix 97% + $ 87% on fav",
+      "tixFav": 96,
+      "monFav": 85,
+      "reason": "Tix 96% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-13T00:14:10.121Z"
     },
     {
@@ -45521,9 +45521,10 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 81,
-      "reason": "Tix 73% + $ 81% on fav"
+      "reason": "Tix 72% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-13T00:40:26.121Z"
     },
     {
       "pickKey": "m|723|southern_illinois_at_little_rock|DOG|home|ml",
@@ -45544,9 +45545,56 @@
       "market": "ml",
       "line": 139,
       "price": 139,
-      "tixFav": 73,
+      "tixFav": 72,
       "monFav": 81,
-      "reason": "Tix 73% + $ 81% on fav"
+      "reason": "Tix 72% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-13T00:40:26.123Z"
+    },
+    {
+      "pickKey": "m|719|kansas_at_connecticut|FAV|home|spread",
+      "matchupId": "719|kansas_at_connecticut|FAV|home|spread",
+      "loggedAt": "2026-12-13T00:40:40.132Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Kansas",
+      "home": "Connecticut",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 719,
+      "takeRole": "FAV",
+      "takeTeam": "Connecticut",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -5.5,
+      "price": -106,
+      "tixFav": 43,
+      "monFav": 43,
+      "reason": "Tix 43% + $ 43% on fav (<50)"
+    },
+    {
+      "pickKey": "m|719|kansas_at_connecticut|FAV|home|ml",
+      "matchupId": "719|kansas_at_connecticut|FAV|home|ml",
+      "loggedAt": "2026-12-13T00:40:40.133Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Kansas",
+      "home": "Connecticut",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 719,
+      "takeRole": "FAV",
+      "takeTeam": "Connecticut",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -224,
+      "price": -224,
+      "tixFav": 43,
+      "monFav": 43,
+      "reason": "Tix 43% + $ 43% on fav (<50)"
     }
   ],
   "sharpPlays": [
