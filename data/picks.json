@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:14:02.258Z",
+  "updatedAt": "2026-12-13T15:16:12.253Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46245,8 +46245,8 @@
       "line": 3.5,
       "price": -122,
       "tixFav": 79,
-      "monFav": 80,
-      "reason": "Tix 79% + $ 80% on fav",
+      "monFav": 78,
+      "reason": "Tix 79% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.103Z"
     },
     {
@@ -46269,8 +46269,8 @@
       "line": 148,
       "price": 148,
       "tixFav": 79,
-      "monFav": 80,
-      "reason": "Tix 79% + $ 80% on fav",
+      "monFav": 78,
+      "reason": "Tix 79% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.104Z"
     },
     {
@@ -46293,8 +46293,8 @@
       "line": 17,
       "price": -107,
       "tixFav": 70,
-      "monFav": 71,
-      "reason": "Tix 70% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 70% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.105Z"
     },
     {
@@ -46317,8 +46317,8 @@
       "line": 1091,
       "price": 1091,
       "tixFav": 70,
-      "monFav": 71,
-      "reason": "Tix 70% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 70% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.107Z"
     },
     {
@@ -47256,6 +47256,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_758_1797174968988_34322_message_popup",
+      "capturedAt": "2026-12-13T15:16:09.017Z",
+      "alertTime": "10:16:45 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "758",
+      "market": "Game Spread",
+      "matchup": "UT Arlington @ Arkansas",
+      "away": "UT Arlington",
+      "home": "Arkansas",
+      "startText": "Dec 13, 2026, 2:00 PM PT",
+      "selection": "Arkansas -23.5",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-23.5 -116",
+          "to": "-24.5 -105"
+        },
+        {
+          "name": "BetWar",
+          "from": "-23.5 -115",
+          "to": "-24.5 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-23.5 -118",
+          "to": "-24 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%",
+      "coreId": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%"
+    },
     {
       "toastId": "sharp_play_live_660_762_1797172080333_79894_message_popup",
       "capturedAt": "2026-12-13T14:28:00.364Z",
@@ -50463,43 +50500,6 @@
       "source": "toast",
       "id": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%",
       "coreId": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%"
-    },
-    {
-      "toastId": "sharp_play_live_660_609_1796774282402_56617_message_popup",
-      "capturedAt": "2026-12-08T23:58:02.426Z",
-      "alertTime": "6:58:30 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "609",
-      "market": "Game Spread",
-      "matchup": "Hampton @ Wake Forest",
-      "away": "Hampton",
-      "home": "Wake Forest",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hampton +22.5",
-      "avgMove": "2.37%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -103",
-          "to": "+22.5 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "+22.5 -103",
-          "to": "+22.5 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22 +105",
-          "to": "+22 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%",
-      "coreId": "college basketball|609|game spread|hampton +22.5|hampton @ wake forest|2.37%"
     }
   ]
 }
