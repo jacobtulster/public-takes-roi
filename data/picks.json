@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:35:58.312Z",
+  "updatedAt": "2026-12-13T13:37:28.149Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46149,8 +46149,8 @@
       "line": -2.5,
       "price": -105,
       "tixFav": 39,
-      "monFav": 37,
-      "reason": "Tix 39% + $ 37% on fav (<50)",
+      "monFav": 34,
+      "reason": "Tix 39% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.097Z"
     },
     {
@@ -46173,8 +46173,8 @@
       "line": -135,
       "price": -135,
       "tixFav": 39,
-      "monFav": 37,
-      "reason": "Tix 39% + $ 37% on fav (<50)",
+      "monFav": 34,
+      "reason": "Tix 39% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.098Z"
     },
     {
@@ -46197,8 +46197,8 @@
       "line": 2.5,
       "price": 110,
       "tixFav": 83,
-      "monFav": 73,
-      "reason": "Tix 83% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 83% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.546Z"
     },
     {
@@ -46221,8 +46221,8 @@
       "line": 141,
       "price": 141,
       "tixFav": 83,
-      "monFav": 73,
-      "reason": "Tix 83% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 83% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.548Z"
     },
     {
@@ -46245,8 +46245,8 @@
       "line": 3.5,
       "price": -122,
       "tixFav": 78,
-      "monFav": 75,
-      "reason": "Tix 78% + $ 75% on fav",
+      "monFav": 76,
+      "reason": "Tix 78% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.103Z"
     },
     {
@@ -46269,8 +46269,8 @@
       "line": 148,
       "price": 148,
       "tixFav": 78,
-      "monFav": 75,
-      "reason": "Tix 78% + $ 75% on fav",
+      "monFav": 76,
+      "reason": "Tix 78% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.104Z"
     },
     {
@@ -46292,9 +46292,9 @@
       "market": "spread",
       "line": 17,
       "price": -107,
-      "tixFav": 72,
-      "monFav": 83,
-      "reason": "Tix 72% + $ 83% on fav",
+      "tixFav": 70,
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.105Z"
     },
     {
@@ -46316,9 +46316,9 @@
       "market": "ml",
       "line": 1091,
       "price": 1091,
-      "tixFav": 72,
-      "monFav": 83,
-      "reason": "Tix 72% + $ 83% on fav",
+      "tixFav": 70,
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.107Z"
     },
     {
@@ -46340,9 +46340,9 @@
       "market": "spread",
       "line": 9.5,
       "price": -105,
-      "tixFav": 71,
-      "monFav": 82,
-      "reason": "Tix 71% + $ 82% on fav",
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.562Z"
     },
     {
@@ -46364,9 +46364,9 @@
       "market": "ml",
       "line": 361,
       "price": 361,
-      "tixFav": 71,
-      "monFav": 82,
-      "reason": "Tix 71% + $ 82% on fav",
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.564Z"
     },
     {
@@ -47105,6 +47105,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_537_1797169044199_17910_message_popup",
+      "capturedAt": "2026-12-13T13:37:24.224Z",
+      "alertTime": "8:38:01 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "537",
+      "market": "Game Spread",
+      "matchup": "Boston @ Brooklyn",
+      "away": "Boston",
+      "home": "Brooklyn",
+      "startText": "Dec 13, 2026, 12:10 PM PT",
+      "selection": "Boston -7.5",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7.5 -112",
+          "to": "-8.5 -107"
+        },
+        {
+          "name": "BetWar",
+          "from": "-7.5 -112",
+          "to": "-8.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7.5 -116",
+          "to": "-8 -121"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|537|game spread|boston -7.5|boston @ brooklyn|2.53%",
+      "coreId": "nba|537|game spread|boston -7.5|boston @ brooklyn|2.53%"
+    },
     {
       "toastId": "sharp_play_live_660_547_1797168314072_65820_message_popup",
       "capturedAt": "2026-12-13T13:25:14.096Z",
@@ -50337,43 +50374,6 @@
       "source": "toast",
       "id": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%",
       "coreId": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%"
-    },
-    {
-      "toastId": "sharp_play_history_13_256_2026-12-07_12_17_29",
-      "capturedAt": "2026-12-07T23:56:29.522Z",
-      "alertTime": "12:17:29 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "256",
-      "market": "Game Spread",
-      "matchup": "Louisville @ Auburn",
-      "away": "Louisville",
-      "home": "Auburn",
-      "startText": "Dec 30, 2026, 8:30 AM PT",
-      "selection": "Auburn -4.5",
-      "avgMove": "3.79%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -102",
-          "to": "-7 -111"
-        },
-        {
-          "name": "BetRivers",
-          "from": "-4.5 -115",
-          "to": "-6.5 -125"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7 -104",
-          "to": "-7 -113"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%",
-      "coreId": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%"
     }
   ]
 }
