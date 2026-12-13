@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:31:02.321Z",
+  "updatedAt": "2026-12-13T14:36:42.478Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46148,9 +46148,9 @@
       "market": "spread",
       "line": -2.5,
       "price": -105,
-      "tixFav": 40,
-      "monFav": 36,
-      "reason": "Tix 40% + $ 36% on fav (<50)",
+      "tixFav": 41,
+      "monFav": 37,
+      "reason": "Tix 41% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.097Z"
     },
     {
@@ -46172,9 +46172,9 @@
       "market": "ml",
       "line": -135,
       "price": -135,
-      "tixFav": 40,
-      "monFav": 36,
-      "reason": "Tix 40% + $ 36% on fav (<50)",
+      "tixFav": 41,
+      "monFav": 37,
+      "reason": "Tix 41% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.098Z"
     },
     {
@@ -46244,9 +46244,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -122,
-      "tixFav": 79,
-      "monFav": 78,
-      "reason": "Tix 79% + $ 78% on fav",
+      "tixFav": 78,
+      "monFav": 77,
+      "reason": "Tix 78% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.103Z"
     },
     {
@@ -46268,9 +46268,9 @@
       "market": "ml",
       "line": 148,
       "price": 148,
-      "tixFav": 79,
-      "monFav": 78,
-      "reason": "Tix 79% + $ 78% on fav",
+      "tixFav": 78,
+      "monFav": 77,
+      "reason": "Tix 78% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.104Z"
     },
     {
@@ -46533,8 +46533,8 @@
       "line": 2.5,
       "price": -101,
       "tixFav": 74,
-      "monFav": 84,
-      "reason": "Tix 74% + $ 84% on fav",
+      "monFav": 83,
+      "reason": "Tix 74% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.120Z"
     },
     {
@@ -46557,8 +46557,8 @@
       "line": 125,
       "price": 125,
       "tixFav": 74,
-      "monFav": 84,
-      "reason": "Tix 74% + $ 84% on fav",
+      "monFav": 83,
+      "reason": "Tix 74% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.121Z"
     },
     {
@@ -46674,9 +46674,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -104,
-      "tixFav": 96,
-      "monFav": 93,
-      "reason": "Tix 96% + $ 93% on fav",
+      "tixFav": 95,
+      "monFav": 92,
+      "reason": "Tix 95% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-13T13:30:19.508Z"
     },
     {
@@ -46698,9 +46698,9 @@
       "market": "ml",
       "line": 344,
       "price": 344,
-      "tixFav": 96,
-      "monFav": 93,
-      "reason": "Tix 96% + $ 93% on fav",
+      "tixFav": 95,
+      "monFav": 92,
+      "reason": "Tix 95% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-13T13:30:19.509Z"
     },
     {
@@ -47228,6 +47228,29 @@
       "tixFav": 73,
       "monFav": 99,
       "reason": "Tix 73% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|5|anaheim_at_toronto|FAV|home|ml",
+      "matchupId": "5|anaheim_at_toronto|FAV|home|ml",
+      "loggedAt": "2026-12-13T14:35:41.528Z",
+      "sport": "NHL",
+      "league": "NHL - Sunday, December 13th",
+      "away": "Anaheim",
+      "home": "Toronto",
+      "kick": "19:07",
+      "startAt": "2026-12-14T00:07:00.000Z",
+      "gameNumber": 5,
+      "takeRole": "FAV",
+      "takeTeam": "Toronto",
+      "takeSide": "home",
+      "ocLean": "flat",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -123,
+      "price": -123,
+      "tixFav": 10,
+      "monFav": 3,
+      "reason": "Tix 10% + $ 3% on fav (<50)"
     }
   ],
   "sharpPlays": [
