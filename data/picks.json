@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:36:17.179Z",
+  "updatedAt": "2026-12-13T18:38:33.805Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46818,9 +46818,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -107,
-      "tixFav": 71,
-      "monFav": 94,
-      "reason": "Tix 71% + $ 94% on fav",
+      "tixFav": 70,
+      "monFav": 93,
+      "reason": "Tix 70% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.515Z"
     },
     {
@@ -46842,9 +46842,9 @@
       "market": "ml",
       "line": 199,
       "price": 199,
-      "tixFav": 71,
-      "monFav": 94,
-      "reason": "Tix 71% + $ 94% on fav",
+      "tixFav": 70,
+      "monFav": 93,
+      "reason": "Tix 70% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-13T13:31:25.516Z"
     },
     {
@@ -47565,6 +47565,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_542_1797187110637_96604_message_popup",
+      "capturedAt": "2026-12-13T18:38:30.659Z",
+      "alertTime": "1:39:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "542",
+      "market": "Game Moneyline",
+      "matchup": "Detroit @ Indiana",
+      "away": "Detroit",
+      "home": "Indiana",
+      "startText": "Dec 13, 2026, 2:10 PM PT",
+      "selection": "Indiana -135",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-125",
+          "to": "-137"
+        },
+        {
+          "name": "Bet105",
+          "from": "-125",
+          "to": "-137"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-130",
+          "to": "-142"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%",
+      "coreId": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%"
+    },
     {
       "toastId": "sharp_play_live_660_748_1797186042594_1610_message_popup",
       "capturedAt": "2026-12-13T18:20:42.623Z",
@@ -50862,58 +50899,6 @@
       "source": "toast",
       "id": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%",
       "coreId": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%"
-    },
-    {
-      "toastId": "sharp_play_live_660_25_1796862518867_87897_message_popup",
-      "capturedAt": "2026-12-10T00:28:38.901Z",
-      "alertTime": "7:29:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "25",
-      "market": "Game Moneyline",
-      "matchup": "San Jose @ Los Angeles",
-      "away": "San Jose",
-      "home": "Los Angeles",
-      "startText": "Dec 9, 2026, 6:37 PM PT",
-      "selection": "San Jose +167",
-      "avgMove": "2.69%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "+180",
-          "to": "+160"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+167",
-          "to": "+139"
-        },
-        {
-          "name": "Amapola",
-          "from": "+176",
-          "to": "+163"
-        },
-        {
-          "name": "BetAnything",
-          "from": "+185",
-          "to": "+170"
-        },
-        {
-          "name": "DS",
-          "from": "+170",
-          "to": "+156"
-        },
-        {
-          "name": "DSS",
-          "from": "+170",
-          "to": "+156"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%",
-      "coreId": "nhl|25|game moneyline|san jose +167|san jose @ los angeles|2.69%"
     }
   ]
 }
