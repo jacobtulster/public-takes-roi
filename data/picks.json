@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:49:07.294Z",
+  "updatedAt": "2026-12-13T02:49:24.546Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46231,6 +46231,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_736_1797130161280_11302_message_popup",
+      "capturedAt": "2026-12-13T02:49:21.321Z",
+      "alertTime": "9:49:56 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "736",
+      "market": "Game Spread",
+      "matchup": "North Dakota @ CSU Northridge",
+      "away": "North Dakota",
+      "home": "CSU Northridge",
+      "startText": "Dec 12, 2026, 7:00 PM PT",
+      "selection": "CSU Northridge -11",
+      "avgMove": "2.65%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-10.5 -110",
+          "to": "-11 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11 -109",
+          "to": "-11.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11 -111",
+          "to": "-11 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|736|game spread|csu northridge -11|north dakota @ csu northridge|2.65%",
+      "coreId": "ncaam|736|game spread|csu northridge -11|north dakota @ csu northridge|2.65%"
+    },
+    {
       "toastId": "sharp_play_live_660_732_1797129855660_31433_message_popup",
       "capturedAt": "2026-12-13T02:44:15.700Z",
       "alertTime": "9:44:51 PM",
@@ -49462,43 +49499,6 @@
       "source": "toast",
       "id": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%",
       "coreId": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%"
-    },
-    {
-      "toastId": "sharp_play_history_11_232_2026-12-07_12_44_14",
-      "capturedAt": "2026-12-07T23:56:26.481Z",
-      "alertTime": "12:44:14 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "232",
-      "market": "Game Spread",
-      "matchup": "Wyoming @ Tulane",
-      "away": "Wyoming",
-      "home": "Tulane",
-      "startText": "Dec 24, 2026, 11:30 AM PT",
-      "selection": "Tulane +3",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -102",
-          "to": "+3 -113"
-        },
-        {
-          "name": "Bet105",
-          "from": "+3 -103",
-          "to": "+3 -113"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -104",
-          "to": "+3 -115"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%",
-      "coreId": "college football|232|game spread|tulane +3|wyoming @ tulane|2.35%"
     }
   ]
 }
