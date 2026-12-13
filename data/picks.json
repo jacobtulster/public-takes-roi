@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:13:49.663Z",
+  "updatedAt": "2026-12-13T14:14:32.525Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47207,6 +47207,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_751_1797171269315_28160_message_popup",
+      "capturedAt": "2026-12-13T14:14:29.340Z",
+      "alertTime": "9:15:06 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "751",
+      "market": "Game Spread",
+      "matchup": "LSU @ Houston",
+      "away": "LSU",
+      "home": "Houston",
+      "startText": "Dec 13, 2026, 12:30 PM PT",
+      "selection": "LSU +10.5",
+      "avgMove": "2.86%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -107",
+          "to": "+10 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+10.5 -109",
+          "to": "+10 -113"
+        },
+        {
+          "name": "PlayCR",
+          "from": "+11 -110",
+          "to": "+10.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|751|game spread|lsu +10.5|lsu @ houston|2.86%",
+      "coreId": "ncaam|751|game spread|lsu +10.5|lsu @ houston|2.86%"
+    },
+    {
       "toastId": "sharp_play_live_660_763_1797171226206_45851_message_popup",
       "capturedAt": "2026-12-13T14:13:46.233Z",
       "alertTime": "9:14:23 AM",
@@ -50433,43 +50470,6 @@
       "source": "toast",
       "id": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%",
       "coreId": "college basketball|604|game spread|houston -11|alabama @ houston|4.33%"
-    },
-    {
-      "toastId": "sharp_play_live_660_620_1796769020673_66736_message_popup",
-      "capturedAt": "2026-12-08T22:30:20.696Z",
-      "alertTime": "5:30:48 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "620",
-      "market": "Game Spread",
-      "matchup": "Nebraska Omaha @ Texas Tech",
-      "away": "Nebraska Omaha",
-      "home": "Texas Tech",
-      "startText": "Dec 8, 2026, 4:30 PM PT",
-      "selection": "Texas Tech -32.5",
-      "avgMove": "2.51%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-32.5 -110",
-          "to": "-33 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-32.5 -112",
-          "to": "-33.5 -106"
-        },
-        {
-          "name": "BetUS",
-          "from": "-32.5 -110",
-          "to": "-33 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%",
-      "coreId": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%"
     }
   ]
 }
