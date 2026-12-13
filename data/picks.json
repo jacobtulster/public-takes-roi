@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:02:03.012Z",
+  "updatedAt": "2026-12-13T14:02:52.829Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47159,6 +47159,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_750_1797170569566_61748_message_popup",
+      "capturedAt": "2026-12-13T14:02:49.591Z",
+      "alertTime": "9:03:26 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "750",
+      "market": "Game Spread",
+      "matchup": "Abilene Christian @ Utah",
+      "away": "Abilene Christian",
+      "home": "Utah",
+      "startText": "Dec 13, 2026, 12:00 PM PT",
+      "selection": "Utah -12",
+      "avgMove": "2.89%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-12 -107",
+          "to": "-12.5 -111"
+        },
+        {
+          "name": "BetWar",
+          "from": "-12 -106",
+          "to": "-12.5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-12 -109",
+          "to": "-12 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|750|game spread|utah -12|abilene christian @ utah|2.89%",
+      "coreId": "ncaam|750|game spread|utah -12|abilene christian @ utah|2.89%"
+    },
+    {
       "toastId": "sharp_play_live_660_761_1797170519840_39613_message_popup",
       "capturedAt": "2026-12-13T14:01:59.865Z",
       "alertTime": "9:02:36 AM",
@@ -50385,43 +50422,6 @@
       "source": "toast",
       "id": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%",
       "coreId": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_615_1796767221600_80284_message_popup",
-      "capturedAt": "2026-12-08T22:00:21.619Z",
-      "alertTime": "5:00:49 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "615",
-      "market": "Game Moneyline",
-      "matchup": "Hofstra @ Columbia",
-      "away": "Hofstra",
-      "home": "Columbia",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hofstra +181",
-      "avgMove": "2.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+181",
-          "to": "+165"
-        },
-        {
-          "name": "BetWar",
-          "from": "+181",
-          "to": "+165"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+177",
-          "to": "+162"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%",
-      "coreId": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%"
     }
   ]
 }
