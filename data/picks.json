@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:54:16.710Z",
+  "updatedAt": "2026-12-13T13:55:43.316Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47159,6 +47159,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_760_1797170140421_28364_message_popup",
+      "capturedAt": "2026-12-13T13:55:40.445Z",
+      "alertTime": "8:56:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "760",
+      "market": "Game Spread",
+      "matchup": "North Dakota State @ Illinois State",
+      "away": "North Dakota State",
+      "home": "Illinois State",
+      "startText": "Dec 13, 2026, 2:00 PM PT",
+      "selection": "Illinois State -13",
+      "avgMove": "2.36%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-13 -106",
+          "to": "-13 -118"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-13 -110",
+          "to": "-13 -120"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-13 -108",
+          "to": "-13 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|760|game spread|illinois state -13|north dakota state @ illinois state|2.36%",
+      "coreId": "ncaam|760|game spread|illinois state -13|north dakota state @ illinois state|2.36%"
+    },
+    {
       "toastId": "sharp_play_live_660_537_1797169044199_17910_message_popup",
       "capturedAt": "2026-12-13T13:37:24.224Z",
       "alertTime": "8:38:01 AM",
@@ -50390,43 +50427,6 @@
       "source": "toast",
       "id": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%",
       "coreId": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%"
-    },
-    {
-      "toastId": "sharp_play_history_14_233_2026-12-07_12_16_58",
-      "capturedAt": "2026-12-07T23:56:29.606Z",
-      "alertTime": "12:16:58 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "233",
-      "market": "Game Spread",
-      "matchup": "San Diego State @ UNLV",
-      "away": "San Diego State",
-      "home": "UNLV",
-      "startText": "Dec 24, 2026, 4:00 PM PT",
-      "selection": "San Diego State +3",
-      "avgMove": "2.39%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -115",
-          "to": "+2.5 -108"
-        },
-        {
-          "name": "BetUS",
-          "from": "+3 -115",
-          "to": "+2.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -117",
-          "to": "+2.5 -110"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%",
-      "coreId": "college football|233|game spread|san diego state +3|san diego state @ unlv|2.39%"
     }
   ]
 }
