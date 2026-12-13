@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:01:32.202Z",
+  "updatedAt": "2026-12-13T02:01:45.584Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46109,6 +46109,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_108_1797127302400_95474_message_popup",
+      "capturedAt": "2026-12-13T02:01:42.445Z",
+      "alertTime": "9:02:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "108",
+      "market": "Game Spread",
+      "matchup": "Tampa Bay @ Baltimore",
+      "away": "Tampa Bay",
+      "home": "Baltimore",
+      "startText": "Dec 13, 2026, 10:00 AM PT",
+      "selection": "Baltimore -2.5",
+      "avgMove": "2.15%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 +104",
+          "to": "-2.5 -105"
+        },
+        {
+          "name": "Bet105",
+          "from": "-2.5 +104",
+          "to": "-2.5 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-2 -106",
+          "to": "-2 -116"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|108|game spread|baltimore -2.5|tampa bay @ baltimore|2.15%",
+      "coreId": "nfl|108|game spread|baltimore -2.5|tampa bay @ baltimore|2.15%"
+    },
+    {
       "toastId": "sharp_play_live_660_108_1797127288916_55409_message_popup",
       "capturedAt": "2026-12-13T02:01:28.949Z",
       "alertTime": "9:02:04 PM",
@@ -49305,43 +49342,6 @@
       "source": "toast",
       "id": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%",
       "coreId": "college football|267|game spread|baylor +7|baylor @ missouri|2.35%"
-    },
-    {
-      "toastId": "sharp_play_history_9_290_2026-12-07_13_52_23",
-      "capturedAt": "2026-12-07T23:56:26.019Z",
-      "alertTime": "1:52:23 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "290",
-      "market": "Game Spread",
-      "matchup": "Ohio @ North Dakota State",
-      "away": "Ohio",
-      "home": "North Dakota State",
-      "startText": "Jan 2, 2027, 1:30 PM PT",
-      "selection": "North Dakota State -9.5",
-      "avgMove": "2.36%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9.5 -114",
-          "to": "-10.5 -105"
-        },
-        {
-          "name": "Bracco",
-          "from": "-9.5 -113",
-          "to": "-10.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-9.5 -116",
-          "to": "-10.5 -107"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%",
-      "coreId": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%"
     }
   ]
 }
