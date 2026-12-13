@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:15:38.023Z",
+  "updatedAt": "2026-12-13T14:18:26.585Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47207,6 +47207,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_743_1797171502785_84937_message_popup",
+      "capturedAt": "2026-12-13T14:18:22.812Z",
+      "alertTime": "9:18:59 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "743",
+      "market": "Game Spread",
+      "matchup": "East Carolina @ Appalachian State",
+      "away": "East Carolina",
+      "home": "Appalachian State",
+      "startText": "Dec 13, 2026, 10:00 AM PT",
+      "selection": "East Carolina +5.5",
+      "avgMove": "2.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5.5 -115",
+          "to": "+4.5 -108"
+        },
+        {
+          "name": "4caster",
+          "from": "+5.5 -105",
+          "to": "+5.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5.5 -117",
+          "to": "+4.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%",
+      "coreId": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%"
+    },
+    {
       "toastId": "sharp_play_live_660_759_1797171334778_92116_message_popup",
       "capturedAt": "2026-12-13T14:15:34.806Z",
       "alertTime": "9:16:11 AM",
@@ -50428,48 +50465,6 @@
       "source": "toast",
       "id": "college basketball|647|game spread|long beach state +9|long beach state @ san jose state|3.84%",
       "coreId": "college basketball|647|game spread|long beach state +9|long beach state @ san jose state|3.84%"
-    },
-    {
-      "toastId": "sharp_play_live_660_614_1796772132794_60147_message_popup",
-      "capturedAt": "2026-12-08T23:22:12.817Z",
-      "alertTime": "6:22:40 PM",
-      "profile": "LINES",
-      "sport": "College Basketball",
-      "gameNum": "614",
-      "market": "Game Spread",
-      "matchup": "Fairfield @ Providence",
-      "away": "Fairfield",
-      "home": "Providence",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Providence -23.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-23.5",
-          "to": "-24"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-23.5",
-          "to": "-24.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "-23.5",
-          "to": "-24"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23.5",
-          "to": "-24"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts",
-      "coreId": "college basketball|614|game spread|providence -23.5|fairfield @ providence|0.5 pts"
     }
   ]
 }
