@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:25:20.267Z",
+  "updatedAt": "2026-12-13T15:25:35.791Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47351,6 +47351,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_211_1797175532213_64094_message_popup",
+      "capturedAt": "2026-12-13T15:25:32.243Z",
+      "alertTime": "10:26:09 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "211",
+      "market": "Game Spread",
+      "matchup": "Boise State @ Texas",
+      "away": "Boise State",
+      "home": "Texas",
+      "startText": "Dec 19, 2026, 12:30 PM PT",
+      "selection": "Boise State +20.5",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+20.5 -115",
+          "to": "+18.5 -106"
+        },
+        {
+          "name": "Bet105",
+          "from": "+20.5 -115",
+          "to": "+18.5 -106"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+20 -112",
+          "to": "+18.5 -108"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%",
+      "coreId": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%"
+    },
+    {
       "toastId": "sharp_play_live_660_758_1797174968988_34322_message_popup",
       "capturedAt": "2026-12-13T15:16:09.017Z",
       "alertTime": "10:16:45 AM",
@@ -50557,43 +50594,6 @@
       "source": "toast",
       "id": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%",
       "coreId": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_680_1796857847736_62961_message_popup",
-      "capturedAt": "2026-12-09T23:10:47.763Z",
-      "alertTime": "6:11:17 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "680",
-      "market": "Game Moneyline",
-      "matchup": "Western Michigan @ Massachusetts",
-      "away": "Western Michigan",
-      "home": "Massachusetts",
-      "startText": "Dec 9, 2026, 4:00 PM PT",
-      "selection": "Massachusetts -151",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-134",
-          "to": "-151"
-        },
-        {
-          "name": "BetWar",
-          "from": "-134",
-          "to": "-151"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-137",
-          "to": "-154"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%",
-      "coreId": "college basketball|680|game moneyline|massachusetts -151|western michigan @ massachusetts|2.75%"
     }
   ]
 }
