@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:25:03.334Z",
+  "updatedAt": "2026-12-13T13:25:17.193Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47024,6 +47024,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_547_1797168314072_65820_message_popup",
+      "capturedAt": "2026-12-13T13:25:14.096Z",
+      "alertTime": "8:25:51 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "547",
+      "market": "Game Spread",
+      "matchup": "New Orleans @ Sacramento",
+      "away": "New Orleans",
+      "home": "Sacramento",
+      "startText": "Dec 13, 2026, 6:10 PM PT",
+      "selection": "New Orleans -3.5",
+      "avgMove": "2.84%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3.5 -112",
+          "to": "-4.5 -107"
+        },
+        {
+          "name": "BetWar",
+          "from": "-3.5 -110",
+          "to": "-4.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3.5 -116",
+          "to": "-4 -121"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|547|game spread|new orleans -3.5|new orleans @ sacramento|2.84%",
+      "coreId": "nba|547|game spread|new orleans -3.5|new orleans @ sacramento|2.84%"
+    },
+    {
       "toastId": "sharp_play_live_660_736_1797130161280_11302_message_popup",
       "capturedAt": "2026-12-13T02:49:21.321Z",
       "alertTime": "9:49:56 PM",
@@ -50255,43 +50292,6 @@
       "source": "toast",
       "id": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%",
       "coreId": "college football|256|game spread|auburn -4.5|louisville @ auburn|3.79%"
-    },
-    {
-      "toastId": "sharp_play_history_12_220_2026-12-07_12_34_55",
-      "capturedAt": "2026-12-07T23:56:26.561Z",
-      "alertTime": "12:34:55 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "220",
-      "market": "Game Spread",
-      "matchup": "Toledo @ Georgia Southern",
-      "away": "Toledo",
-      "home": "Georgia Southern",
-      "startText": "Dec 22, 2026, 2:00 PM PT",
-      "selection": "Georgia Southern -7",
-      "avgMove": "2.86%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -111",
-          "to": "-7.5 -107"
-        },
-        {
-          "name": "PerHead",
-          "from": "-7 -110",
-          "to": "-7.5 -110"
-        },
-        {
-          "name": "Crypto",
-          "from": "-7 -110",
-          "to": "-7.5 -110"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%",
-      "coreId": "college football|220|game spread|georgia southern -7|toledo @ georgia southern|2.86%"
     }
   ]
 }
