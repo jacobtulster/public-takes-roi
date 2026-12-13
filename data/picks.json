@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:16:12.253Z",
+  "updatedAt": "2026-12-13T15:19:46.197Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47225,9 +47225,9 @@
       "market": "spread",
       "line": 27.5,
       "price": -112,
-      "tixFav": 76,
+      "tixFav": 73,
       "monFav": 97,
-      "reason": "Tix 76% + $ 97% on fav",
+      "reason": "Tix 73% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-13T14:38:15.524Z"
     },
     {
@@ -47253,6 +47253,52 @@
       "monFav": 3,
       "reason": "Tix 8% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T14:54:25.553Z"
+    },
+    {
+      "pickKey": "m|749|abilene_christian_at_utah|DOG|away|spread",
+      "matchupId": "749|abilene_christian_at_utah|DOG|away|spread",
+      "loggedAt": "2026-12-13T15:18:45.525Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "Abilene Christian",
+      "home": "Utah",
+      "kick": "15:00",
+      "startAt": "2026-12-13T20:00:00.000Z",
+      "gameNumber": 749,
+      "takeRole": "DOG",
+      "takeTeam": "Abilene Christian",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 11.5,
+      "price": -103,
+      "tixFav": 86,
+      "monFav": 84,
+      "reason": "Tix 86% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|749|abilene_christian_at_utah|DOG|away|ml",
+      "matchupId": "749|abilene_christian_at_utah|DOG|away|ml",
+      "loggedAt": "2026-12-13T15:18:45.526Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "Abilene Christian",
+      "home": "Utah",
+      "kick": "15:00",
+      "startAt": "2026-12-13T20:00:00.000Z",
+      "gameNumber": 749,
+      "takeRole": "DOG",
+      "takeTeam": "Abilene Christian",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 557,
+      "price": 557,
+      "tixFav": 86,
+      "monFav": 84,
+      "reason": "Tix 86% + $ 84% on fav"
     }
   ],
   "sharpPlays": [
