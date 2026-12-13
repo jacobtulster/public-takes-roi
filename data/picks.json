@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:08:24.242Z",
+  "updatedAt": "2026-12-13T02:12:42.394Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -42757,9 +42757,9 @@
       "market": "spread",
       "line": 6,
       "price": -110,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav",
+      "reason": "Tix 70% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.445Z"
     },
     {
@@ -42781,9 +42781,9 @@
       "market": "ml",
       "line": 190,
       "price": 190,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav",
+      "reason": "Tix 70% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-12T13:37:52.447Z"
     },
     {
@@ -44771,7 +44771,16 @@
       "tixFav": 88,
       "monFav": 87,
       "reason": "Tix 88% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-12T14:44:16.480Z"
+      "leanUpdatedAt": "2026-12-12T14:44:16.480Z",
+      "result": "W",
+      "profit": 0.8621,
+      "awayScore": 71,
+      "homeScore": 75,
+      "gradedAt": "2026-12-13T02:11:41.640Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911051",
+      "espnAway": "Massachusetts Minutemen",
+      "espnHome": "Kent State Golden Flashes"
     },
     {
       "pickKey": "m|715|massachusetts_at_kent_state|DOG|away|ml",
@@ -44795,7 +44804,16 @@
       "tixFav": 88,
       "monFav": 87,
       "reason": "Tix 88% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-12T14:44:16.481Z"
+      "leanUpdatedAt": "2026-12-12T14:44:16.481Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 71,
+      "homeScore": 75,
+      "gradedAt": "2026-12-13T02:11:41.640Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911051",
+      "espnAway": "Massachusetts Minutemen",
+      "espnHome": "Kent State Golden Flashes"
     },
     {
       "pickKey": "m|733|gonzaga_at_creighton|FAV|home|spread",
