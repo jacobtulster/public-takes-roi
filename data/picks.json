@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:12:14.758Z",
+  "updatedAt": "2026-12-13T14:13:49.663Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47207,6 +47207,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_763_1797171226206_45851_message_popup",
+      "capturedAt": "2026-12-13T14:13:46.233Z",
+      "alertTime": "9:14:23 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "763",
+      "market": "Game Spread",
+      "matchup": "Western Illinois @ Iowa",
+      "away": "Western Illinois",
+      "home": "Iowa",
+      "startText": "Dec 13, 2026, 3:00 PM PT",
+      "selection": "Western Illinois +33.5",
+      "avgMove": "2.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+33 -102",
+          "to": "+33 -115"
+        },
+        {
+          "name": "WPH",
+          "from": "+33.5 -110",
+          "to": "+33 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+33 -104",
+          "to": "+33 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%",
+      "coreId": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%"
+    },
+    {
       "toastId": "sharp_play_live_660_750_1797170569566_61748_message_popup",
       "capturedAt": "2026-12-13T14:02:49.591Z",
       "alertTime": "9:03:26 AM",
@@ -50433,43 +50470,6 @@
       "source": "toast",
       "id": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%",
       "coreId": "college basketball|620|game spread|texas tech -32.5|nebraska omaha @ texas tech|2.51%"
-    },
-    {
-      "toastId": "sharp_play_live_660_622_1796767950190_20577_message_popup",
-      "capturedAt": "2026-12-08T22:12:30.218Z",
-      "alertTime": "5:12:58 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "622",
-      "market": "Game Spread",
-      "matchup": "UTSA @ SMU",
-      "away": "UTSA",
-      "home": "SMU",
-      "startText": "Dec 8, 2026, 5:00 PM PT",
-      "selection": "SMU -18.5",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-18.5 -110",
-          "to": "-19 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-18.5 -102",
-          "to": "-18.5 -114"
-        },
-        {
-          "name": "BetUS",
-          "from": "-18.5 -110",
-          "to": "-19 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%",
-      "coreId": "college basketball|622|game spread|smu -18.5|utsa @ smu|2.48%"
     }
   ]
 }
