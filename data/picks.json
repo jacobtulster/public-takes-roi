@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:26:55.415Z",
+  "updatedAt": "2026-12-13T01:28:06.270Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45649,6 +45649,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_727_1797125281074_64432_message_popup",
+      "capturedAt": "2026-12-13T01:28:01.148Z",
+      "alertTime": "8:28:36 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "727",
+      "market": "Game Spread",
+      "matchup": "Southern Utah @ San Jose State",
+      "away": "Southern Utah",
+      "home": "San Jose State",
+      "startText": "Dec 12, 2026, 6:00 PM PT",
+      "selection": "Southern Utah +13.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-13.5",
+          "to": "-13"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-13.5",
+          "to": "-12.5"
+        },
+        {
+          "name": "Sports411",
+          "from": "-13.5",
+          "to": "-13"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-13.5",
+          "to": "-12.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|727|game spread|southern utah +13.5|southern utah @ san jose state|1 pt",
+      "coreId": "ncaam|727|game spread|southern utah +13.5|southern utah @ san jose state|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_724_1797123837423_25411_message_popup",
       "capturedAt": "2026-12-13T01:03:57.477Z",
       "alertTime": "8:04:32 PM",
@@ -48775,43 +48817,6 @@
       "source": "toast",
       "id": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%",
       "coreId": "nba|515|game moneyline|miami +141|miami @ indiana|2.27%"
-    },
-    {
-      "toastId": "sharp_play_history_4_229_2026-12-07_14_40_25",
-      "capturedAt": "2026-12-07T23:56:23.054Z",
-      "alertTime": "2:40:25 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "229",
-      "market": "Game Moneyline",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "Liberty -130",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-130",
-          "to": "-144"
-        },
-        {
-          "name": "Bet105",
-          "from": "-130",
-          "to": "-144"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-136",
-          "to": "-151"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%",
-      "coreId": "college football|229|game moneyline|liberty -130|liberty @ new mexico|2.35%"
     }
   ]
 }
