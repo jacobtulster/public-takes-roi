@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:01:56.808Z",
+  "updatedAt": "2026-12-13T14:02:03.012Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47159,6 +47159,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_761_1797170519840_39613_message_popup",
+      "capturedAt": "2026-12-13T14:01:59.865Z",
+      "alertTime": "9:02:36 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "761",
+      "market": "Game Spread",
+      "matchup": "Pepperdine @ Sacramento State",
+      "away": "Pepperdine",
+      "home": "Sacramento State",
+      "startText": "Dec 13, 2026, 2:00 PM PT",
+      "selection": "Pepperdine -4",
+      "avgMove": "2.75%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4.5 -101",
+          "to": "-4.5 -115"
+        },
+        {
+          "name": "Caesars",
+          "from": "-4 -110",
+          "to": "-4.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4.5 -103",
+          "to": "-4.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|761|game spread|pepperdine -4|pepperdine @ sacramento state|2.75%",
+      "coreId": "ncaam|761|game spread|pepperdine -4|pepperdine @ sacramento state|2.75%"
+    },
+    {
       "toastId": "sharp_play_live_660_761_1797170513559_72405_message_popup",
       "capturedAt": "2026-12-13T14:01:53.585Z",
       "alertTime": "9:02:30 AM",
@@ -50385,43 +50422,6 @@
       "source": "toast",
       "id": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%",
       "coreId": "college basketball|615|game moneyline|hofstra +181|hofstra @ columbia|2.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_615_1796767220174_75426_message_popup",
-      "capturedAt": "2026-12-08T22:00:20.196Z",
-      "alertTime": "5:00:48 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "615",
-      "market": "Game Spread",
-      "matchup": "Hofstra @ Columbia",
-      "away": "Hofstra",
-      "home": "Columbia",
-      "startText": "Dec 8, 2026, 4:00 PM PT",
-      "selection": "Hofstra +5",
-      "avgMove": "2.87%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "+5 -110",
-          "to": "+4.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+5 -111",
-          "to": "+4 -105"
-        },
-        {
-          "name": "BetUS",
-          "from": "+5 -110",
-          "to": "+4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%",
-      "coreId": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%"
     }
   ]
 }
