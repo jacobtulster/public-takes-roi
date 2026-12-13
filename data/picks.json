@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:10:01.471Z",
+  "updatedAt": "2026-12-13T01:11:50.954Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -44816,9 +44816,9 @@
       "market": "spread",
       "line": -1,
       "price": -104,
-      "tixFav": 40,
-      "monFav": 25,
-      "reason": "Tix 40% + $ 25% on fav (<50)",
+      "tixFav": 36,
+      "monFav": 29,
+      "reason": "Tix 36% + $ 29% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T14:19:22.503Z"
     },
     {
@@ -44840,9 +44840,9 @@
       "market": "ml",
       "line": -109,
       "price": -109,
-      "tixFav": 40,
-      "monFav": 25,
-      "reason": "Tix 40% + $ 25% on fav (<50)",
+      "tixFav": 36,
+      "monFav": 29,
+      "reason": "Tix 36% + $ 29% on fav (<50)",
       "leanUpdatedAt": "2026-12-12T14:19:22.504Z"
     },
     {
@@ -45354,9 +45354,9 @@
       "market": "spread",
       "line": 13.5,
       "price": -109,
-      "tixFav": 80,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 80% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-13T00:14:20.114Z"
     },
     {
@@ -45378,9 +45378,9 @@
       "market": "ml",
       "line": 761,
       "price": 761,
-      "tixFav": 80,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 80% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-13T00:14:20.115Z"
     },
     {
@@ -45597,6 +45597,52 @@
       "monFav": 42,
       "reason": "Tix 42% + $ 42% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T00:46:52.129Z"
+    },
+    {
+      "pickKey": "m|735|north_dakota_at_csu_northridge|FAV|home|spread",
+      "matchupId": "735|north_dakota_at_csu_northridge|FAV|home|spread",
+      "loggedAt": "2026-12-13T01:10:50.116Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "North Dakota",
+      "home": "CSU Northridge",
+      "kick": "22:00",
+      "startAt": "2026-12-13T03:00:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "CSU Northridge",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -10.5,
+      "price": -101,
+      "tixFav": 37,
+      "monFav": 33,
+      "reason": "Tix 37% + $ 33% on fav (<50)"
+    },
+    {
+      "pickKey": "m|735|north_dakota_at_csu_northridge|FAV|home|ml",
+      "matchupId": "735|north_dakota_at_csu_northridge|FAV|home|ml",
+      "loggedAt": "2026-12-13T01:10:50.117Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "North Dakota",
+      "home": "CSU Northridge",
+      "kick": "22:00",
+      "startAt": "2026-12-13T03:00:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "CSU Northridge",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -572,
+      "price": -572,
+      "tixFav": 37,
+      "monFav": 33,
+      "reason": "Tix 37% + $ 33% on fav (<50)"
     }
   ],
   "sharpPlays": [
