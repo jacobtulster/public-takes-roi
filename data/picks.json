@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:27:32.277Z",
+  "updatedAt": "2026-12-13T00:30:54.921Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -45501,6 +45501,52 @@
       "tixFav": 38,
       "monFav": 29,
       "reason": "Tix 38% + $ 29% on fav (<50)"
+    },
+    {
+      "pickKey": "m|723|southern_illinois_at_little_rock|DOG|home|spread",
+      "matchupId": "723|southern_illinois_at_little_rock|DOG|home|spread",
+      "loggedAt": "2026-12-13T00:29:54.190Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Southern Illinois",
+      "home": "Little Rock",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 723,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 3.5,
+      "price": -109,
+      "tixFav": 73,
+      "monFav": 81,
+      "reason": "Tix 73% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|723|southern_illinois_at_little_rock|DOG|home|ml",
+      "matchupId": "723|southern_illinois_at_little_rock|DOG|home|ml",
+      "loggedAt": "2026-12-13T00:29:54.192Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 12th",
+      "away": "Southern Illinois",
+      "home": "Little Rock",
+      "kick": "20:00",
+      "startAt": "2026-12-13T01:00:00.000Z",
+      "gameNumber": 723,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 139,
+      "price": 139,
+      "tixFav": 73,
+      "monFav": 81,
+      "reason": "Tix 73% + $ 81% on fav"
     }
   ],
   "sharpPlays": [
