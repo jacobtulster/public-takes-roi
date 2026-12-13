@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:52:55.356Z",
+  "updatedAt": "2026-12-13T16:53:14.834Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47447,6 +47447,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_752_1797180791425_38856_message_popup",
+      "capturedAt": "2026-12-13T16:53:11.452Z",
+      "alertTime": "11:53:48 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "752",
+      "market": "Game Moneyline",
+      "matchup": "LSU @ Houston",
+      "away": "LSU",
+      "home": "Houston",
+      "startText": "Dec 13, 2026, 12:30 PM PT",
+      "selection": "Houston -605",
+      "avgMove": "34¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-680",
+          "to": "-750"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-680",
+          "to": "-710"
+        },
+        {
+          "name": "Sports411",
+          "from": "-605",
+          "to": "-629"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-698",
+          "to": "-710"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢",
+      "coreId": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢"
+    },
+    {
       "toastId": "sharp_play_live_660_745_1797179808071_99241_message_popup",
       "capturedAt": "2026-12-13T16:36:48.093Z",
       "alertTime": "11:37:24 AM",
@@ -50738,43 +50780,6 @@
       "source": "toast",
       "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt",
       "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1796861743252_40159_message_popup",
-      "capturedAt": "2026-12-10T00:15:43.278Z",
-      "alertTime": "7:16:12 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "688",
-      "market": "Game Spread",
-      "matchup": "Campbell @ Davidson",
-      "away": "Campbell",
-      "home": "Davidson",
-      "startText": "Dec 9, 2026, 4:30 PM PT",
-      "selection": "Davidson -11.5",
-      "avgMove": "2.11%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -108",
-          "to": "-11.5 -118"
-        },
-        {
-          "name": "Bone",
-          "from": "-11.5 -115",
-          "to": "-11.5 -125"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11.5 -110",
-          "to": "-11.5 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%",
-      "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%"
     }
   ]
 }
