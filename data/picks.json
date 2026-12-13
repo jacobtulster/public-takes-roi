@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:34:07.583Z",
+  "updatedAt": "2026-12-13T16:36:51.715Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46149,8 +46149,8 @@
       "line": -2.5,
       "price": -105,
       "tixFav": 40,
-      "monFav": 40,
-      "reason": "Tix 40% + $ 40% on fav (<50)",
+      "monFav": 37,
+      "reason": "Tix 40% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.097Z"
     },
     {
@@ -46173,8 +46173,8 @@
       "line": -135,
       "price": -135,
       "tixFav": 40,
-      "monFav": 40,
-      "reason": "Tix 40% + $ 40% on fav (<50)",
+      "monFav": 37,
+      "reason": "Tix 40% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-13T02:17:32.098Z"
     },
     {
@@ -46196,9 +46196,9 @@
       "market": "spread",
       "line": 2.5,
       "price": 110,
-      "tixFav": 82,
+      "tixFav": 81,
       "monFav": 78,
-      "reason": "Tix 82% + $ 78% on fav",
+      "reason": "Tix 81% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.546Z"
     },
     {
@@ -46220,9 +46220,9 @@
       "market": "ml",
       "line": 141,
       "price": 141,
-      "tixFav": 82,
+      "tixFav": 81,
       "monFav": 78,
-      "reason": "Tix 82% + $ 78% on fav",
+      "reason": "Tix 81% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-13T13:24:02.548Z"
     },
     {
@@ -46245,8 +46245,8 @@
       "line": 3.5,
       "price": -122,
       "tixFav": 79,
-      "monFav": 79,
-      "reason": "Tix 79% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 79% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.103Z"
     },
     {
@@ -46269,8 +46269,8 @@
       "line": 148,
       "price": 148,
       "tixFav": 79,
-      "monFav": 79,
-      "reason": "Tix 79% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 79% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.104Z"
     },
     {
@@ -47059,8 +47059,8 @@
       "line": 3,
       "price": -114,
       "tixFav": 70,
-      "monFav": 71,
-      "reason": "Tix 70% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 70% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T13:43:27.492Z"
     },
     {
@@ -47083,8 +47083,8 @@
       "line": 137,
       "price": 137,
       "tixFav": 70,
-      "monFav": 71,
-      "reason": "Tix 70% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 70% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-13T13:43:27.494Z"
     },
     {
@@ -47321,9 +47321,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -103,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 76,
-      "reason": "Tix 71% + $ 76% on fav",
+      "reason": "Tix 72% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T15:28:53.518Z"
     },
     {
@@ -47345,9 +47345,9 @@
       "market": "ml",
       "line": 259,
       "price": 259,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 76,
-      "reason": "Tix 71% + $ 76% on fav",
+      "reason": "Tix 72% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-13T15:28:53.520Z"
     },
     {
@@ -47398,6 +47398,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_745_1797179808071_99241_message_popup",
+      "capturedAt": "2026-12-13T16:36:48.093Z",
+      "alertTime": "11:37:24 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "745",
+      "market": "Game Spread",
+      "matchup": "USC @ Texas Tech",
+      "away": "USC",
+      "home": "Texas Tech",
+      "startText": "Dec 13, 2026, 11:00 AM PT",
+      "selection": "USC +6",
+      "avgMove": "2.26%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5.5 -102",
+          "to": "+5.5 -112"
+        },
+        {
+          "name": "Caesars",
+          "from": "+6 -110",
+          "to": "+5.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5.5 -104",
+          "to": "+5.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%",
+      "coreId": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%"
+    },
     {
       "toastId": "sharp_play_live_660_741_1797179644644_24161_message_popup",
       "capturedAt": "2026-12-13T16:34:04.683Z",
@@ -50690,43 +50727,6 @@
       "source": "toast",
       "id": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%",
       "coreId": "college basketball|688|game spread|davidson -11.5|campbell @ davidson|2.11%"
-    },
-    {
-      "toastId": "sharp_play_live_660_288_1796859976882_1750_message_popup",
-      "capturedAt": "2026-12-09T23:46:16.912Z",
-      "alertTime": "6:46:46 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "288",
-      "market": "Game Spread",
-      "matchup": "Fresno State @ South Alabama",
-      "away": "Fresno State",
-      "home": "South Alabama",
-      "startText": "Dec 16, 2026, 4:30 PM PT",
-      "selection": "South Alabama +5.5",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5.5 -115",
-          "to": "+4 -108"
-        },
-        {
-          "name": "WPH",
-          "from": "+5 -112",
-          "to": "+4 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+5 -112",
-          "to": "+4 -110"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%",
-      "coreId": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%"
     }
   ]
 }
