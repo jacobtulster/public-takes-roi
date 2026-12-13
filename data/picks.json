@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:01:17.984Z",
+  "updatedAt": "2026-12-13T02:01:32.202Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46109,6 +46109,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_108_1797127288916_55409_message_popup",
+      "capturedAt": "2026-12-13T02:01:28.949Z",
+      "alertTime": "9:02:04 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "108",
+      "market": "Game Moneyline",
+      "matchup": "Tampa Bay @ Baltimore",
+      "away": "Tampa Bay",
+      "home": "Baltimore",
+      "startText": "Dec 13, 2026, 10:00 AM PT",
+      "selection": "Baltimore -136",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-124",
+          "to": "-136"
+        },
+        {
+          "name": "Bet105",
+          "from": "-124",
+          "to": "-136"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-129",
+          "to": "-141"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%",
+      "coreId": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%"
+    },
+    {
       "toastId": "sharp_play_live_660_729_1797127274721_709_message_popup",
       "capturedAt": "2026-12-13T02:01:14.756Z",
       "alertTime": "9:01:48 PM",
@@ -49305,43 +49342,6 @@
       "source": "toast",
       "id": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%",
       "coreId": "college football|290|game spread|north dakota state -9.5|ohio @ north dakota state|2.36%"
-    },
-    {
-      "toastId": "sharp_play_history_8_214_2026-12-07_14_15_32",
-      "capturedAt": "2026-12-07T23:56:25.828Z",
-      "alertTime": "2:15:32 pm",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "214",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Middle Tennessee St.",
-      "away": "Appalachian State",
-      "home": "Middle Tennessee St.",
-      "startText": "Dec 21, 2026, 8:00 AM PT",
-      "selection": "Middle Tennessee St. +4",
-      "avgMove": "2.3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+4 -110",
-          "to": "+3.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+4 -109",
-          "to": "+3.5 -112"
-        },
-        {
-          "name": "Bet105",
-          "from": "+4 -109",
-          "to": "+4 -121"
-        }
-      ],
-      "league": null,
-      "source": "toast",
-      "id": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%",
-      "coreId": "college football|214|game spread|middle tennessee st. +4|appalachian state @ middle tennessee st.|2.3%"
     }
   ]
 }
