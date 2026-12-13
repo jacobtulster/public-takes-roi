@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:32:17.212Z",
+  "updatedAt": "2026-12-13T16:34:07.583Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47399,6 +47399,128 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_741_1797179644644_24161_message_popup",
+      "capturedAt": "2026-12-13T16:34:04.683Z",
+      "alertTime": "11:34:39 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "741",
+      "market": "Game Spread",
+      "matchup": "Western Carolina @ Virginia",
+      "away": "Western Carolina",
+      "home": "Virginia",
+      "startText": "Dec 13, 2026, 9:00 AM PT",
+      "selection": "Western Carolina +27.5",
+      "avgMove": "2.76%",
+      "booksHeading": "20 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "Heritage",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "+27.5 -110",
+          "to": "+27.5 -124"
+        },
+        {
+          "name": "Buckeye",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+27.5 -113",
+          "to": "+26.5 -105"
+        },
+        {
+          "name": "BetOnline",
+          "from": "+27 -105",
+          "to": "+26.5 -113"
+        },
+        {
+          "name": "BetUS",
+          "from": "+27 -105",
+          "to": "+26.5 -113"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "EZStreet",
+          "from": "+27 -105",
+          "to": "+26.5 -115"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+27.5 -115",
+          "to": "+27 -114"
+        },
+        {
+          "name": "WPH",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "+27 -101",
+          "to": "+26.5 -109"
+        },
+        {
+          "name": "BetWar",
+          "from": "+27.5 -113",
+          "to": "+26.5 -106"
+        },
+        {
+          "name": "UCA",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "NoLimit",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+27.5 -115",
+          "to": "+27 -114"
+        },
+        {
+          "name": "BPho",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        },
+        {
+          "name": "PlayCR",
+          "from": "+27.5 -110",
+          "to": "+27 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%",
+      "coreId": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%"
+    },
+    {
       "toastId": "sharp_play_live_660_211_1797175532213_64094_message_popup",
       "capturedAt": "2026-12-13T15:25:32.243Z",
       "alertTime": "10:26:09 AM",
@@ -50605,43 +50727,6 @@
       "source": "toast",
       "id": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%",
       "coreId": "college football|288|game spread|south alabama +5.5|fresno state @ south alabama|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_664_1796858676962_23382_message_popup",
-      "capturedAt": "2026-12-09T23:24:36.998Z",
-      "alertTime": "6:25:06 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "664",
-      "market": "Game Spread",
-      "matchup": "Michigan @ Rutgers",
-      "away": "Michigan",
-      "home": "Rutgers",
-      "startText": "Dec 9, 2026, 3:30 PM PT",
-      "selection": "Rutgers +7",
-      "avgMove": "2.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7 -105",
-          "to": "+7 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%",
-      "coreId": "college basketball|664|game spread|rutgers +7|michigan @ rutgers|2.01%"
     }
   ]
 }
