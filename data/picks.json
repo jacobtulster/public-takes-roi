@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:00:58.218Z",
+  "updatedAt": "2026-12-13T14:01:56.808Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46957,7 +46957,7 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento State",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 4.5,
@@ -46981,7 +46981,7 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento State",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 149,
@@ -47158,6 +47158,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_761_1797170513559_72405_message_popup",
+      "capturedAt": "2026-12-13T14:01:53.585Z",
+      "alertTime": "9:02:30 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "761",
+      "market": "Game Moneyline",
+      "matchup": "Pepperdine @ Sacramento State",
+      "away": "Pepperdine",
+      "home": "Sacramento State",
+      "startText": "Dec 13, 2026, 2:00 PM PT",
+      "selection": "Pepperdine -175",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-175",
+          "to": "-195"
+        },
+        {
+          "name": "Bet105",
+          "from": "-175",
+          "to": "-195"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-178",
+          "to": "-199"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|761|game moneyline|pepperdine -175|pepperdine @ sacramento state|2.43%",
+      "coreId": "ncaam|761|game moneyline|pepperdine -175|pepperdine @ sacramento state|2.43%"
+    },
     {
       "toastId": "sharp_play_live_660_760_1797170140421_28364_message_popup",
       "capturedAt": "2026-12-13T13:55:40.445Z",
@@ -50385,48 +50422,6 @@
       "source": "toast",
       "id": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%",
       "coreId": "college basketball|615|game spread|hofstra +5|hofstra @ columbia|2.87%"
-    },
-    {
-      "toastId": "sharp_play_live_660_893_1796690529539_66367_message_popup",
-      "capturedAt": "2026-12-08T00:42:09.564Z",
-      "alertTime": "7:42:35 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "893",
-      "market": "Game Spread",
-      "matchup": "William & Mary @ Mississippi",
-      "away": "William & Mary",
-      "home": "Mississippi",
-      "startText": "Dec 7, 2026, 5:00 PM PT",
-      "selection": "William & Mary +21.5",
-      "avgMove": "2.49%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+21.5 -100",
-          "to": "+21.5 -110"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+21.5 -108",
-          "to": "+21 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "+21.5 -104",
-          "to": "+21 -106"
-        },
-        {
-          "name": "Bone",
-          "from": "+22 -110",
-          "to": "+22 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%",
-      "coreId": "college basketball|893|game spread|william & mary +21.5|william & mary @ mississippi|2.49%"
     }
   ]
 }
