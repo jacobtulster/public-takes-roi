@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:33:45.357Z",
+  "updatedAt": "2026-12-14T21:38:17.357Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48314,9 +48314,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 88,
-      "monFav": 96,
-      "reason": "Tix 88% + $ 96% on fav",
+      "tixFav": 87,
+      "monFav": 92,
+      "reason": "Tix 87% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-14T21:25:10.701Z"
     },
     {
@@ -48339,8 +48339,8 @@
       "line": -110,
       "price": -110,
       "tixFav": 26,
-      "monFav": 26,
-      "reason": "Tix 26% + $ 26% on fav (<50)",
+      "monFav": 25,
+      "reason": "Tix 26% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-14T20:33:04.759Z"
     },
     {
@@ -48363,8 +48363,8 @@
       "line": 135,
       "price": 135,
       "tixFav": 77,
-      "monFav": 70,
-      "reason": "Tix 77% + $ 70% on fav",
+      "monFav": 71,
+      "reason": "Tix 77% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-14T20:37:30.674Z"
     },
     {
@@ -48554,9 +48554,9 @@
       "market": "spread",
       "line": 7,
       "price": -111,
-      "tixFav": 72,
+      "tixFav": 71,
       "monFav": 78,
-      "reason": "Tix 72% + $ 78% on fav",
+      "reason": "Tix 71% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-14T21:17:02.693Z"
     },
     {
@@ -48578,9 +48578,9 @@
       "market": "ml",
       "line": 234,
       "price": 234,
-      "tixFav": 72,
+      "tixFav": 71,
       "monFav": 78,
-      "reason": "Tix 72% + $ 78% on fav",
+      "reason": "Tix 71% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-14T21:17:02.695Z"
     },
     {
@@ -48630,6 +48630,52 @@
       "monFav": 93,
       "reason": "Tix 74% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-14T21:24:22.696Z"
+    },
+    {
+      "pickKey": "m|569|new_orleans_at_l_a_lakers|DOG|away|spread",
+      "matchupId": "569|new_orleans_at_l_a_lakers|DOG|away|spread",
+      "loggedAt": "2026-12-14T21:37:00.684Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "New Orleans",
+      "home": "L.A. Lakers",
+      "kick": "22:10",
+      "startAt": "2026-12-15T03:10:00.000Z",
+      "gameNumber": 569,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -112,
+      "tixFav": 90,
+      "monFav": 81,
+      "reason": "Tix 90% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|569|new_orleans_at_l_a_lakers|DOG|away|ml",
+      "matchupId": "569|new_orleans_at_l_a_lakers|DOG|away|ml",
+      "loggedAt": "2026-12-14T21:37:00.685Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "New Orleans",
+      "home": "L.A. Lakers",
+      "kick": "22:10",
+      "startAt": "2026-12-15T03:10:00.000Z",
+      "gameNumber": 569,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 232,
+      "price": 232,
+      "tixFav": 90,
+      "monFav": 81,
+      "reason": "Tix 90% + $ 81% on fav"
     }
   ],
   "sharpPlays": [
