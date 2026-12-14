@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:43:39.957Z",
+  "updatedAt": "2026-12-14T00:46:11.199Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48010,6 +48010,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_430_1797209167950_16431_message_popup",
+      "capturedAt": "2026-12-14T00:46:07.974Z",
+      "alertTime": "7:46:46 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "430",
+      "market": "Game Spread",
+      "matchup": "Detroit @ Minnesota",
+      "away": "Detroit",
+      "home": "Minnesota",
+      "startText": "Dec 20, 2026, 5:20 PM PT",
+      "selection": "Minnesota -3",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 -103",
+          "to": "-3 -113"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-3 -107",
+          "to": "-3 -117"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-3 +103",
+          "to": "-3 -106"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%",
+      "coreId": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%"
+    },
+    {
       "toastId": "sharp_play_live_660_222_1797207932552_75745_message_popup",
       "capturedAt": "2026-12-14T00:25:32.574Z",
       "alertTime": "7:26:10 PM",
@@ -51306,43 +51343,6 @@
       "source": "toast",
       "id": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%",
       "coreId": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%"
-    },
-    {
-      "toastId": "sharp_play_live_660_277_1796920882832_57453_message_popup",
-      "capturedAt": "2026-12-10T16:41:22.851Z",
-      "alertTime": "11:41:54 AM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "277",
-      "market": "Game Spread",
-      "matchup": "Memphis @ Louisiana Tech",
-      "away": "Memphis",
-      "home": "Louisiana Tech",
-      "startText": "Jan 2, 2027, 12:30 PM PT",
-      "selection": "Memphis +2.5",
-      "avgMove": "2.61%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+2.5 -114",
-          "to": "+1 -109"
-        },
-        {
-          "name": "Bet105",
-          "from": "+2.5 -114",
-          "to": "+1 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1 +102",
-          "to": "+1 -111"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|277|game spread|memphis +2.5|memphis @ louisiana tech|2.61%",
-      "coreId": "college football|277|game spread|memphis +2.5|memphis @ louisiana tech|2.61%"
     }
   ]
 }
