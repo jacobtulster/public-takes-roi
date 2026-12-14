@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:13:25.687Z",
+  "updatedAt": "2026-12-14T22:15:49.855Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48678,6 +48678,52 @@
       "monFav": 82,
       "reason": "Tix 86% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-14T21:52:06.707Z"
+    },
+    {
+      "pickKey": "m|875|denver_at_utah_tech|DOG|away|spread",
+      "matchupId": "875|denver_at_utah_tech|DOG|away|spread",
+      "loggedAt": "2026-12-14T22:14:48.705Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Denver",
+      "home": "Utah Tech",
+      "kick": "21:00",
+      "startAt": "2026-12-15T02:00:00.000Z",
+      "gameNumber": 875,
+      "takeRole": "DOG",
+      "takeTeam": "Denver",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 2,
+      "price": -110,
+      "tixFav": 74,
+      "monFav": 70,
+      "reason": "Tix 74% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|875|denver_at_utah_tech|DOG|away|ml",
+      "matchupId": "875|denver_at_utah_tech|DOG|away|ml",
+      "loggedAt": "2026-12-14T22:14:48.706Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Denver",
+      "home": "Utah Tech",
+      "kick": "21:00",
+      "startAt": "2026-12-15T02:00:00.000Z",
+      "gameNumber": 875,
+      "takeRole": "DOG",
+      "takeTeam": "Denver",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 109,
+      "price": 109,
+      "tixFav": 74,
+      "monFav": 70,
+      "reason": "Tix 74% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
