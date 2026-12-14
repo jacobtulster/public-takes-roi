@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:00:05.465Z",
+  "updatedAt": "2026-12-14T22:04:51.077Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46743,8 +46743,8 @@
       "line": 6.5,
       "price": -103,
       "tixFav": 70,
-      "monFav": 81,
-      "reason": "Tix 70% + $ 81% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-14T21:02:54.662Z"
     },
     {
@@ -46767,8 +46767,8 @@
       "line": 240,
       "price": 240,
       "tixFav": 70,
-      "monFav": 81,
-      "reason": "Tix 70% + $ 81% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-14T21:02:54.663Z"
     },
     {
@@ -48681,6 +48681,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_213_1797285888058_10648_message_popup",
+      "capturedAt": "2026-12-14T22:04:48.087Z",
+      "alertTime": "5:04:49 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "213",
+      "market": "Game Spread",
+      "matchup": "Appalachian State @ Middle Tennessee St.",
+      "away": "Appalachian State",
+      "home": "Middle Tennessee St.",
+      "startText": "Dec 21, 2026, 8:00 AM PT",
+      "selection": "Appalachian State -5.5",
+      "avgMove": "2.91%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5.5 -110",
+          "to": "-6.5 -108"
+        },
+        {
+          "name": "WPH",
+          "from": "-5.5 -110",
+          "to": "-6.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5.5 -112",
+          "to": "-6 -117"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%",
+      "coreId": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%"
+    },
     {
       "toastId": "sharp_play_live_660_216_1797282208739_78571_message_popup",
       "capturedAt": "2026-12-14T21:03:28.772Z",
@@ -51988,43 +52025,6 @@
       "source": "toast",
       "id": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%",
       "coreId": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%"
-    },
-    {
-      "toastId": "sharp_play_live_660_223_1796942638611_21661_message_popup",
-      "capturedAt": "2026-12-10T22:43:58.631Z",
-      "alertTime": "5:44:30 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "223",
-      "market": "Game Spread",
-      "matchup": "UL Lafayette @ Jacksonville State",
-      "away": "UL Lafayette",
-      "home": "Jacksonville State",
-      "startText": "Dec 23, 2026, 11:00 AM PT",
-      "selection": "UL Lafayette +1",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1 -111",
-          "to": "-1 -109"
-        },
-        {
-          "name": "WPH",
-          "from": "+1 -111",
-          "to": "-1 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1 -113",
-          "to": "-1 -111"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|223|game spread|ul lafayette +1|ul lafayette @ jacksonville state|2.24%",
-      "coreId": "college football|223|game spread|ul lafayette +1|ul lafayette @ jacksonville state|2.24%"
     }
   ]
 }
