@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:48:03.541Z",
+  "updatedAt": "2026-12-14T22:48:40.871Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48333,7 +48333,7 @@
       "takeRole": "FAV",
       "takeTeam": "Montreal",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -110,
@@ -48799,6 +48799,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_206_1797288517235_84767_message_popup",
+      "capturedAt": "2026-12-14T22:48:37.268Z",
+      "alertTime": "5:48:39 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "206",
+      "market": "Game Spread",
+      "matchup": "Iowa @ Tennessee",
+      "away": "Iowa",
+      "home": "Tennessee",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Tennessee -4",
+      "avgMove": "2.65%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -102",
+          "to": "-4 -114"
+        },
+        {
+          "name": "Bet105",
+          "from": "-4 -102",
+          "to": "-4 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4 -104",
+          "to": "-4 -116"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%",
+      "coreId": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%"
+    },
     {
       "toastId": "sharp_play_live_660_14_1797288421578_63842_message_popup",
       "capturedAt": "2026-12-14T22:47:01.611Z",
@@ -52106,43 +52143,6 @@
       "source": "toast",
       "id": "college football|265|game spread|usc +1|usc @ mississippi|2.03%",
       "coreId": "college football|265|game spread|usc +1|usc @ mississippi|2.03%"
-    },
-    {
-      "toastId": "sharp_play_live_660_888_1797023428277_88794_message_popup",
-      "capturedAt": "2026-12-11T21:10:28.308Z",
-      "alertTime": "4:11:01 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "888",
-      "market": "Game Moneyline",
-      "matchup": "Tennessee @ Purdue",
-      "away": "Tennessee",
-      "home": "Purdue",
-      "startText": "Dec 11, 2026, 5:00 PM PT",
-      "selection": "Purdue +129",
-      "avgMove": "2.49%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+140",
-          "to": "+126"
-        },
-        {
-          "name": "Bet105",
-          "from": "+140",
-          "to": "+126"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+137",
-          "to": "+123"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%",
-      "coreId": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%"
     }
   ]
 }
