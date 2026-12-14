@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:05:30.287Z",
+  "updatedAt": "2026-12-14T00:06:41.693Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -47904,6 +47904,52 @@
       "espnEventId": "401892922",
       "espnAway": "Boston Bruins",
       "espnHome": "Carolina Hurricanes"
+    },
+    {
+      "pickKey": "m|765|ucla_at_washington|DOG|home|spread",
+      "matchupId": "765|ucla_at_washington|DOG|home|spread",
+      "loggedAt": "2026-12-14T00:05:40.959Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "UCLA",
+      "home": "Washington",
+      "kick": "20:00",
+      "startAt": "2026-12-14T01:00:00.000Z",
+      "gameNumber": 765,
+      "takeRole": "DOG",
+      "takeTeam": "Washington",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 9.5,
+      "price": -106,
+      "tixFav": 89,
+      "monFav": 91,
+      "reason": "Tix 89% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|765|ucla_at_washington|DOG|home|ml",
+      "matchupId": "765|ucla_at_washington|DOG|home|ml",
+      "loggedAt": "2026-12-14T00:05:40.961Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 13th",
+      "away": "UCLA",
+      "home": "Washington",
+      "kick": "20:00",
+      "startAt": "2026-12-14T01:00:00.000Z",
+      "gameNumber": 765,
+      "takeRole": "DOG",
+      "takeTeam": "Washington",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 396,
+      "price": 396,
+      "tixFav": 89,
+      "monFav": 91,
+      "reason": "Tix 89% + $ 91% on fav"
     }
   ],
   "sharpPlays": [
