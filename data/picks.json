@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:22:45.972Z",
+  "updatedAt": "2026-12-14T00:25:35.783Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -46659,8 +46659,8 @@
       "line": 2.5,
       "price": -101,
       "tixFav": 74,
-      "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav",
+      "monFav": 75,
+      "reason": "Tix 74% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.120Z"
     },
     {
@@ -46683,8 +46683,8 @@
       "line": 125,
       "price": 125,
       "tixFav": 74,
-      "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav",
+      "monFav": 75,
+      "reason": "Tix 74% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-13T02:17:32.121Z"
     },
     {
@@ -47991,6 +47991,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_222_1797207932552_75745_message_popup",
+      "capturedAt": "2026-12-14T00:25:32.574Z",
+      "alertTime": "7:26:10 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "222",
+      "market": "Game Spread",
+      "matchup": "Arizona State @ Washington",
+      "away": "Arizona State",
+      "home": "Washington",
+      "startText": "Dec 22, 2026, 5:30 PM PT",
+      "selection": "Washington -5.5",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5 -120",
+          "to": "-6.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-5.5 -112",
+          "to": "-6.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5 -122",
+          "to": "-6 -120"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%",
+      "coreId": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%"
+    },
+    {
+      "toastId": "sharp_play_live_660_222_1797207932459_68400_message_popup",
+      "capturedAt": "2026-12-14T00:25:32.491Z",
+      "alertTime": "7:26:10 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "222",
+      "market": "Game Moneyline",
+      "matchup": "Arizona State @ Washington",
+      "away": "Arizona State",
+      "home": "Washington",
+      "startText": "Dec 22, 2026, 5:30 PM PT",
+      "selection": "Washington -239",
+      "avgMove": "2.34%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-213",
+          "to": "-239"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-224",
+          "to": "-251"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-201",
+          "to": "-224"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%",
+      "coreId": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%"
+    },
     {
       "toastId": "sharp_play_live_660_542_1797187110637_96604_message_popup",
       "capturedAt": "2026-12-13T18:38:30.659Z",
@@ -51251,80 +51325,6 @@
       "source": "toast",
       "id": "college football|277|game spread|memphis +2.5|memphis @ louisiana tech|2.61%",
       "coreId": "college football|277|game spread|memphis +2.5|memphis @ louisiana tech|2.61%"
-    },
-    {
-      "toastId": "sharp_play_live_660_277_1796920873024_1224_message_popup",
-      "capturedAt": "2026-12-10T16:41:13.047Z",
-      "alertTime": "11:41:44 AM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "277",
-      "market": "Game Moneyline",
-      "matchup": "Memphis @ Louisiana Tech",
-      "away": "Memphis",
-      "home": "Louisiana Tech",
-      "startText": "Jan 2, 2027, 12:30 PM PT",
-      "selection": "Memphis +118",
-      "avgMove": "2.83%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+113",
-          "to": "+100"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+108",
-          "to": "-104"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+118",
-          "to": "+105"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|277|game moneyline|memphis +118|memphis @ louisiana tech|2.83%",
-      "coreId": "college football|277|game moneyline|memphis +118|memphis @ louisiana tech|2.83%"
-    },
-    {
-      "toastId": "sharp_play_live_660_25_1796862519117_17569_message_popup",
-      "capturedAt": "2026-12-10T00:28:39.151Z",
-      "alertTime": "7:29:08 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "25",
-      "market": "Game Spread",
-      "matchup": "San Jose @ Los Angeles",
-      "away": "San Jose",
-      "home": "Los Angeles",
-      "startText": "Dec 9, 2026, 6:37 PM PT",
-      "selection": "San Jose +1.5",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -152",
-          "to": "+1.5 -173"
-        },
-        {
-          "name": "EZStreet",
-          "from": "+1.5 -140",
-          "to": "+1.5 -155"
-        },
-        {
-          "name": "Bet105",
-          "from": "+1.5 -150",
-          "to": "+1.5 -170"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%",
-      "coreId": "nhl|25|game spread|san jose +1.5|san jose @ los angeles|2.75%"
     }
   ]
 }
