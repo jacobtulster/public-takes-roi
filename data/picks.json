@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:38:31.497Z",
+  "updatedAt": "2026-12-14T20:40:09.908Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48430,6 +48430,54 @@
       "tixFav": 70,
       "monFav": 87,
       "reason": "Tix 70% + $ 87% on fav"
+    },
+    {
+      "pickKey": "m|877|arizona_state_at_oregon_state|DOG|home|spread",
+      "matchupId": "877|arizona_state_at_oregon_state|DOG|home|spread",
+      "loggedAt": "2026-12-14T20:39:04.686Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Arizona State",
+      "home": "Oregon State",
+      "kick": "22:00",
+      "startAt": "2026-12-15T03:00:00.000Z",
+      "gameNumber": 877,
+      "takeRole": "DOG",
+      "takeTeam": "Oregon State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -112,
+      "tixFav": 79,
+      "monFav": 70,
+      "reason": "Tix 79% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-14T20:39:08.686Z"
+    },
+    {
+      "pickKey": "m|877|arizona_state_at_oregon_state|DOG|home|ml",
+      "matchupId": "877|arizona_state_at_oregon_state|DOG|home|ml",
+      "loggedAt": "2026-12-14T20:39:04.688Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Arizona State",
+      "home": "Oregon State",
+      "kick": "22:00",
+      "startAt": "2026-12-15T03:00:00.000Z",
+      "gameNumber": 877,
+      "takeRole": "DOG",
+      "takeTeam": "Oregon State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -108,
+      "price": -108,
+      "tixFav": 79,
+      "monFav": 70,
+      "reason": "Tix 79% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-14T20:39:08.687Z"
     }
   ],
   "sharpPlays": [
