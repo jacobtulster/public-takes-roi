@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:22:43.420Z",
+  "updatedAt": "2026-12-14T22:27:55.414Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48315,8 +48315,8 @@
       "line": 106,
       "price": 106,
       "tixFav": 89,
-      "monFav": 92,
-      "reason": "Tix 89% + $ 92% on fav",
+      "monFav": 94,
+      "reason": "Tix 89% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-14T21:25:10.701Z"
     },
     {
@@ -48338,9 +48338,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 28,
+      "tixFav": 27,
       "monFav": 23,
-      "reason": "Tix 28% + $ 23% on fav (<50)",
+      "reason": "Tix 27% + $ 23% on fav (<50)",
       "leanUpdatedAt": "2026-12-14T20:33:04.759Z"
     },
     {
@@ -48381,14 +48381,14 @@
       "takeRole": "DOG",
       "takeTeam": "Vancouver",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
       "price": -133,
       "tixFav": 94,
-      "monFav": 98,
-      "reason": "Tix 94% + $ 98% on fav",
+      "monFav": 95,
+      "reason": "Tix 94% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-14T20:41:56.681Z"
     },
     {
@@ -48650,9 +48650,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -112,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "reason": "Tix 85% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-14T21:52:06.706Z"
     },
     {
@@ -48674,9 +48674,9 @@
       "market": "ml",
       "line": 232,
       "price": 232,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "reason": "Tix 85% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-14T21:52:06.707Z"
     },
     {
@@ -48749,6 +48749,52 @@
       "tixFav": 88,
       "monFav": 71,
       "reason": "Tix 88% + $ 71% on fav"
+    },
+    {
+      "pickKey": "m|567|minnesota_at_utah|DOG|home|spread",
+      "matchupId": "567|minnesota_at_utah|DOG|home|spread",
+      "loggedAt": "2026-12-14T22:26:16.689Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "Minnesota",
+      "home": "Utah",
+      "kick": "21:10",
+      "startAt": "2026-12-15T02:10:00.000Z",
+      "gameNumber": 567,
+      "takeRole": "DOG",
+      "takeTeam": "Utah",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 5,
+      "price": -105,
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|567|minnesota_at_utah|DOG|home|ml",
+      "matchupId": "567|minnesota_at_utah|DOG|home|ml",
+      "loggedAt": "2026-12-14T22:26:16.691Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "Minnesota",
+      "home": "Utah",
+      "kick": "21:10",
+      "startAt": "2026-12-15T02:10:00.000Z",
+      "gameNumber": 567,
+      "takeRole": "DOG",
+      "takeTeam": "Utah",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 168,
+      "price": 168,
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav"
     }
   ],
   "sharpPlays": [
