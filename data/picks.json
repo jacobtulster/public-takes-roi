@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:20:09.457Z",
+  "updatedAt": "2026-12-14T20:27:28.265Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48262,9 +48262,9 @@
       "market": "spread",
       "line": -1,
       "price": -102,
-      "tixFav": 22,
+      "tixFav": 21,
       "monFav": 3,
-      "reason": "Tix 22% + $ 3% on fav (<50)",
+      "reason": "Tix 21% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-14T20:19:08.670Z"
     },
     {
@@ -48286,9 +48286,9 @@
       "market": "ml",
       "line": -107,
       "price": -107,
-      "tixFav": 22,
+      "tixFav": 21,
       "monFav": 3,
-      "reason": "Tix 22% + $ 3% on fav (<50)",
+      "reason": "Tix 21% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-14T20:19:08.672Z"
     },
     {
@@ -48382,6 +48382,52 @@
       "tixFav": 92,
       "monFav": 96,
       "reason": "Tix 92% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|559|miami_at_chicago|DOG|home|spread",
+      "matchupId": "559|miami_at_chicago|DOG|home|spread",
+      "loggedAt": "2026-12-14T20:26:26.667Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "Miami",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-15T01:10:00.000Z",
+      "gameNumber": 559,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8.5,
+      "price": -107,
+      "tixFav": 70,
+      "monFav": 87,
+      "reason": "Tix 70% + $ 87% on fav"
+    },
+    {
+      "pickKey": "m|559|miami_at_chicago|DOG|home|ml",
+      "matchupId": "559|miami_at_chicago|DOG|home|ml",
+      "loggedAt": "2026-12-14T20:26:26.668Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 14th",
+      "away": "Miami",
+      "home": "Chicago",
+      "kick": "20:10",
+      "startAt": "2026-12-15T01:10:00.000Z",
+      "gameNumber": 559,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 269,
+      "price": 269,
+      "tixFav": 70,
+      "monFav": 87,
+      "reason": "Tix 70% + $ 87% on fav"
     }
   ],
   "sharpPlays": [
