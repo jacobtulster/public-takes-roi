@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:45:33.499Z",
+  "updatedAt": "2026-12-14T22:48:03.541Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48333,7 +48333,7 @@
       "takeRole": "FAV",
       "takeTeam": "Montreal",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -110,
@@ -48698,9 +48698,9 @@
       "market": "spread",
       "line": 2,
       "price": -110,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav",
+      "reason": "Tix 75% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-14T22:21:34.681Z"
     },
     {
@@ -48722,9 +48722,9 @@
       "market": "ml",
       "line": 109,
       "price": 109,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav",
+      "reason": "Tix 75% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-14T22:21:34.682Z"
     },
     {
@@ -48799,6 +48799,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_14_1797288421578_63842_message_popup",
+      "capturedAt": "2026-12-14T22:47:01.611Z",
+      "alertTime": "5:47:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "14",
+      "market": "Game Moneyline",
+      "matchup": "Edmonton @ Montreal",
+      "away": "Edmonton",
+      "home": "Montreal",
+      "startText": "Dec 14, 2026, 4:37 PM PT",
+      "selection": "Montreal -122",
+      "avgMove": "2.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-112",
+          "to": "-122"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-110",
+          "to": "-121"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-115",
+          "to": "-126"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%",
+      "coreId": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%"
+    },
     {
       "toastId": "sharp_play_live_660_213_1797285888058_10648_message_popup",
       "capturedAt": "2026-12-14T22:04:48.087Z",
@@ -52106,43 +52143,6 @@
       "source": "toast",
       "id": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%",
       "coreId": "college basketball|888|game moneyline|purdue +129|tennessee @ purdue|2.49%"
-    },
-    {
-      "toastId": "sharp_play_live_660_888_1797023422133_78394_message_popup",
-      "capturedAt": "2026-12-11T21:10:22.162Z",
-      "alertTime": "4:10:55 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "888",
-      "market": "Game Spread",
-      "matchup": "Tennessee @ Purdue",
-      "away": "Tennessee",
-      "home": "Purdue",
-      "startText": "Dec 11, 2026, 5:00 PM PT",
-      "selection": "Purdue +2.5",
-      "avgMove": "2.85%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -104",
-          "to": "+3 -118"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+2.5 +104",
-          "to": "+2.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+2.5 +104",
-          "to": "+2.5 -108"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%",
-      "coreId": "college basketball|888|game spread|purdue +2.5|tennessee @ purdue|2.85%"
     }
   ]
 }
