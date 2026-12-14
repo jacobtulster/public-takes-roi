@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:16:10.151Z",
+  "updatedAt": "2026-12-14T23:18:23.434Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48698,9 +48698,9 @@
       "market": "spread",
       "line": 2,
       "price": -110,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav",
+      "reason": "Tix 72% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-14T22:21:34.681Z"
     },
     {
@@ -48722,9 +48722,9 @@
       "market": "ml",
       "line": 109,
       "price": 109,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav",
+      "reason": "Tix 72% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-14T22:21:34.682Z"
     },
     {
@@ -48796,6 +48796,52 @@
       "tixFav": 70,
       "monFav": 92,
       "reason": "Tix 70% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|871|coll_of_charleston_at_belmont|FAV|away|spread",
+      "matchupId": "871|coll_of_charleston_at_belmont|FAV|away|spread",
+      "loggedAt": "2026-12-14T23:17:22.682Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Coll Of Charleston",
+      "home": "Belmont",
+      "kick": "19:30",
+      "startAt": "2026-12-15T00:30:00.000Z",
+      "gameNumber": 871,
+      "takeRole": "FAV",
+      "takeTeam": "Coll Of Charleston",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1,
+      "price": -103,
+      "tixFav": 48,
+      "monFav": 5,
+      "reason": "Tix 48% + $ 5% on fav (<50)"
+    },
+    {
+      "pickKey": "m|871|coll_of_charleston_at_belmont|FAV|away|ml",
+      "matchupId": "871|coll_of_charleston_at_belmont|FAV|away|ml",
+      "loggedAt": "2026-12-14T23:17:22.684Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Coll Of Charleston",
+      "home": "Belmont",
+      "kick": "19:30",
+      "startAt": "2026-12-15T00:30:00.000Z",
+      "gameNumber": 871,
+      "takeRole": "FAV",
+      "takeTeam": "Coll Of Charleston",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -109,
+      "price": -109,
+      "tixFav": 48,
+      "monFav": 5,
+      "reason": "Tix 48% + $ 5% on fav (<50)"
     }
   ],
   "sharpPlays": [
