@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:52:31.995Z",
+  "updatedAt": "2026-12-14T20:53:38.996Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48577,6 +48577,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_213_1797281615196_72854_message_popup",
+      "capturedAt": "2026-12-14T20:53:35.271Z",
+      "alertTime": "3:53:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "213",
+      "market": "Game Spread",
+      "matchup": "Appalachian State @ Middle Tennessee St.",
+      "away": "Appalachian State",
+      "home": "Middle Tennessee St.",
+      "startText": "Dec 21, 2026, 8:00 AM PT",
+      "selection": "Appalachian State -4.5",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4.5 -108",
+          "to": "-4.5 -118"
+        },
+        {
+          "name": "WPH",
+          "from": "-4.5 -110",
+          "to": "-5.5 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "-4.5 -110",
+          "to": "-5.5 -110"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%",
+      "coreId": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%"
+    },
+    {
       "toastId": "sharp_play_live_660_430_1797209167950_16431_message_popup",
       "capturedAt": "2026-12-14T00:46:07.974Z",
       "alertTime": "7:46:46 PM",
@@ -51873,43 +51910,6 @@
       "source": "toast",
       "id": "college football|223|game moneyline|ul lafayette +105|ul lafayette @ jacksonville state|2.19%",
       "coreId": "college football|223|game moneyline|ul lafayette +105|ul lafayette @ jacksonville state|2.19%"
-    },
-    {
-      "toastId": "sharp_play_live_660_715_1796925614128_46376_message_popup",
-      "capturedAt": "2026-12-10T18:00:14.153Z",
-      "alertTime": "1:00:45 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "715",
-      "market": "Game Spread",
-      "matchup": "Long Beach State @ Illinois State",
-      "away": "Long Beach State",
-      "home": "Illinois State",
-      "startText": "Dec 10, 2026, 4:00 PM PT",
-      "selection": "Long Beach State +14.5",
-      "avgMove": "2.67%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+14.5 -111",
-          "to": "+14 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+14.5 -113",
-          "to": "+14 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%",
-      "coreId": "college basketball|715|game spread|long beach state +14.5|long beach state @ illinois state|2.67%"
     }
   ]
 }
