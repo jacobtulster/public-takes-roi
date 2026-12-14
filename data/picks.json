@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:20:13.792Z",
+  "updatedAt": "2026-12-14T22:22:43.420Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48698,9 +48698,10 @@
       "market": "spread",
       "line": 2,
       "price": -110,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav"
+      "reason": "Tix 75% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-14T22:21:34.681Z"
     },
     {
       "pickKey": "m|875|denver_at_utah_tech|DOG|away|ml",
@@ -48721,9 +48722,33 @@
       "market": "ml",
       "line": 109,
       "price": 109,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav"
+      "reason": "Tix 75% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-14T22:21:34.682Z"
+    },
+    {
+      "pickKey": "m|879|northern_colorado_at_stanford|DOG|away|spread",
+      "matchupId": "879|northern_colorado_at_stanford|DOG|away|spread",
+      "loggedAt": "2026-12-14T22:21:42.678Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 14th",
+      "away": "Northern Colorado",
+      "home": "Stanford",
+      "kick": "22:00",
+      "startAt": "2026-12-15T03:00:00.000Z",
+      "gameNumber": 879,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Colorado",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 21.5,
+      "price": -106,
+      "tixFav": 88,
+      "monFav": 71,
+      "reason": "Tix 88% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
