@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:03:38.342Z",
+  "updatedAt": "2026-12-15T23:04:38.694Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49971,6 +49971,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_625_1797375875186_14700_message_popup",
+      "capturedAt": "2026-12-15T23:04:35.228Z",
+      "alertTime": "6:04:38 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "625",
+      "market": "Game Spread",
+      "matchup": "Middle Tennessee St. @ Auburn",
+      "away": "Middle Tennessee St.",
+      "home": "Auburn",
+      "startText": "Dec 15, 2026, 5:00 PM PT",
+      "selection": "Middle Tennessee St. +22.5",
+      "avgMove": "2.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+22.5 -100",
+          "to": "+22.5 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+22.5 -101",
+          "to": "+22.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22.5 -102",
+          "to": "+22.5 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%",
+      "coreId": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%"
+    },
+    {
       "toastId": "sharp_play_live_660_605_1797374614802_54160_message_popup",
       "capturedAt": "2026-12-15T22:43:34.837Z",
       "alertTime": "5:43:38 PM",
@@ -53277,43 +53314,6 @@
       "source": "toast",
       "id": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%",
       "coreId": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_520_1797035606094_72811_message_popup",
-      "capturedAt": "2026-12-12T00:33:26.118Z",
-      "alertTime": "7:33:59 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "520",
-      "market": "Game Moneyline",
-      "matchup": "New York @ Miami",
-      "away": "New York",
-      "home": "Miami",
-      "startText": "Dec 12, 2026, 5:40 PM PT",
-      "selection": "Miami -140",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-128",
-          "to": "-140"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-133",
-          "to": "-145"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-121",
-          "to": "-132"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|520|game moneyline|miami -140|new york @ miami|2.09%",
-      "coreId": "nba|520|game moneyline|miami -140|new york @ miami|2.09%"
     }
   ]
 }
