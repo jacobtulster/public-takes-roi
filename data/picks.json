@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:29:47.979Z",
+  "updatedAt": "2026-12-15T00:31:21.821Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -48340,9 +48340,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 29,
+      "tixFav": 30,
       "monFav": 21,
-      "reason": "Tix 29% + $ 21% on fav (<50)",
+      "reason": "Tix 30% + $ 21% on fav (<50)",
       "leanUpdatedAt": "2026-12-14T20:33:04.759Z"
     },
     {
@@ -48849,6 +48849,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_567_1797294678800_25937_message_popup",
+      "capturedAt": "2026-12-15T00:31:18.841Z",
+      "alertTime": "7:31:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "567",
+      "market": "Game Spread",
+      "matchup": "Minnesota @ Utah",
+      "away": "Minnesota",
+      "home": "Utah",
+      "startText": "Dec 14, 2026, 6:10 PM PT",
+      "selection": "Minnesota -5",
+      "avgMove": "3.02%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5 -119",
+          "to": "-6.5 -105"
+        },
+        {
+          "name": "Sharp",
+          "from": "-5 -109",
+          "to": "-5 -124"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5 -121",
+          "to": "-5 -140"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%",
+      "coreId": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%"
+    },
     {
       "toastId": "sharp_play_live_660_206_1797288517235_84767_message_popup",
       "capturedAt": "2026-12-14T22:48:37.268Z",
@@ -52156,43 +52193,6 @@
       "source": "toast",
       "id": "college football|265|game moneyline|usc -101|usc @ mississippi|2.12%",
       "coreId": "college football|265|game moneyline|usc -101|usc @ mississippi|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_265_1797024475656_98966_message_popup",
-      "capturedAt": "2026-12-11T21:27:55.678Z",
-      "alertTime": "4:28:29 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "265",
-      "market": "Game Spread",
-      "matchup": "USC @ Mississippi",
-      "away": "USC",
-      "home": "Mississippi",
-      "startText": "Dec 31, 2026, 12:45 PM PT",
-      "selection": "USC +1",
-      "avgMove": "2.03%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -101",
-          "to": "-1 -110"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+1 -116",
-          "to": "+1 -126"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+1 -105",
-          "to": "+1 -114"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|265|game spread|usc +1|usc @ mississippi|2.03%",
-      "coreId": "college football|265|game spread|usc +1|usc @ mississippi|2.03%"
     }
   ]
 }
