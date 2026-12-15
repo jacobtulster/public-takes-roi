@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:47:18.722Z",
+  "updatedAt": "2026-12-15T23:49:10.361Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50036,6 +50036,52 @@
       "tixFav": 93,
       "monFav": 91,
       "reason": "Tix 93% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|611|north_carolina_at_nc_state|FAV|away|spread",
+      "matchupId": "611|north_carolina_at_nc_state|FAV|away|spread",
+      "loggedAt": "2026-12-15T23:48:09.551Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "North Carolina",
+      "home": "NC State",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 611,
+      "takeRole": "FAV",
+      "takeTeam": "North Carolina",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -111,
+      "tixFav": 45,
+      "monFav": 18,
+      "reason": "Tix 45% + $ 18% on fav (<50)"
+    },
+    {
+      "pickKey": "m|611|north_carolina_at_nc_state|FAV|away|ml",
+      "matchupId": "611|north_carolina_at_nc_state|FAV|away|ml",
+      "loggedAt": "2026-12-15T23:48:09.553Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "North Carolina",
+      "home": "NC State",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 611,
+      "takeRole": "FAV",
+      "takeTeam": "North Carolina",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -121,
+      "price": -121,
+      "tixFav": 45,
+      "monFav": 18,
+      "reason": "Tix 45% + $ 18% on fav (<50)"
     }
   ],
   "sharpPlays": [
