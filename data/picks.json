@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:20:22.557Z",
+  "updatedAt": "2026-12-15T23:22:02.576Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49272,9 +49272,9 @@
       "market": "spread",
       "line": -8.5,
       "price": -103,
-      "tixFav": 26,
-      "monFav": 6,
-      "reason": "Tix 26% + $ 6% on fav (<50)",
+      "tixFav": 30,
+      "monFav": 11,
+      "reason": "Tix 30% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.553Z"
     },
     {
@@ -49296,9 +49296,9 @@
       "market": "ml",
       "line": -374,
       "price": -374,
-      "tixFav": 26,
-      "monFav": 6,
-      "reason": "Tix 26% + $ 6% on fav (<50)",
+      "tixFav": 30,
+      "monFav": 11,
+      "reason": "Tix 30% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.555Z"
     },
     {
@@ -50039,6 +50039,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_648_1797376919632_74558_message_popup",
+      "capturedAt": "2026-12-15T23:21:59.678Z",
+      "alertTime": "6:22:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "648",
+      "market": "Game Spread",
+      "matchup": "Austin Peay @ Seattle",
+      "away": "Austin Peay",
+      "home": "Seattle",
+      "startText": "Dec 15, 2026, 7:00 PM PT",
+      "selection": "Seattle -14.5",
+      "avgMove": "2.29%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14.5 -108",
+          "to": "-14.5 -118"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-14.5 -110",
+          "to": "-14.5 -121"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-14.5 +100",
+          "to": "-14.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|648|game spread|seattle -14.5|austin peay @ seattle|2.29%",
+      "coreId": "ncaam|648|game spread|seattle -14.5|austin peay @ seattle|2.29%"
+    },
     {
       "toastId": "sharp_play_live_660_625_1797375875186_14700_message_popup",
       "capturedAt": "2026-12-15T23:04:35.228Z",
@@ -53346,43 +53383,6 @@
       "source": "toast",
       "id": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%",
       "coreId": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_892_1797036824969_83540_message_popup",
-      "capturedAt": "2026-12-12T00:53:44.993Z",
-      "alertTime": "7:54:18 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "892",
-      "market": "Game Spread",
-      "matchup": "Wichita State @ Kansas State",
-      "away": "Wichita State",
-      "home": "Kansas State",
-      "startText": "Dec 11, 2026, 5:30 PM PT",
-      "selection": "Kansas State +6",
-      "avgMove": "2.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6.5 -101",
-          "to": "+6.5 -110"
-        },
-        {
-          "name": "Bone",
-          "from": "+7 -105",
-          "to": "+6.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+6 +108",
-          "to": "+6 -101"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%",
-      "coreId": "college basketball|892|game spread|kansas state +6|wichita state @ kansas state|2.05%"
     }
   ]
 }
