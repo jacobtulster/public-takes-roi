@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:10:11.375Z",
+  "updatedAt": "2026-12-15T21:11:58.820Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49771,6 +49771,52 @@
       "tixFav": 74,
       "monFav": 71,
       "reason": "Tix 74% + $ 71% on fav"
+    },
+    {
+      "pickKey": "m|603|north_alabama_at_morehead_state|FAV|away|spread",
+      "matchupId": "603|north_alabama_at_morehead_state|FAV|away|spread",
+      "loggedAt": "2026-12-15T21:10:57.585Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "North Alabama",
+      "home": "Morehead State",
+      "kick": "17:00",
+      "startAt": "2026-12-15T22:00:00.000Z",
+      "gameNumber": 603,
+      "takeRole": "FAV",
+      "takeTeam": "North Alabama",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -118,
+      "tixFav": 44,
+      "monFav": 20,
+      "reason": "Tix 44% + $ 20% on fav (<50)"
+    },
+    {
+      "pickKey": "m|603|north_alabama_at_morehead_state|FAV|away|ml",
+      "matchupId": "603|north_alabama_at_morehead_state|FAV|away|ml",
+      "loggedAt": "2026-12-15T21:10:57.588Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "North Alabama",
+      "home": "Morehead State",
+      "kick": "17:00",
+      "startAt": "2026-12-15T22:00:00.000Z",
+      "gameNumber": 603,
+      "takeRole": "FAV",
+      "takeTeam": "North Alabama",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -112,
+      "price": -112,
+      "tixFav": 44,
+      "monFav": 20,
+      "reason": "Tix 44% + $ 20% on fav (<50)"
     }
   ],
   "sharpPlays": [
