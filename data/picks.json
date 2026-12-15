@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:24:04.349Z",
+  "updatedAt": "2026-12-15T21:25:54.322Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49390,9 +49390,9 @@
       "market": "spread",
       "line": -4,
       "price": -104,
-      "tixFav": 35,
+      "tixFav": 34,
       "monFav": 7,
-      "reason": "Tix 35% + $ 7% on fav (<50)",
+      "reason": "Tix 34% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.583Z"
     },
     {
@@ -49414,9 +49414,9 @@
       "market": "ml",
       "line": -170,
       "price": -170,
-      "tixFav": 35,
+      "tixFav": 34,
       "monFav": 7,
-      "reason": "Tix 35% + $ 7% on fav (<50)",
+      "reason": "Tix 34% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.585Z"
     },
     {
@@ -49747,8 +49747,8 @@
       "line": 20,
       "price": -103,
       "tixFav": 92,
-      "monFav": 88,
-      "reason": "Tix 92% + $ 88% on fav",
+      "monFav": 87,
+      "reason": "Tix 92% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-15T21:07:43.550Z"
     },
     {
@@ -49794,9 +49794,9 @@
       "market": "spread",
       "line": 1,
       "price": -118,
-      "tixFav": 43,
+      "tixFav": 41,
       "monFav": 20,
-      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "reason": "Tix 41% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T21:15:27.548Z"
     },
     {
@@ -49818,10 +49818,33 @@
       "market": "ml",
       "line": -112,
       "price": -112,
-      "tixFav": 43,
+      "tixFav": 41,
       "monFav": 20,
-      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "reason": "Tix 41% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T21:15:27.549Z"
+    },
+    {
+      "pickKey": "m|619|youngstown_state_at_mississippi|DOG|away|spread",
+      "matchupId": "619|youngstown_state_at_mississippi|DOG|away|spread",
+      "loggedAt": "2026-12-15T21:24:45.610Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Youngstown State",
+      "home": "Mississippi",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 619,
+      "takeRole": "DOG",
+      "takeTeam": "Youngstown State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 27,
+      "price": -102,
+      "tixFav": 71,
+      "monFav": 89,
+      "reason": "Tix 71% + $ 89% on fav"
     }
   ],
   "sharpPlays": [
