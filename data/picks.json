@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:20:04.278Z",
+  "updatedAt": "2026-12-15T22:25:18.807Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49557,8 +49557,8 @@
       "line": 131,
       "price": 131,
       "tixFav": 86,
-      "monFav": 77,
-      "reason": "Tix 86% + $ 77% on fav",
+      "monFav": 78,
+      "reason": "Tix 86% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-15T21:04:43.563Z"
     },
     {
@@ -49581,8 +49581,8 @@
       "line": 1.5,
       "price": -111,
       "tixFav": 92,
-      "monFav": 88,
-      "reason": "Tix 92% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 92% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-15T20:56:51.627Z"
     },
     {
@@ -49604,9 +49604,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -111,
-      "tixFav": 90,
-      "monFav": 91,
-      "reason": "Tix 90% + $ 91% on fav",
+      "tixFav": 91,
+      "monFav": 92,
+      "reason": "Tix 91% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-15T20:49:27.574Z"
     },
     {
@@ -49652,9 +49652,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -136,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 85,
-      "reason": "Tix 82% + $ 85% on fav",
+      "reason": "Tix 83% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-15T20:56:51.637Z"
     },
     {
@@ -49677,8 +49677,8 @@
       "line": 154,
       "price": 154,
       "tixFav": 91,
-      "monFav": 75,
-      "reason": "Tix 91% + $ 75% on fav",
+      "monFav": 76,
+      "reason": "Tix 91% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-15T20:49:27.579Z"
     },
     {
@@ -49895,6 +49895,52 @@
       "monFav": 90,
       "reason": "Tix 90% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-15T22:18:39.555Z"
+    },
+    {
+      "pickKey": "m|501|san_antonio_at_cleveland|DOG|home|spread",
+      "matchupId": "501|san_antonio_at_cleveland|DOG|home|spread",
+      "loggedAt": "2026-12-15T22:24:03.531Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 15th",
+      "away": "San Antonio",
+      "home": "Cleveland",
+      "kick": "20:10",
+      "startAt": "2026-12-16T01:10:00.000Z",
+      "gameNumber": 501,
+      "takeRole": "DOG",
+      "takeTeam": "Cleveland",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -104,
+      "tixFav": 70,
+      "monFav": 85,
+      "reason": "Tix 70% + $ 85% on fav"
+    },
+    {
+      "pickKey": "m|501|san_antonio_at_cleveland|DOG|home|ml",
+      "matchupId": "501|san_antonio_at_cleveland|DOG|home|ml",
+      "loggedAt": "2026-12-15T22:24:03.533Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 15th",
+      "away": "San Antonio",
+      "home": "Cleveland",
+      "kick": "20:10",
+      "startAt": "2026-12-16T01:10:00.000Z",
+      "gameNumber": 501,
+      "takeRole": "DOG",
+      "takeTeam": "Cleveland",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 191,
+      "price": 191,
+      "tixFav": 70,
+      "monFav": 85,
+      "reason": "Tix 70% + $ 85% on fav"
     }
   ],
   "sharpPlays": [
