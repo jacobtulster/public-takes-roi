@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:41:51.202Z",
+  "updatedAt": "2026-12-15T22:43:38.232Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49224,9 +49224,9 @@
       "market": "spread",
       "line": 13,
       "price": 100,
-      "tixFav": 91,
-      "monFav": 85,
-      "reason": "Tix 91% + $ 85% on fav",
+      "tixFav": 93,
+      "monFav": 87,
+      "reason": "Tix 93% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-15T21:15:55.586Z"
     },
     {
@@ -49248,9 +49248,9 @@
       "market": "ml",
       "line": 688,
       "price": 688,
-      "tixFav": 91,
-      "monFav": 85,
-      "reason": "Tix 91% + $ 85% on fav",
+      "tixFav": 93,
+      "monFav": 87,
+      "reason": "Tix 93% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-15T21:15:55.587Z"
     },
     {
@@ -49368,9 +49368,9 @@
       "market": "spread",
       "line": 21,
       "price": -110,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 80,
-      "reason": "Tix 71% + $ 80% on fav",
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-15T20:59:53.560Z"
     },
     {
@@ -49967,6 +49967,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_605_1797374614802_54160_message_popup",
+      "capturedAt": "2026-12-15T22:43:34.837Z",
+      "alertTime": "5:43:38 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "605",
+      "market": "Game Spread",
+      "matchup": "Stony Brook @ Ohio State",
+      "away": "Stony Brook",
+      "home": "Ohio State",
+      "startText": "Dec 15, 2026, 3:00 PM PT",
+      "selection": "Stony Brook +19",
+      "avgMove": "2.01%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+19 -101",
+          "to": "+19 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+19 -101",
+          "to": "+19 -110"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+19 -101",
+          "to": "+19 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|605|game spread|stony brook +19|stony brook @ ohio state|2.01%",
+      "coreId": "ncaam|605|game spread|stony brook +19|stony brook @ ohio state|2.01%"
+    },
     {
       "toastId": "sharp_play_live_660_637_1797370010038_59380_message_popup",
       "capturedAt": "2026-12-15T21:26:50.070Z",
@@ -53274,43 +53311,6 @@
       "source": "toast",
       "id": "nba|520|game moneyline|miami -140|new york @ miami|2.09%",
       "coreId": "nba|520|game moneyline|miami -140|new york @ miami|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_525_1797031458838_73364_message_popup",
-      "capturedAt": "2026-12-11T23:24:18.872Z",
-      "alertTime": "6:24:52 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "525",
-      "market": "Game Moneyline",
-      "matchup": "Atlanta @ Portland",
-      "away": "Atlanta",
-      "home": "Portland",
-      "startText": "Dec 12, 2026, 7:10 PM PT",
-      "selection": "Atlanta +130",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+122",
-          "to": "+112"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+118",
-          "to": "+108"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+130",
-          "to": "+119"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%",
-      "coreId": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%"
     }
   ]
 }
