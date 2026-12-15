@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:25:54.322Z",
+  "updatedAt": "2026-12-15T21:26:53.294Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49849,6 +49849,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_637_1797370010038_59380_message_popup",
+      "capturedAt": "2026-12-15T21:26:50.070Z",
+      "alertTime": "4:26:53 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "637",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Nebraska Omaha",
+      "away": "Sam Houston St.",
+      "home": "Nebraska Omaha",
+      "startText": "Dec 15, 2026, 5:45 PM PT",
+      "selection": "Sam Houston St. -6.5",
+      "avgMove": "2.15%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6.5 -108",
+          "to": "-6.5 -118"
+        },
+        {
+          "name": "BetWar",
+          "from": "-6.5 -108",
+          "to": "-6.5 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6 -122",
+          "to": "-6 -134"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|637|game spread|sam houston st. -6.5|sam houston st. @ nebraska omaha|2.15%",
+      "coreId": "ncaam|637|game spread|sam houston st. -6.5|sam houston st. @ nebraska omaha|2.15%"
+    },
+    {
       "toastId": "sharp_play_live_660_607_1797369354851_29468_message_popup",
       "capturedAt": "2026-12-15T21:15:54.884Z",
       "alertTime": "4:15:58 PM",
@@ -53155,48 +53192,6 @@
       "source": "toast",
       "id": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%",
       "coreId": "nba|525|game moneyline|atlanta +130|atlanta @ portland|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_895_1797027426507_69647_message_popup",
-      "capturedAt": "2026-12-11T22:17:06.544Z",
-      "alertTime": "5:17:39 PM",
-      "profile": "LINES",
-      "sport": "College Basketball",
-      "gameNum": "895",
-      "market": "Game Total",
-      "matchup": "Northern Iowa @ UC Irvine",
-      "away": "Northern Iowa",
-      "home": "UC Irvine",
-      "startText": "Dec 11, 2026, 7:00 PM PT",
-      "selection": "Over 145.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "146",
-          "to": "147.5"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "146.5",
-          "to": "147.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "146",
-          "to": "147"
-        },
-        {
-          "name": "Fanduel",
-          "from": "145.5",
-          "to": "146.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|895|game total|over 145.5|northern iowa @ uc irvine|1 pt",
-      "coreId": "college basketball|895|game total|over 145.5|northern iowa @ uc irvine|1 pt"
     }
   ]
 }
