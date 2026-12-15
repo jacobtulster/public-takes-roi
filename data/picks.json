@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:00:54.516Z",
+  "updatedAt": "2026-12-15T21:05:52.701Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49552,9 +49552,10 @@
       "market": "ml",
       "line": 131,
       "price": 131,
-      "tixFav": 88,
+      "tixFav": 87,
       "monFav": 77,
-      "reason": "Tix 88% + $ 77% on fav"
+      "reason": "Tix 87% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-15T21:04:43.563Z"
     },
     {
       "pickKey": "m|23|carolina_at_columbus|DOG|home|spread",
@@ -49647,9 +49648,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -136,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 91,
-      "reason": "Tix 86% + $ 91% on fav",
+      "reason": "Tix 85% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-15T20:56:51.637Z"
     },
     {
@@ -49695,9 +49696,10 @@
       "market": "ml",
       "line": 100,
       "price": 100,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 92,
-      "reason": "Tix 79% + $ 92% on fav"
+      "reason": "Tix 80% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-15T21:04:43.574Z"
     },
     {
       "pickKey": "m|39|washington_at_dallas|DOG|away|ml",
@@ -49719,8 +49721,9 @@
       "line": 112,
       "price": 112,
       "tixFav": 84,
-      "monFav": 87,
-      "reason": "Tix 84% + $ 87% on fav"
+      "monFav": 89,
+      "reason": "Tix 84% + $ 89% on fav",
+      "leanUpdatedAt": "2026-12-15T21:04:51.572Z"
     },
     {
       "pickKey": "m|617|drexel_at_pittsburgh|DOG|away|spread",
@@ -49744,6 +49747,29 @@
       "tixFav": 91,
       "monFav": 90,
       "reason": "Tix 91% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|31|winnipeg_at_st_louis|DOG|away|ml",
+      "matchupId": "31|winnipeg_at_st_louis|DOG|away|ml",
+      "loggedAt": "2026-12-15T21:04:43.568Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 15th",
+      "away": "Winnipeg",
+      "home": "St. Louis",
+      "kick": "20:07",
+      "startAt": "2026-12-16T01:07:00.000Z",
+      "gameNumber": 31,
+      "takeRole": "DOG",
+      "takeTeam": "Winnipeg",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": -102,
+      "price": -102,
+      "tixFav": 74,
+      "monFav": 71,
+      "reason": "Tix 74% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
