@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:34:12.641Z",
+  "updatedAt": "2026-12-15T22:37:10.298Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49273,8 +49273,8 @@
       "line": -8.5,
       "price": -103,
       "tixFav": 28,
-      "monFav": 8,
-      "reason": "Tix 28% + $ 8% on fav (<50)",
+      "monFav": 6,
+      "reason": "Tix 28% + $ 6% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.553Z"
     },
     {
@@ -49297,8 +49297,8 @@
       "line": -374,
       "price": -374,
       "tixFav": 28,
-      "monFav": 8,
-      "reason": "Tix 28% + $ 8% on fav (<50)",
+      "monFav": 6,
+      "reason": "Tix 28% + $ 6% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.555Z"
     },
     {
@@ -49392,9 +49392,9 @@
       "market": "spread",
       "line": -4,
       "price": -104,
-      "tixFav": 31,
-      "monFav": 7,
-      "reason": "Tix 31% + $ 7% on fav (<50)",
+      "tixFav": 29,
+      "monFav": 4,
+      "reason": "Tix 29% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.583Z"
     },
     {
@@ -49416,9 +49416,9 @@
       "market": "ml",
       "line": -170,
       "price": -170,
-      "tixFav": 31,
-      "monFav": 7,
-      "reason": "Tix 31% + $ 7% on fav (<50)",
+      "tixFav": 29,
+      "monFav": 4,
+      "reason": "Tix 29% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.585Z"
     },
     {
@@ -49941,6 +49941,29 @@
       "tixFav": 70,
       "monFav": 85,
       "reason": "Tix 70% + $ 85% on fav"
+    },
+    {
+      "pickKey": "m|615|campbell_at_duke|DOG|away|spread",
+      "matchupId": "615|campbell_at_duke|DOG|away|spread",
+      "loggedAt": "2026-12-15T22:36:01.562Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Campbell",
+      "home": "Duke",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 615,
+      "takeRole": "DOG",
+      "takeTeam": "Campbell",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 31.5,
+      "price": -115,
+      "tixFav": 70,
+      "monFav": 79,
+      "reason": "Tix 70% + $ 79% on fav"
     }
   ],
   "sharpPlays": [
