@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:08:52.406Z",
+  "updatedAt": "2026-12-15T21:10:11.375Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49775,6 +49775,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_608_1797369008019_72070_message_popup",
+      "capturedAt": "2026-12-15T21:10:08.052Z",
+      "alertTime": "4:10:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "608",
+      "market": "Game Spread",
+      "matchup": "Iona @ Charlotte",
+      "away": "Iona",
+      "home": "Charlotte",
+      "startText": "Dec 15, 2026, 4:00 PM PT",
+      "selection": "Charlotte -13",
+      "avgMove": "2.1%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-13 -117",
+          "to": "-14 -105"
+        },
+        {
+          "name": "BetWar",
+          "from": "-13 -117",
+          "to": "-14 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-13 -119",
+          "to": "-13 -131"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|608|game spread|charlotte -13|iona @ charlotte|2.1%",
+      "coreId": "ncaam|608|game spread|charlotte -13|iona @ charlotte|2.1%"
+    },
+    {
       "toastId": "sharp_play_live_660_207_1797368236484_70214_message_popup",
       "capturedAt": "2026-12-15T20:57:16.559Z",
       "alertTime": "3:57:19 PM",
@@ -53081,43 +53118,6 @@
       "source": "toast",
       "id": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%",
       "coreId": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_236_1797024703675_26350_message_popup",
-      "capturedAt": "2026-12-11T21:31:43.698Z",
-      "alertTime": "4:32:17 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "236",
-      "market": "Game Spread",
-      "matchup": "Virginia @ Northwestern",
-      "away": "Virginia",
-      "home": "Northwestern",
-      "startText": "Dec 26, 2026, 9:00 AM PT",
-      "selection": "Northwestern -1",
-      "avgMove": "2.19%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -102",
-          "to": "-1 -112"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-1 -102",
-          "to": "-1 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1 -104",
-          "to": "-1 -114"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|236|game spread|northwestern -1|virginia @ northwestern|2.19%",
-      "coreId": "college football|236|game spread|northwestern -1|virginia @ northwestern|2.19%"
     }
   ]
 }
