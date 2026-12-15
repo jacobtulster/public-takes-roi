@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:13:48.370Z",
+  "updatedAt": "2026-12-15T21:17:00.744Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49219,14 +49219,15 @@
       "takeRole": "DOG",
       "takeTeam": "Iona",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 13,
       "price": 100,
-      "tixFav": 93,
-      "monFav": 97,
-      "reason": "Tix 93% + $ 97% on fav"
+      "tixFav": 91,
+      "monFav": 85,
+      "reason": "Tix 91% + $ 85% on fav",
+      "leanUpdatedAt": "2026-12-15T21:15:55.586Z"
     },
     {
       "pickKey": "m|607|iona_at_charlotte|DOG|away|ml",
@@ -49242,14 +49243,15 @@
       "takeRole": "DOG",
       "takeTeam": "Iona",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 688,
       "price": 688,
-      "tixFav": 93,
-      "monFav": 97,
-      "reason": "Tix 93% + $ 97% on fav"
+      "tixFav": 91,
+      "monFav": 85,
+      "reason": "Tix 91% + $ 85% on fav",
+      "leanUpdatedAt": "2026-12-15T21:15:55.587Z"
     },
     {
       "pickKey": "m|613|delaware_at_duquesne|FAV|home|spread",
@@ -49388,9 +49390,9 @@
       "market": "spread",
       "line": -4,
       "price": -104,
-      "tixFav": 36,
+      "tixFav": 35,
       "monFav": 7,
-      "reason": "Tix 36% + $ 7% on fav (<50)",
+      "reason": "Tix 35% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.583Z"
     },
     {
@@ -49412,9 +49414,9 @@
       "market": "ml",
       "line": -170,
       "price": -170,
-      "tixFav": 36,
+      "tixFav": 35,
       "monFav": 7,
-      "reason": "Tix 36% + $ 7% on fav (<50)",
+      "reason": "Tix 35% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.585Z"
     },
     {
@@ -49715,7 +49717,7 @@
       "takeRole": "DOG",
       "takeTeam": "Washington",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 112,
@@ -49744,9 +49746,9 @@
       "market": "spread",
       "line": 20,
       "price": -103,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 88,
-      "reason": "Tix 91% + $ 88% on fav",
+      "reason": "Tix 92% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-15T21:07:43.550Z"
     },
     {
@@ -49792,9 +49794,10 @@
       "market": "spread",
       "line": 1,
       "price": -118,
-      "tixFav": 44,
+      "tixFav": 43,
       "monFav": 20,
-      "reason": "Tix 44% + $ 20% on fav (<50)"
+      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-12-15T21:15:27.548Z"
     },
     {
       "pickKey": "m|603|north_alabama_at_morehead_state|FAV|away|ml",
@@ -49815,12 +49818,55 @@
       "market": "ml",
       "line": -112,
       "price": -112,
-      "tixFav": 44,
+      "tixFav": 43,
       "monFav": 20,
-      "reason": "Tix 44% + $ 20% on fav (<50)"
+      "reason": "Tix 43% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-12-15T21:15:27.549Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_607_1797369354851_29468_message_popup",
+      "capturedAt": "2026-12-15T21:15:54.884Z",
+      "alertTime": "4:15:58 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "607",
+      "market": "Game Spread",
+      "matchup": "Iona @ Charlotte",
+      "away": "Iona",
+      "home": "Charlotte",
+      "startText": "Dec 15, 2026, 4:00 PM PT",
+      "selection": "Iona +14",
+      "avgMove": "3.14%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "South Point",
+          "from": "+13.5 -110",
+          "to": "+12.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+14 -114",
+          "to": "+13 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+14 -114",
+          "to": "+13 -106"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+14 -114",
+          "to": "+13 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|607|game spread|iona +14|iona @ charlotte|3.14%",
+      "coreId": "ncaam|607|game spread|iona +14|iona @ charlotte|3.14%"
+    },
     {
       "toastId": "sharp_play_live_660_608_1797369008019_72070_message_popup",
       "capturedAt": "2026-12-15T21:10:08.052Z",
@@ -53128,43 +53174,6 @@
       "source": "toast",
       "id": "college basketball|895|game total|over 145.5|northern iowa @ uc irvine|1 pt",
       "coreId": "college basketball|895|game total|over 145.5|northern iowa @ uc irvine|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_236_1797024703758_99767_message_popup",
-      "capturedAt": "2026-12-11T21:31:43.782Z",
-      "alertTime": "4:32:17 PM",
-      "profile": "DEFAULT",
-      "sport": "College Football",
-      "gameNum": "236",
-      "market": "Game Moneyline",
-      "matchup": "Virginia @ Northwestern",
-      "away": "Virginia",
-      "home": "Northwestern",
-      "startText": "Dec 26, 2026, 9:00 AM PT",
-      "selection": "Northwestern -118",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-108",
-          "to": "-118"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-108",
-          "to": "-118"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-113",
-          "to": "-124"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%",
-      "coreId": "college football|236|game moneyline|northwestern -118|virginia @ northwestern|2.22%"
     }
   ]
 }
