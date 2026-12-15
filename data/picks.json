@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:39:48.284Z",
+  "updatedAt": "2026-12-15T23:40:59.692Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50040,6 +50040,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_35_1797378054566_43409_message_popup",
+      "capturedAt": "2026-12-15T23:40:54.602Z",
+      "alertTime": "6:40:56 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "35",
+      "market": "Game Moneyline",
+      "matchup": "Toronto @ Minnesota",
+      "away": "Toronto",
+      "home": "Minnesota",
+      "startText": "Dec 15, 2026, 5:07 PM PT",
+      "selection": "Toronto +160",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "+160",
+          "to": "+145"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+156",
+          "to": "+143"
+        },
+        {
+          "name": "Bet105",
+          "from": "+155",
+          "to": "+142"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|35|game moneyline|toronto +160|toronto @ minnesota|2.09%",
+      "coreId": "nhl|35|game moneyline|toronto +160|toronto @ minnesota|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_648_1797376919632_74558_message_popup",
       "capturedAt": "2026-12-15T23:21:59.678Z",
       "alertTime": "6:22:03 PM",
@@ -53346,43 +53383,6 @@
       "source": "toast",
       "id": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%",
       "coreId": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%"
-    },
-    {
-      "toastId": "sharp_play_live_660_663_1797044250811_85870_message_popup",
-      "capturedAt": "2026-12-12T02:57:30.838Z",
-      "alertTime": "9:58:04 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "663",
-      "market": "Game Moneyline",
-      "matchup": "Louisville @ Kentucky",
-      "away": "Louisville",
-      "home": "Kentucky",
-      "startText": "Dec 12, 2026, 1:00 PM PT",
-      "selection": "Louisville -121",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-132",
-          "to": "-147"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-133",
-          "to": "-148"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-121",
-          "to": "-134"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%",
-      "coreId": "college basketball|663|game moneyline|louisville -121|louisville @ kentucky|2.48%"
     }
   ]
 }
