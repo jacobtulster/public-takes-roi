@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:10:12.317Z",
+  "updatedAt": "2026-12-15T22:11:52.313Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49368,9 +49368,9 @@
       "market": "spread",
       "line": 21,
       "price": -110,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 80,
-      "reason": "Tix 72% + $ 80% on fav",
+      "reason": "Tix 73% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-15T20:59:53.560Z"
     },
     {
@@ -49847,6 +49847,52 @@
       "tixFav": 71,
       "monFav": 89,
       "reason": "Tix 71% + $ 89% on fav"
+    },
+    {
+      "pickKey": "m|631|milwaukee_at_little_rock|DOG|away|spread",
+      "matchupId": "631|milwaukee_at_little_rock|DOG|away|spread",
+      "loggedAt": "2026-12-15T22:10:51.557Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Milwaukee",
+      "home": "Little Rock",
+      "kick": "20:00",
+      "startAt": "2026-12-16T01:00:00.000Z",
+      "gameNumber": 631,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 4.5,
+      "price": -117,
+      "tixFav": 92,
+      "monFav": 90,
+      "reason": "Tix 92% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|631|milwaukee_at_little_rock|DOG|away|ml",
+      "matchupId": "631|milwaukee_at_little_rock|DOG|away|ml",
+      "loggedAt": "2026-12-15T22:10:51.559Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Milwaukee",
+      "home": "Little Rock",
+      "kick": "20:00",
+      "startAt": "2026-12-16T01:00:00.000Z",
+      "gameNumber": 631,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 153,
+      "price": 153,
+      "tixFav": 92,
+      "monFav": 90,
+      "reason": "Tix 92% + $ 90% on fav"
     }
   ],
   "sharpPlays": [
