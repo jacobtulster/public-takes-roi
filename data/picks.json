@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:57:20.476Z",
+  "updatedAt": "2026-12-15T21:00:54.516Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49271,8 +49271,8 @@
       "line": -8.5,
       "price": -103,
       "tixFav": 30,
-      "monFav": 19,
-      "reason": "Tix 30% + $ 19% on fav (<50)",
+      "monFav": 15,
+      "reason": "Tix 30% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.553Z"
     },
     {
@@ -49295,8 +49295,8 @@
       "line": -374,
       "price": -374,
       "tixFav": 30,
-      "monFav": 19,
-      "reason": "Tix 30% + $ 19% on fav (<50)",
+      "monFav": 15,
+      "reason": "Tix 30% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:44:57.555Z"
     },
     {
@@ -49364,9 +49364,10 @@
       "market": "spread",
       "line": 21,
       "price": -110,
-      "tixFav": 71,
-      "monFav": 79,
-      "reason": "Tix 71% + $ 79% on fav"
+      "tixFav": 70,
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
+      "leanUpdatedAt": "2026-12-15T20:59:53.560Z"
     },
     {
       "pickKey": "m|627|drake_at_evansville|FAV|away|spread",
@@ -49387,9 +49388,9 @@
       "market": "spread",
       "line": -4,
       "price": -104,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 8,
-      "reason": "Tix 39% + $ 8% on fav (<50)",
+      "reason": "Tix 38% + $ 8% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.583Z"
     },
     {
@@ -49411,9 +49412,9 @@
       "market": "ml",
       "line": -170,
       "price": -170,
-      "tixFav": 39,
+      "tixFav": 38,
       "monFav": 8,
-      "reason": "Tix 39% + $ 8% on fav (<50)",
+      "reason": "Tix 38% + $ 8% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:45:05.585Z"
     },
     {
@@ -49720,6 +49721,29 @@
       "tixFav": 84,
       "monFav": 87,
       "reason": "Tix 84% + $ 87% on fav"
+    },
+    {
+      "pickKey": "m|617|drexel_at_pittsburgh|DOG|away|spread",
+      "matchupId": "617|drexel_at_pittsburgh|DOG|away|spread",
+      "loggedAt": "2026-12-15T20:59:47.545Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Drexel",
+      "home": "Pittsburgh",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 617,
+      "takeRole": "DOG",
+      "takeTeam": "Drexel",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 20,
+      "price": -103,
+      "tixFav": 91,
+      "monFav": 90,
+      "reason": "Tix 91% + $ 90% on fav"
     }
   ],
   "sharpPlays": [
