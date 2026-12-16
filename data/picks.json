@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:20:03.409Z",
+  "updatedAt": "2026-12-16T23:21:55.332Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50975,9 +50975,9 @@
       "market": "spread",
       "line": 21.5,
       "price": -104,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 92,
-      "reason": "Tix 71% + $ 92% on fav",
+      "reason": "Tix 70% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-16T23:12:12.519Z"
     },
     {
@@ -51045,9 +51045,10 @@
       "market": "spread",
       "line": 21.5,
       "price": -114,
-      "tixFav": 79,
-      "monFav": 90,
-      "reason": "Tix 79% + $ 90% on fav"
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-16T23:20:34.517Z"
     },
     {
       "pickKey": "m|671|northern_arizona_at_west_virginia|DOG|away|spread",
@@ -51068,9 +51069,9 @@
       "market": "spread",
       "line": 29,
       "price": -104,
-      "tixFav": 73,
-      "monFav": 84,
-      "reason": "Tix 73% + $ 84% on fav",
+      "tixFav": 71,
+      "monFav": 79,
+      "reason": "Tix 71% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-16T23:12:20.521Z"
     },
     {
@@ -51138,9 +51139,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -105,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 95,
-      "reason": "Tix 70% + $ 95% on fav",
+      "reason": "Tix 71% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-16T23:11:52.527Z"
     },
     {
@@ -51162,9 +51163,9 @@
       "market": "ml",
       "line": 125,
       "price": 125,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 95,
-      "reason": "Tix 70% + $ 95% on fav",
+      "reason": "Tix 71% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-16T23:11:52.528Z"
     },
     {
@@ -51186,9 +51187,10 @@
       "market": "spread",
       "line": 25,
       "price": -111,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 99,
-      "reason": "Tix 82% + $ 99% on fav"
+      "reason": "Tix 83% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-16T23:20:48.535Z"
     },
     {
       "pickKey": "m|689|morehead_state_at_tennessee|DOG|away|spread",
@@ -51326,9 +51328,10 @@
       "market": "spread",
       "line": -3.5,
       "price": -102,
-      "tixFav": 25,
+      "tixFav": 22,
       "monFav": 9,
-      "reason": "Tix 25% + $ 9% on fav (<50)"
+      "reason": "Tix 22% + $ 9% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:20:54.552Z"
     },
     {
       "pickKey": "m|695|louisiana_tech_at_troy|FAV|away|ml",
@@ -51349,9 +51352,10 @@
       "market": "ml",
       "line": -152,
       "price": -152,
-      "tixFav": 25,
+      "tixFav": 22,
       "monFav": 9,
-      "reason": "Tix 25% + $ 9% on fav (<50)"
+      "reason": "Tix 22% + $ 9% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:20:54.553Z"
     },
     {
       "pickKey": "m|697|utah_valley_at_boise_state|DOG|away|spread",
@@ -51561,6 +51565,52 @@
       "tixFav": 40,
       "monFav": 40,
       "reason": "Tix 40% + $ 40% on fav (<50)"
+    },
+    {
+      "pickKey": "m|667|coastal_carolina_at_georgia_southern|FAV|home|spread",
+      "matchupId": "667|coastal_carolina_at_georgia_southern|FAV|home|spread",
+      "loggedAt": "2026-12-16T23:20:40.529Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Coastal Carolina",
+      "home": "Georgia Southern",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 667,
+      "takeRole": "FAV",
+      "takeTeam": "Georgia Southern",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -2.5,
+      "price": 100,
+      "tixFav": 36,
+      "monFav": 12,
+      "reason": "Tix 36% + $ 12% on fav (<50)"
+    },
+    {
+      "pickKey": "m|667|coastal_carolina_at_georgia_southern|FAV|home|ml",
+      "matchupId": "667|coastal_carolina_at_georgia_southern|FAV|home|ml",
+      "loggedAt": "2026-12-16T23:20:40.530Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Coastal Carolina",
+      "home": "Georgia Southern",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 667,
+      "takeRole": "FAV",
+      "takeTeam": "Georgia Southern",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -128,
+      "price": -128,
+      "tixFav": 36,
+      "monFav": 12,
+      "reason": "Tix 36% + $ 12% on fav (<50)"
     }
   ],
   "sharpPlays": [
