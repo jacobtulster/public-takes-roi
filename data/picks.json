@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:30:29.298Z",
+  "updatedAt": "2026-12-16T23:33:19.686Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50970,7 +50970,7 @@
       "takeRole": "DOG",
       "takeTeam": "Saint Peter's",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 21.5,
@@ -50994,7 +50994,7 @@
       "takeRole": "DOG",
       "takeTeam": "UT Martin",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 9.5,
@@ -51018,7 +51018,7 @@
       "takeRole": "DOG",
       "takeTeam": "UT Martin",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 370,
@@ -51661,6 +51661,29 @@
       "tixFav": 74,
       "monFav": 93,
       "reason": "Tix 74% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|657|saint_peter_s_at_rutgers|DOG|away|ml",
+      "matchupId": "657|saint_peter_s_at_rutgers|DOG|away|ml",
+      "loggedAt": "2026-12-16T23:32:18.523Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Saint Peter's",
+      "home": "Rutgers",
+      "kick": "18:30",
+      "startAt": "2026-12-16T23:30:00.000Z",
+      "gameNumber": 657,
+      "takeRole": "DOG",
+      "takeTeam": "Saint Peter's",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 1226,
+      "price": 1226,
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav"
     }
   ],
   "sharpPlays": [
