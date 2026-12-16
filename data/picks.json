@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:38:13.285Z",
+  "updatedAt": "2026-12-16T23:39:32.965Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51071,9 +51071,9 @@
       "market": "spread",
       "line": 29,
       "price": -104,
-      "tixFav": 70,
-      "monFav": 79,
-      "reason": "Tix 70% + $ 79% on fav",
+      "tixFav": 72,
+      "monFav": 90,
+      "reason": "Tix 72% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-16T23:12:20.521Z"
     },
     {
@@ -51191,9 +51191,9 @@
       "market": "spread",
       "line": 25,
       "price": -111,
-      "tixFav": 83,
+      "tixFav": 85,
       "monFav": 99,
-      "reason": "Tix 83% + $ 99% on fav",
+      "reason": "Tix 85% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-16T23:20:48.535Z"
     },
     {
@@ -51215,9 +51215,10 @@
       "market": "spread",
       "line": 32,
       "price": -107,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 82,
-      "reason": "Tix 74% + $ 82% on fav"
+      "reason": "Tix 75% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-16T23:38:30.534Z"
     },
     {
       "pickKey": "m|691|ul_monroe_at_ul_lafayette|DOG|away|spread",
@@ -51685,9 +51686,143 @@
       "tixFav": 70,
       "monFav": 92,
       "reason": "Tix 70% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|665|alabama_at_south_florida|FAV|away|spread",
+      "matchupId": "665|alabama_at_south_florida|FAV|away|spread",
+      "loggedAt": "2026-12-16T23:38:14.541Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Alabama",
+      "home": "South Florida",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 665,
+      "takeRole": "FAV",
+      "takeTeam": "Alabama",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -8,
+      "price": -109,
+      "tixFav": 38,
+      "monFav": 17,
+      "reason": "Tix 38% + $ 17% on fav (<50)"
+    },
+    {
+      "pickKey": "m|665|alabama_at_south_florida|FAV|away|ml",
+      "matchupId": "665|alabama_at_south_florida|FAV|away|ml",
+      "loggedAt": "2026-12-16T23:38:14.543Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Alabama",
+      "home": "South Florida",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 665,
+      "takeRole": "FAV",
+      "takeTeam": "Alabama",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -345,
+      "price": -345,
+      "tixFav": 38,
+      "monFav": 17,
+      "reason": "Tix 38% + $ 17% on fav (<50)"
+    },
+    {
+      "pickKey": "m|669|oakland_at_toledo|DOG|away|spread",
+      "matchupId": "669|oakland_at_toledo|DOG|away|spread",
+      "loggedAt": "2026-12-16T23:38:14.549Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Oakland",
+      "home": "Toledo",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 669,
+      "takeRole": "DOG",
+      "takeTeam": "Oakland",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -110,
+      "tixFav": 80,
+      "monFav": 70,
+      "reason": "Tix 80% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|669|oakland_at_toledo|DOG|away|ml",
+      "matchupId": "669|oakland_at_toledo|DOG|away|ml",
+      "loggedAt": "2026-12-16T23:38:14.551Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Oakland",
+      "home": "Toledo",
+      "kick": "19:00",
+      "startAt": "2026-12-17T00:00:00.000Z",
+      "gameNumber": 669,
+      "takeRole": "DOG",
+      "takeTeam": "Oakland",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 190,
+      "price": 190,
+      "tixFav": 80,
+      "monFav": 70,
+      "reason": "Tix 80% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_513_1797464369307_93045_message_popup",
+      "capturedAt": "2026-12-16T23:39:29.338Z",
+      "alertTime": "6:39:30 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "513",
+      "market": "Game Moneyline",
+      "matchup": "Washington @ Boston",
+      "away": "Washington",
+      "home": "Boston",
+      "startText": "Dec 16, 2026, 4:10 PM PT",
+      "selection": "Washington +358",
+      "avgMove": "40¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "-543",
+          "to": "-466"
+        },
+        {
+          "name": "Sports411",
+          "from": "-451",
+          "to": "-441"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-473",
+          "to": "-451"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-550",
+          "to": "-500"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|513|game moneyline|washington +358|washington @ boston|40¢",
+      "coreId": "nba|513|game moneyline|washington +358|washington @ boston|40¢"
+    },
     {
       "toastId": "sharp_play_live_660_524_1797462539592_21351_message_popup",
       "capturedAt": "2026-12-16T23:08:59.626Z",
@@ -54990,48 +55125,6 @@
       "source": "toast",
       "id": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%",
       "coreId": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%"
-    },
-    {
-      "toastId": "sharp_play_live_660_694_1797083129772_65402_message_popup",
-      "capturedAt": "2026-12-12T13:45:29.795Z",
-      "alertTime": "8:46:04 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "694",
-      "market": "Game Moneyline",
-      "matchup": "Montana @ Cal Poly SLO",
-      "away": "Montana",
-      "home": "Cal Poly SLO",
-      "startText": "Dec 12, 2026, 2:30 PM PT",
-      "selection": "Cal Poly SLO -194",
-      "avgMove": "17¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-190",
-          "to": "-215"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-194",
-          "to": "-205"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-195",
-          "to": "-211"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-176",
-          "to": "-192"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|694|game moneyline|cal poly slo -194|montana @ cal poly slo|17¢",
-      "coreId": "ncaam|694|game moneyline|cal poly slo -194|montana @ cal poly slo|17¢"
     }
   ]
 }
