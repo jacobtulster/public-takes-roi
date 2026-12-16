@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:46:13.733Z",
+  "updatedAt": "2026-12-16T23:49:17.341Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51143,9 +51143,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -105,
-      "tixFav": 71,
-      "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav",
+      "tixFav": 70,
+      "monFav": 94,
+      "reason": "Tix 70% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-16T23:11:52.527Z"
     },
     {
@@ -51167,9 +51167,9 @@
       "market": "ml",
       "line": 125,
       "price": 125,
-      "tixFav": 71,
-      "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav",
+      "tixFav": 70,
+      "monFav": 94,
+      "reason": "Tix 70% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-16T23:11:52.528Z"
     },
     {
@@ -51591,9 +51591,10 @@
       "market": "spread",
       "line": -2.5,
       "price": 100,
-      "tixFav": 36,
-      "monFav": 12,
-      "reason": "Tix 36% + $ 12% on fav (<50)"
+      "tixFav": 33,
+      "monFav": 11,
+      "reason": "Tix 33% + $ 11% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:48:00.576Z"
     },
     {
       "pickKey": "m|667|coastal_carolina_at_georgia_southern|FAV|home|ml",
@@ -51614,9 +51615,10 @@
       "market": "ml",
       "line": -128,
       "price": -128,
-      "tixFav": 36,
-      "monFav": 12,
-      "reason": "Tix 36% + $ 12% on fav (<50)"
+      "tixFav": 33,
+      "monFav": 11,
+      "reason": "Tix 33% + $ 11% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:48:00.577Z"
     },
     {
       "pickKey": "m|677|miami_ohio_at_bowling_green|DOG|home|spread",
@@ -51637,9 +51639,10 @@
       "market": "spread",
       "line": 1.5,
       "price": -107,
-      "tixFav": 74,
+      "tixFav": 71,
       "monFav": 93,
-      "reason": "Tix 74% + $ 93% on fav"
+      "reason": "Tix 71% + $ 93% on fav",
+      "leanUpdatedAt": "2026-12-16T23:47:52.552Z"
     },
     {
       "pickKey": "m|677|miami_ohio_at_bowling_green|DOG|home|ml",
@@ -51660,9 +51663,10 @@
       "market": "ml",
       "line": 105,
       "price": 105,
-      "tixFav": 74,
+      "tixFav": 71,
       "monFav": 93,
-      "reason": "Tix 74% + $ 93% on fav"
+      "reason": "Tix 71% + $ 93% on fav",
+      "leanUpdatedAt": "2026-12-16T23:47:52.554Z"
     },
     {
       "pickKey": "m|657|saint_peter_s_at_rutgers|DOG|away|ml",
@@ -51707,8 +51711,9 @@
       "line": -8,
       "price": -109,
       "tixFav": 38,
-      "monFav": 17,
-      "reason": "Tix 38% + $ 17% on fav (<50)"
+      "monFav": 15,
+      "reason": "Tix 38% + $ 15% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:47:50.509Z"
     },
     {
       "pickKey": "m|665|alabama_at_south_florida|FAV|away|ml",
@@ -51730,8 +51735,9 @@
       "line": -345,
       "price": -345,
       "tixFav": 38,
-      "monFav": 17,
-      "reason": "Tix 38% + $ 17% on fav (<50)"
+      "monFav": 15,
+      "reason": "Tix 38% + $ 15% on fav (<50)",
+      "leanUpdatedAt": "2026-12-16T23:47:50.511Z"
     },
     {
       "pickKey": "m|669|oakland_at_toledo|DOG|away|spread",
@@ -51752,9 +51758,10 @@
       "market": "spread",
       "line": 5.5,
       "price": -110,
-      "tixFav": 80,
-      "monFav": 70,
-      "reason": "Tix 80% + $ 70% on fav"
+      "tixFav": 78,
+      "monFav": 97,
+      "reason": "Tix 78% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-16T23:47:52.547Z"
     },
     {
       "pickKey": "m|669|oakland_at_toledo|DOG|away|ml",
@@ -51775,9 +51782,10 @@
       "market": "ml",
       "line": 190,
       "price": 190,
-      "tixFav": 80,
-      "monFav": 70,
-      "reason": "Tix 80% + $ 70% on fav"
+      "tixFav": 78,
+      "monFav": 97,
+      "reason": "Tix 78% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-16T23:47:52.549Z"
     },
     {
       "pickKey": "m|523|sacramento_at_oklahoma_city|DOG|away|spread",
@@ -51824,6 +51832,52 @@
       "tixFav": 95,
       "monFav": 93,
       "reason": "Tix 95% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|699|portland_at_utah|DOG|away|spread",
+      "matchupId": "699|portland_at_utah|DOG|away|spread",
+      "loggedAt": "2026-12-16T23:48:16.556Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Portland",
+      "home": "Utah",
+      "kick": "21:00",
+      "startAt": "2026-12-17T02:00:00.000Z",
+      "gameNumber": 699,
+      "takeRole": "DOG",
+      "takeTeam": "Portland",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11.5,
+      "price": -107,
+      "tixFav": 94,
+      "monFav": 70,
+      "reason": "Tix 94% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|699|portland_at_utah|DOG|away|ml",
+      "matchupId": "699|portland_at_utah|DOG|away|ml",
+      "loggedAt": "2026-12-16T23:48:16.558Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 16th",
+      "away": "Portland",
+      "home": "Utah",
+      "kick": "21:00",
+      "startAt": "2026-12-17T02:00:00.000Z",
+      "gameNumber": 699,
+      "takeRole": "DOG",
+      "takeTeam": "Portland",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 517,
+      "price": 517,
+      "tixFav": 94,
+      "monFav": 70,
+      "reason": "Tix 94% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
