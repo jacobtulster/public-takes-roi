@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:00:50.675Z",
+  "updatedAt": "2026-12-16T00:03:50.866Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49177,8 +49177,8 @@
       "line": 13.5,
       "price": -106,
       "tixFav": 90,
-      "monFav": 72,
-      "reason": "Tix 90% + $ 72% on fav",
+      "monFav": 70,
+      "reason": "Tix 90% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-15T20:43:33.611Z"
     },
     {
@@ -49201,8 +49201,8 @@
       "line": 376,
       "price": 376,
       "tixFav": 90,
-      "monFav": 72,
-      "reason": "Tix 90% + $ 72% on fav",
+      "monFav": 70,
+      "reason": "Tix 90% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-15T20:43:33.614Z"
     },
     {
@@ -49363,7 +49363,7 @@
       "takeRole": "DOG",
       "takeTeam": "UNC Greensboro",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 21,
@@ -49629,8 +49629,8 @@
       "line": -105,
       "price": -105,
       "tixFav": 27,
-      "monFav": 30,
-      "reason": "Tix 27% + $ 30% on fav (<50)",
+      "monFav": 31,
+      "reason": "Tix 27% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-15T20:57:07.650Z"
     },
     {
@@ -49677,8 +49677,8 @@
       "line": 154,
       "price": 154,
       "tixFav": 92,
-      "monFav": 83,
-      "reason": "Tix 92% + $ 83% on fav",
+      "monFav": 82,
+      "reason": "Tix 92% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-15T20:49:27.579Z"
     },
     {
@@ -49700,9 +49700,9 @@
       "market": "ml",
       "line": 100,
       "price": 100,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 87,
-      "reason": "Tix 70% + $ 87% on fav",
+      "reason": "Tix 71% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-15T21:04:43.574Z"
     },
     {
@@ -49928,7 +49928,7 @@
       "takeRole": "DOG",
       "takeTeam": "Cleveland",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 5.5,
@@ -49952,7 +49952,7 @@
       "takeRole": "DOG",
       "takeTeam": "Cleveland",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 191,
@@ -49976,7 +49976,7 @@
       "takeRole": "DOG",
       "takeTeam": "Campbell",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 31.5,
@@ -50148,6 +50148,52 @@
       "tixFav": 46,
       "monFav": 37,
       "reason": "Tix 46% + $ 37% on fav (<50)"
+    },
+    {
+      "pickKey": "m|615|campbell_at_duke|DOG|away|ml",
+      "matchupId": "615|campbell_at_duke|DOG|away|ml",
+      "loggedAt": "2026-12-16T00:02:07.541Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "Campbell",
+      "home": "Duke",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 615,
+      "takeRole": "DOG",
+      "takeTeam": "Campbell",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 1676,
+      "price": 1676,
+      "tixFav": 72,
+      "monFav": 81,
+      "reason": "Tix 72% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|623|unc_greensboro_at_seton_hall|DOG|away|ml",
+      "matchupId": "623|unc_greensboro_at_seton_hall|DOG|away|ml",
+      "loggedAt": "2026-12-16T00:02:21.549Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "UNC Greensboro",
+      "home": "Seton Hall",
+      "kick": "19:00",
+      "startAt": "2026-12-16T00:00:00.000Z",
+      "gameNumber": 623,
+      "takeRole": "DOG",
+      "takeTeam": "UNC Greensboro",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 1105,
+      "price": 1105,
+      "tixFav": 73,
+      "monFav": 80,
+      "reason": "Tix 73% + $ 80% on fav"
     }
   ],
   "sharpPlays": [
