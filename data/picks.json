@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:49:17.341Z",
+  "updatedAt": "2026-12-16T23:51:33.659Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50732,7 +50732,7 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 5,
@@ -50756,7 +50756,7 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 178,
@@ -50922,7 +50922,7 @@
       "takeRole": "FAV",
       "takeTeam": "Minnesota",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -3.5,
@@ -50946,7 +50946,7 @@
       "takeRole": "FAV",
       "takeTeam": "Minnesota",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -145,
