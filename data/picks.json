@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:16:40.711Z",
+  "updatedAt": "2026-12-16T00:18:44.463Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50200,6 +50200,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_644_1797380320693_68847_message_popup",
+      "capturedAt": "2026-12-16T00:18:40.728Z",
+      "alertTime": "7:18:44 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "644",
+      "market": "Game Moneyline",
+      "matchup": "Clemson @ South Carolina",
+      "away": "Clemson",
+      "home": "South Carolina",
+      "startText": "Dec 15, 2026, 6:00 PM PT",
+      "selection": "South Carolina -180",
+      "avgMove": "2.45%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-161",
+          "to": "-180"
+        },
+        {
+          "name": "Bet105",
+          "from": "-161",
+          "to": "-180"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-164",
+          "to": "-183"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%",
+      "coreId": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%"
+    },
+    {
       "toastId": "sharp_play_live_660_35_1797378054566_43409_message_popup",
       "capturedAt": "2026-12-15T23:40:54.602Z",
       "alertTime": "6:40:56 PM",
@@ -53506,43 +53543,6 @@
       "source": "toast",
       "id": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%",
       "coreId": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%"
-    },
-    {
-      "toastId": "sharp_play_live_660_651_1797044539259_80245_message_popup",
-      "capturedAt": "2026-12-12T03:02:19.291Z",
-      "alertTime": "10:02:52 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "651",
-      "market": "Game Spread",
-      "matchup": "UC Riverside @ California",
-      "away": "UC Riverside",
-      "home": "California",
-      "startText": "Dec 12, 2026, 12:00 PM PT",
-      "selection": "UC Riverside +17",
-      "avgMove": "2.49%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+17 -102",
-          "to": "+17 -113"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+17 -103",
-          "to": "+17 -114"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+17 +107",
-          "to": "+17 -104"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%",
-      "coreId": "college basketball|651|game spread|uc riverside +17|uc riverside @ california|2.49%"
     }
   ]
 }
