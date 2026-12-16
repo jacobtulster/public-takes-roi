@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:07:56.075Z",
+  "updatedAt": "2026-12-16T23:09:02.881Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -50735,9 +50735,10 @@
       "market": "spread",
       "line": 5,
       "price": 100,
-      "tixFav": 81,
-      "monFav": 88,
-      "reason": "Tix 81% + $ 88% on fav"
+      "tixFav": 80,
+      "monFav": 86,
+      "reason": "Tix 80% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-16T23:08:56.517Z"
     },
     {
       "pickKey": "m|511|phoenix_at_detroit|DOG|away|ml",
@@ -50758,9 +50759,10 @@
       "market": "ml",
       "line": 178,
       "price": 178,
-      "tixFav": 81,
-      "monFav": 88,
-      "reason": "Tix 81% + $ 88% on fav"
+      "tixFav": 80,
+      "monFav": 86,
+      "reason": "Tix 80% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-16T23:08:56.519Z"
     },
     {
       "pickKey": "m|513|washington_at_boston|DOG|away|spread",
@@ -51500,6 +51502,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_524_1797462539592_21351_message_popup",
+      "capturedAt": "2026-12-16T23:08:59.626Z",
+      "alertTime": "6:08:59 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "524",
+      "market": "Game Moneyline",
+      "matchup": "Sacramento @ Oklahoma City",
+      "away": "Sacramento",
+      "home": "Oklahoma City",
+      "startText": "Dec 16, 2026, 5:10 PM PT",
+      "selection": "Oklahoma City -737",
+      "avgMove": "70¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-671",
+          "to": "-800"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-737",
+          "to": "-758"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-770",
+          "to": "-800"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-700",
+          "to": "-800"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|524|game moneyline|oklahoma city -737|sacramento @ oklahoma city|70¢",
+      "coreId": "nba|524|game moneyline|oklahoma city -737|sacramento @ oklahoma city|70¢"
+    },
     {
       "toastId": "sharp_play_live_660_524_1797462472714_75874_message_popup",
       "capturedAt": "2026-12-16T23:07:52.794Z",
@@ -54802,48 +54846,6 @@
       "source": "toast",
       "id": "ncaam|694|game moneyline|cal poly slo -194|montana @ cal poly slo|17¢",
       "coreId": "ncaam|694|game moneyline|cal poly slo -194|montana @ cal poly slo|17¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_611_1797082727255_42161_message_popup",
-      "capturedAt": "2026-12-12T13:38:47.283Z",
-      "alertTime": "8:39:21 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "611",
-      "market": "Game Total",
-      "matchup": "Old Dominion @ George Mason",
-      "away": "Old Dominion",
-      "home": "George Mason",
-      "startText": "Dec 12, 2026, 9:30 AM PT",
-      "selection": "Under 126.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "126",
-          "to": "124.5"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "126.5",
-          "to": "125.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "127",
-          "to": "126"
-        },
-        {
-          "name": "Fanduel",
-          "from": "126.5",
-          "to": "125.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|611|game total|under 126.5|old dominion @ george mason|1 pt",
-      "coreId": "ncaam|611|game total|under 126.5|old dominion @ george mason|1 pt"
     }
   ]
 }
