@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:05:23.643Z",
+  "updatedAt": "2026-12-16T23:07:56.075Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51501,6 +51501,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_524_1797462472714_75874_message_popup",
+      "capturedAt": "2026-12-16T23:07:52.794Z",
+      "alertTime": "6:07:53 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "524",
+      "market": "Game Spread",
+      "matchup": "Sacramento @ Oklahoma City",
+      "away": "Sacramento",
+      "home": "Oklahoma City",
+      "startText": "Dec 16, 2026, 5:10 PM PT",
+      "selection": "Oklahoma City -14",
+      "avgMove": "2.83%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14.5 -105",
+          "to": "-15.5 -102"
+        },
+        {
+          "name": "BetRivers",
+          "from": "-13.5 -114",
+          "to": "-14.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-14 -120",
+          "to": "-14 -138"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%",
+      "coreId": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%"
+    },
+    {
       "toastId": "sharp_play_live_660_644_1797380320693_68847_message_popup",
       "capturedAt": "2026-12-16T00:18:40.728Z",
       "alertTime": "7:18:44 PM",
@@ -54807,43 +54844,6 @@
       "source": "toast",
       "id": "ncaam|611|game total|under 126.5|old dominion @ george mason|1 pt",
       "coreId": "ncaam|611|game total|under 126.5|old dominion @ george mason|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_682_1797045384292_74650_message_popup",
-      "capturedAt": "2026-12-12T03:16:24.314Z",
-      "alertTime": "10:16:57 PM",
-      "profile": "DEFAULT",
-      "sport": "College Basketball",
-      "gameNum": "682",
-      "market": "Game Spread",
-      "matchup": "Northwestern @ Michigan",
-      "away": "Northwestern",
-      "home": "Michigan",
-      "startText": "Dec 12, 2026, 1:30 PM PT",
-      "selection": "Michigan -16.5",
-      "avgMove": "2.99%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-16.5 -114",
-          "to": "-17.5 -106"
-        },
-        {
-          "name": "BetWar",
-          "from": "-16.5 -110",
-          "to": "-17.5 -104"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-16.5 -116",
-          "to": "-17 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%",
-      "coreId": "college basketball|682|game spread|michigan -16.5|northwestern @ michigan|2.99%"
     }
   ]
 }
