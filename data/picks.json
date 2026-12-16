@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:54:57.437Z",
+  "updatedAt": "2026-12-16T23:55:15.718Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51884,6 +51884,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_667_1797465312570_80896_message_popup",
+      "capturedAt": "2026-12-16T23:55:12.602Z",
+      "alertTime": "6:55:11 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "667",
+      "market": "Game Total",
+      "matchup": "Coastal Carolina @ Georgia Southern",
+      "away": "Coastal Carolina",
+      "home": "Georgia Southern",
+      "startText": "Dec 16, 2026, 4:00 PM PT",
+      "selection": "Over 155.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "155.5",
+          "to": "156.5"
+        },
+        {
+          "name": "Sports411",
+          "from": "155.5",
+          "to": "156.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "156",
+          "to": "157.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "155.5",
+          "to": "156.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|667|game total|over 155.5|coastal carolina @ georgia southern|1 pt",
+      "coreId": "ncaam|667|game total|over 155.5|coastal carolina @ georgia southern|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_513_1797464369307_93045_message_popup",
       "capturedAt": "2026-12-16T23:39:29.338Z",
       "alertTime": "6:39:30 PM",
@@ -55190,43 +55232,6 @@
       "source": "toast",
       "id": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%",
       "coreId": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%"
-    },
-    {
-      "toastId": "sharp_play_live_660_671_1797083339193_99717_message_popup",
-      "capturedAt": "2026-12-12T13:48:59.220Z",
-      "alertTime": "8:49:34 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "671",
-      "market": "Game Spread",
-      "matchup": "San Francisco @ Fresno State",
-      "away": "San Francisco",
-      "home": "Fresno State",
-      "startText": "Dec 12, 2026, 1:30 PM PT",
-      "selection": "San Francisco +2.5",
-      "avgMove": "2.16%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -117",
-          "to": "+3 -128"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+2.5 -116",
-          "to": "+1.5 -106"
-        },
-        {
-          "name": "DS",
-          "from": "+2 -105",
-          "to": "+2 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%",
-      "coreId": "ncaam|671|game spread|san francisco +2.5|san francisco @ fresno state|2.16%"
     }
   ]
 }
