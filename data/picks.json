@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:20:44.858Z",
+  "updatedAt": "2026-12-16T00:22:52.842Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -49387,7 +49387,7 @@
       "takeRole": "FAV",
       "takeTeam": "Drake",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -4,
@@ -49411,7 +49411,7 @@
       "takeRole": "FAV",
       "takeTeam": "Drake",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -170,
@@ -49487,8 +49487,8 @@
       "line": 14,
       "price": 101,
       "tixFav": 97,
-      "monFav": 83,
-      "reason": "Tix 97% + $ 83% on fav",
+      "monFav": 82,
+      "reason": "Tix 97% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-16T00:03:53.540Z"
     },
     {
@@ -49511,8 +49511,8 @@
       "line": 825,
       "price": 825,
       "tixFav": 97,
-      "monFav": 83,
-      "reason": "Tix 97% + $ 83% on fav",
+      "monFav": 82,
+      "reason": "Tix 97% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-16T00:03:53.542Z"
     },
     {
@@ -50196,6 +50196,52 @@
       "tixFav": 73,
       "monFav": 80,
       "reason": "Tix 73% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|633|uc_san_diego_at_st_thomas_mn|DOG|away|spread",
+      "matchupId": "633|uc_san_diego_at_st_thomas_mn|DOG|away|spread",
+      "loggedAt": "2026-12-16T00:21:45.544Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "UC San Diego",
+      "home": "St. Thomas (MN)",
+      "kick": "20:00",
+      "startAt": "2026-12-16T01:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "UC San Diego",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 6.5,
+      "price": -112,
+      "tixFav": 95,
+      "monFav": 91,
+      "reason": "Tix 95% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|633|uc_san_diego_at_st_thomas_mn|DOG|away|ml",
+      "matchupId": "633|uc_san_diego_at_st_thomas_mn|DOG|away|ml",
+      "loggedAt": "2026-12-16T00:21:45.545Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 15th",
+      "away": "UC San Diego",
+      "home": "St. Thomas (MN)",
+      "kick": "20:00",
+      "startAt": "2026-12-16T01:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "UC San Diego",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 229,
+      "price": 229,
+      "tixFav": 95,
+      "monFav": 91,
+      "reason": "Tix 95% + $ 91% on fav"
     }
   ],
   "sharpPlays": [
