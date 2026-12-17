@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:19:52.947Z",
+  "updatedAt": "2026-12-17T22:22:56.576Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -52761,6 +52761,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_715_1797546172895_72953_message_popup",
+      "capturedAt": "2026-12-17T22:22:52.950Z",
+      "alertTime": "5:22:56 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "715",
+      "market": "Game Total",
+      "matchup": "Idaho State @ UC Davis",
+      "away": "Idaho State",
+      "home": "UC Davis",
+      "startText": "Dec 17, 2026, 6:00 PM PT",
+      "selection": "Over 146.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "146.5",
+          "to": "147.5"
+        },
+        {
+          "name": "Sports411",
+          "from": "146.5",
+          "to": "147.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "146",
+          "to": "148"
+        },
+        {
+          "name": "BetMGM",
+          "from": "146.5",
+          "to": "147.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts",
+      "coreId": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_692_1797468483223_70828_message_popup",
       "capturedAt": "2026-12-17T00:48:03.261Z",
       "alertTime": "7:48:02 PM",
@@ -56102,43 +56144,6 @@
       "source": "toast",
       "id": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%",
       "coreId": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%"
-    },
-    {
-      "toastId": "sharp_play_live_660_636_1797084816934_81352_message_popup",
-      "capturedAt": "2026-12-12T14:13:36.960Z",
-      "alertTime": "9:14:11 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "636",
-      "market": "Game Spread",
-      "matchup": "Hofstra @ Quinnipiac",
-      "away": "Hofstra",
-      "home": "Quinnipiac",
-      "startText": "Dec 12, 2026, 11:00 AM PT",
-      "selection": "Quinnipiac +3",
-      "avgMove": "2.93%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -112",
-          "to": "+2 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "+3 -113",
-          "to": "+2 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -114",
-          "to": "+2 -107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|636|game spread|quinnipiac +3|hofstra @ quinnipiac|2.93%",
-      "coreId": "ncaam|636|game spread|quinnipiac +3|hofstra @ quinnipiac|2.93%"
     }
   ]
 }
