@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:56:52.966Z",
+  "updatedAt": "2026-12-17T23:00:17.338Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -52683,8 +52683,8 @@
       "line": 1.5,
       "price": -122,
       "tixFav": 92,
-      "monFav": 90,
-      "reason": "Tix 92% + $ 90% on fav",
+      "monFav": 91,
+      "reason": "Tix 92% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-17T22:02:24.187Z"
     },
     {
@@ -52706,9 +52706,9 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 91,
-      "reason": "Tix 89% + $ 91% on fav",
+      "reason": "Tix 90% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-17T22:01:48.188Z"
     },
     {
@@ -52731,8 +52731,8 @@
       "line": 1.5,
       "price": -130,
       "tixFav": 93,
-      "monFav": 84,
-      "reason": "Tix 93% + $ 84% on fav",
+      "monFav": 85,
+      "reason": "Tix 93% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-17T22:01:48.190Z"
     },
     {
@@ -52757,6 +52757,29 @@
       "tixFav": 76,
       "monFav": 79,
       "reason": "Tix 76% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|63|carolina_at_utah|DOG|home|ml",
+      "matchupId": "63|carolina_at_utah|DOG|home|ml",
+      "loggedAt": "2026-12-17T22:59:16.184Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 17th",
+      "away": "Carolina",
+      "home": "Utah",
+      "kick": "21:07",
+      "startAt": "2026-12-18T02:07:00.000Z",
+      "gameNumber": 63,
+      "takeRole": "DOG",
+      "takeTeam": "Utah",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 169,
+      "price": 169,
+      "tixFav": 89,
+      "monFav": 71,
+      "reason": "Tix 89% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
