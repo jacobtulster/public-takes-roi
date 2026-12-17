@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:47:41.843Z",
+  "updatedAt": "2026-12-17T00:48:06.388Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51807,7 +51807,7 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 15.5,
@@ -51831,7 +51831,7 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 594,
@@ -51891,6 +51891,73 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_692_1797468483223_70828_message_popup",
+      "capturedAt": "2026-12-17T00:48:03.261Z",
+      "alertTime": "7:48:02 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "692",
+      "market": "Game Spread",
+      "matchup": "UL Monroe @ UL Lafayette",
+      "away": "UL Monroe",
+      "home": "UL Lafayette",
+      "startText": "Dec 16, 2026, 5:00 PM PT",
+      "selection": "UL Lafayette -10",
+      "avgMove": "2.83%",
+      "booksHeading": "9 sportsbooks moved",
+      "books": [
+        {
+          "name": "Buckeye",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -112",
+          "to": "-11 -104"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-10 -115",
+          "to": "-11 -110"
+        },
+        {
+          "name": "BetUS",
+          "from": "-10 -115",
+          "to": "-11 -110"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-10 -111",
+          "to": "-11 -106"
+        },
+        {
+          "name": "VSO247",
+          "from": "-10 -115",
+          "to": "-11 -110"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%",
+      "coreId": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%"
+    },
     {
       "toastId": "sharp_play_live_660_529_1797467615588_15869_message_popup",
       "capturedAt": "2026-12-17T00:33:35.625Z",
@@ -55203,43 +55270,6 @@
       "source": "toast",
       "id": "ncaam|636|game spread|quinnipiac +3|hofstra @ quinnipiac|2.93%",
       "coreId": "ncaam|636|game spread|quinnipiac +3|hofstra @ quinnipiac|2.93%"
-    },
-    {
-      "toastId": "sharp_play_live_660_636_1797084816683_71492_message_popup",
-      "capturedAt": "2026-12-12T14:13:36.711Z",
-      "alertTime": "9:14:11 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "636",
-      "market": "Game Moneyline",
-      "matchup": "Hofstra @ Quinnipiac",
-      "away": "Hofstra",
-      "home": "Quinnipiac",
-      "startText": "Dec 12, 2026, 11:00 AM PT",
-      "selection": "Quinnipiac +112",
-      "avgMove": "2.68%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+125",
-          "to": "+112"
-        },
-        {
-          "name": "BetUS",
-          "from": "+126",
-          "to": "+111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+123",
-          "to": "+110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|636|game moneyline|quinnipiac +112|hofstra @ quinnipiac|2.68%",
-      "coreId": "ncaam|636|game moneyline|quinnipiac +112|hofstra @ quinnipiac|2.68%"
     }
   ]
 }
