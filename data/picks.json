@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:08:10.905Z",
+  "updatedAt": "2026-12-17T23:10:02.590Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -52785,6 +52785,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_713_1797548999676_30219_message_popup",
+      "capturedAt": "2026-12-17T23:09:59.706Z",
+      "alertTime": "6:10:03 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "713",
+      "market": "Game Total",
+      "matchup": "Green Bay @ North Dakota",
+      "away": "Green Bay",
+      "home": "North Dakota",
+      "startText": "Dec 17, 2026, 5:00 PM PT",
+      "selection": "Over 149.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "148.5",
+          "to": "149.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "149.5",
+          "to": "151"
+        },
+        {
+          "name": "Fanduel",
+          "from": "148.5",
+          "to": "149.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "149.5",
+          "to": "150.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|713|game total|over 149.5|green bay @ north dakota|1 pt",
+      "coreId": "ncaam|713|game total|over 149.5|green bay @ north dakota|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_715_1797546172895_72953_message_popup",
       "capturedAt": "2026-12-17T22:22:52.950Z",
       "alertTime": "5:22:56 PM",
@@ -56131,43 +56173,6 @@
       "source": "toast",
       "id": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%",
       "coreId": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%"
-    },
-    {
-      "toastId": "sharp_play_live_660_645_1797084870712_95333_message_popup",
-      "capturedAt": "2026-12-12T14:14:30.740Z",
-      "alertTime": "9:15:05 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "645",
-      "market": "Game Spread",
-      "matchup": "Tennessee Tech @ Arizona",
-      "away": "Tennessee Tech",
-      "home": "Arizona",
-      "startText": "Dec 12, 2026, 11:30 AM PT",
-      "selection": "Tennessee Tech +23.5",
-      "avgMove": "2.98%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+24.5 -111",
-          "to": "+23.5 -105"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+24.5 -115",
-          "to": "+23.5 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+23.5 +106",
-          "to": "+23.5 -107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%",
-      "coreId": "ncaam|645|game spread|tennessee tech +23.5|tennessee tech @ arizona|2.98%"
     }
   ]
 }
