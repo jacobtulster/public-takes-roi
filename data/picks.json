@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:25:07.249Z",
+  "updatedAt": "2026-12-17T00:30:42.909Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51892,6 +51892,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_528_1797467439924_61132_message_popup",
+      "capturedAt": "2026-12-17T00:30:39.959Z",
+      "alertTime": "7:30:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "528",
+      "market": "Game Spread",
+      "matchup": "Milwaukee @ Houston",
+      "away": "Milwaukee",
+      "home": "Houston",
+      "startText": "Dec 16, 2026, 5:40 PM PT",
+      "selection": "Houston -15.5",
+      "avgMove": "2.79%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-15.5 -110",
+          "to": "-16.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-16 -103",
+          "to": "-16 -115"
+        },
+        {
+          "name": "Polymarket",
+          "from": "-15.5 -108",
+          "to": "-15.5 -113"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%",
+      "coreId": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%"
+    },
+    {
       "toastId": "sharp_play_live_660_667_1797465312570_80896_message_popup",
       "capturedAt": "2026-12-16T23:55:12.602Z",
       "alertTime": "6:55:11 PM",
@@ -55203,43 +55240,6 @@
       "source": "toast",
       "id": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%",
       "coreId": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_671_1797083339279_9193_message_popup",
-      "capturedAt": "2026-12-12T13:48:59.304Z",
-      "alertTime": "8:49:34 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "671",
-      "market": "Game Moneyline",
-      "matchup": "San Francisco @ Fresno State",
-      "away": "San Francisco",
-      "home": "Fresno State",
-      "startText": "Dec 12, 2026, 1:30 PM PT",
-      "selection": "San Francisco +120",
-      "avgMove": "3.61%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+122",
-          "to": "+105"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+120",
-          "to": "+103"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+120",
-          "to": "+103"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%",
-      "coreId": "ncaam|671|game moneyline|san francisco +120|san francisco @ fresno state|3.61%"
     }
   ]
 }
