@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:33:29.521Z",
+  "updatedAt": "2026-12-17T00:33:42.201Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -51892,6 +51892,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_529_1797467615588_15869_message_popup",
+      "capturedAt": "2026-12-17T00:33:35.625Z",
+      "alertTime": "7:33:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "529",
+      "market": "Game Spread",
+      "matchup": "L.A. Lakers @ Minnesota",
+      "away": "L.A. Lakers",
+      "home": "Minnesota",
+      "startText": "Dec 16, 2026, 6:40 PM PT",
+      "selection": "L.A. Lakers +2.5",
+      "avgMove": "3.14%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+2 -104",
+          "to": "+1 -104"
+        },
+        {
+          "name": "4caster",
+          "from": "+2.5 -107",
+          "to": "+2.5 -130"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+2 -108",
+          "to": "+1 -108"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|529|game spread|l.a. lakers +2.5|l.a. lakers @ minnesota|3.14%",
+      "coreId": "nba|529|game spread|l.a. lakers +2.5|l.a. lakers @ minnesota|3.14%"
+    },
+    {
+      "toastId": "sharp_play_live_660_529_1797467615465_14556_message_popup",
+      "capturedAt": "2026-12-17T00:33:35.497Z",
+      "alertTime": "7:33:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "529",
+      "market": "Game Moneyline",
+      "matchup": "L.A. Lakers @ Minnesota",
+      "away": "L.A. Lakers",
+      "home": "Minnesota",
+      "startText": "Dec 16, 2026, 6:40 PM PT",
+      "selection": "L.A. Lakers +111",
+      "avgMove": "2.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+109",
+          "to": "-103"
+        },
+        {
+          "name": "4caster",
+          "from": "+111",
+          "to": "-103"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+105",
+          "to": "-107"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%",
+      "coreId": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%"
+    },
+    {
       "toastId": "sharp_play_live_660_528_1797467439924_61132_message_popup",
       "capturedAt": "2026-12-17T00:30:39.959Z",
       "alertTime": "7:30:41 PM",
@@ -55166,80 +55240,6 @@
       "source": "toast",
       "id": "ncaam|636|game moneyline|quinnipiac +112|hofstra @ quinnipiac|2.68%",
       "coreId": "ncaam|636|game moneyline|quinnipiac +112|hofstra @ quinnipiac|2.68%"
-    },
-    {
-      "toastId": "sharp_play_live_660_610_1797084352133_40884_message_popup",
-      "capturedAt": "2026-12-12T14:05:52.161Z",
-      "alertTime": "9:06:27 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "610",
-      "market": "Game Spread",
-      "matchup": "Central Florida @ Indiana",
-      "away": "Central Florida",
-      "home": "Indiana",
-      "startText": "Dec 12, 2026, 9:00 AM PT",
-      "selection": "Indiana -12.5",
-      "avgMove": "3.02%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-12.5 -112",
-          "to": "-13.5 -108"
-        },
-        {
-          "name": "WPH",
-          "from": "-12.5 -110",
-          "to": "-13 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-12.5 -114",
-          "to": "-13 -122"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|610|game spread|indiana -12.5|central florida @ indiana|3.02%",
-      "coreId": "ncaam|610|game spread|indiana -12.5|central florida @ indiana|3.02%"
-    },
-    {
-      "toastId": "sharp_play_live_660_686_1797084271676_10886_message_popup",
-      "capturedAt": "2026-12-12T14:04:31.704Z",
-      "alertTime": "9:05:06 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "686",
-      "market": "Game Moneyline",
-      "matchup": "Utah Valley @ Pacific",
-      "away": "Utah Valley",
-      "home": "Pacific",
-      "startText": "Dec 12, 2026, 2:00 PM PT",
-      "selection": "Pacific -170",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "ISI Sports",
-          "from": "-150",
-          "to": "-170"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-144",
-          "to": "-157"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%",
-      "coreId": "ncaam|686|game moneyline|pacific -170|utah valley @ pacific|2.43%"
     }
   ]
 }
