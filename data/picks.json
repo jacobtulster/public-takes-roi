@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:34:51.327Z",
+  "updatedAt": "2026-12-17T23:36:02.463Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -52509,7 +52509,7 @@
       "takeRole": "DOG",
       "takeTeam": "Middle Tennessee St.",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 5.5,
@@ -52533,7 +52533,7 @@
       "takeRole": "DOG",
       "takeTeam": "Middle Tennessee St.",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 184,
@@ -52749,15 +52749,15 @@
       "takeRole": "DOG",
       "takeTeam": "Dallas",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 102,
       "price": 102,
-      "tixFav": 72,
-      "monFav": 83,
-      "reason": "Tix 72% + $ 83% on fav",
-      "leanUpdatedAt": "2026-12-17T23:33:50.190Z"
+      "tixFav": 28,
+      "monFav": 17,
+      "reason": "Tix 28% + $ 17% on fav (<50)",
+      "leanUpdatedAt": "2026-12-17T23:35:56.195Z"
     },
     {
       "pickKey": "m|63|carolina_at_utah|DOG|home|ml",
@@ -52785,6 +52785,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_61_1797550559071_57611_message_popup",
+      "capturedAt": "2026-12-17T23:35:59.104Z",
+      "alertTime": "6:36:02 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "61",
+      "market": "Game Moneyline",
+      "matchup": "Dallas @ Edmonton",
+      "away": "Dallas",
+      "home": "Edmonton",
+      "startText": "Dec 17, 2026, 5:07 PM PT",
+      "selection": "Dallas +101",
+      "avgMove": "2.34%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+101",
+          "to": "-109"
+        },
+        {
+          "name": "Bet105",
+          "from": "+101",
+          "to": "-110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-104",
+          "to": "-114"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|61|game moneyline|dallas +101|dallas @ edmonton|2.34%",
+      "coreId": "nhl|61|game moneyline|dallas +101|dallas @ edmonton|2.34%"
+    },
     {
       "toastId": "sharp_play_live_660_713_1797548999676_30219_message_popup",
       "capturedAt": "2026-12-17T23:09:59.706Z",
@@ -56137,43 +56174,6 @@
       "source": "toast",
       "id": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%",
       "coreId": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%"
-    },
-    {
-      "toastId": "sharp_play_live_660_732_1797084927086_11411_message_popup",
-      "capturedAt": "2026-12-12T14:15:27.117Z",
-      "alertTime": "9:16:02 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "732",
-      "market": "Game Spread",
-      "matchup": "Sam Houston St. @ Nevada",
-      "away": "Sam Houston St.",
-      "home": "Nevada",
-      "startText": "Dec 12, 2026, 7:00 PM PT",
-      "selection": "Nevada -13.5",
-      "avgMove": "3.32%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14 -109",
-          "to": "-14.5 -114"
-        },
-        {
-          "name": "theScore",
-          "from": "-13.5 -115",
-          "to": "-14.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-14 -110",
-          "to": "-14 -129"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%",
-      "coreId": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.32%"
     }
   ]
 }
