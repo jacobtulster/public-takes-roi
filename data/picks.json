@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:36:27.704Z",
+  "updatedAt": "2026-12-18T23:40:29.412Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53267,9 +53267,9 @@
       "market": "spread",
       "line": 7,
       "price": -112,
-      "tixFav": 75,
-      "monFav": 72,
-      "reason": "Tix 75% + $ 72% on fav",
+      "tixFav": 73,
+      "monFav": 73,
+      "reason": "Tix 73% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:34.593Z"
     },
     {
@@ -53291,9 +53291,9 @@
       "market": "ml",
       "line": 192,
       "price": 192,
-      "tixFav": 75,
-      "monFav": 72,
-      "reason": "Tix 75% + $ 72% on fav",
+      "tixFav": 73,
+      "monFav": 73,
+      "reason": "Tix 73% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:34.595Z"
     },
     {
@@ -53316,8 +53316,8 @@
       "line": 8,
       "price": 101,
       "tixFav": 91,
-      "monFav": 76,
-      "reason": "Tix 91% + $ 76% on fav",
+      "monFav": 77,
+      "reason": "Tix 91% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:18.607Z"
     },
     {
@@ -53340,8 +53340,8 @@
       "line": 260,
       "price": 260,
       "tixFav": 91,
-      "monFav": 76,
-      "reason": "Tix 91% + $ 76% on fav",
+      "monFav": 77,
+      "reason": "Tix 91% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:18.609Z"
     },
     {
@@ -53695,8 +53695,8 @@
       "line": 148,
       "price": 148,
       "tixFav": 93,
-      "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav",
+      "monFav": 95,
+      "reason": "Tix 93% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-18T23:27:04.608Z"
     },
     {
@@ -53767,8 +53767,9 @@
       "line": 5,
       "price": -102,
       "tixFav": 88,
-      "monFav": 94,
-      "reason": "Tix 88% + $ 94% on fav"
+      "monFav": 95,
+      "reason": "Tix 88% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-18T23:39:00.590Z"
     },
     {
       "pickKey": "m|559|houston_at_memphis|DOG|home|ml",
@@ -53790,8 +53791,9 @@
       "line": 187,
       "price": 187,
       "tixFav": 88,
-      "monFav": 94,
-      "reason": "Tix 88% + $ 94% on fav"
+      "monFav": 95,
+      "reason": "Tix 88% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-18T23:39:00.592Z"
     },
     {
       "pickKey": "m|5|detroit_at_philadelphia|DOG|away|ml",
@@ -53813,8 +53815,9 @@
       "line": 133,
       "price": 133,
       "tixFav": 70,
-      "monFav": 83,
-      "reason": "Tix 70% + $ 83% on fav"
+      "monFav": 82,
+      "reason": "Tix 70% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-18T23:39:18.618Z"
     },
     {
       "pickKey": "m|883|little_rock_at_kansas_state|DOG|away|spread",
@@ -53957,6 +53960,29 @@
       "tixFav": 37,
       "monFav": 8,
       "reason": "Tix 37% + $ 8% on fav (<50)"
+    },
+    {
+      "pickKey": "m|3|seattle_at_pittsburgh|DOG|away|ml",
+      "matchupId": "3|seattle_at_pittsburgh|DOG|away|ml",
+      "loggedAt": "2026-12-18T23:39:28.618Z",
+      "sport": "NHL",
+      "league": "NHL - Friday, December 18th",
+      "away": "Seattle",
+      "home": "Pittsburgh",
+      "kick": "19:07",
+      "startAt": "2026-12-19T00:07:00.000Z",
+      "gameNumber": 3,
+      "takeRole": "DOG",
+      "takeTeam": "Seattle",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 150,
+      "price": 150,
+      "tixFav": 73,
+      "monFav": 75,
+      "reason": "Tix 73% + $ 75% on fav"
     }
   ],
   "sharpPlays": [
