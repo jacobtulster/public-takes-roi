@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:31:05.802Z",
+  "updatedAt": "2026-12-18T23:32:09.478Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53214,7 +53214,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 11.5,
@@ -53238,7 +53238,7 @@
       "takeRole": "DOG",
       "takeTeam": "Utah",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 418,
@@ -53958,6 +53958,78 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_863_1797636726082_89520_message_popup",
+      "capturedAt": "2026-12-18T23:32:06.115Z",
+      "alertTime": "6:32:08 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "863",
+      "market": "Game Spread",
+      "matchup": "Drake @ Davidson",
+      "away": "Drake",
+      "home": "Davidson",
+      "startText": "Dec 18, 2026, 4:00 PM PT",
+      "selection": "Drake +3.5",
+      "avgMove": "2.38%",
+      "booksHeading": "10 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+3.5 -107",
+          "to": "+2.5 -107"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "BetSTS",
+          "from": "+3.5 -115",
+          "to": "+2.5 -105"
+        },
+        {
+          "name": "NoLimit",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "BPho",
+          "from": "+3.5 -110",
+          "to": "+3 -110"
+        },
+        {
+          "name": "DS",
+          "from": "+3.5 -115",
+          "to": "+2.5 -105"
+        },
+        {
+          "name": "DSS",
+          "from": "+3.5 -115",
+          "to": "+2.5 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%",
+      "coreId": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%"
+    },
     {
       "toastId": "sharp_play_live_660_549_1797636397852_46431_message_popup",
       "capturedAt": "2026-12-18T23:26:37.878Z",
@@ -57305,43 +57377,6 @@
       "source": "toast",
       "id": "ncaam|647|game moneyline|ohio state +100|ohio state @ notre dame|3.01%",
       "coreId": "ncaam|647|game moneyline|ohio state +100|ohio state @ notre dame|3.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_308938_1797085017502_85692_message_popup",
-      "capturedAt": "2026-12-12T14:16:57.537Z",
-      "alertTime": "9:17:32 AM",
-      "profile": "DEFAULT",
-      "sport": "FCS",
-      "gameNum": "308938",
-      "market": "Game Spread",
-      "matchup": "South Dakota @ Tarleton State",
-      "away": "South Dakota",
-      "home": "Tarleton State",
-      "startText": "Dec 12, 2026, 4:45 PM PT",
-      "selection": "Tarleton State -7",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -109",
-          "to": "-7 -119"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-7 -110",
-          "to": "-7 -120"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-7 +100",
-          "to": "-7 -109"
-        }
-      ],
-      "league": "92",
-      "source": "toast",
-      "id": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%",
-      "coreId": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%"
     }
   ]
 }
