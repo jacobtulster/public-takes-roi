@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:26:05.049Z",
+  "updatedAt": "2026-12-18T23:26:41.085Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53902,9 +53902,97 @@
       "tixFav": 12,
       "monFav": 2,
       "reason": "Tix 12% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|549|golden_state_at_toronto|FAV|home|spread",
+      "matchupId": "549|golden_state_at_toronto|FAV|home|spread",
+      "loggedAt": "2026-12-18T23:26:26.571Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, December 18th",
+      "away": "Golden State",
+      "home": "Toronto",
+      "kick": "19:10",
+      "startAt": "2026-12-19T00:10:00.000Z",
+      "gameNumber": 549,
+      "takeRole": "FAV",
+      "takeTeam": "Toronto",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -107,
+      "tixFav": 37,
+      "monFav": 8,
+      "reason": "Tix 37% + $ 8% on fav (<50)"
+    },
+    {
+      "pickKey": "m|549|golden_state_at_toronto|FAV|home|ml",
+      "matchupId": "549|golden_state_at_toronto|FAV|home|ml",
+      "loggedAt": "2026-12-18T23:26:26.573Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, December 18th",
+      "away": "Golden State",
+      "home": "Toronto",
+      "kick": "19:10",
+      "startAt": "2026-12-19T00:10:00.000Z",
+      "gameNumber": 549,
+      "takeRole": "FAV",
+      "takeTeam": "Toronto",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -116,
+      "price": -116,
+      "tixFav": 37,
+      "monFav": 8,
+      "reason": "Tix 37% + $ 8% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_549_1797636397852_46431_message_popup",
+      "capturedAt": "2026-12-18T23:26:37.878Z",
+      "alertTime": "6:26:38 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "549",
+      "market": "Game Total",
+      "matchup": "Golden State @ Toronto",
+      "away": "Golden State",
+      "home": "Toronto",
+      "startText": "Dec 18, 2026, 4:10 PM PT",
+      "selection": "Over 226.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "226",
+          "to": "227"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "226.5",
+          "to": "227.5"
+        },
+        {
+          "name": "Fanduel",
+          "from": "225.5",
+          "to": "226.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "225.5",
+          "to": "226.5"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|549|game total|over 226.5|golden state @ toronto|1 pt",
+      "coreId": "nba|549|game total|over 226.5|golden state @ toronto|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_549_1797636361362_88296_message_popup",
       "capturedAt": "2026-12-18T23:26:01.419Z",
@@ -57247,53 +57335,6 @@
       "source": "toast",
       "id": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%",
       "coreId": "fcs|308938|game spread|tarleton state -7|south dakota @ tarleton state|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_689_1797085004540_60645_message_popup",
-      "capturedAt": "2026-12-12T14:16:44.578Z",
-      "alertTime": "9:17:19 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "689",
-      "market": "Game Spread",
-      "matchup": "Missouri State @ Tarleton State",
-      "away": "Missouri State",
-      "home": "Tarleton State",
-      "startText": "Dec 12, 2026, 2:00 PM PT",
-      "selection": "Missouri State +7",
-      "avgMove": "2.4%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -110",
-          "to": "+6 -104"
-        },
-        {
-          "name": "Caesars",
-          "from": "+7.5 -110",
-          "to": "+7 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+7.5 -112",
-          "to": "+7 -112"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7.5 -110",
-          "to": "+7 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "+7.5 -112",
-          "to": "+7 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%",
-      "coreId": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%"
     }
   ]
 }
