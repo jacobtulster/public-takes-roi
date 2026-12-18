@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:20:19.536Z",
+  "updatedAt": "2026-12-18T23:22:15.575Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53364,8 +53364,9 @@
       "line": 11.5,
       "price": -107,
       "tixFav": 76,
-      "monFav": 76,
-      "reason": "Tix 76% + $ 76% on fav"
+      "monFav": 81,
+      "reason": "Tix 76% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-18T23:20:28.602Z"
     },
     {
       "pickKey": "m|871|siu_edwardsville_at_valparaiso|DOG|away|ml",
@@ -53387,8 +53388,9 @@
       "line": 570,
       "price": 570,
       "tixFav": 76,
-      "monFav": 76,
-      "reason": "Tix 76% + $ 76% on fav"
+      "monFav": 81,
+      "reason": "Tix 76% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-18T23:20:28.603Z"
     },
     {
       "pickKey": "m|877|northern_iowa_at_southern_illinois|DOG|away|spread",
@@ -53409,9 +53411,10 @@
       "market": "spread",
       "line": 8,
       "price": -109,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 87,
-      "reason": "Tix 81% + $ 87% on fav"
+      "reason": "Tix 82% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-18T23:21:06.650Z"
     },
     {
       "pickKey": "m|877|northern_iowa_at_southern_illinois|DOG|away|ml",
@@ -53432,9 +53435,10 @@
       "market": "ml",
       "line": 283,
       "price": 283,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 87,
-      "reason": "Tix 81% + $ 87% on fav"
+      "reason": "Tix 82% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-18T23:21:06.652Z"
     },
     {
       "pickKey": "m|879|utah_tech_at_uc_riverside|DOG|away|spread",
@@ -53501,9 +53505,10 @@
       "market": "spread",
       "line": 2.5,
       "price": -107,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 70,
-      "reason": "Tix 81% + $ 70% on fav"
+      "reason": "Tix 82% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-18T23:20:34.624Z"
     },
     {
       "pickKey": "m|881|belmont_at_bradley|DOG|home|ml",
@@ -53524,9 +53529,10 @@
       "market": "ml",
       "line": 122,
       "price": 122,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 70,
-      "reason": "Tix 81% + $ 70% on fav"
+      "reason": "Tix 82% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-18T23:20:34.626Z"
     },
     {
       "pickKey": "m|885|pepperdine_at_montana|FAV|away|spread",
@@ -53662,9 +53668,10 @@
       "market": "spread",
       "line": 21.5,
       "price": -114,
-      "tixFav": 75,
+      "tixFav": 77,
       "monFav": 88,
-      "reason": "Tix 75% + $ 88% on fav"
+      "reason": "Tix 77% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-18T23:21:14.609Z"
     },
     {
       "pickKey": "m|15|ny_islanders_at_vegas|DOG|away|ml",
@@ -53803,6 +53810,98 @@
       "tixFav": 70,
       "monFav": 83,
       "reason": "Tix 70% + $ 83% on fav"
+    },
+    {
+      "pickKey": "m|883|little_rock_at_kansas_state|DOG|away|spread",
+      "matchupId": "883|little_rock_at_kansas_state|DOG|away|spread",
+      "loggedAt": "2026-12-18T23:21:06.655Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 18th",
+      "away": "Little Rock",
+      "home": "Kansas State",
+      "kick": "20:00",
+      "startAt": "2026-12-19T01:00:00.000Z",
+      "gameNumber": 883,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 13.5,
+      "price": -111,
+      "tixFav": 73,
+      "monFav": 96,
+      "reason": "Tix 73% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|883|little_rock_at_kansas_state|DOG|away|ml",
+      "matchupId": "883|little_rock_at_kansas_state|DOG|away|ml",
+      "loggedAt": "2026-12-18T23:21:06.657Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 18th",
+      "away": "Little Rock",
+      "home": "Kansas State",
+      "kick": "20:00",
+      "startAt": "2026-12-19T01:00:00.000Z",
+      "gameNumber": 883,
+      "takeRole": "DOG",
+      "takeTeam": "Little Rock",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 736,
+      "price": 736,
+      "tixFav": 73,
+      "monFav": 96,
+      "reason": "Tix 73% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|895|new_mexico_at_uc_irvine|FAV|away|spread",
+      "matchupId": "895|new_mexico_at_uc_irvine|FAV|away|spread",
+      "loggedAt": "2026-12-18T23:21:14.609Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 18th",
+      "away": "New Mexico",
+      "home": "UC Irvine",
+      "kick": "22:00",
+      "startAt": "2026-12-19T03:00:00.000Z",
+      "gameNumber": 895,
+      "takeRole": "FAV",
+      "takeTeam": "New Mexico",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -4,
+      "price": -116,
+      "tixFav": 12,
+      "monFav": 2,
+      "reason": "Tix 12% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|895|new_mexico_at_uc_irvine|FAV|away|ml",
+      "matchupId": "895|new_mexico_at_uc_irvine|FAV|away|ml",
+      "loggedAt": "2026-12-18T23:21:14.611Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Friday, December 18th",
+      "away": "New Mexico",
+      "home": "UC Irvine",
+      "kick": "22:00",
+      "startAt": "2026-12-19T03:00:00.000Z",
+      "gameNumber": 895,
+      "takeRole": "FAV",
+      "takeTeam": "New Mexico",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -185,
+      "price": -185,
+      "tixFav": 12,
+      "monFav": 2,
+      "reason": "Tix 12% + $ 2% on fav (<50)"
     }
   ],
   "sharpPlays": [
