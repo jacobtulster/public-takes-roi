@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:22:15.575Z",
+  "updatedAt": "2026-12-18T23:26:05.049Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53906,6 +53906,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_549_1797636361362_88296_message_popup",
+      "capturedAt": "2026-12-18T23:26:01.419Z",
+      "alertTime": "6:26:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "549",
+      "market": "Game Moneyline",
+      "matchup": "Golden State @ Toronto",
+      "away": "Golden State",
+      "home": "Toronto",
+      "startText": "Dec 18, 2026, 4:10 PM PT",
+      "selection": "Golden State -154",
+      "avgMove": "2.19%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-154",
+          "to": "-170"
+        },
+        {
+          "name": "Bet105",
+          "from": "-154",
+          "to": "-170"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-160",
+          "to": "-176"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|549|game moneyline|golden state -154|golden state @ toronto|2.19%",
+      "coreId": "nba|549|game moneyline|golden state -154|golden state @ toronto|2.19%"
+    },
+    {
       "toastId": "sharp_play_live_660_61_1797550559071_57611_message_popup",
       "capturedAt": "2026-12-17T23:35:59.104Z",
       "alertTime": "6:36:02 PM",
@@ -57257,43 +57294,6 @@
       "source": "toast",
       "id": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%",
       "coreId": "ncaam|689|game spread|missouri state +7|missouri state @ tarleton state|2.4%"
-    },
-    {
-      "toastId": "sharp_play_live_660_693_1797084943679_6684_message_popup",
-      "capturedAt": "2026-12-12T14:15:43.710Z",
-      "alertTime": "9:16:18 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "693",
-      "market": "Game Moneyline",
-      "matchup": "Montana @ Cal Poly SLO",
-      "away": "Montana",
-      "home": "Cal Poly SLO",
-      "startText": "Dec 12, 2026, 2:30 PM PT",
-      "selection": "Montana +174",
-      "avgMove": "2.04%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+178",
-          "to": "+162"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+174",
-          "to": "+159"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+174",
-          "to": "+159"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%",
-      "coreId": "ncaam|693|game moneyline|montana +174|montana @ cal poly slo|2.04%"
     }
   ]
 }
