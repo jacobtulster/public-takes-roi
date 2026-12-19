@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:30:30.735Z",
+  "updatedAt": "2026-12-19T14:32:06.407Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_622_1797690722202_75199_message_popup",
+      "capturedAt": "2026-12-19T14:32:02.237Z",
+      "alertTime": "9:32:01 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "622",
+      "market": "Game Moneyline",
+      "matchup": "Wright State @ Temple",
+      "away": "Wright State",
+      "home": "Temple",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Temple -125",
+      "avgMove": "2.57%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-112",
+          "to": "-125"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-114",
+          "to": "-127"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-114",
+          "to": "-127"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|622|game moneyline|temple -125|wright state @ temple|2.57%",
+      "coreId": "ncaam|622|game moneyline|temple -125|wright state @ temple|2.57%"
+    },
+    {
       "toastId": "sharp_play_live_660_680_1797690627431_38568_message_popup",
       "capturedAt": "2026-12-19T14:30:27.468Z",
       "alertTime": "9:30:27 AM",
@@ -58978,43 +59015,6 @@
       "source": "toast",
       "id": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt",
       "coreId": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_519_1797119385853_27031_message_popup",
-      "capturedAt": "2026-12-12T23:49:45.876Z",
-      "alertTime": "6:50:21 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "519",
-      "market": "Game Moneyline",
-      "matchup": "New York @ Miami",
-      "away": "New York",
-      "home": "Miami",
-      "startText": "Dec 12, 2026, 5:40 PM PT",
-      "selection": "New York +101",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+109",
-          "to": "-100"
-        },
-        {
-          "name": "WPH",
-          "from": "+101",
-          "to": "-110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+104",
-          "to": "-105"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|519|game moneyline|new york +101|new york @ miami|2.24%",
-      "coreId": "nba|519|game moneyline|new york +101|new york @ miami|2.24%"
     }
   ]
 }
