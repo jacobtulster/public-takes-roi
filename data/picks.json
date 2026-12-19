@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:17:00.958Z",
+  "updatedAt": "2026-12-19T18:18:30.858Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57403,6 +57403,52 @@
       "tixFav": 38,
       "monFav": 14,
       "reason": "Tix 38% + $ 14% on fav (<50)"
+    },
+    {
+      "pickKey": "m|645|rice_at_denver|FAV|away|spread",
+      "matchupId": "645|rice_at_denver|FAV|away|spread",
+      "loggedAt": "2026-12-19T18:17:29.961Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Rice",
+      "home": "Denver",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 645,
+      "takeRole": "FAV",
+      "takeTeam": "Rice",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1,
+      "price": -105,
+      "tixFav": 40,
+      "monFav": 16,
+      "reason": "Tix 40% + $ 16% on fav (<50)"
+    },
+    {
+      "pickKey": "m|645|rice_at_denver|FAV|away|ml",
+      "matchupId": "645|rice_at_denver|FAV|away|ml",
+      "loggedAt": "2026-12-19T18:17:29.962Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Rice",
+      "home": "Denver",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 645,
+      "takeRole": "FAV",
+      "takeTeam": "Rice",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -111,
+      "price": -111,
+      "tixFav": 40,
+      "monFav": 16,
+      "reason": "Tix 40% + $ 16% on fav (<50)"
     }
   ],
   "sharpPlays": [
