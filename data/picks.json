@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:20:33.434Z",
+  "updatedAt": "2026-12-19T18:22:18.527Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57499,6 +57499,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_624_1797704535554_85546_message_popup",
+      "capturedAt": "2026-12-19T18:22:15.596Z",
+      "alertTime": "1:22:15 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "624",
+      "market": "Game Spread",
+      "matchup": "Bowling Green @ Akron",
+      "away": "Bowling Green",
+      "home": "Akron",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Akron -8.5",
+      "avgMove": "2.02%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-8.5 -108",
+          "to": "-8.5 -117"
+        },
+        {
+          "name": "Bet105",
+          "from": "-8.5 -108",
+          "to": "-8.5 -117"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-8.5 -110",
+          "to": "-8.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|624|game spread|akron -8.5|bowling green @ akron|2.02%",
+      "coreId": "ncaam|624|game spread|akron -8.5|bowling green @ akron|2.02%"
+    },
+    {
       "toastId": "sharp_play_live_660_652_1797704429694_4902_message_popup",
       "capturedAt": "2026-12-19T18:20:29.736Z",
       "alertTime": "1:20:29 PM",
@@ -60570,128 +60607,6 @@
       "source": "toast",
       "id": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%",
       "coreId": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%"
-    },
-    {
-      "toastId": "sharp_play_live_660_741_1797179644644_24161_message_popup",
-      "capturedAt": "2026-12-13T16:34:04.683Z",
-      "alertTime": "11:34:39 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "741",
-      "market": "Game Spread",
-      "matchup": "Western Carolina @ Virginia",
-      "away": "Western Carolina",
-      "home": "Virginia",
-      "startText": "Dec 13, 2026, 9:00 AM PT",
-      "selection": "Western Carolina +27.5",
-      "avgMove": "2.76%",
-      "booksHeading": "20 sportsbooks moved",
-      "books": [
-        {
-          "name": "Skybook",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "BetPhoenix",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "Heritage",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "+27.5 -110",
-          "to": "+27.5 -124"
-        },
-        {
-          "name": "Buckeye",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+27.5 -113",
-          "to": "+26.5 -105"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+27 -105",
-          "to": "+26.5 -113"
-        },
-        {
-          "name": "BetUS",
-          "from": "+27 -105",
-          "to": "+26.5 -113"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "EZStreet",
-          "from": "+27 -105",
-          "to": "+26.5 -115"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+27.5 -115",
-          "to": "+27 -114"
-        },
-        {
-          "name": "WPH",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "+27 -101",
-          "to": "+26.5 -109"
-        },
-        {
-          "name": "BetWar",
-          "from": "+27.5 -113",
-          "to": "+26.5 -106"
-        },
-        {
-          "name": "UCA",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "NoLimit",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "+27.5 -115",
-          "to": "+27 -114"
-        },
-        {
-          "name": "BPho",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        },
-        {
-          "name": "PlayCR",
-          "from": "+27.5 -110",
-          "to": "+27 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%",
-      "coreId": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%"
     }
   ]
 }
