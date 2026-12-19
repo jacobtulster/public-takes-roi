@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:44:15.576Z",
+  "updatedAt": "2026-12-19T22:46:13.704Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56272,9 +56272,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -105,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 77,
-      "reason": "Tix 80% + $ 77% on fav",
+      "reason": "Tix 81% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.970Z"
     },
     {
@@ -56296,9 +56296,9 @@
       "market": "ml",
       "line": 236,
       "price": 236,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 77,
-      "reason": "Tix 80% + $ 77% on fav",
+      "reason": "Tix 81% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.972Z"
     },
     {
@@ -57424,9 +57424,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -105,
-      "tixFav": 72,
+      "tixFav": 74,
       "monFav": 85,
-      "reason": "Tix 72% + $ 85% on fav",
+      "reason": "Tix 74% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-19T17:05:55.992Z"
     },
     {
@@ -57448,9 +57448,9 @@
       "market": "ml",
       "line": 270,
       "price": 270,
-      "tixFav": 72,
+      "tixFav": 74,
       "monFav": 85,
-      "reason": "Tix 72% + $ 85% on fav",
+      "reason": "Tix 74% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-19T17:05:55.993Z"
     },
     {
@@ -58009,6 +58009,52 @@
       "tixFav": 96,
       "monFav": 99,
       "reason": "Tix 96% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|679|dayton_at_liberty|DOG|away|spread",
+      "matchupId": "679|dayton_at_liberty|DOG|away|spread",
+      "loggedAt": "2026-12-19T22:45:06.750Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Dayton",
+      "home": "Liberty",
+      "kick": "18:00",
+      "startAt": "2026-12-19T23:00:00.000Z",
+      "gameNumber": 679,
+      "takeRole": "DOG",
+      "takeTeam": "Dayton",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -109,
+      "tixFav": 71,
+      "monFav": 72,
+      "reason": "Tix 71% + $ 72% on fav"
+    },
+    {
+      "pickKey": "m|679|dayton_at_liberty|DOG|away|ml",
+      "matchupId": "679|dayton_at_liberty|DOG|away|ml",
+      "loggedAt": "2026-12-19T22:45:06.752Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Dayton",
+      "home": "Liberty",
+      "kick": "18:00",
+      "startAt": "2026-12-19T23:00:00.000Z",
+      "gameNumber": 679,
+      "takeRole": "DOG",
+      "takeTeam": "Dayton",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -104,
+      "price": -104,
+      "tixFav": 71,
+      "monFav": 72,
+      "reason": "Tix 71% + $ 72% on fav"
     }
   ],
   "sharpPlays": [
