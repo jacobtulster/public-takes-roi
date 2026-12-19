@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:58:18.250Z",
+  "updatedAt": "2026-12-19T23:01:07.587Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57036,9 +57036,9 @@
       "market": "spread",
       "line": 6,
       "price": 100,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 76% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.928Z"
     },
     {
@@ -57060,9 +57060,9 @@
       "market": "ml",
       "line": 192,
       "price": 192,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 76% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.930Z"
     },
     {
@@ -58142,6 +58142,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_698_1797721264178_98454_message_popup",
+      "capturedAt": "2026-12-19T23:01:04.221Z",
+      "alertTime": "6:01:05 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "698",
+      "market": "Game Spread",
+      "matchup": "Wyoming @ Portland",
+      "away": "Wyoming",
+      "home": "Portland",
+      "startText": "Dec 19, 2026, 5:00 PM PT",
+      "selection": "Portland +10",
+      "avgMove": "2.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -117",
+          "to": "+9.5 -112"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+10 -108",
+          "to": "+9.5 -110"
+        },
+        {
+          "name": "IAS",
+          "from": "+10 -110",
+          "to": "+9.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|698|game spread|portland +10|wyoming @ portland|2.64%",
+      "coreId": "ncaam|698|game spread|portland +10|wyoming @ portland|2.64%"
+    },
     {
       "toastId": "sharp_play_live_660_624_1797704535554_85546_message_popup",
       "capturedAt": "2026-12-19T18:22:15.596Z",
@@ -61214,43 +61251,6 @@
       "source": "toast",
       "id": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢",
       "coreId": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_745_1797179808071_99241_message_popup",
-      "capturedAt": "2026-12-13T16:36:48.093Z",
-      "alertTime": "11:37:24 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "745",
-      "market": "Game Spread",
-      "matchup": "USC @ Texas Tech",
-      "away": "USC",
-      "home": "Texas Tech",
-      "startText": "Dec 13, 2026, 11:00 AM PT",
-      "selection": "USC +6",
-      "avgMove": "2.26%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5.5 -102",
-          "to": "+5.5 -112"
-        },
-        {
-          "name": "Caesars",
-          "from": "+6 -110",
-          "to": "+5.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+5.5 -104",
-          "to": "+5.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%",
-      "coreId": "ncaam|745|game spread|usc +6|usc @ texas tech|2.26%"
     }
   ]
 }
