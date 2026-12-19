@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:54:45.146Z",
+  "updatedAt": "2026-12-19T14:56:57.230Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56058,9 +56058,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 96,
-      "reason": "Tix 88% + $ 96% on fav",
+      "reason": "Tix 89% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
     },
     {
@@ -56082,9 +56082,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 96,
-      "reason": "Tix 88% + $ 96% on fav",
+      "reason": "Tix 89% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
     },
     {
@@ -56339,8 +56339,9 @@
       "line": 6,
       "price": -110,
       "tixFav": 88,
-      "monFav": 72,
-      "reason": "Tix 88% + $ 72% on fav"
+      "monFav": 73,
+      "reason": "Tix 88% + $ 73% on fav",
+      "leanUpdatedAt": "2026-12-19T14:55:29.997Z"
     },
     {
       "pickKey": "m|709|byu_at_san_diego_state|DOG|home|ml",
@@ -56362,8 +56363,9 @@
       "line": 195,
       "price": 195,
       "tixFav": 88,
-      "monFav": 72,
-      "reason": "Tix 88% + $ 72% on fav"
+      "monFav": 73,
+      "reason": "Tix 88% + $ 73% on fav",
+      "leanUpdatedAt": "2026-12-19T14:55:29.998Z"
     },
     {
       "pickKey": "m|19|calgary_at_florida|DOG|away|spread",
@@ -56482,6 +56484,52 @@
       "monFav": 93,
       "reason": "Tix 82% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:39.983Z"
+    },
+    {
+      "pickKey": "m|653|wisconsin_at_auburn|DOG|away|spread",
+      "matchupId": "653|wisconsin_at_auburn|DOG|away|spread",
+      "loggedAt": "2026-12-19T14:55:23.959Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Wisconsin",
+      "home": "Auburn",
+      "kick": "16:00",
+      "startAt": "2026-12-19T21:00:00.000Z",
+      "gameNumber": 653,
+      "takeRole": "DOG",
+      "takeTeam": "Wisconsin",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7,
+      "price": -113,
+      "tixFav": 90,
+      "monFav": 99,
+      "reason": "Tix 90% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|653|wisconsin_at_auburn|DOG|away|ml",
+      "matchupId": "653|wisconsin_at_auburn|DOG|away|ml",
+      "loggedAt": "2026-12-19T14:55:23.960Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Wisconsin",
+      "home": "Auburn",
+      "kick": "16:00",
+      "startAt": "2026-12-19T21:00:00.000Z",
+      "gameNumber": 653,
+      "takeRole": "DOG",
+      "takeTeam": "Wisconsin",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 242,
+      "price": 242,
+      "tixFav": 90,
+      "monFav": 99,
+      "reason": "Tix 90% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
