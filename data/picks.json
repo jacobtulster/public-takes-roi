@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:25:33.373Z",
+  "updatedAt": "2026-12-19T14:25:45.794Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_683_1797690341729_51388_message_popup",
+      "capturedAt": "2026-12-19T14:25:41.767Z",
+      "alertTime": "9:25:41 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "683",
+      "market": "Game Spread",
+      "matchup": "Arkansas @ Arizona",
+      "away": "Arkansas",
+      "home": "Arizona",
+      "startText": "Dec 19, 2026, 3:30 PM PT",
+      "selection": "Arkansas +7",
+      "avgMove": "2.4%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+7 -106",
+          "to": "+6.5 -108"
+        },
+        {
+          "name": "BetWar",
+          "from": "+7 -108",
+          "to": "+6.5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+7 -108",
+          "to": "+6.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%",
+      "coreId": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%"
+    },
+    {
       "toastId": "sharp_play_live_660_624_1797689589252_68947_message_popup",
       "capturedAt": "2026-12-19T14:13:09.294Z",
       "alertTime": "9:13:08 AM",
@@ -59003,43 +59040,6 @@
       "source": "toast",
       "id": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%",
       "coreId": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_70_1797118977090_40257_message_popup",
-      "capturedAt": "2026-12-12T23:42:57.127Z",
-      "alertTime": "6:43:32 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "70",
-      "market": "Game Moneyline",
-      "matchup": "Florida @ Detroit",
-      "away": "Florida",
-      "home": "Detroit",
-      "startText": "Dec 12, 2026, 4:07 PM PT",
-      "selection": "Detroit +145",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+159",
-          "to": "+145"
-        },
-        {
-          "name": "Bet105",
-          "from": "+158",
-          "to": "+144"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+152",
-          "to": "+139"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%",
-      "coreId": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%"
     }
   ]
 }
