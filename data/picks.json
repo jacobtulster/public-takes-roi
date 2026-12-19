@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:03:54.971Z",
+  "updatedAt": "2026-12-19T15:05:06.955Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55825,14 +55825,15 @@
       "takeRole": "DOG",
       "takeTeam": "Bowling Green",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 9,
       "price": -111,
       "tixFav": 70,
       "monFav": 97,
-      "reason": "Tix 70% + $ 97% on fav"
+      "reason": "Tix 70% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-19T15:04:05.945Z"
     },
     {
       "pickKey": "m|623|bowling_green_at_akron|DOG|away|ml",
@@ -55848,14 +55849,15 @@
       "takeRole": "DOG",
       "takeTeam": "Bowling Green",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 338,
       "price": 338,
       "tixFav": 70,
       "monFav": 97,
-      "reason": "Tix 70% + $ 97% on fav"
+      "reason": "Tix 70% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-19T15:04:05.947Z"
     },
     {
       "pickKey": "m|625|buffalo_at_ohio|DOG|away|spread",
@@ -55871,7 +55873,7 @@
       "takeRole": "DOG",
       "takeTeam": "Buffalo",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 5.5,
@@ -55879,7 +55881,7 @@
       "tixFav": 89,
       "monFav": 96,
       "reason": "Tix 89% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-19T15:01:59.957Z"
+      "leanUpdatedAt": "2026-12-19T15:04:05.949Z"
     },
     {
       "pickKey": "m|625|buffalo_at_ohio|DOG|away|ml",
@@ -55895,7 +55897,7 @@
       "takeRole": "DOG",
       "takeTeam": "Buffalo",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 193,
@@ -55903,7 +55905,7 @@
       "tixFav": 89,
       "monFav": 96,
       "reason": "Tix 89% + $ 96% on fav",
-      "leanUpdatedAt": "2026-12-19T15:01:59.958Z"
+      "leanUpdatedAt": "2026-12-19T15:04:05.950Z"
     },
     {
       "pickKey": "m|627|kennesaw_state_at_south_florida|DOG|away|spread",
@@ -55919,14 +55921,15 @@
       "takeRole": "DOG",
       "takeTeam": "Kennesaw State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 9,
       "price": -108,
       "tixFav": 83,
       "monFav": 97,
-      "reason": "Tix 83% + $ 97% on fav"
+      "reason": "Tix 83% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-19T15:04:05.952Z"
     },
     {
       "pickKey": "m|627|kennesaw_state_at_south_florida|DOG|away|ml",
@@ -55942,14 +55945,15 @@
       "takeRole": "DOG",
       "takeTeam": "Kennesaw State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 365,
       "price": 365,
       "tixFav": 83,
       "monFav": 97,
-      "reason": "Tix 83% + $ 97% on fav"
+      "reason": "Tix 83% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-19T15:04:05.954Z"
     },
     {
       "pickKey": "m|637|georgia_tech_at_butler|FAV|home|spread",
