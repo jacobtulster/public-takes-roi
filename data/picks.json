@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:08:21.776Z",
+  "updatedAt": "2026-12-19T14:10:58.100Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55620,6 +55620,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_601_1797689454256_10918_message_popup",
+      "capturedAt": "2026-12-19T14:10:54.285Z",
+      "alertTime": "9:10:53 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "601",
+      "market": "Game Moneyline",
+      "matchup": "Providence @ Syracuse",
+      "away": "Providence",
+      "home": "Syracuse",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Providence -190",
+      "avgMove": "2.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-190",
+          "to": "-212"
+        },
+        {
+          "name": "Bet105",
+          "from": "-190",
+          "to": "-212"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-194",
+          "to": "-216"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|601|game moneyline|providence -190|providence @ syracuse|2.28%",
+      "coreId": "ncaam|601|game moneyline|providence -190|providence @ syracuse|2.28%"
+    },
+    {
+      "toastId": "sharp_play_live_660_601_1797689454143_9012_message_popup",
+      "capturedAt": "2026-12-19T14:10:54.173Z",
+      "alertTime": "9:10:53 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "601",
+      "market": "Game Spread",
+      "matchup": "Providence @ Syracuse",
+      "away": "Providence",
+      "home": "Syracuse",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Providence -4",
+      "avgMove": "2.8%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -116",
+          "to": "-5 -108"
+        },
+        {
+          "name": "Bet105",
+          "from": "-4 -116",
+          "to": "-5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4 -118",
+          "to": "-4.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|601|game spread|providence -4|providence @ syracuse|2.8%",
+      "coreId": "ncaam|601|game spread|providence -4|providence @ syracuse|2.8%"
+    },
+    {
       "toastId": "sharp_play_live_660_703_1797689298482_85521_message_popup",
       "capturedAt": "2026-12-19T14:08:18.543Z",
       "alertTime": "9:08:18 AM",
@@ -58964,80 +59038,6 @@
       "source": "toast",
       "id": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%",
       "coreId": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_657_1797085133628_7468_message_popup",
-      "capturedAt": "2026-12-12T14:18:53.659Z",
-      "alertTime": "9:19:28 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "657",
-      "market": "Game Spread",
-      "matchup": "UL Lafayette @ Oral Roberts",
-      "away": "UL Lafayette",
-      "home": "Oral Roberts",
-      "startText": "Dec 12, 2026, 12:00 PM PT",
-      "selection": "UL Lafayette +6",
-      "avgMove": "2.41%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6 -110",
-          "to": "+5.5 -111"
-        },
-        {
-          "name": "Bet105",
-          "from": "+6 -110",
-          "to": "+5.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+6 -112",
-          "to": "+5.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|657|game spread|ul lafayette +6|ul lafayette @ oral roberts|2.41%",
-      "coreId": "ncaam|657|game spread|ul lafayette +6|ul lafayette @ oral roberts|2.41%"
-    },
-    {
-      "toastId": "sharp_play_live_660_655_1797085093400_95689_message_popup",
-      "capturedAt": "2026-12-12T14:18:13.436Z",
-      "alertTime": "9:18:48 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "655",
-      "market": "Game Spread",
-      "matchup": "Arkansas State @ St. Thomas (MN)",
-      "away": "Arkansas State",
-      "home": "St. Thomas (MN)",
-      "startText": "Dec 12, 2026, 12:00 PM PT",
-      "selection": "Arkansas State +2",
-      "avgMove": "2.87%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+2 -104",
-          "to": "+1.5 -108"
-        },
-        {
-          "name": "BetWar",
-          "from": "+2 -103",
-          "to": "+1.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+2 -106",
-          "to": "+1.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|655|game spread|arkansas state +2|arkansas state @ st. thomas (mn)|2.87%",
-      "coreId": "ncaam|655|game spread|arkansas state +2|arkansas state @ st. thomas (mn)|2.87%"
     }
   ]
 }
