@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:38:01.567Z",
+  "updatedAt": "2026-12-19T23:40:23.218Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55702,9 +55702,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 21,
-      "monFav": 23,
-      "reason": "Tix 21% + $ 23% on fav (<50)",
+      "tixFav": 20,
+      "monFav": 7,
+      "reason": "Tix 20% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.922Z"
     },
     {
@@ -55726,9 +55726,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 21,
-      "monFav": 23,
-      "reason": "Tix 21% + $ 23% on fav (<50)",
+      "tixFav": 20,
+      "monFav": 7,
+      "reason": "Tix 20% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.925Z"
     },
     {
@@ -56855,9 +56855,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 94,
+      "tixFav": 93,
       "monFav": 94,
-      "reason": "Tix 94% + $ 94% on fav",
+      "reason": "Tix 93% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -57063,9 +57063,9 @@
       "market": "spread",
       "line": 6,
       "price": 100,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 76,
-      "reason": "Tix 76% + $ 76% on fav",
+      "reason": "Tix 75% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.928Z"
     },
     {
@@ -57087,9 +57087,9 @@
       "market": "ml",
       "line": 192,
       "price": 192,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 76,
-      "reason": "Tix 76% + $ 76% on fav",
+      "reason": "Tix 75% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.930Z"
     },
     {
@@ -57259,9 +57259,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 76,
-      "monFav": 76,
-      "reason": "Tix 76% + $ 76% on fav",
+      "tixFav": 75,
+      "monFav": 75,
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-19T16:28:08.020Z"
     },
     {
@@ -58171,6 +58171,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_700_1797723619750_72791_message_popup",
+      "capturedAt": "2026-12-19T23:40:19.786Z",
+      "alertTime": "6:40:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "700",
+      "market": "Game Spread",
+      "matchup": "Utah State @ Tulsa",
+      "away": "Utah State",
+      "home": "Tulsa",
+      "startText": "Dec 19, 2026, 5:30 PM PT",
+      "selection": "Tulsa +12",
+      "avgMove": "2.8%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+12 -115",
+          "to": "+11 -109"
+        },
+        {
+          "name": "Bone",
+          "from": "+12 -109",
+          "to": "+12 -119"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+12 -117",
+          "to": "+11 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%",
+      "coreId": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%"
+    },
     {
       "toastId": "sharp_play_live_660_686_1797721811214_66380_message_popup",
       "capturedAt": "2026-12-19T23:10:11.252Z",
@@ -61208,73 +61245,6 @@
       "source": "toast",
       "id": "ncaam|748|game moneyline|robert morris -110|monmouth @ robert morris|2.19%",
       "coreId": "ncaam|748|game moneyline|robert morris -110|monmouth @ robert morris|2.19%"
-    },
-    {
-      "toastId": "sharp_play_live_660_746_1797181952957_90396_message_popup",
-      "capturedAt": "2026-12-13T17:12:32.984Z",
-      "alertTime": "12:13:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "746",
-      "market": "Game Spread",
-      "matchup": "USC @ Texas Tech",
-      "away": "USC",
-      "home": "Texas Tech",
-      "startText": "Dec 13, 2026, 11:00 AM PT",
-      "selection": "Texas Tech -5.5",
-      "avgMove": "2.96%",
-      "booksHeading": "9 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-6 -110",
-          "to": "-7 -110"
-        },
-        {
-          "name": "Jazz",
-          "from": "-5.5 -110",
-          "to": "-6 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-5.5 -117",
-          "to": "-6.5 -107"
-        },
-        {
-          "name": "theScore",
-          "from": "-5.5 -105",
-          "to": "-5.5 -115"
-        },
-        {
-          "name": "WPH",
-          "from": "-6 -110",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "LP PH",
-          "from": "-5.5 -110",
-          "to": "-6 -110"
-        },
-        {
-          "name": "DS",
-          "from": "-5.5 -110",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "-5.5 -110",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "Boomers",
-          "from": "-6 -110",
-          "to": "-6.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|746|game spread|texas tech -5.5|usc @ texas tech|2.96%",
-      "coreId": "ncaam|746|game spread|texas tech -5.5|usc @ texas tech|2.96%"
     }
   ]
 }
