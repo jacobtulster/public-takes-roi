@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:06:39.726Z",
+  "updatedAt": "2026-12-19T00:11:22.312Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -53221,9 +53221,9 @@
       "market": "spread",
       "line": 11.5,
       "price": -102,
-      "tixFav": 83,
+      "tixFav": 82,
       "monFav": 90,
-      "reason": "Tix 83% + $ 90% on fav",
+      "reason": "Tix 82% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:26.576Z"
     },
     {
@@ -53245,9 +53245,9 @@
       "market": "ml",
       "line": 418,
       "price": 418,
-      "tixFav": 83,
+      "tixFav": 82,
       "monFav": 90,
-      "reason": "Tix 83% + $ 90% on fav",
+      "reason": "Tix 82% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-18T23:17:26.577Z"
     },
     {
@@ -54012,6 +54012,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_553_1797639079004_40151_message_popup",
+      "capturedAt": "2026-12-19T00:11:19.045Z",
+      "alertTime": "7:11:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "553",
+      "market": "Game Moneyline",
+      "matchup": "L.A. Lakers @ Minnesota",
+      "away": "L.A. Lakers",
+      "home": "Minnesota",
+      "startText": "Dec 18, 2026, 5:10 PM PT",
+      "selection": "L.A. Lakers -102",
+      "avgMove": "2.94%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-102",
+          "to": "-115"
+        },
+        {
+          "name": "BetWar",
+          "from": "+110",
+          "to": "-101"
+        },
+        {
+          "name": "Kalshi",
+          "from": "+113",
+          "to": "+100"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%",
+      "coreId": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%"
+    },
+    {
+      "toastId": "sharp_play_live_660_553_1797639078861_95516_message_popup",
+      "capturedAt": "2026-12-19T00:11:18.895Z",
+      "alertTime": "7:11:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "553",
+      "market": "Game Spread",
+      "matchup": "L.A. Lakers @ Minnesota",
+      "away": "L.A. Lakers",
+      "home": "Minnesota",
+      "startText": "Dec 18, 2026, 5:10 PM PT",
+      "selection": "L.A. Lakers +1.5",
+      "avgMove": "3.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -111",
+          "to": "-1.5 -106"
+        },
+        {
+          "name": "Kalshi",
+          "from": "+1.5 +104",
+          "to": "+1.5 -113"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+1.5 +100",
+          "to": "+1.5 -111"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%",
+      "coreId": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%"
+    },
     {
       "toastId": "sharp_play_live_660_863_1797636726082_89520_message_popup",
       "capturedAt": "2026-12-18T23:32:06.115Z",
@@ -57357,80 +57431,6 @@
       "source": "toast",
       "id": "ncaam|650|game moneyline|texas a&m -252|florida state @ texas a&m|2.06%",
       "coreId": "ncaam|650|game moneyline|texas a&m -252|florida state @ texas a&m|2.06%"
-    },
-    {
-      "toastId": "sharp_play_live_660_647_1797085067342_80780_message_popup",
-      "capturedAt": "2026-12-12T14:17:47.373Z",
-      "alertTime": "9:18:22 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "647",
-      "market": "Game Spread",
-      "matchup": "Ohio State @ Notre Dame",
-      "away": "Ohio State",
-      "home": "Notre Dame",
-      "startText": "Dec 12, 2026, 11:30 AM PT",
-      "selection": "Ohio State -1",
-      "avgMove": "2.68%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -103",
-          "to": "-1 -116"
-        },
-        {
-          "name": "BetWar",
-          "from": "-1 -101",
-          "to": "-1 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1 -105",
-          "to": "-1 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|647|game spread|ohio state -1|ohio state @ notre dame|2.68%",
-      "coreId": "ncaam|647|game spread|ohio state -1|ohio state @ notre dame|2.68%"
-    },
-    {
-      "toastId": "sharp_play_live_660_647_1797085059778_3726_message_popup",
-      "capturedAt": "2026-12-12T14:17:39.807Z",
-      "alertTime": "9:18:14 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "647",
-      "market": "Game Moneyline",
-      "matchup": "Ohio State @ Notre Dame",
-      "away": "Ohio State",
-      "home": "Notre Dame",
-      "startText": "Dec 12, 2026, 11:30 AM PT",
-      "selection": "Ohio State +100",
-      "avgMove": "3.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-108",
-          "to": "-122"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-110",
-          "to": "-125"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+100",
-          "to": "-113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|647|game moneyline|ohio state +100|ohio state @ notre dame|3.01%",
-      "coreId": "ncaam|647|game moneyline|ohio state +100|ohio state @ notre dame|3.01%"
     }
   ]
 }
