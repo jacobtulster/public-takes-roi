@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:46:31.095Z",
+  "updatedAt": "2026-12-19T17:47:45.367Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55750,9 +55750,9 @@
       "market": "spread",
       "line": 12.5,
       "price": -105,
-      "tixFav": 99,
+      "tixFav": 98,
       "monFav": 96,
-      "reason": "Tix 99% + $ 96% on fav",
+      "reason": "Tix 98% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:16:07.933Z"
     },
     {
@@ -55774,9 +55774,9 @@
       "market": "ml",
       "line": 609,
       "price": 609,
-      "tixFav": 99,
+      "tixFav": 98,
       "monFav": 96,
-      "reason": "Tix 99% + $ 96% on fav",
+      "reason": "Tix 98% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:16:07.934Z"
     },
     {
@@ -55894,9 +55894,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -111,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 99,
-      "reason": "Tix 87% + $ 99% on fav",
+      "reason": "Tix 88% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T15:04:05.949Z"
     },
     {
@@ -55918,9 +55918,9 @@
       "market": "ml",
       "line": 193,
       "price": 193,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 99,
-      "reason": "Tix 87% + $ 99% on fav",
+      "reason": "Tix 88% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T15:04:05.950Z"
     },
     {
@@ -57289,6 +57289,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_685_1797702462412_67854_message_popup",
+      "capturedAt": "2026-12-19T17:47:42.451Z",
+      "alertTime": "12:47:42 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "685",
+      "market": "Game Spread",
+      "matchup": "Xavier @ Marquette",
+      "away": "Xavier",
+      "home": "Marquette",
+      "startText": "Dec 19, 2026, 3:30 PM PT",
+      "selection": "Xavier +6.5",
+      "avgMove": "3.46%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6.5 -108",
+          "to": "+5.5 -106"
+        },
+        {
+          "name": "BetWar",
+          "from": "+6.5 -109",
+          "to": "+5.5 -101"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+6.5 -110",
+          "to": "+5.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|685|game spread|xavier +6.5|xavier @ marquette|3.46%",
+      "coreId": "ncaam|685|game spread|xavier +6.5|xavier @ marquette|3.46%"
+    },
     {
       "toastId": "sharp_play_live_660_688_1797702324769_73530_message_popup",
       "capturedAt": "2026-12-19T17:45:24.805Z",
@@ -60446,43 +60483,6 @@
       "source": "toast",
       "id": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%",
       "coreId": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%"
-    },
-    {
-      "toastId": "sharp_play_live_660_759_1797171334778_92116_message_popup",
-      "capturedAt": "2026-12-13T14:15:34.806Z",
-      "alertTime": "9:16:11 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "759",
-      "market": "Game Spread",
-      "matchup": "North Dakota State @ Illinois State",
-      "away": "North Dakota State",
-      "home": "Illinois State",
-      "startText": "Dec 13, 2026, 2:00 PM PT",
-      "selection": "North Dakota State +13.5",
-      "avgMove": "2.41%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+13 -105",
-          "to": "+13 -117"
-        },
-        {
-          "name": "WPH",
-          "from": "+13.5 -110",
-          "to": "+13 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+13 -107",
-          "to": "+13 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%",
-      "coreId": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%"
     }
   ]
 }
