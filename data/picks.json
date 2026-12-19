@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:42:21.685Z",
+  "updatedAt": "2026-12-19T17:45:28.785Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55654,9 +55654,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 89,
-      "reason": "Tix 75% + $ 89% on fav",
+      "reason": "Tix 74% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:21.938Z"
     },
     {
@@ -55678,9 +55678,9 @@
       "market": "ml",
       "line": 156,
       "price": 156,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 89,
-      "reason": "Tix 75% + $ 89% on fav",
+      "reason": "Tix 74% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:21.939Z"
     },
     {
@@ -55702,9 +55702,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 17,
-      "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "tixFav": 19,
+      "monFav": 27,
+      "reason": "Tix 19% + $ 27% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.922Z"
     },
     {
@@ -55726,9 +55726,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 17,
-      "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "tixFav": 19,
+      "monFav": 27,
+      "reason": "Tix 19% + $ 27% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.925Z"
     },
     {
@@ -56829,8 +56829,8 @@
       "line": 6,
       "price": 100,
       "tixFav": 72,
-      "monFav": 82,
-      "reason": "Tix 72% + $ 82% on fav",
+      "monFav": 79,
+      "reason": "Tix 72% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.928Z"
     },
     {
@@ -56853,8 +56853,8 @@
       "line": 192,
       "price": 192,
       "tixFav": 72,
-      "monFav": 82,
-      "reason": "Tix 72% + $ 82% on fav",
+      "monFav": 79,
+      "reason": "Tix 72% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-19T16:01:51.930Z"
     },
     {
@@ -57289,6 +57289,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_688_1797702324769_73530_message_popup",
+      "capturedAt": "2026-12-19T17:45:24.805Z",
+      "alertTime": "12:45:24 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "688",
+      "market": "Game Moneyline",
+      "matchup": "Sam Houston St. @ Utah",
+      "away": "Sam Houston St.",
+      "home": "Utah",
+      "startText": "Dec 19, 2026, 4:00 PM PT",
+      "selection": "Utah -237",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "-220",
+          "to": "-240"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-216",
+          "to": "-245"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-221",
+          "to": "-251"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%",
+      "coreId": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%"
+    },
+    {
+      "toastId": "sharp_play_live_660_688_1797702322730_87381_message_popup",
+      "capturedAt": "2026-12-19T17:45:22.780Z",
+      "alertTime": "12:45:22 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "688",
+      "market": "Game Spread",
+      "matchup": "Sam Houston St. @ Utah",
+      "away": "Sam Houston St.",
+      "home": "Utah",
+      "startText": "Dec 19, 2026, 4:00 PM PT",
+      "selection": "Utah -5",
+      "avgMove": "2.84%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5 -109",
+          "to": "-6 -104"
+        },
+        {
+          "name": "BetWar",
+          "from": "-5 -109",
+          "to": "-6 +100"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4.5 -123",
+          "to": "-4.5 -138"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|688|game spread|utah -5|sam houston st. @ utah|2.84%",
+      "coreId": "ncaam|688|game spread|utah -5|sam houston st. @ utah|2.84%"
+    },
     {
       "toastId": "sharp_play_live_660_673_1797702138701_56455_message_popup",
       "capturedAt": "2026-12-19T17:42:18.750Z",
@@ -60409,80 +60483,6 @@
       "source": "toast",
       "id": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%",
       "coreId": "ncaam|759|game spread|north dakota state +13.5|north dakota state @ illinois state|2.41%"
-    },
-    {
-      "toastId": "sharp_play_live_660_751_1797171269315_28160_message_popup",
-      "capturedAt": "2026-12-13T14:14:29.340Z",
-      "alertTime": "9:15:06 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "751",
-      "market": "Game Spread",
-      "matchup": "LSU @ Houston",
-      "away": "LSU",
-      "home": "Houston",
-      "startText": "Dec 13, 2026, 12:30 PM PT",
-      "selection": "LSU +10.5",
-      "avgMove": "2.86%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -107",
-          "to": "+10 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+10.5 -109",
-          "to": "+10 -113"
-        },
-        {
-          "name": "PlayCR",
-          "from": "+11 -110",
-          "to": "+10.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|751|game spread|lsu +10.5|lsu @ houston|2.86%",
-      "coreId": "ncaam|751|game spread|lsu +10.5|lsu @ houston|2.86%"
-    },
-    {
-      "toastId": "sharp_play_live_660_763_1797171226206_45851_message_popup",
-      "capturedAt": "2026-12-13T14:13:46.233Z",
-      "alertTime": "9:14:23 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "763",
-      "market": "Game Spread",
-      "matchup": "Western Illinois @ Iowa",
-      "away": "Western Illinois",
-      "home": "Iowa",
-      "startText": "Dec 13, 2026, 3:00 PM PT",
-      "selection": "Western Illinois +33.5",
-      "avgMove": "2.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+33 -102",
-          "to": "+33 -115"
-        },
-        {
-          "name": "WPH",
-          "from": "+33.5 -110",
-          "to": "+33 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+33 -104",
-          "to": "+33 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%",
-      "coreId": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%"
     }
   ]
 }
