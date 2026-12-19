@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:53:27.128Z",
+  "updatedAt": "2026-12-19T17:54:03.597Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57290,6 +57290,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_607_1797702840182_64340_message_popup",
+      "capturedAt": "2026-12-19T17:54:00.228Z",
+      "alertTime": "12:53:59 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "607",
+      "market": "Game Spread",
+      "matchup": "Monmouth @ Pennsylvania",
+      "away": "Monmouth",
+      "home": "Pennsylvania",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "Monmouth +7.5",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "South Point",
+          "from": "+8 -110",
+          "to": "+7.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+8 -119",
+          "to": "+8 -130"
+        },
+        {
+          "name": "WPH",
+          "from": "+7.5 -110",
+          "to": "+7 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%",
+      "coreId": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%"
+    },
+    {
       "toastId": "sharp_play_live_660_616_1797702803756_19385_message_popup",
       "capturedAt": "2026-12-19T17:53:23.810Z",
       "alertTime": "12:53:23 PM",
@@ -60446,43 +60483,6 @@
       "source": "toast",
       "id": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%",
       "coreId": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_762_1797172080333_79894_message_popup",
-      "capturedAt": "2026-12-13T14:28:00.364Z",
-      "alertTime": "9:28:37 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "762",
-      "market": "Game Moneyline",
-      "matchup": "Pepperdine @ Sacramento State",
-      "away": "Pepperdine",
-      "home": "Sacramento State",
-      "startText": "Dec 13, 2026, 2:00 PM PT",
-      "selection": "Sacramento State +135",
-      "avgMove": "3.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+150",
-          "to": "+130"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+148",
-          "to": "+132"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+146",
-          "to": "+129"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|762|game moneyline|sacramento state +135|pepperdine @ sacramento state|3.01%",
-      "coreId": "ncaam|762|game moneyline|sacramento state +135|pepperdine @ sacramento state|3.01%"
     }
   ]
 }
