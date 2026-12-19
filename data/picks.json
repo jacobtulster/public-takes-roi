@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:32:31.339Z",
+  "updatedAt": "2026-12-19T14:37:58.157Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_565_1797691074302_60211_message_popup",
+      "capturedAt": "2026-12-19T14:37:54.341Z",
+      "alertTime": "9:37:52 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "565",
+      "market": "Game Total",
+      "matchup": "Chicago @ Dallas",
+      "away": "Chicago",
+      "home": "Dallas",
+      "startText": "Dec 19, 2026, 5:10 PM PT",
+      "selection": "Under 228.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "229",
+          "to": "227"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "228.5",
+          "to": "227.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "229",
+          "to": "228"
+        },
+        {
+          "name": "BetMGM",
+          "from": "228.5",
+          "to": "227.5"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts",
+      "coreId": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_621_1797690748165_84863_message_popup",
       "capturedAt": "2026-12-19T14:32:28.201Z",
       "alertTime": "9:32:27 AM",
@@ -58973,43 +59015,6 @@
       "source": "toast",
       "id": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.06%",
       "coreId": "ncaam|732|game spread|nevada -13.5|sam houston st. @ nevada|3.06%"
-    },
-    {
-      "toastId": "sharp_play_live_660_731_1797119560152_696_message_popup",
-      "capturedAt": "2026-12-12T23:52:40.182Z",
-      "alertTime": "6:53:15 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "731",
-      "market": "Game Spread",
-      "matchup": "Sam Houston St. @ Nevada",
-      "away": "Sam Houston St.",
-      "home": "Nevada",
-      "startText": "Dec 12, 2026, 7:00 PM PT",
-      "selection": "Sam Houston St. +15",
-      "avgMove": "3.28%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+15 -118",
-          "to": "+14 -110"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+15 -118",
-          "to": "+14 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+14.5 -108",
-          "to": "+14 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%",
-      "coreId": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%"
     }
   ]
 }
