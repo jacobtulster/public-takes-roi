@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:28:11.409Z",
+  "updatedAt": "2026-12-19T16:31:54.776Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55736,9 +55736,9 @@
       "market": "spread",
       "line": 12.5,
       "price": -105,
-      "tixFav": 72,
-      "monFav": 98,
-      "reason": "Tix 72% + $ 98% on fav",
+      "tixFav": 99,
+      "monFav": 96,
+      "reason": "Tix 99% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:16:07.933Z"
     },
     {
@@ -55760,9 +55760,9 @@
       "market": "ml",
       "line": 609,
       "price": 609,
-      "tixFav": 72,
-      "monFav": 98,
-      "reason": "Tix 72% + $ 98% on fav",
+      "tixFav": 99,
+      "monFav": 96,
+      "reason": "Tix 99% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:16:07.934Z"
     },
     {
@@ -55784,9 +55784,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -112,
-      "tixFav": 73,
+      "tixFav": 71,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 71% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:53.983Z"
     },
     {
@@ -55808,9 +55808,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 73,
+      "tixFav": 71,
       "monFav": 91,
-      "reason": "Tix 73% + $ 91% on fav",
+      "reason": "Tix 71% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:53.985Z"
     },
     {
@@ -55880,9 +55880,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -111,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 91% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T15:04:05.949Z"
     },
     {
@@ -55904,9 +55904,9 @@
       "market": "ml",
       "line": 193,
       "price": 193,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 91% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T15:04:05.950Z"
     },
     {
@@ -56068,9 +56068,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 20,
-      "monFav": 27,
-      "reason": "Tix 20% + $ 27% on fav (<50)",
+      "tixFav": 19,
+      "monFav": 26,
+      "reason": "Tix 19% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
     },
     {
@@ -56092,9 +56092,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 20,
-      "monFav": 27,
-      "reason": "Tix 20% + $ 27% on fav (<50)",
+      "tixFav": 19,
+      "monFav": 26,
+      "reason": "Tix 19% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
     },
     {
@@ -56997,9 +56997,10 @@
       "market": "spread",
       "line": -2.5,
       "price": -110,
-      "tixFav": 47,
+      "tixFav": 40,
       "monFav": 36,
-      "reason": "Tix 47% + $ 36% on fav (<50)"
+      "reason": "Tix 40% + $ 36% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T16:30:27.936Z"
     },
     {
       "pickKey": "m|605|seton_hall_at_georgetown|FAV|home|ml",
@@ -57020,9 +57021,56 @@
       "market": "ml",
       "line": -147,
       "price": -147,
-      "tixFav": 47,
+      "tixFav": 40,
       "monFav": 36,
-      "reason": "Tix 47% + $ 36% on fav (<50)"
+      "reason": "Tix 40% + $ 36% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T16:30:27.938Z"
+    },
+    {
+      "pickKey": "m|603|kansas_at_ohio_state|DOG|home|spread",
+      "matchupId": "603|kansas_at_ohio_state|DOG|home|spread",
+      "loggedAt": "2026-12-19T16:30:27.931Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Kansas",
+      "home": "Ohio State",
+      "kick": "12:00",
+      "startAt": "2026-12-19T17:00:00.000Z",
+      "gameNumber": 603,
+      "takeRole": "DOG",
+      "takeTeam": "Ohio State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6.5,
+      "price": -113,
+      "tixFav": 95,
+      "monFav": 73,
+      "reason": "Tix 95% + $ 73% on fav"
+    },
+    {
+      "pickKey": "m|603|kansas_at_ohio_state|DOG|home|ml",
+      "matchupId": "603|kansas_at_ohio_state|DOG|home|ml",
+      "loggedAt": "2026-12-19T16:30:27.932Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Kansas",
+      "home": "Ohio State",
+      "kick": "12:00",
+      "startAt": "2026-12-19T17:00:00.000Z",
+      "gameNumber": 603,
+      "takeRole": "DOG",
+      "takeTeam": "Ohio State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 223,
+      "price": 223,
+      "tixFav": 95,
+      "monFav": 73,
+      "reason": "Tix 95% + $ 73% on fav"
     }
   ],
   "sharpPlays": [
