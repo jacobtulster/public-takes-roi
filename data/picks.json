@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:36:35.007Z",
+  "updatedAt": "2026-12-19T15:38:13.368Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56303,7 +56303,7 @@
       "takeRole": "DOG",
       "takeTeam": "DePaul",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 11.5,
@@ -56327,7 +56327,7 @@
       "takeRole": "DOG",
       "takeTeam": "DePaul",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 506,
@@ -56523,9 +56523,9 @@
       "market": "spread",
       "line": 7,
       "price": -113,
-      "tixFav": 91,
-      "monFav": 89,
-      "reason": "Tix 91% + $ 89% on fav",
+      "tixFav": 92,
+      "monFav": 91,
+      "reason": "Tix 92% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:15.960Z"
     },
     {
@@ -56547,9 +56547,9 @@
       "market": "ml",
       "line": 242,
       "price": 242,
-      "tixFav": 91,
-      "monFav": 89,
-      "reason": "Tix 91% + $ 89% on fav",
+      "tixFav": 92,
+      "monFav": 91,
+      "reason": "Tix 92% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:15.962Z"
     },
     {
@@ -56664,9 +56664,10 @@
       "market": "spread",
       "line": -1,
       "price": -109,
-      "tixFav": 38,
-      "monFav": 10,
-      "reason": "Tix 38% + $ 10% on fav (<50)"
+      "tixFav": 40,
+      "monFav": 4,
+      "reason": "Tix 40% + $ 4% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T15:37:01.961Z"
     },
     {
       "pickKey": "m|621|wright_state_at_temple|FAV|home|ml",
@@ -56687,9 +56688,10 @@
       "market": "ml",
       "line": -114,
       "price": -114,
-      "tixFav": 38,
-      "monFav": 10,
-      "reason": "Tix 38% + $ 10% on fav (<50)"
+      "tixFav": 40,
+      "monFav": 4,
+      "reason": "Tix 40% + $ 4% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T15:37:01.962Z"
     },
     {
       "pickKey": "m|561|portland_at_charlotte|DOG|home|spread",
@@ -56787,6 +56789,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_611_1797694690082_51267_message_popup",
+      "capturedAt": "2026-12-19T15:38:10.127Z",
+      "alertTime": "10:38:09 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "611",
+      "market": "Game Spread",
+      "matchup": "Tennessee Tech @ The Citadel",
+      "away": "Tennessee Tech",
+      "home": "The Citadel",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "Tennessee Tech -14",
+      "avgMove": "2.84%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14 -117",
+          "to": "-15 -109"
+        },
+        {
+          "name": "Bet105",
+          "from": "-14 -117",
+          "to": "-15 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-14 -119",
+          "to": "-14.5 -121"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%",
+      "coreId": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%"
+    },
     {
       "toastId": "sharp_play_live_660_609_1797691768557_25689_message_popup",
       "capturedAt": "2026-12-19T14:49:28.600Z",
@@ -60049,73 +60088,6 @@
       "source": "toast",
       "id": "ncaam|727|game spread|southern utah +13.5|southern utah @ san jose state|1 pt",
       "coreId": "ncaam|727|game spread|southern utah +13.5|southern utah @ san jose state|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_724_1797123837423_25411_message_popup",
-      "capturedAt": "2026-12-13T01:03:57.477Z",
-      "alertTime": "8:04:32 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "724",
-      "market": "Game Spread",
-      "matchup": "Southern Illinois @ Little Rock",
-      "away": "Southern Illinois",
-      "home": "Little Rock",
-      "startText": "Dec 12, 2026, 5:00 PM PT",
-      "selection": "Little Rock +3.5",
-      "avgMove": "3.36%",
-      "booksHeading": "9 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3.5 -109",
-          "to": "+2.5 -108"
-        },
-        {
-          "name": "ISI Sports",
-          "from": "+4 -115",
-          "to": "+3.5 -120"
-        },
-        {
-          "name": "Fanduel",
-          "from": "+3.5 -118",
-          "to": "+2.5 -114"
-        },
-        {
-          "name": "Fanatics",
-          "from": "+2.5 -115",
-          "to": "+2.5 -125"
-        },
-        {
-          "name": "HardRock",
-          "from": "+2.5 -105",
-          "to": "+2.5 -120"
-        },
-        {
-          "name": "BallyBet",
-          "from": "+3.5 -110",
-          "to": "+2.5 -127"
-        },
-        {
-          "name": "Polymarket",
-          "from": "+3.5 -122",
-          "to": "+3.5 -133"
-        },
-        {
-          "name": "JConsensusUS",
-          "from": "+2.5 -115",
-          "to": "+2.5 -125"
-        },
-        {
-          "name": "Boomers",
-          "from": "+3.5 -115",
-          "to": "+2.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|724|game spread|little rock +3.5|southern illinois @ little rock|3.36%",
-      "coreId": "ncaam|724|game spread|little rock +3.5|southern illinois @ little rock|3.36%"
     }
   ]
 }
