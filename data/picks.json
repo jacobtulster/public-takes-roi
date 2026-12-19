@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:40:54.789Z",
+  "updatedAt": "2026-12-19T17:42:21.685Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57290,6 +57290,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_673_1797702138701_56455_message_popup",
+      "capturedAt": "2026-12-19T17:42:18.750Z",
+      "alertTime": "12:42:18 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "673",
+      "market": "Game Moneyline",
+      "matchup": "Wofford @ Samford",
+      "away": "Wofford",
+      "home": "Samford",
+      "startText": "Dec 19, 2026, 2:00 PM PT",
+      "selection": "Wofford +160",
+      "avgMove": "2.88%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+160",
+          "to": "+141"
+        },
+        {
+          "name": "BetWar",
+          "from": "+160",
+          "to": "+141"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+157",
+          "to": "+139"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%",
+      "coreId": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%"
+    },
+    {
+      "toastId": "sharp_play_live_660_673_1797702138498_44945_message_popup",
+      "capturedAt": "2026-12-19T17:42:18.563Z",
+      "alertTime": "12:42:18 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "673",
+      "market": "Game Spread",
+      "matchup": "Wofford @ Samford",
+      "away": "Wofford",
+      "home": "Samford",
+      "startText": "Dec 19, 2026, 2:00 PM PT",
+      "selection": "Wofford +4",
+      "avgMove": "3.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+4 +101",
+          "to": "+4 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "+4 +100",
+          "to": "+4 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+4 -101",
+          "to": "+4 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%",
+      "coreId": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%"
+    },
+    {
       "toastId": "sharp_play_live_660_692_1797701893255_17000_message_popup",
       "capturedAt": "2026-12-19T17:38:13.295Z",
       "alertTime": "12:38:13 PM",
@@ -60409,80 +60483,6 @@
       "source": "toast",
       "id": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%",
       "coreId": "ncaam|763|game spread|western illinois +33.5|western illinois @ iowa|2.59%"
-    },
-    {
-      "toastId": "sharp_play_live_660_750_1797170569566_61748_message_popup",
-      "capturedAt": "2026-12-13T14:02:49.591Z",
-      "alertTime": "9:03:26 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "750",
-      "market": "Game Spread",
-      "matchup": "Abilene Christian @ Utah",
-      "away": "Abilene Christian",
-      "home": "Utah",
-      "startText": "Dec 13, 2026, 12:00 PM PT",
-      "selection": "Utah -12",
-      "avgMove": "2.89%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-12 -107",
-          "to": "-12.5 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "-12 -106",
-          "to": "-12.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-12 -109",
-          "to": "-12 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|750|game spread|utah -12|abilene christian @ utah|2.89%",
-      "coreId": "ncaam|750|game spread|utah -12|abilene christian @ utah|2.89%"
-    },
-    {
-      "toastId": "sharp_play_live_660_761_1797170519840_39613_message_popup",
-      "capturedAt": "2026-12-13T14:01:59.865Z",
-      "alertTime": "9:02:36 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "761",
-      "market": "Game Spread",
-      "matchup": "Pepperdine @ Sacramento State",
-      "away": "Pepperdine",
-      "home": "Sacramento State",
-      "startText": "Dec 13, 2026, 2:00 PM PT",
-      "selection": "Pepperdine -4",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4.5 -101",
-          "to": "-4.5 -115"
-        },
-        {
-          "name": "Caesars",
-          "from": "-4 -110",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4.5 -103",
-          "to": "-4.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|761|game spread|pepperdine -4|pepperdine @ sacramento state|2.75%",
-      "coreId": "ncaam|761|game spread|pepperdine -4|pepperdine @ sacramento state|2.75%"
     }
   ]
 }
