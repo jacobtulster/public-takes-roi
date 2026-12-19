@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:32:06.407Z",
+  "updatedAt": "2026-12-19T14:32:31.339Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_621_1797690748165_84863_message_popup",
+      "capturedAt": "2026-12-19T14:32:28.201Z",
+      "alertTime": "9:32:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "621",
+      "market": "Game Spread",
+      "matchup": "Wright State @ Temple",
+      "away": "Wright State",
+      "home": "Temple",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Wright State +2",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bovada",
+          "from": "+2 -115",
+          "to": "+1 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+2 -113",
+          "to": "+1 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1 +102",
+          "to": "+1 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%",
+      "coreId": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%"
+    },
+    {
       "toastId": "sharp_play_live_660_622_1797690722202_75199_message_popup",
       "capturedAt": "2026-12-19T14:32:02.237Z",
       "alertTime": "9:32:01 AM",
@@ -58973,48 +59010,6 @@
       "source": "toast",
       "id": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%",
       "coreId": "ncaam|731|game spread|sam houston st. +15|sam houston st. @ nevada|3.28%"
-    },
-    {
-      "toastId": "sharp_play_live_660_714_1797119394444_4719_message_popup",
-      "capturedAt": "2026-12-12T23:49:54.468Z",
-      "alertTime": "6:50:29 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "714",
-      "market": "Game Spread",
-      "matchup": "South Florida @ Dayton",
-      "away": "South Florida",
-      "home": "Dayton",
-      "startText": "Dec 12, 2026, 4:00 PM PT",
-      "selection": "Dayton -2.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-2.5",
-          "to": "-3"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-2.5",
-          "to": "-3.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5",
-          "to": "-3.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-2.5",
-          "to": "-3.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt",
-      "coreId": "ncaam|714|game spread|dayton -2.5|south florida @ dayton|1 pt"
     }
   ]
 }
