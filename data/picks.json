@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:02:12.810Z",
+  "updatedAt": "2026-12-19T17:03:53.287Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55654,9 +55654,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 97,
-      "reason": "Tix 76% + $ 97% on fav",
+      "reason": "Tix 75% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:21.938Z"
     },
     {
@@ -55678,9 +55678,9 @@
       "market": "ml",
       "line": 156,
       "price": 156,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 97,
-      "reason": "Tix 76% + $ 97% on fav",
+      "reason": "Tix 75% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:21.939Z"
     },
     {
@@ -55702,9 +55702,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 17,
+      "tixFav": 16,
       "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "reason": "Tix 16% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.922Z"
     },
     {
@@ -55726,9 +55726,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 17,
+      "tixFav": 16,
       "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "reason": "Tix 16% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.925Z"
     },
     {
@@ -56442,9 +56442,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 96,
-      "reason": "Tix 84% + $ 96% on fav",
+      "reason": "Tix 85% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:43.981Z"
     },
     {
@@ -56466,9 +56466,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 79,
-      "monFav": 88,
-      "reason": "Tix 79% + $ 88% on fav",
+      "tixFav": 78,
+      "monFav": 85,
+      "reason": "Tix 78% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:39.979Z"
     },
     {
@@ -56514,9 +56514,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 76,
-      "monFav": 82,
-      "reason": "Tix 76% + $ 82% on fav",
+      "tixFav": 75,
+      "monFav": 81,
+      "reason": "Tix 75% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:39.983Z"
     },
     {
@@ -56659,8 +56659,8 @@
       "line": 147,
       "price": 147,
       "tixFav": 91,
-      "monFav": 92,
-      "reason": "Tix 91% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -57188,6 +57188,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_619_1797699829752_26184_message_popup",
+      "capturedAt": "2026-12-19T17:03:49.793Z",
+      "alertTime": "12:03:49 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "619",
+      "market": "Game Spread",
+      "matchup": "Eastern Michigan @ Louisville",
+      "away": "Eastern Michigan",
+      "home": "Louisville",
+      "startText": "Dec 19, 2026, 10:30 AM PT",
+      "selection": "Eastern Michigan +23.5",
+      "avgMove": "2.23%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+23.5 -106",
+          "to": "+23.5 -117"
+        },
+        {
+          "name": "BetWar",
+          "from": "+23.5 -107",
+          "to": "+23.5 -117"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+23.5 -108",
+          "to": "+23.5 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%",
+      "coreId": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%"
+    },
     {
       "toastId": "sharp_play_live_660_618_1797698931652_60634_message_popup",
       "capturedAt": "2026-12-19T16:48:51.691Z",
@@ -60345,43 +60382,6 @@
       "source": "toast",
       "id": "ncaam|760|game spread|illinois state -13|north dakota state @ illinois state|2.36%",
       "coreId": "ncaam|760|game spread|illinois state -13|north dakota state @ illinois state|2.36%"
-    },
-    {
-      "toastId": "sharp_play_live_660_537_1797169044199_17910_message_popup",
-      "capturedAt": "2026-12-13T13:37:24.224Z",
-      "alertTime": "8:38:01 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "537",
-      "market": "Game Spread",
-      "matchup": "Boston @ Brooklyn",
-      "away": "Boston",
-      "home": "Brooklyn",
-      "startText": "Dec 13, 2026, 12:10 PM PT",
-      "selection": "Boston -7.5",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7.5 -112",
-          "to": "-8.5 -107"
-        },
-        {
-          "name": "BetWar",
-          "from": "-7.5 -112",
-          "to": "-8.5 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7.5 -116",
-          "to": "-8 -121"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|537|game spread|boston -7.5|boston @ brooklyn|2.53%",
-      "coreId": "nba|537|game spread|boston -7.5|boston @ brooklyn|2.53%"
     }
   ]
 }
