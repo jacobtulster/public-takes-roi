@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:28:21.386Z",
+  "updatedAt": "2026-12-19T14:30:30.735Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_680_1797690627431_38568_message_popup",
+      "capturedAt": "2026-12-19T14:30:27.468Z",
+      "alertTime": "9:30:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "680",
+      "market": "Game Moneyline",
+      "matchup": "Dayton @ Liberty",
+      "away": "Dayton",
+      "home": "Liberty",
+      "startText": "Dec 19, 2026, 3:00 PM PT",
+      "selection": "Liberty -115",
+      "avgMove": "2.87%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-102",
+          "to": "-115"
+        },
+        {
+          "name": "BetWar",
+          "from": "-102",
+          "to": "-115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-104",
+          "to": "-117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|680|game moneyline|liberty -115|dayton @ liberty|2.87%",
+      "coreId": "ncaam|680|game moneyline|liberty -115|dayton @ liberty|2.87%"
+    },
+    {
+      "toastId": "sharp_play_live_660_680_1797690627306_97685_message_popup",
+      "capturedAt": "2026-12-19T14:30:27.340Z",
+      "alertTime": "9:30:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "680",
+      "market": "Game Spread",
+      "matchup": "Dayton @ Liberty",
+      "away": "Dayton",
+      "home": "Liberty",
+      "startText": "Dec 19, 2026, 3:00 PM PT",
+      "selection": "Liberty +1.5",
+      "avgMove": "2.73%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -118",
+          "to": "-1 -109"
+        },
+        {
+          "name": "4caster",
+          "from": "+1.5 -110",
+          "to": "+1.5 -125"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1 -114",
+          "to": "+1 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|680|game spread|liberty +1.5|dayton @ liberty|2.73%",
+      "coreId": "ncaam|680|game spread|liberty +1.5|dayton @ liberty|2.73%"
+    },
+    {
       "toastId": "sharp_play_live_660_709_1797690498022_96694_message_popup",
       "capturedAt": "2026-12-19T14:28:18.067Z",
       "alertTime": "9:28:17 AM",
@@ -58941,80 +59015,6 @@
       "source": "toast",
       "id": "nba|519|game moneyline|new york +101|new york @ miami|2.24%",
       "coreId": "nba|519|game moneyline|new york +101|new york @ miami|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_519_1797119385394_4811_message_popup",
-      "capturedAt": "2026-12-12T23:49:45.419Z",
-      "alertTime": "6:50:20 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "519",
-      "market": "Game Spread",
-      "matchup": "New York @ Miami",
-      "away": "New York",
-      "home": "Miami",
-      "startText": "Dec 12, 2026, 5:40 PM PT",
-      "selection": "New York +2.5",
-      "avgMove": "2.65%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+2.5 -110",
-          "to": "+1.5 -104"
-        },
-        {
-          "name": "SweatAG",
-          "from": "+2.5 -110",
-          "to": "+1.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+2.5 -115",
-          "to": "+1.5 -109"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|519|game spread|new york +2.5|new york @ miami|2.65%",
-      "coreId": "nba|519|game spread|new york +2.5|new york @ miami|2.65%"
-    },
-    {
-      "toastId": "sharp_play_live_660_714_1797119367817_1520_message_popup",
-      "capturedAt": "2026-12-12T23:49:27.840Z",
-      "alertTime": "6:50:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "714",
-      "market": "Game Moneyline",
-      "matchup": "South Florida @ Dayton",
-      "away": "South Florida",
-      "home": "Dayton",
-      "startText": "Dec 12, 2026, 4:00 PM PT",
-      "selection": "Dayton -145",
-      "avgMove": "2.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-153",
-          "to": "-170"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-156",
-          "to": "-174"
-        },
-        {
-          "name": "DSS",
-          "from": "-130",
-          "to": "-145"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%",
-      "coreId": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%"
     }
   ]
 }
