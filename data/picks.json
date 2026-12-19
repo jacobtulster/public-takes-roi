@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:43:15.530Z",
+  "updatedAt": "2026-12-19T23:43:28.376Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58172,6 +58172,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_696_1797723801819_50156_message_popup",
+      "capturedAt": "2026-12-19T23:43:21.855Z",
+      "alertTime": "6:43:22 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "696",
+      "market": "Game Spread",
+      "matchup": "Villanova @ Creighton",
+      "away": "Villanova",
+      "home": "Creighton",
+      "startText": "Dec 19, 2026, 5:00 PM PT",
+      "selection": "Creighton -5.5",
+      "avgMove": "2.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "South Point",
+          "from": "-5 -110",
+          "to": "-5.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-5.5 -109",
+          "to": "-6 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5.5 -113",
+          "to": "-5.5 -127"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%",
+      "coreId": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%"
+    },
+    {
       "toastId": "sharp_play_live_660_700_1797723619750_72791_message_popup",
       "capturedAt": "2026-12-19T23:40:19.786Z",
       "alertTime": "6:40:20 PM",
@@ -61208,43 +61245,6 @@
       "source": "toast",
       "id": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%",
       "coreId": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_748_1797186042594_1610_message_popup",
-      "capturedAt": "2026-12-13T18:20:42.623Z",
-      "alertTime": "1:21:19 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "748",
-      "market": "Game Moneyline",
-      "matchup": "Monmouth @ Robert Morris",
-      "away": "Monmouth",
-      "home": "Robert Morris",
-      "startText": "Dec 13, 2026, 11:00 AM PT",
-      "selection": "Robert Morris -110",
-      "avgMove": "2.19%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-100",
-          "to": "-110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-102",
-          "to": "-112"
-        },
-        {
-          "name": "Boomers",
-          "from": "+100",
-          "to": "-110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|748|game moneyline|robert morris -110|monmouth @ robert morris|2.19%",
-      "coreId": "ncaam|748|game moneyline|robert morris -110|monmouth @ robert morris|2.19%"
     }
   ]
 }
