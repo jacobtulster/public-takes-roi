@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:43:37.327Z",
+  "updatedAt": "2026-12-19T15:45:08.862Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56068,9 +56068,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 86,
-      "monFav": 89,
-      "reason": "Tix 86% + $ 89% on fav",
+      "tixFav": 14,
+      "monFav": 11,
+      "reason": "Tix 14% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
     },
     {
@@ -56092,9 +56092,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 86,
-      "monFav": 89,
-      "reason": "Tix 86% + $ 89% on fav",
+      "tixFav": 14,
+      "monFav": 11,
+      "reason": "Tix 14% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
     },
     {
@@ -56790,6 +56790,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_691_1797695105218_88957_message_popup",
+      "capturedAt": "2026-12-19T15:45:05.268Z",
+      "alertTime": "10:45:04 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "691",
+      "market": "Game Spread",
+      "matchup": "Washington State @ Seattle",
+      "away": "Washington State",
+      "home": "Seattle",
+      "startText": "Dec 19, 2026, 4:30 PM PT",
+      "selection": "Washington State +5",
+      "avgMove": "2.74%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5 -106",
+          "to": "+4.5 -110"
+        },
+        {
+          "name": "BetSTS",
+          "from": "+5 -110",
+          "to": "+4.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5 -108",
+          "to": "+4.5 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|691|game spread|washington state +5|washington state @ seattle|2.74%",
+      "coreId": "ncaam|691|game spread|washington state +5|washington state @ seattle|2.74%"
+    },
+    {
+      "toastId": "sharp_play_live_660_691_1797695104965_92159_message_popup",
+      "capturedAt": "2026-12-19T15:45:05.023Z",
+      "alertTime": "10:45:04 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "691",
+      "market": "Game Moneyline",
+      "matchup": "Washington State @ Seattle",
+      "away": "Washington State",
+      "home": "Seattle",
+      "startText": "Dec 19, 2026, 4:30 PM PT",
+      "selection": "Washington State +181",
+      "avgMove": "2.27%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+181",
+          "to": "+164"
+        },
+        {
+          "name": "BetWar",
+          "from": "+181",
+          "to": "+164"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+178",
+          "to": "+161"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%",
+      "coreId": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%"
+    },
     {
       "toastId": "sharp_play_live_660_663_1797695014051_71414_message_popup",
       "capturedAt": "2026-12-19T15:43:34.097Z",
@@ -59950,140 +60024,6 @@
       "source": "toast",
       "id": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%",
       "coreId": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%"
-    },
-    {
-      "toastId": "sharp_play_live_660_730_1797126548557_21826_message_popup",
-      "capturedAt": "2026-12-13T01:49:08.608Z",
-      "alertTime": "8:49:43 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "730",
-      "market": "Game Spread",
-      "matchup": "Central Arkansas @ Colorado",
-      "away": "Central Arkansas",
-      "home": "Colorado",
-      "startText": "Dec 12, 2026, 6:00 PM PT",
-      "selection": "Colorado -12.5",
-      "avgMove": "2.68%",
-      "booksHeading": "15 sportsbooks moved",
-      "books": [
-        {
-          "name": "Skybook",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "BetPhoenix",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "Buckeye",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-12.5 -101",
-          "to": "-12.5 -111"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-12 -110",
-          "to": "-13 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-12 -110",
-          "to": "-13 -110"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-12 -106",
-          "to": "-13 -106"
-        },
-        {
-          "name": "Novig",
-          "from": "-11.5 +100",
-          "to": "-12.5 +106"
-        },
-        {
-          "name": "NoLimit",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "Bet365",
-          "from": "-11.5 -104",
-          "to": "-12.5 -104"
-        },
-        {
-          "name": "Bone",
-          "from": "-11.5 -117",
-          "to": "-11.5 -127"
-        },
-        {
-          "name": "BPho",
-          "from": "-12 -110",
-          "to": "-12.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|730|game spread|colorado -12.5|central arkansas @ colorado|2.68%",
-      "coreId": "ncaam|730|game spread|colorado -12.5|central arkansas @ colorado|2.68%"
-    },
-    {
-      "toastId": "sharp_play_live_660_539_1797126238565_67000_message_popup",
-      "capturedAt": "2026-12-13T01:43:58.612Z",
-      "alertTime": "8:44:34 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "539",
-      "market": "Game Spread",
-      "matchup": "Toronto @ Oklahoma City",
-      "away": "Toronto",
-      "home": "Oklahoma City",
-      "startText": "Dec 13, 2026, 12:40 PM PT",
-      "selection": "Toronto +4.5",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4.5 -107",
-          "to": "+4 -109"
-        },
-        {
-          "name": "Bet105",
-          "from": "+4.5 -107",
-          "to": "+4 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4.5 -111",
-          "to": "+4 -113"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|539|game spread|toronto +4.5|toronto @ oklahoma city|2.35%",
-      "coreId": "nba|539|game spread|toronto +4.5|toronto @ oklahoma city|2.35%"
     }
   ]
 }
