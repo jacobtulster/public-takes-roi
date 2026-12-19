@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:09:57.496Z",
+  "updatedAt": "2026-12-19T16:11:07.224Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56762,9 +56762,10 @@
       "market": "spread",
       "line": 14,
       "price": 100,
-      "tixFav": 96,
+      "tixFav": 94,
       "monFav": 72,
-      "reason": "Tix 96% + $ 72% on fav"
+      "reason": "Tix 94% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-19T16:10:27.951Z"
     },
     {
       "pickKey": "m|611|tennessee_tech_at_the_citadel|DOG|home|ml",
@@ -56785,9 +56786,10 @@
       "market": "ml",
       "line": 703,
       "price": 703,
-      "tixFav": 96,
+      "tixFav": 94,
       "monFav": 72,
-      "reason": "Tix 96% + $ 72% on fav"
+      "reason": "Tix 94% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-19T16:10:27.953Z"
     },
     {
       "pickKey": "m|565|chicago_at_dallas|DOG|away|spread",
@@ -56954,6 +56956,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_617_1797696663424_17138_message_popup",
+      "capturedAt": "2026-12-19T16:11:03.462Z",
+      "alertTime": "11:11:03 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "617",
+      "market": "Game Spread",
+      "matchup": "South Carolina @ Maryland",
+      "away": "South Carolina",
+      "home": "Maryland",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "South Carolina +5",
+      "avgMove": "2.4%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5 -110",
+          "to": "+4.5 -111"
+        },
+        {
+          "name": "BetWar",
+          "from": "+5 -110",
+          "to": "+4.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5 -112",
+          "to": "+4.5 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|617|game spread|south carolina +5|south carolina @ maryland|2.4%",
+      "coreId": "ncaam|617|game spread|south carolina +5|south carolina @ maryland|2.4%"
+    },
     {
       "toastId": "sharp_play_live_660_691_1797695105218_88957_message_popup",
       "capturedAt": "2026-12-19T15:45:05.268Z",
@@ -60146,48 +60185,6 @@
       "source": "toast",
       "id": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%",
       "coreId": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_729_1797127274721_709_message_popup",
-      "capturedAt": "2026-12-13T02:01:14.756Z",
-      "alertTime": "9:01:48 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "729",
-      "market": "Game Spread",
-      "matchup": "Central Arkansas @ Colorado",
-      "away": "Central Arkansas",
-      "home": "Colorado",
-      "startText": "Dec 12, 2026, 6:00 PM PT",
-      "selection": "Central Arkansas +12",
-      "avgMove": "3.17%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+12 -108",
-          "to": "+12 -120"
-        },
-        {
-          "name": "Caesars",
-          "from": "+13.5 -110",
-          "to": "+12.5 -120"
-        },
-        {
-          "name": "HardRock",
-          "from": "+14.5 -155",
-          "to": "+12.5 -115"
-        },
-        {
-          "name": "STN Sports",
-          "from": "+13.5 -122",
-          "to": "+12.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%",
-      "coreId": "ncaam|729|game spread|central arkansas +12|central arkansas @ colorado|3.17%"
     }
   ]
 }
