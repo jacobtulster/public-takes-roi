@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:53:06.762Z",
+  "updatedAt": "2026-12-19T17:53:27.128Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57290,6 +57290,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_616_1797702803756_19385_message_popup",
+      "capturedAt": "2026-12-19T17:53:23.810Z",
+      "alertTime": "12:53:23 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "616",
+      "market": "Game Spread",
+      "matchup": "Rhode Island SC @ Northeastern",
+      "away": "Rhode Island SC",
+      "home": "Northeastern",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "Northeastern +3",
+      "avgMove": "2.94%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+3 -112",
+          "to": "+2 -105"
+        },
+        {
+          "name": "BetWar",
+          "from": "+3 -112",
+          "to": "+2 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+3 -114",
+          "to": "+2 -107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%",
+      "coreId": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%"
+    },
+    {
+      "toastId": "sharp_play_live_660_616_1797702802300_94764_message_popup",
+      "capturedAt": "2026-12-19T17:53:22.360Z",
+      "alertTime": "12:53:22 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "616",
+      "market": "Game Moneyline",
+      "matchup": "Rhode Island SC @ Northeastern",
+      "away": "Rhode Island SC",
+      "home": "Northeastern",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "Northeastern +112",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+124",
+          "to": "+112"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+124",
+          "to": "+112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+122",
+          "to": "+110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|616|game moneyline|northeastern +112|rhode island sc @ northeastern|2.43%",
+      "coreId": "ncaam|616|game moneyline|northeastern +112|rhode island sc @ northeastern|2.43%"
+    },
+    {
       "toastId": "sharp_play_live_660_685_1797702462412_67854_message_popup",
       "capturedAt": "2026-12-19T17:47:42.451Z",
       "alertTime": "12:47:42 PM",
@@ -60409,80 +60483,6 @@
       "source": "toast",
       "id": "ncaam|762|game moneyline|sacramento state +135|pepperdine @ sacramento state|3.01%",
       "coreId": "ncaam|762|game moneyline|sacramento state +135|pepperdine @ sacramento state|3.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_762_1797172079568_21176_message_popup",
-      "capturedAt": "2026-12-13T14:27:59.596Z",
-      "alertTime": "9:28:36 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "762",
-      "market": "Game Spread",
-      "matchup": "Pepperdine @ Sacramento State",
-      "away": "Pepperdine",
-      "home": "Sacramento State",
-      "startText": "Dec 13, 2026, 2:00 PM PT",
-      "selection": "Sacramento State +4.5",
-      "avgMove": "3.15%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4.5 -113",
-          "to": "+3.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "+4.5 -110",
-          "to": "+4 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4.5 -115",
-          "to": "+3.5 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|762|game spread|sacramento state +4.5|pepperdine @ sacramento state|3.15%",
-      "coreId": "ncaam|762|game spread|sacramento state +4.5|pepperdine @ sacramento state|3.15%"
-    },
-    {
-      "toastId": "sharp_play_live_660_743_1797171502785_84937_message_popup",
-      "capturedAt": "2026-12-13T14:18:22.812Z",
-      "alertTime": "9:18:59 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "743",
-      "market": "Game Spread",
-      "matchup": "East Carolina @ Appalachian State",
-      "away": "East Carolina",
-      "home": "Appalachian State",
-      "startText": "Dec 13, 2026, 10:00 AM PT",
-      "selection": "East Carolina +5.5",
-      "avgMove": "2.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5.5 -115",
-          "to": "+4.5 -108"
-        },
-        {
-          "name": "4caster",
-          "from": "+5.5 -105",
-          "to": "+5.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+5.5 -117",
-          "to": "+4.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%",
-      "coreId": "ncaam|743|game spread|east carolina +5.5|east carolina @ appalachian state|2.55%"
     }
   ]
 }
