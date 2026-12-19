@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:45:08.862Z",
+  "updatedAt": "2026-12-19T15:47:43.067Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55688,9 +55688,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 9,
+      "tixFav": 8,
       "monFav": 20,
-      "reason": "Tix 9% + $ 20% on fav (<50)",
+      "reason": "Tix 8% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.922Z"
     },
     {
@@ -55712,9 +55712,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 9,
+      "tixFav": 8,
       "monFav": 20,
-      "reason": "Tix 9% + $ 20% on fav (<50)",
+      "reason": "Tix 8% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.925Z"
     },
     {
@@ -56428,9 +56428,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 99,
-      "reason": "Tix 90% + $ 99% on fav",
+      "reason": "Tix 89% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:43.981Z"
     },
     {
@@ -56452,9 +56452,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 92,
-      "reason": "Tix 84% + $ 92% on fav",
+      "reason": "Tix 85% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:39.979Z"
     },
     {
@@ -56476,9 +56476,9 @@
       "market": "ml",
       "line": 128,
       "price": 128,
-      "tixFav": 83,
+      "tixFav": 82,
       "monFav": 94,
-      "reason": "Tix 83% + $ 94% on fav",
+      "reason": "Tix 82% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-19T14:59:45.987Z"
     },
     {
@@ -56787,6 +56787,52 @@
       "tixFav": 96,
       "monFav": 72,
       "reason": "Tix 96% + $ 72% on fav"
+    },
+    {
+      "pickKey": "m|565|chicago_at_dallas|DOG|away|spread",
+      "matchupId": "565|chicago_at_dallas|DOG|away|spread",
+      "loggedAt": "2026-12-19T15:46:25.933Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 19th",
+      "away": "Chicago",
+      "home": "Dallas",
+      "kick": "20:10",
+      "startAt": "2026-12-20T01:10:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6,
+      "price": 100,
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav"
+    },
+    {
+      "pickKey": "m|565|chicago_at_dallas|DOG|away|ml",
+      "matchupId": "565|chicago_at_dallas|DOG|away|ml",
+      "loggedAt": "2026-12-19T15:46:25.935Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 19th",
+      "away": "Chicago",
+      "home": "Dallas",
+      "kick": "20:10",
+      "startAt": "2026-12-20T01:10:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 192,
+      "price": 192,
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav"
     }
   ],
   "sharpPlays": [
