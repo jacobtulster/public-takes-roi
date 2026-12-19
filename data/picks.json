@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:18:30.858Z",
+  "updatedAt": "2026-12-19T18:20:33.434Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56036,9 +56036,9 @@
       "market": "spread",
       "line": 6,
       "price": -105,
-      "tixFav": 71,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 71% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-19T17:35:53.971Z"
     },
     {
@@ -56060,9 +56060,9 @@
       "market": "ml",
       "line": 212,
       "price": 212,
-      "tixFav": 71,
+      "tixFav": 75,
       "monFav": 75,
-      "reason": "Tix 71% + $ 75% on fav",
+      "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-19T17:35:53.972Z"
     },
     {
@@ -56180,9 +56180,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -108,
-      "tixFav": 80,
-      "monFav": 95,
-      "reason": "Tix 80% + $ 95% on fav",
+      "tixFav": 71,
+      "monFav": 89,
+      "reason": "Tix 71% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-19T14:49:01.957Z"
     },
     {
@@ -56204,9 +56204,9 @@
       "market": "ml",
       "line": 227,
       "price": 227,
-      "tixFav": 80,
-      "monFav": 95,
-      "reason": "Tix 80% + $ 95% on fav",
+      "tixFav": 71,
+      "monFav": 89,
+      "reason": "Tix 71% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-19T14:49:01.959Z"
     },
     {
@@ -56463,7 +56463,7 @@
       "takeRole": "DOG",
       "takeTeam": "Toronto",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 132,
@@ -56540,9 +56540,9 @@
       "market": "spread",
       "line": 7,
       "price": -113,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 97,
-      "reason": "Tix 80% + $ 97% on fav",
+      "reason": "Tix 81% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:15.960Z"
     },
     {
@@ -56564,9 +56564,9 @@
       "market": "ml",
       "line": 242,
       "price": 242,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 97,
-      "reason": "Tix 80% + $ 97% on fav",
+      "reason": "Tix 81% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:15.962Z"
     },
     {
@@ -57307,8 +57307,8 @@
       "line": 6,
       "price": -100,
       "tixFav": 83,
-      "monFav": 83,
-      "reason": "Tix 83% + $ 83% on fav",
+      "monFav": 86,
+      "reason": "Tix 83% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-19T18:12:13.969Z"
     },
     {
@@ -57331,8 +57331,8 @@
       "line": 230,
       "price": 230,
       "tixFav": 83,
-      "monFav": 83,
-      "reason": "Tix 83% + $ 83% on fav",
+      "monFav": 86,
+      "reason": "Tix 83% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-19T18:12:13.971Z"
     },
     {
@@ -57449,9 +57449,92 @@
       "tixFav": 40,
       "monFav": 16,
       "reason": "Tix 40% + $ 16% on fav (<50)"
+    },
+    {
+      "pickKey": "m|637|georgia_tech_at_butler|DOG|away|spread",
+      "matchupId": "637|georgia_tech_at_butler|DOG|away|spread",
+      "loggedAt": "2026-12-19T18:18:47.961Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Georgia Tech",
+      "home": "Butler",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 637,
+      "takeRole": "DOG",
+      "takeTeam": "Georgia Tech",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -105,
+      "tixFav": 89,
+      "monFav": 89,
+      "reason": "Tix 89% + $ 89% on fav"
+    },
+    {
+      "pickKey": "m|637|georgia_tech_at_butler|DOG|away|ml",
+      "matchupId": "637|georgia_tech_at_butler|DOG|away|ml",
+      "loggedAt": "2026-12-19T18:18:47.963Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Georgia Tech",
+      "home": "Butler",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 637,
+      "takeRole": "DOG",
+      "takeTeam": "Georgia Tech",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 297,
+      "price": 297,
+      "tixFav": 89,
+      "monFav": 89,
+      "reason": "Tix 89% + $ 89% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_652_1797704429694_4902_message_popup",
+      "capturedAt": "2026-12-19T18:20:29.736Z",
+      "alertTime": "1:20:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "652",
+      "market": "Game Spread",
+      "matchup": "West Virginia @ Wake Forest",
+      "away": "West Virginia",
+      "home": "Wake Forest",
+      "startText": "Dec 19, 2026, 12:30 PM PT",
+      "selection": "Wake Forest +7",
+      "avgMove": "2.39%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "+7 -110",
+          "to": "+6.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+7 -112",
+          "to": "+6 -105"
+        },
+        {
+          "name": "BetUS",
+          "from": "+7 -110",
+          "to": "+6.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|652|game spread|wake forest +7|west virginia @ wake forest|2.39%",
+      "coreId": "ncaam|652|game spread|wake forest +7|west virginia @ wake forest|2.39%"
+    },
     {
       "toastId": "sharp_play_live_660_610_1797703048164_68673_message_popup",
       "capturedAt": "2026-12-19T17:57:28.207Z",
@@ -60609,43 +60692,6 @@
       "source": "toast",
       "id": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%",
       "coreId": "ncaam|741|game spread|western carolina +27.5|western carolina @ virginia|2.76%"
-    },
-    {
-      "toastId": "sharp_play_live_660_211_1797175532213_64094_message_popup",
-      "capturedAt": "2026-12-13T15:25:32.243Z",
-      "alertTime": "10:26:09 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "211",
-      "market": "Game Spread",
-      "matchup": "Boise State @ Texas",
-      "away": "Boise State",
-      "home": "Texas",
-      "startText": "Dec 19, 2026, 12:30 PM PT",
-      "selection": "Boise State +20.5",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+20.5 -115",
-          "to": "+18.5 -106"
-        },
-        {
-          "name": "Bet105",
-          "from": "+20.5 -115",
-          "to": "+18.5 -106"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+20 -112",
-          "to": "+18.5 -108"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%",
-      "coreId": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%"
     }
   ]
 }
