@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:25:45.794Z",
+  "updatedAt": "2026-12-19T14:28:21.386Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55622,6 +55622,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_709_1797690498022_96694_message_popup",
+      "capturedAt": "2026-12-19T14:28:18.067Z",
+      "alertTime": "9:28:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "709",
+      "market": "Game Spread",
+      "matchup": "BYU @ San Diego State",
+      "away": "BYU",
+      "home": "San Diego State",
+      "startText": "Dec 19, 2026, 7:00 PM PT",
+      "selection": "BYU -5",
+      "avgMove": "2.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5.5 -106",
+          "to": "-5.5 -115"
+        },
+        {
+          "name": "WPH",
+          "from": "-5 -110",
+          "to": "-5.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5 -120",
+          "to": "-5 -131"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%",
+      "coreId": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%"
+    },
+    {
       "toastId": "sharp_play_live_660_683_1797690341729_51388_message_popup",
       "capturedAt": "2026-12-19T14:25:41.767Z",
       "alertTime": "9:25:41 AM",
@@ -58978,68 +59015,6 @@
       "source": "toast",
       "id": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%",
       "coreId": "ncaam|714|game moneyline|dayton -145|south florida @ dayton|2.59%"
-    },
-    {
-      "toastId": "sharp_play_live_660_730_1797119261743_12788_message_popup",
-      "capturedAt": "2026-12-12T23:47:41.769Z",
-      "alertTime": "6:48:17 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "730",
-      "market": "Game Spread",
-      "matchup": "Central Arkansas @ Colorado",
-      "away": "Central Arkansas",
-      "home": "Colorado",
-      "startText": "Dec 12, 2026, 6:00 PM PT",
-      "selection": "Colorado -11",
-      "avgMove": "2.72%",
-      "booksHeading": "8 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11 -103",
-          "to": "-11 -112"
-        },
-        {
-          "name": "Caesars",
-          "from": "-10.5 -110",
-          "to": "-11.5 -110"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-10.5 -115",
-          "to": "-11.5 -105"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-10.5 -105",
-          "to": "-11 -104"
-        },
-        {
-          "name": "LowVig",
-          "from": "-10.5 -111",
-          "to": "-11.5 -101"
-        },
-        {
-          "name": "VSO247",
-          "from": "-10.5 -115",
-          "to": "-11.5 -105"
-        },
-        {
-          "name": "IAS",
-          "from": "-10.5 -110",
-          "to": "-11.5 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-10.5 -105",
-          "to": "-11 -104"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%",
-      "coreId": "ncaam|730|game spread|colorado -11|central arkansas @ colorado|2.72%"
     }
   ]
 }
