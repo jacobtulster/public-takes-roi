@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:12:45.826Z",
+  "updatedAt": "2026-12-19T14:05:09.372Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -54981,8 +54981,8 @@
       "line": 9,
       "price": -106,
       "tixFav": 95,
-      "monFav": 95,
-      "reason": "Tix 95% + $ 95% on fav",
+      "monFav": 96,
+      "reason": "Tix 95% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.659Z"
     },
     {
@@ -55005,8 +55005,8 @@
       "line": 268,
       "price": 268,
       "tixFav": 95,
-      "monFav": 95,
-      "reason": "Tix 95% + $ 95% on fav",
+      "monFav": 96,
+      "reason": "Tix 95% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.661Z"
     },
     {
@@ -55216,9 +55216,10 @@
       "market": "spread",
       "line": -6.5,
       "price": -112,
-      "tixFav": 35,
-      "monFav": 15,
-      "reason": "Tix 35% + $ 15% on fav (<50)"
+      "tixFav": 39,
+      "monFav": 20,
+      "reason": "Tix 39% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T14:04:08.661Z"
     },
     {
       "pickKey": "m|239|illinois_at_north_carolina|FAV|home|ml",
@@ -55239,9 +55240,10 @@
       "market": "ml",
       "line": -249,
       "price": -249,
-      "tixFav": 35,
-      "monFav": 15,
-      "reason": "Tix 35% + $ 15% on fav (<50)"
+      "tixFav": 39,
+      "monFav": 20,
+      "reason": "Tix 39% + $ 20% on fav (<50)",
+      "leanUpdatedAt": "2026-12-19T14:04:08.665Z"
     },
     {
       "pickKey": "m|243|minnesota_at_central_florida|DOG|away|spread",
@@ -55308,9 +55310,9 @@
       "market": "spread",
       "line": 14,
       "price": -103,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 74,
-      "reason": "Tix 90% + $ 74% on fav",
+      "reason": "Tix 91% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.683Z"
     },
     {
@@ -55332,9 +55334,9 @@
       "market": "ml",
       "line": 428,
       "price": 428,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 74,
-      "reason": "Tix 90% + $ 74% on fav",
+      "reason": "Tix 91% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.684Z"
     },
     {
@@ -55568,6 +55570,52 @@
       "monFav": 98,
       "reason": "Tix 91% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-19T01:17:36.677Z"
+    },
+    {
+      "pickKey": "m|229|liberty_at_new_mexico|FAV|away|spread",
+      "matchupId": "229|liberty_at_new_mexico|FAV|away|spread",
+      "loggedAt": "2026-12-19T14:04:08.640Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - FRISCO BOWL - Wednesday, December 23rd",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "kick": "21:00",
+      "startAt": "2026-12-24T02:00:00.000Z",
+      "gameNumber": 229,
+      "takeRole": "FAV",
+      "takeTeam": "Liberty",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -3,
+      "price": -109,
+      "tixFav": 40,
+      "monFav": 34,
+      "reason": "Tix 40% + $ 34% on fav (<50)"
+    },
+    {
+      "pickKey": "m|229|liberty_at_new_mexico|FAV|away|ml",
+      "matchupId": "229|liberty_at_new_mexico|FAV|away|ml",
+      "loggedAt": "2026-12-19T14:04:08.644Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - FRISCO BOWL - Wednesday, December 23rd",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "kick": "21:00",
+      "startAt": "2026-12-24T02:00:00.000Z",
+      "gameNumber": 229,
+      "takeRole": "FAV",
+      "takeTeam": "Liberty",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -152,
+      "price": -152,
+      "tixFav": 40,
+      "monFav": 34,
+      "reason": "Tix 40% + $ 34% on fav (<50)"
     }
   ],
   "sharpPlays": [
