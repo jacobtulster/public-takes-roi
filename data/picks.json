@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:43:43.723Z",
+  "updatedAt": "2026-12-19T16:44:54.618Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57137,6 +57137,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_606_1797698688106_6504_message_popup",
+      "capturedAt": "2026-12-19T16:44:48.144Z",
+      "alertTime": "11:44:47 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "606",
+      "market": "Game Spread",
+      "matchup": "Seton Hall @ Georgetown",
+      "away": "Seton Hall",
+      "home": "Georgetown",
+      "startText": "Dec 19, 2026, 9:00 AM PT",
+      "selection": "Georgetown -2.5",
+      "avgMove": "2.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 -111",
+          "to": "-3 -111"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-2.5 -112",
+          "to": "-3 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-2.5 -113",
+          "to": "-2.5 -124"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%",
+      "coreId": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%"
+    },
+    {
       "toastId": "sharp_play_live_660_663_1797698620529_91653_message_popup",
       "capturedAt": "2026-12-19T16:43:40.565Z",
       "alertTime": "11:43:39 AM",
@@ -60293,43 +60330,6 @@
       "source": "toast",
       "id": "nba|547|game spread|new orleans -3.5|new orleans @ sacramento|2.84%",
       "coreId": "nba|547|game spread|new orleans -3.5|new orleans @ sacramento|2.84%"
-    },
-    {
-      "toastId": "sharp_play_live_660_736_1797130161280_11302_message_popup",
-      "capturedAt": "2026-12-13T02:49:21.321Z",
-      "alertTime": "9:49:56 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "736",
-      "market": "Game Spread",
-      "matchup": "North Dakota @ CSU Northridge",
-      "away": "North Dakota",
-      "home": "CSU Northridge",
-      "startText": "Dec 12, 2026, 7:00 PM PT",
-      "selection": "CSU Northridge -11",
-      "avgMove": "2.65%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-10.5 -110",
-          "to": "-11 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-11 -109",
-          "to": "-11.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11 -111",
-          "to": "-11 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|736|game spread|csu northridge -11|north dakota @ csu northridge|2.65%",
-      "coreId": "ncaam|736|game spread|csu northridge -11|north dakota @ csu northridge|2.65%"
     }
   ]
 }
