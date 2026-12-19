@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:11:17.576Z",
+  "updatedAt": "2026-12-19T14:11:51.400Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55620,6 +55620,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_630_1797689508237_59725_message_popup",
+      "capturedAt": "2026-12-19T14:11:48.274Z",
+      "alertTime": "9:11:47 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "630",
+      "market": "Game Moneyline",
+      "matchup": "Mercer @ Chattanooga",
+      "away": "Mercer",
+      "home": "Chattanooga",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Chattanooga -199",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-178",
+          "to": "-199"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-179",
+          "to": "-199"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-181",
+          "to": "-203"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%",
+      "coreId": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%"
+    },
+    {
+      "toastId": "sharp_play_live_660_630_1797689507450_7235_message_popup",
+      "capturedAt": "2026-12-19T14:11:47.480Z",
+      "alertTime": "9:11:47 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "630",
+      "market": "Game Spread",
+      "matchup": "Mercer @ Chattanooga",
+      "away": "Mercer",
+      "home": "Chattanooga",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Chattanooga -4",
+      "avgMove": "2.67%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -109",
+          "to": "-4.5 -112"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-4 -109",
+          "to": "-4 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4 -111",
+          "to": "-4 -127"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%",
+      "coreId": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%"
+    },
+    {
       "toastId": "sharp_play_live_660_627_1797689474397_85734_message_popup",
       "capturedAt": "2026-12-19T14:11:14.427Z",
       "alertTime": "9:11:14 AM",
@@ -58964,80 +59038,6 @@
       "source": "toast",
       "id": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%",
       "coreId": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%"
-    },
-    {
-      "toastId": "sharp_play_live_660_632_1797085228656_47065_message_popup",
-      "capturedAt": "2026-12-12T14:20:28.692Z",
-      "alertTime": "9:21:03 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "632",
-      "market": "Game Spread",
-      "matchup": "Butler @ Providence",
-      "away": "Butler",
-      "home": "Providence",
-      "startText": "Dec 12, 2026, 11:00 AM PT",
-      "selection": "Providence -8",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-8 -115",
-          "to": "-9 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-8 -118",
-          "to": "-9 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-8 -120",
-          "to": "-8.5 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|632|game spread|providence -8|butler @ providence|2.48%",
-      "coreId": "ncaam|632|game spread|providence -8|butler @ providence|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_704_1797085201989_40918_message_popup",
-      "capturedAt": "2026-12-12T14:20:02.024Z",
-      "alertTime": "9:20:37 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "704",
-      "market": "Game Moneyline",
-      "matchup": "Saint Mary's CA @ New Mexico",
-      "away": "Saint Mary's CA",
-      "home": "New Mexico",
-      "startText": "Dec 12, 2026, 3:30 PM PT",
-      "selection": "New Mexico -258",
-      "avgMove": "2.04%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-232",
-          "to": "-258"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-238",
-          "to": "-264"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-238",
-          "to": "-264"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%",
-      "coreId": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%"
     }
   ]
 }
