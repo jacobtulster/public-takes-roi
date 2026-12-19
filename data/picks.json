@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:08:39.593Z",
+  "updatedAt": "2026-12-19T23:10:14.528Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56267,14 +56267,14 @@
       "takeRole": "DOG",
       "takeTeam": "Arkansas",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 6.5,
       "price": -105,
       "tixFav": 76,
-      "monFav": 79,
-      "reason": "Tix 76% + $ 79% on fav",
+      "monFav": 81,
+      "reason": "Tix 76% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.970Z"
     },
     {
@@ -56291,14 +56291,14 @@
       "takeRole": "DOG",
       "takeTeam": "Arkansas",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 236,
       "price": 236,
       "tixFav": 76,
-      "monFav": 79,
-      "reason": "Tix 76% + $ 79% on fav",
+      "monFav": 81,
+      "reason": "Tix 76% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.972Z"
     },
     {
@@ -56368,9 +56368,9 @@
       "market": "spread",
       "line": 6,
       "price": -111,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 96,
-      "reason": "Tix 77% + $ 96% on fav",
+      "reason": "Tix 78% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:17.990Z"
     },
     {
@@ -56392,9 +56392,9 @@
       "market": "ml",
       "line": 211,
       "price": 211,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 96,
-      "reason": "Tix 77% + $ 96% on fav",
+      "reason": "Tix 78% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:17.993Z"
     },
     {
@@ -56464,9 +56464,9 @@
       "market": "spread",
       "line": 11.5,
       "price": -118,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 90,
-      "reason": "Tix 78% + $ 90% on fav",
+      "reason": "Tix 79% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.986Z"
     },
     {
@@ -56488,9 +56488,9 @@
       "market": "ml",
       "line": 506,
       "price": 506,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 90,
-      "reason": "Tix 78% + $ 90% on fav",
+      "reason": "Tix 79% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.988Z"
     },
     {
@@ -58144,6 +58144,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_686_1797721811214_66380_message_popup",
+      "capturedAt": "2026-12-19T23:10:11.252Z",
+      "alertTime": "6:10:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "686",
+      "market": "Game Spread",
+      "matchup": "Xavier @ Marquette",
+      "away": "Xavier",
+      "home": "Marquette",
+      "startText": "Dec 19, 2026, 3:30 PM PT",
+      "selection": "Marquette -6.5",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6.5 -103",
+          "to": "-6.5 -113"
+        },
+        {
+          "name": "Bet105",
+          "from": "-6.5 -103",
+          "to": "-6.5 -113"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6.5 -105",
+          "to": "-6.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|686|game spread|marquette -6.5|xavier @ marquette|2.21%",
+      "coreId": "ncaam|686|game spread|marquette -6.5|xavier @ marquette|2.21%"
+    },
     {
       "toastId": "sharp_play_live_660_698_1797721264178_98454_message_popup",
       "capturedAt": "2026-12-19T23:01:04.221Z",
@@ -61211,48 +61248,6 @@
       "source": "toast",
       "id": "ncaam|746|game spread|texas tech -5.5|usc @ texas tech|2.96%",
       "coreId": "ncaam|746|game spread|texas tech -5.5|usc @ texas tech|2.96%"
-    },
-    {
-      "toastId": "sharp_play_live_660_752_1797180791425_38856_message_popup",
-      "capturedAt": "2026-12-13T16:53:11.452Z",
-      "alertTime": "11:53:48 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "752",
-      "market": "Game Moneyline",
-      "matchup": "LSU @ Houston",
-      "away": "LSU",
-      "home": "Houston",
-      "startText": "Dec 13, 2026, 12:30 PM PT",
-      "selection": "Houston -605",
-      "avgMove": "34¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-680",
-          "to": "-750"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-680",
-          "to": "-710"
-        },
-        {
-          "name": "Sports411",
-          "from": "-605",
-          "to": "-629"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-698",
-          "to": "-710"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢",
-      "coreId": "ncaam|752|game moneyline|houston -605|lsu @ houston|34¢"
     }
   ]
 }
