@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:05:18.833Z",
+  "updatedAt": "2026-12-19T18:07:35.180Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56084,9 +56084,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 17,
-      "monFav": 24,
-      "reason": "Tix 17% + $ 24% on fav (<50)",
+      "tixFav": 18,
+      "monFav": 25,
+      "reason": "Tix 18% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
     },
     {
@@ -56108,9 +56108,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 17,
-      "monFav": 24,
-      "reason": "Tix 17% + $ 24% on fav (<50)",
+      "tixFav": 18,
+      "monFav": 25,
+      "reason": "Tix 18% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
     },
     {
@@ -57355,6 +57355,52 @@
       "tixFav": 95,
       "monFav": 98,
       "reason": "Tix 95% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|645|rice_at_denver|FAV|home|spread",
+      "matchupId": "645|rice_at_denver|FAV|home|spread",
+      "loggedAt": "2026-12-19T18:06:01.949Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Rice",
+      "home": "Denver",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 645,
+      "takeRole": "FAV",
+      "takeTeam": "Denver",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -115,
+      "tixFav": 38,
+      "monFav": 14,
+      "reason": "Tix 38% + $ 14% on fav (<50)"
+    },
+    {
+      "pickKey": "m|645|rice_at_denver|FAV|home|ml",
+      "matchupId": "645|rice_at_denver|FAV|home|ml",
+      "loggedAt": "2026-12-19T18:06:01.951Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "Rice",
+      "home": "Denver",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 645,
+      "takeRole": "FAV",
+      "takeTeam": "Denver",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -109,
+      "price": -109,
+      "tixFav": 38,
+      "monFav": 14,
+      "reason": "Tix 38% + $ 14% on fav (<50)"
     }
   ],
   "sharpPlays": [
