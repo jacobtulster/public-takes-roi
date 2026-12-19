@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:12:20.664Z",
+  "updatedAt": "2026-12-19T14:13:12.743Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55620,6 +55620,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_624_1797689589252_68947_message_popup",
+      "capturedAt": "2026-12-19T14:13:09.294Z",
+      "alertTime": "9:13:08 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "624",
+      "market": "Game Spread",
+      "matchup": "Bowling Green @ Akron",
+      "away": "Bowling Green",
+      "home": "Akron",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Akron -9",
+      "avgMove": "2.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-9 +101",
+          "to": "-9 -112"
+        },
+        {
+          "name": "BetWar",
+          "from": "-9 +101",
+          "to": "-9 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-8.5 -113",
+          "to": "-8.5 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%",
+      "coreId": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%"
+    },
+    {
       "toastId": "sharp_play_live_660_644_1797689537450_77606_message_popup",
       "capturedAt": "2026-12-19T14:12:17.484Z",
       "alertTime": "9:12:17 AM",
@@ -59001,43 +59038,6 @@
       "source": "toast",
       "id": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%",
       "coreId": "nhl|70|game moneyline|detroit +145|florida @ detroit|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_718_1797087505489_94755_message_popup",
-      "capturedAt": "2026-12-12T14:58:25.523Z",
-      "alertTime": "9:59:00 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "718",
-      "market": "Game Spread",
-      "matchup": "Canisius @ Duquesne",
-      "away": "Canisius",
-      "home": "Duquesne",
-      "startText": "Dec 12, 2026, 4:30 PM PT",
-      "selection": "Duquesne -21.5",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-21.5 -109",
-          "to": "-22 -109"
-        },
-        {
-          "name": "BetWar",
-          "from": "-21.5 -110",
-          "to": "-22 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-21.5 -111",
-          "to": "-22 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|718|game spread|duquesne -21.5|canisius @ duquesne|2.22%",
-      "coreId": "ncaam|718|game spread|duquesne -21.5|canisius @ duquesne|2.22%"
     }
   ]
 }
