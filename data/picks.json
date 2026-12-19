@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:11:51.400Z",
+  "updatedAt": "2026-12-19T14:12:20.664Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55620,6 +55620,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_644_1797689537450_77606_message_popup",
+      "capturedAt": "2026-12-19T14:12:17.484Z",
+      "alertTime": "9:12:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "644",
+      "market": "Game Spread",
+      "matchup": "Eastern Illinois @ Northern Illinois",
+      "away": "Eastern Illinois",
+      "home": "Northern Illinois",
+      "startText": "Dec 19, 2026, 12:00 PM PT",
+      "selection": "Northern Illinois -13.5",
+      "avgMove": "2.7%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-13.5 -107",
+          "to": "-14 -109"
+        },
+        {
+          "name": "BetWar",
+          "from": "-13.5 -108",
+          "to": "-14 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-13.5 -109",
+          "to": "-14 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%",
+      "coreId": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%"
+    },
+    {
       "toastId": "sharp_play_live_660_630_1797689508237_59725_message_popup",
       "capturedAt": "2026-12-19T14:11:48.274Z",
       "alertTime": "9:11:47 AM",
@@ -59001,43 +59038,6 @@
       "source": "toast",
       "id": "ncaam|718|game spread|duquesne -21.5|canisius @ duquesne|2.22%",
       "coreId": "ncaam|718|game spread|duquesne -21.5|canisius @ duquesne|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_514_1797085514954_31019_message_popup",
-      "capturedAt": "2026-12-12T14:25:14.985Z",
-      "alertTime": "9:25:49 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "514",
-      "market": "Game Spread",
-      "matchup": "Charlotte @ Washington",
-      "away": "Charlotte",
-      "home": "Washington",
-      "startText": "Dec 12, 2026, 4:10 PM PT",
-      "selection": "Washington +1.5",
-      "avgMove": "2.86%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -110",
-          "to": "-1 -104"
-        },
-        {
-          "name": "BetUS",
-          "from": "+1.5 -110",
-          "to": "-1 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1 +102",
-          "to": "-1 -109"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%",
-      "coreId": "nba|514|game spread|washington +1.5|charlotte @ washington|2.86%"
     }
   ]
 }
