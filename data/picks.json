@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:17:46.791Z",
+  "updatedAt": "2026-12-19T17:20:11.353Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55798,9 +55798,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -112,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 88,
-      "reason": "Tix 74% + $ 88% on fav",
+      "reason": "Tix 75% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:53.983Z"
     },
     {
@@ -55822,9 +55822,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 88,
-      "reason": "Tix 74% + $ 88% on fav",
+      "reason": "Tix 75% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:53.985Z"
     },
     {
@@ -56082,9 +56082,9 @@
       "market": "spread",
       "line": -1,
       "price": -105,
-      "tixFav": 17,
+      "tixFav": 16,
       "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "reason": "Tix 16% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
     },
     {
@@ -56106,9 +56106,9 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 17,
+      "tixFav": 16,
       "monFav": 25,
-      "reason": "Tix 17% + $ 25% on fav (<50)",
+      "reason": "Tix 16% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
     },
     {
@@ -56130,9 +56130,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -105,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 87,
-      "reason": "Tix 78% + $ 87% on fav",
+      "reason": "Tix 79% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.970Z"
     },
     {
@@ -56154,9 +56154,9 @@
       "market": "ml",
       "line": 236,
       "price": 236,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 87,
-      "reason": "Tix 78% + $ 87% on fav",
+      "reason": "Tix 79% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T15:09:21.972Z"
     },
     {
@@ -56322,9 +56322,9 @@
       "market": "spread",
       "line": 11.5,
       "price": -118,
-      "tixFav": 82,
-      "monFav": 83,
-      "reason": "Tix 82% + $ 83% on fav",
+      "tixFav": 78,
+      "monFav": 81,
+      "reason": "Tix 78% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.986Z"
     },
     {
@@ -56346,9 +56346,9 @@
       "market": "ml",
       "line": 506,
       "price": 506,
-      "tixFav": 82,
-      "monFav": 83,
-      "reason": "Tix 82% + $ 83% on fav",
+      "tixFav": 78,
+      "monFav": 81,
+      "reason": "Tix 78% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.988Z"
     },
     {
@@ -57207,9 +57207,9 @@
       "market": "spread",
       "line": 4,
       "price": -101,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav",
+      "reason": "Tix 79% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T17:11:37.978Z"
     },
     {
@@ -57231,10 +57231,56 @@
       "market": "ml",
       "line": 160,
       "price": 160,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav",
+      "reason": "Tix 79% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-19T17:11:37.980Z"
+    },
+    {
+      "pickKey": "m|633|vcu_at_mississippi_state|DOG|home|spread",
+      "matchupId": "633|vcu_at_mississippi_state|DOG|home|spread",
+      "loggedAt": "2026-12-19T17:18:59.991Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "VCU",
+      "home": "Mississippi State",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "Mississippi State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -111,
+      "tixFav": 71,
+      "monFav": 84,
+      "reason": "Tix 71% + $ 84% on fav"
+    },
+    {
+      "pickKey": "m|633|vcu_at_mississippi_state|DOG|home|ml",
+      "matchupId": "633|vcu_at_mississippi_state|DOG|home|ml",
+      "loggedAt": "2026-12-19T17:18:59.993Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Saturday, December 19th",
+      "away": "VCU",
+      "home": "Mississippi State",
+      "kick": "15:00",
+      "startAt": "2026-12-19T20:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "Mississippi State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -106,
+      "price": -106,
+      "tixFav": 71,
+      "monFav": 84,
+      "reason": "Tix 71% + $ 84% on fav"
     }
   ],
   "sharpPlays": [
