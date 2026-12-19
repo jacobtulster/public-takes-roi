@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:10:58.100Z",
+  "updatedAt": "2026-12-19T14:11:17.576Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55620,6 +55620,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_627_1797689474397_85734_message_popup",
+      "capturedAt": "2026-12-19T14:11:14.427Z",
+      "alertTime": "9:11:14 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "627",
+      "market": "Game Spread",
+      "matchup": "Kennesaw State @ South Florida",
+      "away": "Kennesaw State",
+      "home": "South Florida",
+      "startText": "Dec 19, 2026, 11:00 AM PT",
+      "selection": "Kennesaw State +9.5",
+      "avgMove": "2.76%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+9.5 -107",
+          "to": "+9 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+9.5 -107",
+          "to": "+9 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+9.5 -109",
+          "to": "+9 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%",
+      "coreId": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%"
+    },
+    {
       "toastId": "sharp_play_live_660_601_1797689454256_10918_message_popup",
       "capturedAt": "2026-12-19T14:10:54.285Z",
       "alertTime": "9:10:53 AM",
@@ -59001,43 +59038,6 @@
       "source": "toast",
       "id": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%",
       "coreId": "ncaam|704|game moneyline|new mexico -258|saint mary's ca @ new mexico|2.04%"
-    },
-    {
-      "toastId": "sharp_play_live_660_667_1797085194998_93177_message_popup",
-      "capturedAt": "2026-12-12T14:19:55.030Z",
-      "alertTime": "9:20:30 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "667",
-      "market": "Game Spread",
-      "matchup": "Indiana State @ Oregon",
-      "away": "Indiana State",
-      "home": "Oregon",
-      "startText": "Dec 12, 2026, 1:00 PM PT",
-      "selection": "Indiana State +20",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+20 -104",
-          "to": "+20 -116"
-        },
-        {
-          "name": "BetWar",
-          "from": "+20 -104",
-          "to": "+20 -113"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+20 -106",
-          "to": "+20 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%",
-      "coreId": "ncaam|667|game spread|indiana state +20|indiana state @ oregon|2.43%"
     }
   ]
 }
