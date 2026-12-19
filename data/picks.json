@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:55:30.846Z",
+  "updatedAt": "2026-12-19T17:57:31.133Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -57336,6 +57336,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_610_1797703048164_68673_message_popup",
+      "capturedAt": "2026-12-19T17:57:28.207Z",
+      "alertTime": "12:57:27 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "610",
+      "market": "Game Spread",
+      "matchup": "Murray State @ Indiana State",
+      "away": "Murray State",
+      "home": "Indiana State",
+      "startText": "Dec 19, 2026, 10:00 AM PT",
+      "selection": "Indiana State +16.5",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+17 -114",
+          "to": "+16 -104"
+        },
+        {
+          "name": "Caesars",
+          "from": "+17 -110",
+          "to": "+16.5 -110"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+16.5 -105",
+          "to": "+16.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%",
+      "coreId": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%"
+    },
+    {
       "toastId": "sharp_play_live_660_607_1797702840182_64340_message_popup",
       "capturedAt": "2026-12-19T17:54:00.228Z",
       "alertTime": "12:53:59 PM",
@@ -60492,43 +60529,6 @@
       "source": "toast",
       "id": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%",
       "coreId": "ncaaf|211|game spread|boise state +20.5|boise state @ texas|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_758_1797174968988_34322_message_popup",
-      "capturedAt": "2026-12-13T15:16:09.017Z",
-      "alertTime": "10:16:45 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "758",
-      "market": "Game Spread",
-      "matchup": "UT Arlington @ Arkansas",
-      "away": "UT Arlington",
-      "home": "Arkansas",
-      "startText": "Dec 13, 2026, 2:00 PM PT",
-      "selection": "Arkansas -23.5",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-23.5 -116",
-          "to": "-24.5 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "-23.5 -115",
-          "to": "-24.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-23.5 -118",
-          "to": "-24 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%",
-      "coreId": "ncaam|758|game spread|arkansas -23.5|ut arlington @ arkansas|2.22%"
     }
   ]
 }
