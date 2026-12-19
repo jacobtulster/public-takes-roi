@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:24:50.841Z",
+  "updatedAt": "2026-12-19T16:28:11.409Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56500,9 +56500,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 77,
+      "tixFav": 76,
       "monFav": 86,
-      "reason": "Tix 77% + $ 86% on fav",
+      "reason": "Tix 76% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-19T14:53:39.983Z"
     },
     {
@@ -56642,9 +56642,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 93,
+      "tixFav": 92,
       "monFav": 95,
-      "reason": "Tix 93% + $ 95% on fav",
+      "reason": "Tix 92% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -56973,9 +56973,10 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 70,
-      "reason": "Tix 74% + $ 70% on fav"
+      "reason": "Tix 73% + $ 70% on fav",
+      "leanUpdatedAt": "2026-12-19T16:28:08.020Z"
     },
     {
       "pickKey": "m|605|seton_hall_at_georgetown|FAV|home|spread",
@@ -57025,6 +57026,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_229_1797697688443_23707_message_popup",
+      "capturedAt": "2026-12-19T16:28:08.483Z",
+      "alertTime": "11:28:08 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "229",
+      "market": "Game Moneyline",
+      "matchup": "Liberty @ New Mexico",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "startText": "Dec 23, 2026, 6:00 PM PT",
+      "selection": "Liberty -156",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-152",
+          "to": "-167"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-156",
+          "to": "-171"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-142",
+          "to": "-155"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%",
+      "coreId": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%"
+    },
     {
       "toastId": "sharp_play_live_660_617_1797696663424_17138_message_popup",
       "capturedAt": "2026-12-19T16:11:03.462Z",
@@ -60217,43 +60255,6 @@
       "source": "toast",
       "id": "nfl|108|game spread|baltimore -2.5|tampa bay @ baltimore|2.15%",
       "coreId": "nfl|108|game spread|baltimore -2.5|tampa bay @ baltimore|2.15%"
-    },
-    {
-      "toastId": "sharp_play_live_660_108_1797127288916_55409_message_popup",
-      "capturedAt": "2026-12-13T02:01:28.949Z",
-      "alertTime": "9:02:04 PM",
-      "profile": "DEFAULT",
-      "sport": "NFL",
-      "gameNum": "108",
-      "market": "Game Moneyline",
-      "matchup": "Tampa Bay @ Baltimore",
-      "away": "Tampa Bay",
-      "home": "Baltimore",
-      "startText": "Dec 13, 2026, 10:00 AM PT",
-      "selection": "Baltimore -136",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-124",
-          "to": "-136"
-        },
-        {
-          "name": "Bet105",
-          "from": "-124",
-          "to": "-136"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-129",
-          "to": "-141"
-        }
-      ],
-      "league": "1",
-      "source": "toast",
-      "id": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%",
-      "coreId": "nfl|108|game moneyline|baltimore -136|tampa bay @ baltimore|2.21%"
     }
   ]
 }
