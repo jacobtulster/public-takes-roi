@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:12:05.713Z",
+  "updatedAt": "2026-12-20T18:12:44.955Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59934,6 +59934,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_744_1797790361532_97048_message_popup",
+      "capturedAt": "2026-12-20T18:12:41.585Z",
+      "alertTime": "1:12:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "744",
+      "market": "Game Spread",
+      "matchup": "Illinois @ Missouri",
+      "away": "Illinois",
+      "home": "Missouri",
+      "startText": "Dec 20, 2026, 4:30 PM PT",
+      "selection": "Missouri +19.5",
+      "avgMove": "3.26%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+19.5 -107",
+          "to": "+18.5 -103"
+        },
+        {
+          "name": "BetWar",
+          "from": "+19.5 -108",
+          "to": "+18.5 -102"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+19.5 -109",
+          "to": "+18.5 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|744|game spread|missouri +19.5|illinois @ missouri|3.26%",
+      "coreId": "ncaam|744|game spread|missouri +19.5|illinois @ missouri|3.26%"
+    },
+    {
       "toastId": "sharp_play_live_660_740_1797786218684_6101_message_popup",
       "capturedAt": "2026-12-20T17:03:38.720Z",
       "alertTime": "12:03:38 PM",
@@ -63020,43 +63057,6 @@
       "source": "toast",
       "id": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%",
       "coreId": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%"
-    },
-    {
-      "toastId": "sharp_play_live_660_605_1797374614802_54160_message_popup",
-      "capturedAt": "2026-12-15T22:43:34.837Z",
-      "alertTime": "5:43:38 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "605",
-      "market": "Game Spread",
-      "matchup": "Stony Brook @ Ohio State",
-      "away": "Stony Brook",
-      "home": "Ohio State",
-      "startText": "Dec 15, 2026, 3:00 PM PT",
-      "selection": "Stony Brook +19",
-      "avgMove": "2.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+19 -101",
-          "to": "+19 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+19 -101",
-          "to": "+19 -110"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+19 -101",
-          "to": "+19 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|605|game spread|stony brook +19|stony brook @ ohio state|2.01%",
-      "coreId": "ncaam|605|game spread|stony brook +19|stony brook @ ohio state|2.01%"
     }
   ]
 }
