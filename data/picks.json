@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:09:00.273Z",
+  "updatedAt": "2026-12-20T15:11:54.749Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58804,9 +58804,9 @@
       "market": "spread",
       "line": 8,
       "price": -107,
-      "tixFav": 90,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 90% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:09.465Z"
     },
     {
@@ -58828,9 +58828,9 @@
       "market": "ml",
       "line": 240,
       "price": 240,
-      "tixFav": 90,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 90% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:09.466Z"
     },
     {
@@ -58900,9 +58900,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -103,
-      "tixFav": 77,
+      "tixFav": 75,
       "monFav": 95,
-      "reason": "Tix 77% + $ 95% on fav",
+      "reason": "Tix 75% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:09.466Z"
     },
     {
@@ -58924,9 +58924,9 @@
       "market": "ml",
       "line": 248,
       "price": 248,
-      "tixFav": 77,
+      "tixFav": 75,
       "monFav": 95,
-      "reason": "Tix 77% + $ 95% on fav",
+      "reason": "Tix 75% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:09.468Z"
     },
     {
@@ -59376,9 +59376,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 94,
-      "reason": "Tix 78% + $ 94% on fav",
+      "reason": "Tix 79% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.517Z"
     },
     {
@@ -59424,9 +59424,9 @@
       "market": "ml",
       "line": -125,
       "price": -125,
-      "tixFav": 11,
+      "tixFav": 40,
       "monFav": 25,
-      "reason": "Tix 11% + $ 25% on fav (<50)",
+      "reason": "Tix 40% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T14:29:39.508Z"
     },
     {
@@ -59467,7 +59467,7 @@
       "takeRole": "DOG",
       "takeTeam": "Nashville",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 137,
@@ -59497,8 +59497,8 @@
       "line": 271,
       "price": 271,
       "tixFav": 92,
-      "monFav": 92,
-      "reason": "Tix 92% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 92% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-20T14:34:15.511Z"
     },
     {
@@ -59568,9 +59568,9 @@
       "market": "spread",
       "line": -1,
       "price": -102,
-      "tixFav": 45,
+      "tixFav": 46,
       "monFav": 1,
-      "reason": "Tix 45% + $ 1% on fav (<50)",
+      "reason": "Tix 46% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T15:02:51.464Z"
     },
     {
@@ -59592,9 +59592,9 @@
       "market": "ml",
       "line": -108,
       "price": -108,
-      "tixFav": 45,
+      "tixFav": 46,
       "monFav": 1,
-      "reason": "Tix 45% + $ 1% on fav (<50)",
+      "reason": "Tix 46% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T15:02:51.466Z"
     },
     {
@@ -59688,6 +59688,52 @@
       "tixFav": 33,
       "monFav": 1,
       "reason": "Tix 33% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|411|cincinnati_at_carolina|DOG|home|spread",
+      "matchupId": "411|cincinnati_at_carolina|DOG|home|spread",
+      "loggedAt": "2026-12-20T15:09:49.446Z",
+      "sport": "NFL",
+      "league": "NFL WEEK 15 - Sunday, December 20th",
+      "away": "Cincinnati",
+      "home": "Carolina",
+      "kick": "13:00",
+      "startAt": "2026-12-20T18:00:00.000Z",
+      "gameNumber": 411,
+      "takeRole": "DOG",
+      "takeTeam": "Carolina",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3.5,
+      "price": -123,
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav"
+    },
+    {
+      "pickKey": "m|411|cincinnati_at_carolina|DOG|home|ml",
+      "matchupId": "411|cincinnati_at_carolina|DOG|home|ml",
+      "loggedAt": "2026-12-20T15:09:49.449Z",
+      "sport": "NFL",
+      "league": "NFL WEEK 15 - Sunday, December 20th",
+      "away": "Cincinnati",
+      "home": "Carolina",
+      "kick": "13:00",
+      "startAt": "2026-12-20T18:00:00.000Z",
+      "gameNumber": 411,
+      "takeRole": "DOG",
+      "takeTeam": "Carolina",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 151,
+      "price": 151,
+      "tixFav": 70,
+      "monFav": 83,
+      "reason": "Tix 70% + $ 83% on fav"
     }
   ],
   "sharpPlays": [
