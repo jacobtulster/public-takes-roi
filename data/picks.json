@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:42:39.528Z",
+  "updatedAt": "2026-12-20T01:47:12.450Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56928,8 +56928,8 @@
       "line": 147,
       "price": 147,
       "tixFav": 93,
-      "monFav": 94,
-      "reason": "Tix 93% + $ 94% on fav",
+      "monFav": 96,
+      "reason": "Tix 93% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -58391,6 +58391,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_708_1797731228820_54372_message_popup",
+      "capturedAt": "2026-12-20T01:47:08.874Z",
+      "alertTime": "8:47:09 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "708",
+      "market": "Game Moneyline",
+      "matchup": "Baylor @ Washington",
+      "away": "Baylor",
+      "home": "Washington",
+      "startText": "Dec 19, 2026, 7:00 PM PT",
+      "selection": "Washington +257",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+289",
+          "to": "+257"
+        },
+        {
+          "name": "BetWar",
+          "from": "+289",
+          "to": "+257"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+282",
+          "to": "+251"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%",
+      "coreId": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%"
+    },
+    {
+      "toastId": "sharp_play_live_660_708_1797731228154_39544_message_popup",
+      "capturedAt": "2026-12-20T01:47:08.199Z",
+      "alertTime": "8:47:09 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "708",
+      "market": "Game Spread",
+      "matchup": "Baylor @ Washington",
+      "away": "Baylor",
+      "home": "Washington",
+      "startText": "Dec 19, 2026, 7:00 PM PT",
+      "selection": "Washington +7",
+      "avgMove": "3.15%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+8 -110",
+          "to": "+7 -108"
+        },
+        {
+          "name": "YouWager",
+          "from": "+8 -110",
+          "to": "+7.5 -110"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+7 +105",
+          "to": "+7 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|708|game spread|washington +7|baylor @ washington|3.15%",
+      "coreId": "ncaam|708|game spread|washington +7|baylor @ washington|3.15%"
+    },
     {
       "toastId": "sharp_play_live_660_702_1797730068091_33839_message_popup",
       "capturedAt": "2026-12-20T01:27:48.132Z",
@@ -61441,90 +61515,6 @@
       "source": "toast",
       "id": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%",
       "coreId": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%"
-    },
-    {
-      "toastId": "sharp_play_live_660_216_1797282208739_78571_message_popup",
-      "capturedAt": "2026-12-14T21:03:28.772Z",
-      "alertTime": "4:03:30 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "216",
-      "market": "Game Spread",
-      "matchup": "Western Michigan @ Texas State",
-      "away": "Western Michigan",
-      "home": "Texas State",
-      "startText": "Dec 21, 2026, 11:30 AM PT",
-      "selection": "Texas State -12.5",
-      "avgMove": "2.77%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-12.5 -109",
-          "to": "-13.5 -112"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-12.5 -110",
-          "to": "-13.5 -112"
-        },
-        {
-          "name": "WPH",
-          "from": "-12.5 -110",
-          "to": "-13.5 -112"
-        },
-        {
-          "name": "BetWar",
-          "from": "-12.5 -110",
-          "to": "-13.5 -112"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-12.5 -110",
-          "to": "-13.5 -112"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|216|game spread|texas state -12.5|western michigan @ texas state|2.77%",
-      "coreId": "ncaaf|216|game spread|texas state -12.5|western michigan @ texas state|2.77%"
-    },
-    {
-      "toastId": "sharp_play_live_660_213_1797281615196_72854_message_popup",
-      "capturedAt": "2026-12-14T20:53:35.271Z",
-      "alertTime": "3:53:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "213",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Middle Tennessee St.",
-      "away": "Appalachian State",
-      "home": "Middle Tennessee St.",
-      "startText": "Dec 21, 2026, 8:00 AM PT",
-      "selection": "Appalachian State -4.5",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4.5 -108",
-          "to": "-4.5 -118"
-        },
-        {
-          "name": "WPH",
-          "from": "-4.5 -110",
-          "to": "-5.5 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "-4.5 -110",
-          "to": "-5.5 -110"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%",
-      "coreId": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%"
     }
   ]
 }
