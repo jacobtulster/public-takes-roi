@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:42:12.254Z",
+  "updatedAt": "2026-12-20T14:42:25.219Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59549,6 +59549,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_516_1797777741592_70775_message_popup",
+      "capturedAt": "2026-12-20T14:42:21.632Z",
+      "alertTime": "9:42:21 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "516",
+      "market": "Game Moneyline",
+      "matchup": "Golden State @ Milwaukee",
+      "away": "Golden State",
+      "home": "Milwaukee",
+      "startText": "Dec 20, 2026, 5:10 PM PT",
+      "selection": "Milwaukee +156",
+      "avgMove": "14¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-210",
+          "to": "-200"
+        },
+        {
+          "name": "Sports411",
+          "from": "-213",
+          "to": "-203"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-192",
+          "to": "-176"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-220",
+          "to": "-200"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|516|game moneyline|milwaukee +156|golden state @ milwaukee|14¢",
+      "coreId": "nba|516|game moneyline|milwaukee +156|golden state @ milwaukee|14¢"
+    },
+    {
       "toastId": "sharp_play_live_660_734_1797776631941_87368_message_popup",
       "capturedAt": "2026-12-20T14:23:51.971Z",
       "alertTime": "9:23:51 AM",
@@ -62635,43 +62677,6 @@
       "source": "toast",
       "id": "ncaaf|207|game spread|texas tech +9.5|texas tech @ miami florida|2.18%",
       "coreId": "ncaaf|207|game spread|texas tech +9.5|texas tech @ miami florida|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_567_1797294678800_25937_message_popup",
-      "capturedAt": "2026-12-15T00:31:18.841Z",
-      "alertTime": "7:31:20 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "567",
-      "market": "Game Spread",
-      "matchup": "Minnesota @ Utah",
-      "away": "Minnesota",
-      "home": "Utah",
-      "startText": "Dec 14, 2026, 6:10 PM PT",
-      "selection": "Minnesota -5",
-      "avgMove": "3.02%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5 -119",
-          "to": "-6.5 -105"
-        },
-        {
-          "name": "Sharp",
-          "from": "-5 -109",
-          "to": "-5 -124"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-5 -121",
-          "to": "-5 -140"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%",
-      "coreId": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%"
     }
   ]
 }
