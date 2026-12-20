@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:10:57.931Z",
+  "updatedAt": "2026-12-20T00:11:46.900Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56464,9 +56464,9 @@
       "market": "spread",
       "line": 11.5,
       "price": -118,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 91,
-      "reason": "Tix 81% + $ 91% on fav",
+      "reason": "Tix 82% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.986Z"
     },
     {
@@ -56488,9 +56488,9 @@
       "market": "ml",
       "line": 506,
       "price": 506,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 91,
-      "reason": "Tix 81% + $ 91% on fav",
+      "reason": "Tix 82% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-19T15:02:19.988Z"
     },
     {
@@ -57487,9 +57487,9 @@
       "market": "spread",
       "line": 7.5,
       "price": -105,
-      "tixFav": 77,
+      "tixFav": 75,
       "monFav": 87,
-      "reason": "Tix 77% + $ 87% on fav",
+      "reason": "Tix 75% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T17:05:55.992Z"
     },
     {
@@ -57511,9 +57511,9 @@
       "market": "ml",
       "line": 270,
       "price": 270,
-      "tixFav": 77,
+      "tixFav": 75,
       "monFav": 87,
-      "reason": "Tix 77% + $ 87% on fav",
+      "reason": "Tix 75% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T17:05:55.993Z"
     },
     {
@@ -58000,9 +58000,9 @@
       "market": "spread",
       "line": -2,
       "price": -107,
-      "tixFav": 36,
+      "tixFav": 41,
       "monFav": 34,
-      "reason": "Tix 36% + $ 34% on fav (<50)",
+      "reason": "Tix 41% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T22:34:24.766Z"
     },
     {
@@ -58024,9 +58024,9 @@
       "market": "ml",
       "line": -129,
       "price": -129,
-      "tixFav": 36,
+      "tixFav": 41,
       "monFav": 34,
-      "reason": "Tix 36% + $ 34% on fav (<50)",
+      "reason": "Tix 41% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T22:34:24.768Z"
     },
     {
@@ -58171,6 +58171,98 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_710_1797725503471_61548_message_popup",
+      "capturedAt": "2026-12-20T00:11:43.512Z",
+      "alertTime": "7:11:42 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "710",
+      "market": "Game Spread",
+      "matchup": "BYU @ San Diego State",
+      "away": "BYU",
+      "home": "San Diego State",
+      "startText": "Dec 19, 2026, 7:00 PM PT",
+      "selection": "San Diego State +6.5",
+      "avgMove": "4.12%",
+      "booksHeading": "14 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6.5 -114",
+          "to": "+5.5 -105"
+        },
+        {
+          "name": "EZStreet",
+          "from": "+6.5 -110",
+          "to": "+5 -110"
+        },
+        {
+          "name": "BetSTS",
+          "from": "+6.5 -115",
+          "to": "+5 -110"
+        },
+        {
+          "name": "PerHead",
+          "from": "+6.5 -110",
+          "to": "+6 -110"
+        },
+        {
+          "name": "YouWager",
+          "from": "+6.5 -110",
+          "to": "+6 -110"
+        },
+        {
+          "name": "Horizon",
+          "from": "+6 -110",
+          "to": "+5 -110"
+        },
+        {
+          "name": "VSO247",
+          "from": "+6 -110",
+          "to": "+5 -110"
+        },
+        {
+          "name": "IAS",
+          "from": "+6 -110",
+          "to": "+5 -110"
+        },
+        {
+          "name": "Crypto",
+          "from": "+6.5 -110",
+          "to": "+6 -110"
+        },
+        {
+          "name": "Bone",
+          "from": "+6.5 -118",
+          "to": "+5.5 -118"
+        },
+        {
+          "name": "DS",
+          "from": "+6.5 -115",
+          "to": "+5 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+6.5 -115",
+          "to": "+5 -110"
+        },
+        {
+          "name": "Tico",
+          "from": "+6 -110",
+          "to": "+5 -110"
+        },
+        {
+          "name": "Wynn",
+          "from": "+6.5 -110",
+          "to": "+6 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%",
+      "coreId": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%"
+    },
     {
       "toastId": "sharp_play_live_660_696_1797723801819_50156_message_popup",
       "capturedAt": "2026-12-19T23:43:21.855Z",
@@ -61208,43 +61300,6 @@
       "source": "toast",
       "id": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%",
       "coreId": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%"
-    },
-    {
-      "toastId": "sharp_play_live_660_542_1797187110637_96604_message_popup",
-      "capturedAt": "2026-12-13T18:38:30.659Z",
-      "alertTime": "1:39:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "542",
-      "market": "Game Moneyline",
-      "matchup": "Detroit @ Indiana",
-      "away": "Detroit",
-      "home": "Indiana",
-      "startText": "Dec 13, 2026, 2:10 PM PT",
-      "selection": "Indiana -135",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-125",
-          "to": "-137"
-        },
-        {
-          "name": "Bet105",
-          "from": "-125",
-          "to": "-137"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-130",
-          "to": "-142"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%",
-      "coreId": "nba|542|game moneyline|indiana -135|detroit @ indiana|2.12%"
     }
   ]
 }
