@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:50:50.317Z",
+  "updatedAt": "2026-12-20T14:52:54.785Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59140,9 +59140,10 @@
       "market": "spread",
       "line": 13.5,
       "price": -106,
-      "tixFav": 80,
+      "tixFav": 83,
       "monFav": 87,
-      "reason": "Tix 80% + $ 87% on fav"
+      "reason": "Tix 83% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-20T14:51:53.482Z"
     },
     {
       "pickKey": "m|731|portland_state_at_oregon|DOG|away|ml",
@@ -59163,9 +59164,10 @@
       "market": "ml",
       "line": 777,
       "price": 777,
-      "tixFav": 80,
+      "tixFav": 83,
       "monFav": 87,
-      "reason": "Tix 80% + $ 87% on fav"
+      "reason": "Tix 83% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-20T14:51:53.484Z"
     },
     {
       "pickKey": "m|733|utah_tech_at_cs_fullerton|DOG|away|spread",
@@ -59637,6 +59639,52 @@
       "tixFav": 36,
       "monFav": 9,
       "reason": "Tix 36% + $ 9% on fav (<50)"
+    },
+    {
+      "pickKey": "m|735|north_dakota_at_montana_state|FAV|home|spread",
+      "matchupId": "735|north_dakota_at_montana_state|FAV|home|spread",
+      "loggedAt": "2026-12-20T14:51:53.488Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 20th",
+      "away": "North Dakota",
+      "home": "Montana State",
+      "kick": "18:00",
+      "startAt": "2026-12-20T23:00:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "Montana State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -11,
+      "price": -109,
+      "tixFav": 33,
+      "monFav": 1,
+      "reason": "Tix 33% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|735|north_dakota_at_montana_state|FAV|home|ml",
+      "matchupId": "735|north_dakota_at_montana_state|FAV|home|ml",
+      "loggedAt": "2026-12-20T14:51:53.490Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 20th",
+      "away": "North Dakota",
+      "home": "Montana State",
+      "kick": "18:00",
+      "startAt": "2026-12-20T23:00:00.000Z",
+      "gameNumber": 735,
+      "takeRole": "FAV",
+      "takeTeam": "Montana State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -694,
+      "price": -694,
+      "tixFav": 33,
+      "monFav": 1,
+      "reason": "Tix 33% + $ 1% on fav (<50)"
     }
   ],
   "sharpPlays": [
