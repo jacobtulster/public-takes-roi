@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:25:41.573Z",
+  "updatedAt": "2026-12-20T01:27:51.806Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56495,7 +56495,7 @@
       "takeRole": "DOG",
       "takeTeam": "DePaul",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 11.5,
@@ -56519,7 +56519,7 @@
       "takeRole": "DOG",
       "takeTeam": "DePaul",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 506,
@@ -56892,8 +56892,8 @@
       "line": 147,
       "price": 147,
       "tixFav": 93,
-      "monFav": 92,
-      "reason": "Tix 93% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 93% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -58337,6 +58337,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_702_1797730068091_33839_message_popup",
+      "capturedAt": "2026-12-20T01:27:48.132Z",
+      "alertTime": "8:27:49 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "702",
+      "market": "Game Spread",
+      "matchup": "DePaul @ St. John's",
+      "away": "DePaul",
+      "home": "St. John's",
+      "startText": "Dec 19, 2026, 5:30 PM PT",
+      "selection": "St. John's -11.5",
+      "avgMove": "2.82%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -101",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "-11.5 -103",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11.5 -103",
+          "to": "-11.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%",
+      "coreId": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%"
+    },
     {
       "toastId": "sharp_play_live_660_510_1797728590474_21488_message_popup",
       "capturedAt": "2026-12-20T01:03:10.514Z",
@@ -61434,43 +61471,6 @@
       "source": "toast",
       "id": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%",
       "coreId": "ncaaf|213|game spread|appalachian state -4.5|appalachian state @ middle tennessee st.|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_430_1797209167950_16431_message_popup",
-      "capturedAt": "2026-12-14T00:46:07.974Z",
-      "alertTime": "7:46:46 PM",
-      "profile": "DEFAULT",
-      "sport": "NFL",
-      "gameNum": "430",
-      "market": "Game Spread",
-      "matchup": "Detroit @ Minnesota",
-      "away": "Detroit",
-      "home": "Minnesota",
-      "startText": "Dec 20, 2026, 5:20 PM PT",
-      "selection": "Minnesota -3",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3 -103",
-          "to": "-3 -113"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-3 -107",
-          "to": "-3 -117"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-3 +103",
-          "to": "-3 -106"
-        }
-      ],
-      "league": "1",
-      "source": "toast",
-      "id": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%",
-      "coreId": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%"
     }
   ]
 }
