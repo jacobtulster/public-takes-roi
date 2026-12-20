@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:20:46.835Z",
+  "updatedAt": "2026-12-20T14:23:44.612Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58992,9 +58992,10 @@
       "market": "spread",
       "line": 12.5,
       "price": -107,
-      "tixFav": 74,
-      "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav"
+      "tixFav": 71,
+      "monFav": 79,
+      "reason": "Tix 71% + $ 79% on fav",
+      "leanUpdatedAt": "2026-12-20T14:22:33.487Z"
     },
     {
       "pickKey": "m|715|houston_at_florida_state|DOG|home|ml",
@@ -59015,9 +59016,10 @@
       "market": "ml",
       "line": 632,
       "price": 632,
-      "tixFav": 74,
-      "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav"
+      "tixFav": 71,
+      "monFav": 79,
+      "reason": "Tix 71% + $ 79% on fav",
+      "leanUpdatedAt": "2026-12-20T14:22:33.489Z"
     },
     {
       "pickKey": "m|717|northwestern_at_oklahoma_state|DOG|away|spread",
@@ -59086,9 +59088,10 @@
       "market": "spread",
       "line": -3.5,
       "price": -108,
-      "tixFav": 28,
+      "tixFav": 27,
       "monFav": 37,
-      "reason": "Tix 28% + $ 37% on fav (<50)"
+      "reason": "Tix 27% + $ 37% on fav (<50)",
+      "leanUpdatedAt": "2026-12-20T14:22:43.494Z"
     },
     {
       "pickKey": "m|725|connecticut_at_virginia|FAV|away|ml",
@@ -59109,9 +59112,10 @@
       "market": "ml",
       "line": -163,
       "price": -163,
-      "tixFav": 28,
+      "tixFav": 27,
       "monFav": 37,
-      "reason": "Tix 28% + $ 37% on fav (<50)"
+      "reason": "Tix 27% + $ 37% on fav (<50)",
+      "leanUpdatedAt": "2026-12-20T14:22:43.496Z"
     },
     {
       "pickKey": "m|731|portland_state_at_oregon|DOG|away|spread",
@@ -59512,6 +59516,29 @@
       "monFav": 88,
       "reason": "Tix 72% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:37.514Z"
+    },
+    {
+      "pickKey": "m|727|marist_at_tennessee|DOG|away|spread",
+      "matchupId": "727|marist_at_tennessee|DOG|away|spread",
+      "loggedAt": "2026-12-20T14:22:43.496Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 20th",
+      "away": "Marist",
+      "home": "Tennessee",
+      "kick": "16:00",
+      "startAt": "2026-12-20T21:00:00.000Z",
+      "gameNumber": 727,
+      "takeRole": "DOG",
+      "takeTeam": "Marist",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 28.5,
+      "price": -103,
+      "tixFav": 71,
+      "monFav": 98,
+      "reason": "Tix 71% + $ 98% on fav"
     }
   ],
   "sharpPlays": [
