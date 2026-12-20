@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:15:10.305Z",
+  "updatedAt": "2026-12-20T15:15:26.257Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59784,6 +59784,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_518_1797779722803_3482_message_popup",
+      "capturedAt": "2026-12-20T15:15:22.837Z",
+      "alertTime": "10:15:22 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "518",
+      "market": "Game Spread",
+      "matchup": "Detroit @ Boston",
+      "away": "Detroit",
+      "home": "Boston",
+      "startText": "Dec 20, 2026, 5:10 PM PT",
+      "selection": "Boston -7.5",
+      "avgMove": "2.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7.5 -111",
+          "to": "-8.5 -105"
+        },
+        {
+          "name": "BetWar",
+          "from": "-7.5 -109",
+          "to": "-8.5 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7.5 -115",
+          "to": "-7.5 -129"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|518|game spread|boston -7.5|detroit @ boston|2.59%",
+      "coreId": "nba|518|game spread|boston -7.5|detroit @ boston|2.59%"
+    },
+    {
       "toastId": "sharp_play_live_660_516_1797777741592_70775_message_popup",
       "capturedAt": "2026-12-20T14:42:21.632Z",
       "alertTime": "9:42:21 AM",
@@ -62875,43 +62912,6 @@
       "source": "toast",
       "id": "ncaam|608|game spread|charlotte -13|iona @ charlotte|2.1%",
       "coreId": "ncaam|608|game spread|charlotte -13|iona @ charlotte|2.1%"
-    },
-    {
-      "toastId": "sharp_play_live_660_207_1797368236484_70214_message_popup",
-      "capturedAt": "2026-12-15T20:57:16.559Z",
-      "alertTime": "3:57:19 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "207",
-      "market": "Game Spread",
-      "matchup": "Texas Tech @ Miami Florida",
-      "away": "Texas Tech",
-      "home": "Miami Florida",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Texas Tech +9.5",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+9.5 -115",
-          "to": "+7.5 -107"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+9.5 -115",
-          "to": "+9.5 -126"
-        },
-        {
-          "name": "LowVig",
-          "from": "+9.5 -113",
-          "to": "+9.5 -123"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|207|game spread|texas tech +9.5|texas tech @ miami florida|2.18%",
-      "coreId": "ncaaf|207|game spread|texas tech +9.5|texas tech @ miami florida|2.18%"
     }
   ]
 }
