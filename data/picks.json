@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:17:42.687Z",
+  "updatedAt": "2026-12-20T14:20:38.336Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -54701,8 +54701,8 @@
       "line": -4,
       "price": -101,
       "tixFav": 41,
-      "monFav": 44,
-      "reason": "Tix 41% + $ 44% on fav (<50)",
+      "monFav": 45,
+      "reason": "Tix 41% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.911Z"
     },
     {
@@ -54725,8 +54725,8 @@
       "line": -195,
       "price": -195,
       "tixFav": 41,
-      "monFav": 44,
-      "reason": "Tix 41% + $ 44% on fav (<50)",
+      "monFav": 45,
+      "reason": "Tix 41% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.912Z"
     },
     {
@@ -54749,8 +54749,8 @@
       "line": 6.5,
       "price": -102,
       "tixFav": 83,
-      "monFav": 71,
-      "reason": "Tix 83% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 83% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-19T16:40:11.915Z"
     },
     {
@@ -54773,8 +54773,8 @@
       "line": 250,
       "price": 250,
       "tixFav": 83,
-      "monFav": 71,
-      "reason": "Tix 83% + $ 71% on fav",
+      "monFav": 72,
+      "reason": "Tix 83% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-19T16:40:11.917Z"
     },
     {
@@ -58802,9 +58802,10 @@
       "market": "spread",
       "line": 8,
       "price": -107,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 99,
-      "reason": "Tix 89% + $ 99% on fav"
+      "reason": "Tix 90% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:09.465Z"
     },
     {
       "pickKey": "m|503|houston_at_toronto|DOG|home|ml",
@@ -58825,9 +58826,10 @@
       "market": "ml",
       "line": 240,
       "price": 240,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 99,
-      "reason": "Tix 89% + $ 99% on fav"
+      "reason": "Tix 90% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:09.466Z"
     },
     {
       "pickKey": "m|505|phoenix_at_memphis|DOG|away|spread",
@@ -58942,9 +58944,10 @@
       "market": "spread",
       "line": 4.5,
       "price": -110,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 95,
-      "reason": "Tix 74% + $ 95% on fav"
+      "reason": "Tix 73% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:09.476Z"
     },
     {
       "pickKey": "m|519|indiana_at_l_a_clippers|DOG|home|ml",
@@ -58965,9 +58968,10 @@
       "market": "ml",
       "line": 152,
       "price": 152,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 95,
-      "reason": "Tix 74% + $ 95% on fav"
+      "reason": "Tix 73% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:09.478Z"
     },
     {
       "pickKey": "m|715|houston_at_florida_state|DOG|home|spread",
@@ -59261,7 +59265,7 @@
       "takeRole": "FAV",
       "takeTeam": "Kent State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -9.5,
@@ -59269,7 +59273,7 @@
       "tixFav": 33,
       "monFav": 1,
       "reason": "Tix 33% + $ 1% on fav (<50)",
-      "leanUpdatedAt": "2026-12-20T14:17:37.517Z"
+      "leanUpdatedAt": "2026-12-20T14:17:49.535Z"
     },
     {
       "pickKey": "m|739|kent_state_at_nebraska_omaha|FAV|away|ml",
@@ -59285,7 +59289,7 @@
       "takeRole": "FAV",
       "takeTeam": "Kent State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -512,
@@ -59293,7 +59297,7 @@
       "tixFav": 33,
       "monFav": 1,
       "reason": "Tix 33% + $ 1% on fav (<50)",
-      "leanUpdatedAt": "2026-12-20T14:17:37.519Z"
+      "leanUpdatedAt": "2026-12-20T14:17:49.536Z"
     },
     {
       "pickKey": "m|743|illinois_at_missouri|DOG|home|spread",
@@ -59309,14 +59313,15 @@
       "takeRole": "DOG",
       "takeTeam": "Missouri",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 20.5,
       "price": -112,
       "tixFav": 73,
       "monFav": 82,
-      "reason": "Tix 73% + $ 82% on fav"
+      "reason": "Tix 73% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:23.506Z"
     },
     {
       "pickKey": "m|37|philadelphia_at_boston|FAV|away|ml",
@@ -59338,8 +59343,9 @@
       "line": -106,
       "price": -106,
       "tixFav": 24,
-      "monFav": 20,
-      "reason": "Tix 24% + $ 20% on fav (<50)"
+      "monFav": 18,
+      "reason": "Tix 24% + $ 18% on fav (<50)",
+      "leanUpdatedAt": "2026-12-20T14:19:37.510Z"
     },
     {
       "pickKey": "m|39|tampa_bay_at_detroit|DOG|home|ml",
@@ -59360,9 +59366,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 82,
+      "tixFav": 81,
       "monFav": 94,
-      "reason": "Tix 82% + $ 94% on fav",
+      "reason": "Tix 81% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.517Z"
     },
     {
@@ -59384,9 +59390,9 @@
       "market": "ml",
       "line": 136,
       "price": 136,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 89,
-      "reason": "Tix 87% + $ 89% on fav",
+      "reason": "Tix 88% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.520Z"
     },
     {
@@ -59432,8 +59438,9 @@
       "line": 128,
       "price": 128,
       "tixFav": 87,
-      "monFav": 98,
-      "reason": "Tix 87% + $ 98% on fav"
+      "monFav": 97,
+      "reason": "Tix 87% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:37.519Z"
     },
     {
       "pickKey": "m|49|nashville_at_new_jersey|DOG|away|ml",
@@ -59501,9 +59508,10 @@
       "market": "ml",
       "line": 111,
       "price": 111,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 88,
-      "reason": "Tix 71% + $ 88% on fav"
+      "reason": "Tix 72% + $ 88% on fav",
+      "leanUpdatedAt": "2026-12-20T14:19:37.514Z"
     }
   ],
   "sharpPlays": [
