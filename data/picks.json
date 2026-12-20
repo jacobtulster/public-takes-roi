@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:46:26.813Z",
+  "updatedAt": "2026-12-20T14:50:50.317Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -54701,8 +54701,8 @@
       "line": -4,
       "price": -101,
       "tixFav": 42,
-      "monFav": 46,
-      "reason": "Tix 42% + $ 46% on fav (<50)",
+      "monFav": 47,
+      "reason": "Tix 42% + $ 47% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.911Z"
     },
     {
@@ -54725,8 +54725,8 @@
       "line": -195,
       "price": -195,
       "tixFav": 42,
-      "monFav": 46,
-      "reason": "Tix 42% + $ 46% on fav (<50)",
+      "monFav": 47,
+      "reason": "Tix 42% + $ 47% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.912Z"
     },
     {
@@ -54749,8 +54749,8 @@
       "line": 6.5,
       "price": -102,
       "tixFav": 83,
-      "monFav": 70,
-      "reason": "Tix 83% + $ 70% on fav",
+      "monFav": 71,
+      "reason": "Tix 83% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-19T16:40:11.915Z"
     },
     {
@@ -54773,8 +54773,8 @@
       "line": 250,
       "price": 250,
       "tixFav": 83,
-      "monFav": 70,
-      "reason": "Tix 83% + $ 70% on fav",
+      "monFav": 71,
+      "reason": "Tix 83% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-19T16:40:11.917Z"
     },
     {
@@ -59374,9 +59374,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 79,
-      "monFav": 95,
-      "reason": "Tix 79% + $ 95% on fav",
+      "tixFav": 78,
+      "monFav": 94,
+      "reason": "Tix 78% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.517Z"
     },
     {
@@ -59423,8 +59423,8 @@
       "line": -125,
       "price": -125,
       "tixFav": 11,
-      "monFav": 26,
-      "reason": "Tix 11% + $ 26% on fav (<50)",
+      "monFav": 25,
+      "reason": "Tix 11% + $ 25% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T14:29:39.508Z"
     },
     {
@@ -59518,9 +59518,9 @@
       "market": "ml",
       "line": 111,
       "price": 111,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 88,
-      "reason": "Tix 71% + $ 88% on fav",
+      "reason": "Tix 70% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:37.514Z"
     },
     {
@@ -59545,6 +59545,98 @@
       "tixFav": 71,
       "monFav": 98,
       "reason": "Tix 71% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|513|oklahoma_city_at_atlanta|FAV|away|spread",
+      "matchupId": "513|oklahoma_city_at_atlanta|FAV|away|spread",
+      "loggedAt": "2026-12-20T14:49:35.469Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Oklahoma City",
+      "home": "Atlanta",
+      "kick": "19:10",
+      "startAt": "2026-12-21T00:10:00.000Z",
+      "gameNumber": 513,
+      "takeRole": "FAV",
+      "takeTeam": "Oklahoma City",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1,
+      "price": -102,
+      "tixFav": 46,
+      "monFav": 1,
+      "reason": "Tix 46% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|513|oklahoma_city_at_atlanta|FAV|away|ml",
+      "matchupId": "513|oklahoma_city_at_atlanta|FAV|away|ml",
+      "loggedAt": "2026-12-20T14:49:35.471Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Oklahoma City",
+      "home": "Atlanta",
+      "kick": "19:10",
+      "startAt": "2026-12-21T00:10:00.000Z",
+      "gameNumber": 513,
+      "takeRole": "FAV",
+      "takeTeam": "Oklahoma City",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -108,
+      "price": -108,
+      "tixFav": 46,
+      "monFav": 1,
+      "reason": "Tix 46% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|519|indiana_at_l_a_clippers|FAV|away|spread",
+      "matchupId": "519|indiana_at_l_a_clippers|FAV|away|spread",
+      "loggedAt": "2026-12-20T14:49:35.477Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Indiana",
+      "home": "L.A. Clippers",
+      "kick": "22:10",
+      "startAt": "2026-12-21T03:10:00.000Z",
+      "gameNumber": 519,
+      "takeRole": "FAV",
+      "takeTeam": "Indiana",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -5,
+      "price": -108,
+      "tixFav": 36,
+      "monFav": 9,
+      "reason": "Tix 36% + $ 9% on fav (<50)"
+    },
+    {
+      "pickKey": "m|519|indiana_at_l_a_clippers|FAV|away|ml",
+      "matchupId": "519|indiana_at_l_a_clippers|FAV|away|ml",
+      "loggedAt": "2026-12-20T14:49:35.480Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Indiana",
+      "home": "L.A. Clippers",
+      "kick": "22:10",
+      "startAt": "2026-12-21T03:10:00.000Z",
+      "gameNumber": 519,
+      "takeRole": "FAV",
+      "takeTeam": "Indiana",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -197,
+      "price": -197,
+      "tixFav": 36,
+      "monFav": 9,
+      "reason": "Tix 36% + $ 9% on fav (<50)"
     }
   ],
   "sharpPlays": [
