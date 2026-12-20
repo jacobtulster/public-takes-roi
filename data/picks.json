@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:37:26.363Z",
+  "updatedAt": "2026-12-20T16:40:12.951Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58757,8 +58757,8 @@
       "line": 5,
       "price": -110,
       "tixFav": 74,
-      "monFav": 77,
-      "reason": "Tix 74% + $ 77% on fav",
+      "monFav": 76,
+      "reason": "Tix 74% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-20T14:27:17.487Z"
     },
     {
@@ -58781,8 +58781,8 @@
       "line": 186,
       "price": 186,
       "tixFav": 74,
-      "monFav": 77,
-      "reason": "Tix 74% + $ 77% on fav",
+      "monFav": 76,
+      "reason": "Tix 74% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-20T14:27:17.489Z"
     },
     {
@@ -59402,9 +59402,9 @@
       "market": "ml",
       "line": 136,
       "price": 136,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 91,
-      "reason": "Tix 89% + $ 91% on fav",
+      "reason": "Tix 88% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.520Z"
     },
     {
@@ -59450,9 +59450,9 @@
       "market": "ml",
       "line": 128,
       "price": 128,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 98,
-      "reason": "Tix 90% + $ 98% on fav",
+      "reason": "Tix 91% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:37.519Z"
     },
     {
@@ -59469,14 +59469,14 @@
       "takeRole": "DOG",
       "takeTeam": "Nashville",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 137,
       "price": 137,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 99,
-      "reason": "Tix 92% + $ 99% on fav",
+      "reason": "Tix 91% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:35.520Z"
     },
     {
@@ -59522,9 +59522,9 @@
       "market": "ml",
       "line": 111,
       "price": 111,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 88,
-      "reason": "Tix 70% + $ 88% on fav",
+      "reason": "Tix 71% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:37.514Z"
     },
     {
@@ -59618,9 +59618,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 39,
+      "tixFav": 37,
       "monFav": 14,
-      "reason": "Tix 39% + $ 14% on fav (<50)",
+      "reason": "Tix 37% + $ 14% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T15:36:11.514Z"
     },
     {
@@ -59642,9 +59642,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 39,
+      "tixFav": 37,
       "monFav": 14,
-      "reason": "Tix 39% + $ 14% on fav (<50)",
+      "reason": "Tix 37% + $ 14% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T15:36:11.516Z"
     },
     {
@@ -59713,8 +59713,8 @@
       "line": 3.5,
       "price": -123,
       "tixFav": 71,
-      "monFav": 74,
-      "reason": "Tix 71% + $ 74% on fav",
+      "monFav": 76,
+      "reason": "Tix 71% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-20T15:17:45.452Z"
     },
     {
@@ -59737,8 +59737,8 @@
       "line": 151,
       "price": 151,
       "tixFav": 71,
-      "monFav": 74,
-      "reason": "Tix 71% + $ 74% on fav",
+      "monFav": 76,
+      "reason": "Tix 71% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-20T15:17:45.455Z"
     },
     {
@@ -59880,6 +59880,52 @@
       "tixFav": 99,
       "monFav": 99,
       "reason": "Tix 99% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|507|utah_at_cleveland|DOG|away|spread",
+      "matchupId": "507|utah_at_cleveland|DOG|away|spread",
+      "loggedAt": "2026-12-20T16:38:19.470Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Utah",
+      "home": "Cleveland",
+      "kick": "18:10",
+      "startAt": "2026-12-20T23:10:00.000Z",
+      "gameNumber": 507,
+      "takeRole": "DOG",
+      "takeTeam": "Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 7.5,
+      "price": -102,
+      "tixFav": 96,
+      "monFav": 80,
+      "reason": "Tix 96% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|507|utah_at_cleveland|DOG|away|ml",
+      "matchupId": "507|utah_at_cleveland|DOG|away|ml",
+      "loggedAt": "2026-12-20T16:38:19.472Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "Utah",
+      "home": "Cleveland",
+      "kick": "18:10",
+      "startAt": "2026-12-20T23:10:00.000Z",
+      "gameNumber": 507,
+      "takeRole": "DOG",
+      "takeTeam": "Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 253,
+      "price": 253,
+      "tixFav": 96,
+      "monFav": 80,
+      "reason": "Tix 96% + $ 80% on fav"
     }
   ],
   "sharpPlays": [
