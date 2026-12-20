@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:00:30.255Z",
+  "updatedAt": "2026-12-20T17:02:09.204Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59932,6 +59932,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_742_1797786125906_68399_message_popup",
+      "capturedAt": "2026-12-20T17:02:05.947Z",
+      "alertTime": "12:02:05 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "742",
+      "market": "Game Spread",
+      "matchup": "San Diego @ Arizona State",
+      "away": "San Diego",
+      "home": "Arizona State",
+      "startText": "Dec 20, 2026, 4:00 PM PT",
+      "selection": "Arizona State -13.5",
+      "avgMove": "2.23%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-13.5 -113",
+          "to": "-14 -112"
+        },
+        {
+          "name": "BetWar",
+          "from": "-13.5 -113",
+          "to": "-14 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-13.5 -115",
+          "to": "-13.5 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|742|game spread|arizona state -13.5|san diego @ arizona state|2.23%",
+      "coreId": "ncaam|742|game spread|arizona state -13.5|san diego @ arizona state|2.23%"
+    },
+    {
       "toastId": "sharp_play_live_660_718_1797785250540_88329_message_popup",
       "capturedAt": "2026-12-20T16:47:30.578Z",
       "alertTime": "11:47:30 AM",
@@ -63018,48 +63055,6 @@
       "source": "toast",
       "id": "ncaam|637|game spread|sam houston st. -6.5|sam houston st. @ nebraska omaha|2.15%",
       "coreId": "ncaam|637|game spread|sam houston st. -6.5|sam houston st. @ nebraska omaha|2.15%"
-    },
-    {
-      "toastId": "sharp_play_live_660_607_1797369354851_29468_message_popup",
-      "capturedAt": "2026-12-15T21:15:54.884Z",
-      "alertTime": "4:15:58 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "607",
-      "market": "Game Spread",
-      "matchup": "Iona @ Charlotte",
-      "away": "Iona",
-      "home": "Charlotte",
-      "startText": "Dec 15, 2026, 4:00 PM PT",
-      "selection": "Iona +14",
-      "avgMove": "3.14%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "+13.5 -110",
-          "to": "+12.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+14 -114",
-          "to": "+13 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+14 -114",
-          "to": "+13 -106"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+14 -114",
-          "to": "+13 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|607|game spread|iona +14|iona @ charlotte|3.14%",
-      "coreId": "ncaam|607|game spread|iona +14|iona @ charlotte|3.14%"
     }
   ]
 }
