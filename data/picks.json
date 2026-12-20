@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:15:14.342Z",
+  "updatedAt": "2026-12-20T14:17:42.687Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59261,14 +59261,15 @@
       "takeRole": "FAV",
       "takeTeam": "Kent State",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -9.5,
       "price": -107,
       "tixFav": 33,
       "monFav": 1,
-      "reason": "Tix 33% + $ 1% on fav (<50)"
+      "reason": "Tix 33% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-20T14:17:37.517Z"
     },
     {
       "pickKey": "m|739|kent_state_at_nebraska_omaha|FAV|away|ml",
@@ -59284,14 +59285,15 @@
       "takeRole": "FAV",
       "takeTeam": "Kent State",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -512,
       "price": -512,
       "tixFav": 33,
       "monFav": 1,
-      "reason": "Tix 33% + $ 1% on fav (<50)"
+      "reason": "Tix 33% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-20T14:17:37.519Z"
     },
     {
       "pickKey": "m|743|illinois_at_missouri|DOG|home|spread",
@@ -59505,6 +59507,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_739_1797776258995_96479_message_popup",
+      "capturedAt": "2026-12-20T14:17:39.065Z",
+      "alertTime": "9:17:38 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "739",
+      "market": "Game Spread",
+      "matchup": "Kent State @ Nebraska Omaha",
+      "away": "Kent State",
+      "home": "Nebraska Omaha",
+      "startText": "Dec 20, 2026, 4:00 PM PT",
+      "selection": "Kent State -9.5",
+      "avgMove": "2.72%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-9.5 -111",
+          "to": "-10 -113"
+        },
+        {
+          "name": "BetWar",
+          "from": "-9.5 -111",
+          "to": "-10 -113"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-9.5 -113",
+          "to": "-9.5 -127"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|739|game spread|kent state -9.5|kent state @ nebraska omaha|2.72%",
+      "coreId": "ncaam|739|game spread|kent state -9.5|kent state @ nebraska omaha|2.72%"
+    },
     {
       "toastId": "sharp_play_live_660_708_1797731228820_54372_message_popup",
       "capturedAt": "2026-12-20T01:47:08.874Z",
@@ -62592,43 +62631,6 @@
       "source": "toast",
       "id": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%",
       "coreId": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%"
-    },
-    {
-      "toastId": "sharp_play_live_660_213_1797285888058_10648_message_popup",
-      "capturedAt": "2026-12-14T22:04:48.087Z",
-      "alertTime": "5:04:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "213",
-      "market": "Game Spread",
-      "matchup": "Appalachian State @ Middle Tennessee St.",
-      "away": "Appalachian State",
-      "home": "Middle Tennessee St.",
-      "startText": "Dec 21, 2026, 8:00 AM PT",
-      "selection": "Appalachian State -5.5",
-      "avgMove": "2.91%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5.5 -110",
-          "to": "-6.5 -108"
-        },
-        {
-          "name": "WPH",
-          "from": "-5.5 -110",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-5.5 -112",
-          "to": "-6 -117"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%",
-      "coreId": "ncaaf|213|game spread|appalachian state -5.5|appalachian state @ middle tennessee st.|2.91%"
     }
   ]
 }
