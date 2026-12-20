@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:20:38.336Z",
+  "updatedAt": "2026-12-20T14:20:46.835Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59321,7 +59321,7 @@
       "tixFav": 73,
       "monFav": 82,
       "reason": "Tix 73% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-20T14:19:23.506Z"
+      "leanUpdatedAt": "2026-12-20T14:20:39.901Z"
     },
     {
       "pickKey": "m|37|philadelphia_at_boston|FAV|away|ml",
@@ -59515,6 +59515,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_730_1797776442511_85682_message_popup",
+      "capturedAt": "2026-12-20T14:20:42.542Z",
+      "alertTime": "9:20:42 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "730",
+      "market": "Game Spread",
+      "matchup": "Northern Kentucky @ Harvard",
+      "away": "Northern Kentucky",
+      "home": "Harvard",
+      "startText": "Dec 20, 2026, 1:00 PM PT",
+      "selection": "Harvard -6.5",
+      "avgMove": "2.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6.5 -112",
+          "to": "-7.5 -103"
+        },
+        {
+          "name": "BetWar",
+          "from": "-6.5 -112",
+          "to": "-7.5 -103"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6.5 -114",
+          "to": "-7 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|730|game spread|harvard -6.5|northern kentucky @ harvard|2.42%",
+      "coreId": "ncaam|730|game spread|harvard -6.5|northern kentucky @ harvard|2.42%"
+    },
     {
       "toastId": "sharp_play_live_660_739_1797776258995_96479_message_popup",
       "capturedAt": "2026-12-20T14:17:39.065Z",
@@ -62602,43 +62639,6 @@
       "source": "toast",
       "id": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%",
       "coreId": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%"
-    },
-    {
-      "toastId": "sharp_play_live_660_14_1797288421578_63842_message_popup",
-      "capturedAt": "2026-12-14T22:47:01.611Z",
-      "alertTime": "5:47:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "14",
-      "market": "Game Moneyline",
-      "matchup": "Edmonton @ Montreal",
-      "away": "Edmonton",
-      "home": "Montreal",
-      "startText": "Dec 14, 2026, 4:37 PM PT",
-      "selection": "Montreal -122",
-      "avgMove": "2.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-112",
-          "to": "-122"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-110",
-          "to": "-121"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-115",
-          "to": "-126"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%",
-      "coreId": "nhl|14|game moneyline|montreal -122|edmonton @ montreal|2.17%"
     }
   ]
 }
