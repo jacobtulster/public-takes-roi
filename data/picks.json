@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:23:44.612Z",
+  "updatedAt": "2026-12-20T14:23:57.861Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59543,6 +59543,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_734_1797776631941_87368_message_popup",
+      "capturedAt": "2026-12-20T14:23:51.971Z",
+      "alertTime": "9:23:51 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "734",
+      "market": "Game Spread",
+      "matchup": "Utah Tech @ CS Fullerton",
+      "away": "Utah Tech",
+      "home": "CS Fullerton",
+      "startText": "Dec 20, 2026, 2:00 PM PT",
+      "selection": "CS Fullerton -9",
+      "avgMove": "2.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -104",
+          "to": "-10 -117"
+        },
+        {
+          "name": "WPH",
+          "from": "-9 -110",
+          "to": "-9.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-9 -130",
+          "to": "-9 -147"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|734|game spread|cs fullerton -9|utah tech @ cs fullerton|2.64%",
+      "coreId": "ncaam|734|game spread|cs fullerton -9|utah tech @ cs fullerton|2.64%"
+    },
+    {
       "toastId": "sharp_play_live_660_730_1797776442511_85682_message_popup",
       "capturedAt": "2026-12-20T14:20:42.542Z",
       "alertTime": "9:20:42 AM",
@@ -62629,43 +62666,6 @@
       "source": "toast",
       "id": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%",
       "coreId": "nba|567|game spread|minnesota -5|minnesota @ utah|3.02%"
-    },
-    {
-      "toastId": "sharp_play_live_660_206_1797288517235_84767_message_popup",
-      "capturedAt": "2026-12-14T22:48:37.268Z",
-      "alertTime": "5:48:39 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "206",
-      "market": "Game Spread",
-      "matchup": "Iowa @ Tennessee",
-      "away": "Iowa",
-      "home": "Tennessee",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Tennessee -4",
-      "avgMove": "2.65%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -102",
-          "to": "-4 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "-4 -102",
-          "to": "-4 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4 -104",
-          "to": "-4 -116"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%",
-      "coreId": "ncaaf|206|game spread|tennessee -4|iowa @ tennessee|2.65%"
     }
   ]
 }
