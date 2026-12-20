@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:25:38.355Z",
+  "updatedAt": "2026-12-20T16:31:18.569Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58852,9 +58852,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -113,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 96,
-      "reason": "Tix 78% + $ 96% on fav",
+      "reason": "Tix 79% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-20T14:28:29.468Z"
     },
     {
@@ -58876,9 +58876,9 @@
       "market": "ml",
       "line": 164,
       "price": 164,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 96,
-      "reason": "Tix 78% + $ 96% on fav",
+      "reason": "Tix 79% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-20T14:28:29.470Z"
     },
     {
@@ -59378,9 +59378,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 83,
-      "monFav": 91,
-      "reason": "Tix 83% + $ 91% on fav",
+      "tixFav": 84,
+      "monFav": 92,
+      "reason": "Tix 84% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:27.517Z"
     },
     {
@@ -59426,9 +59426,9 @@
       "market": "ml",
       "line": -125,
       "price": -125,
-      "tixFav": 38,
+      "tixFav": 37,
       "monFav": 24,
-      "reason": "Tix 38% + $ 24% on fav (<50)",
+      "reason": "Tix 37% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T14:29:39.508Z"
     },
     {
@@ -59474,9 +59474,9 @@
       "market": "ml",
       "line": 137,
       "price": 137,
-      "tixFav": 94,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 94% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-20T14:11:35.520Z"
     },
     {
@@ -59522,9 +59522,9 @@
       "market": "ml",
       "line": 111,
       "price": 111,
-      "tixFav": 71,
-      "monFav": 89,
-      "reason": "Tix 71% + $ 89% on fav",
+      "tixFav": 70,
+      "monFav": 88,
+      "reason": "Tix 70% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-20T14:19:37.514Z"
     },
     {
@@ -59834,6 +59834,52 @@
       "tixFav": 25,
       "monFav": 8,
       "reason": "Tix 25% + $ 8% on fav (<50)"
+    },
+    {
+      "pickKey": "m|511|san_antonio_at_new_orleans|DOG|home|spread",
+      "matchupId": "511|san_antonio_at_new_orleans|DOG|home|spread",
+      "loggedAt": "2026-12-20T16:30:17.709Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "San Antonio",
+      "home": "New Orleans",
+      "kick": "19:10",
+      "startAt": "2026-12-21T00:10:00.000Z",
+      "gameNumber": 511,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 10,
+      "price": -102,
+      "tixFav": 99,
+      "monFav": 99,
+      "reason": "Tix 99% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|511|san_antonio_at_new_orleans|DOG|home|ml",
+      "matchupId": "511|san_antonio_at_new_orleans|DOG|home|ml",
+      "loggedAt": "2026-12-20T16:30:17.712Z",
+      "sport": "NBA",
+      "league": "NBA - Sunday, December 20th",
+      "away": "San Antonio",
+      "home": "New Orleans",
+      "kick": "19:10",
+      "startAt": "2026-12-21T00:10:00.000Z",
+      "gameNumber": 511,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 334,
+      "price": 334,
+      "tixFav": 99,
+      "monFav": 99,
+      "reason": "Tix 99% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
