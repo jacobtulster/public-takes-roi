@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:59:25.553Z",
+  "updatedAt": "2026-12-20T01:03:13.416Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58290,6 +58290,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_510_1797728590474_21488_message_popup",
+      "capturedAt": "2026-12-20T01:03:10.514Z",
+      "alertTime": "8:03:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "510",
+      "market": "Game Spread",
+      "matchup": "Sacramento @ Miami",
+      "away": "Sacramento",
+      "home": "Miami",
+      "startText": "Dec 20, 2026, 3:10 PM PT",
+      "selection": "Miami -11.5",
+      "avgMove": "2.13%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -105",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11.5 -109",
+          "to": "-11.5 -119"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-11.5 +101",
+          "to": "-11.5 -108"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%",
+      "coreId": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%"
+    },
+    {
       "toastId": "sharp_play_live_660_691_1797726426032_57338_message_popup",
       "capturedAt": "2026-12-20T00:27:06.072Z",
       "alertTime": "7:27:06 PM",
@@ -61386,43 +61423,6 @@
       "source": "toast",
       "id": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%",
       "coreId": "nfl|430|game spread|minnesota -3|detroit @ minnesota|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_222_1797207932552_75745_message_popup",
-      "capturedAt": "2026-12-14T00:25:32.574Z",
-      "alertTime": "7:26:10 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "222",
-      "market": "Game Spread",
-      "matchup": "Arizona State @ Washington",
-      "away": "Arizona State",
-      "home": "Washington",
-      "startText": "Dec 22, 2026, 5:30 PM PT",
-      "selection": "Washington -5.5",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5 -120",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-5.5 -112",
-          "to": "-6.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-5 -122",
-          "to": "-6 -120"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%",
-      "coreId": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%"
     }
   ]
 }
