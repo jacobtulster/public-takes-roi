@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:24:18.088Z",
+  "updatedAt": "2026-12-20T00:27:09.794Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -56227,7 +56227,16 @@
       "tixFav": 18,
       "monFav": 25,
       "reason": "Tix 18% + $ 25% on fav (<50)",
-      "leanUpdatedAt": "2026-12-19T14:50:53.956Z"
+      "leanUpdatedAt": "2026-12-19T14:50:53.956Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 74,
+      "homeScore": 76,
+      "gradedAt": "2026-12-20T00:27:01.542Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921675",
+      "espnAway": "Gonzaga Bulldogs",
+      "espnHome": "Michigan State Spartans"
     },
     {
       "pickKey": "m|671|gonzaga_at_michigan_state|FAV|away|ml",
@@ -56251,7 +56260,16 @@
       "tixFav": 18,
       "monFav": 25,
       "reason": "Tix 18% + $ 25% on fav (<50)",
-      "leanUpdatedAt": "2026-12-19T14:50:53.957Z"
+      "leanUpdatedAt": "2026-12-19T14:50:53.957Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 74,
+      "homeScore": 76,
+      "gradedAt": "2026-12-20T00:27:01.542Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921675",
+      "espnAway": "Gonzaga Bulldogs",
+      "espnHome": "Michigan State Spartans"
     },
     {
       "pickKey": "m|683|arkansas_at_arizona|DOG|away|spread",
@@ -58168,9 +58186,97 @@
       "monFav": 94,
       "reason": "Tix 79% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-19T23:03:12.768Z"
+    },
+    {
+      "pickKey": "m|308941|stephen_f_austin_at_montana_state|DOG|away|spread",
+      "matchupId": "308941|stephen_f_austin_at_montana_state|DOG|away|spread",
+      "loggedAt": "2026-12-20T00:26:08.722Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL FCS SEMIFINALS - Saturday, December 19th",
+      "away": "Stephen F. Austin",
+      "home": "Montana State",
+      "kick": "20:00",
+      "startAt": "2026-12-20T01:00:00.000Z",
+      "gameNumber": 308941,
+      "takeRole": "DOG",
+      "takeTeam": "Stephen F. Austin",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 9,
+      "price": -109,
+      "tixFav": 94,
+      "monFav": 81,
+      "reason": "Tix 94% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|308941|stephen_f_austin_at_montana_state|DOG|away|ml",
+      "matchupId": "308941|stephen_f_austin_at_montana_state|DOG|away|ml",
+      "loggedAt": "2026-12-20T00:26:08.724Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL FCS SEMIFINALS - Saturday, December 19th",
+      "away": "Stephen F. Austin",
+      "home": "Montana State",
+      "kick": "20:00",
+      "startAt": "2026-12-20T01:00:00.000Z",
+      "gameNumber": 308941,
+      "takeRole": "DOG",
+      "takeTeam": "Stephen F. Austin",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 269,
+      "price": 269,
+      "tixFav": 94,
+      "monFav": 81,
+      "reason": "Tix 94% + $ 81% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_691_1797726426032_57338_message_popup",
+      "capturedAt": "2026-12-20T00:27:06.072Z",
+      "alertTime": "7:27:06 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "691",
+      "market": "Game Total",
+      "matchup": "Washington State @ Seattle",
+      "away": "Washington State",
+      "home": "Seattle",
+      "startText": "Dec 19, 2026, 4:30 PM PT",
+      "selection": "Over 141.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "142.5",
+          "to": "143.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "142.5",
+          "to": "144"
+        },
+        {
+          "name": "Fanduel",
+          "from": "141.5",
+          "to": "142.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "142.5",
+          "to": "143.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt",
+      "coreId": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_710_1797725503471_61548_message_popup",
       "capturedAt": "2026-12-20T00:11:43.512Z",
@@ -61263,43 +61369,6 @@
       "source": "toast",
       "id": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%",
       "coreId": "ncaaf|222|game spread|washington -5.5|arizona state @ washington|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_222_1797207932459_68400_message_popup",
-      "capturedAt": "2026-12-14T00:25:32.491Z",
-      "alertTime": "7:26:10 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "222",
-      "market": "Game Moneyline",
-      "matchup": "Arizona State @ Washington",
-      "away": "Arizona State",
-      "home": "Washington",
-      "startText": "Dec 22, 2026, 5:30 PM PT",
-      "selection": "Washington -239",
-      "avgMove": "2.34%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-213",
-          "to": "-239"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-224",
-          "to": "-251"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-201",
-          "to": "-224"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%",
-      "coreId": "ncaaf|222|game moneyline|washington -239|arizona state @ washington|2.34%"
     }
   ]
 }
