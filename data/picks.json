@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:16:24.919Z",
+  "updatedAt": "2026-12-20T16:18:58.328Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -58996,9 +58996,9 @@
       "market": "spread",
       "line": 12.5,
       "price": -107,
-      "tixFav": 73,
-      "monFav": 83,
-      "reason": "Tix 73% + $ 83% on fav",
+      "tixFav": 74,
+      "monFav": 84,
+      "reason": "Tix 74% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-20T14:22:33.487Z"
     },
     {
@@ -59020,9 +59020,9 @@
       "market": "ml",
       "line": 632,
       "price": 632,
-      "tixFav": 73,
-      "monFav": 83,
-      "reason": "Tix 73% + $ 83% on fav",
+      "tixFav": 74,
+      "monFav": 84,
+      "reason": "Tix 74% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-20T14:22:33.489Z"
     },
     {
@@ -59788,6 +59788,52 @@
       "monFav": 1,
       "reason": "Tix 33% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T15:21:45.509Z"
+    },
+    {
+      "pickKey": "m|747|uc_irvine_at_hawaii|FAV|home|spread",
+      "matchupId": "747|uc_irvine_at_hawaii|FAV|home|spread",
+      "loggedAt": "2026-12-20T16:17:57.487Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 20th",
+      "away": "UC Irvine",
+      "home": "Hawaii",
+      "kick": "22:00",
+      "startAt": "2026-12-21T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "FAV",
+      "takeTeam": "Hawaii",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -106,
+      "tixFav": 25,
+      "monFav": 8,
+      "reason": "Tix 25% + $ 8% on fav (<50)"
+    },
+    {
+      "pickKey": "m|747|uc_irvine_at_hawaii|FAV|home|ml",
+      "matchupId": "747|uc_irvine_at_hawaii|FAV|home|ml",
+      "loggedAt": "2026-12-20T16:17:57.489Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Sunday, December 20th",
+      "away": "UC Irvine",
+      "home": "Hawaii",
+      "kick": "22:00",
+      "startAt": "2026-12-21T03:00:00.000Z",
+      "gameNumber": 747,
+      "takeRole": "FAV",
+      "takeTeam": "Hawaii",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -117,
+      "price": -117,
+      "tixFav": 25,
+      "monFav": 8,
+      "reason": "Tix 25% + $ 8% on fav (<50)"
     }
   ],
   "sharpPlays": [
