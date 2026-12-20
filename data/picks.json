@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:08:07.847Z",
+  "updatedAt": "2026-12-20T01:12:13.557Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55720,9 +55720,9 @@
       "market": "spread",
       "line": -5,
       "price": -108,
-      "tixFav": 22,
+      "tixFav": 23,
       "monFav": 11,
-      "reason": "Tix 22% + $ 11% on fav (<50)",
+      "reason": "Tix 23% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.922Z"
     },
     {
@@ -55744,9 +55744,9 @@
       "market": "ml",
       "line": -197,
       "price": -197,
-      "tixFav": 22,
+      "tixFav": 23,
       "monFav": 11,
-      "reason": "Tix 22% + $ 11% on fav (<50)",
+      "reason": "Tix 23% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T14:53:27.925Z"
     },
     {
@@ -56891,9 +56891,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 92,
+      "tixFav": 93,
       "monFav": 92,
-      "reason": "Tix 92% + $ 92% on fav",
+      "reason": "Tix 93% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-19T15:52:38.011Z"
     },
     {
@@ -58286,6 +58286,52 @@
       "tixFav": 94,
       "monFav": 81,
       "reason": "Tix 94% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|405|chicago_at_buffalo|FAV|home|spread",
+      "matchupId": "405|chicago_at_buffalo|FAV|home|spread",
+      "loggedAt": "2026-12-20T01:10:08.722Z",
+      "sport": "NFL",
+      "league": "NFL WEEK 15 - Saturday, December 19th",
+      "away": "Chicago",
+      "home": "Buffalo",
+      "kick": "20:20",
+      "startAt": "2026-12-20T01:20:00.000Z",
+      "gameNumber": 405,
+      "takeRole": "FAV",
+      "takeTeam": "Buffalo",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -3.5,
+      "price": -104,
+      "tixFav": 47,
+      "monFav": 36,
+      "reason": "Tix 47% + $ 36% on fav (<50)"
+    },
+    {
+      "pickKey": "m|405|chicago_at_buffalo|FAV|home|ml",
+      "matchupId": "405|chicago_at_buffalo|FAV|home|ml",
+      "loggedAt": "2026-12-20T01:10:08.725Z",
+      "sport": "NFL",
+      "league": "NFL WEEK 15 - Saturday, December 19th",
+      "away": "Chicago",
+      "home": "Buffalo",
+      "kick": "20:20",
+      "startAt": "2026-12-20T01:20:00.000Z",
+      "gameNumber": 405,
+      "takeRole": "FAV",
+      "takeTeam": "Buffalo",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -187,
+      "price": -187,
+      "tixFav": 47,
+      "monFav": 36,
+      "reason": "Tix 47% + $ 36% on fav (<50)"
     }
   ],
   "sharpPlays": [
