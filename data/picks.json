@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:10:23.484Z",
+  "updatedAt": "2026-12-21T18:10:39.249Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62007,6 +62007,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_857_1797876636005_71028_message_popup",
+      "capturedAt": "2026-12-21T18:10:36.059Z",
+      "alertTime": "1:10:35 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "857",
+      "market": "Game Spread",
+      "matchup": "California Baptist @ Purdue",
+      "away": "California Baptist",
+      "home": "Purdue",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "California Baptist +22.5",
+      "avgMove": "2.31%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+22.5 -105",
+          "to": "+22.5 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "+22.5 -105",
+          "to": "+22.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22.5 -107",
+          "to": "+22.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%",
+      "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%"
+    },
+    {
       "toastId": "sharp_play_live_660_860_1797876423395_63527_message_popup",
       "capturedAt": "2026-12-21T18:07:03.436Z",
       "alertTime": "1:07:03 PM",
@@ -65168,43 +65205,6 @@
       "source": "toast",
       "id": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%",
       "coreId": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%"
-    },
-    {
-      "toastId": "sharp_play_live_660_624_1797689589252_68947_message_popup",
-      "capturedAt": "2026-12-19T14:13:09.294Z",
-      "alertTime": "9:13:08 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "624",
-      "market": "Game Spread",
-      "matchup": "Bowling Green @ Akron",
-      "away": "Bowling Green",
-      "home": "Akron",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Akron -9",
-      "avgMove": "2.64%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9 +101",
-          "to": "-9 -112"
-        },
-        {
-          "name": "BetWar",
-          "from": "-9 +101",
-          "to": "-9 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-8.5 -113",
-          "to": "-8.5 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%",
-      "coreId": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%"
     }
   ]
 }
