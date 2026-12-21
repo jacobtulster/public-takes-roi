@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:04:43.420Z",
+  "updatedAt": "2026-12-21T02:21:31.994Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60446,6 +60446,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_525_1797819688178_10420_message_popup",
+      "capturedAt": "2026-12-21T02:21:28.212Z",
+      "alertTime": "9:21:28 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "525",
+      "market": "Game Moneyline",
+      "matchup": "Philadelphia @ Charlotte",
+      "away": "Philadelphia",
+      "home": "Charlotte",
+      "startText": "Dec 21, 2026, 4:10 PM PT",
+      "selection": "Philadelphia +105",
+      "avgMove": "3.01%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-101",
+          "to": "-114"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-105",
+          "to": "-119"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+105",
+          "to": "-108"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|525|game moneyline|philadelphia +105|philadelphia @ charlotte|3.01%",
+      "coreId": "nba|525|game moneyline|philadelphia +105|philadelphia @ charlotte|3.01%"
+    },
+    {
+      "toastId": "sharp_play_live_660_525_1797819688052_84266_message_popup",
+      "capturedAt": "2026-12-21T02:21:28.088Z",
+      "alertTime": "9:21:28 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "525",
+      "market": "Game Spread",
+      "matchup": "Philadelphia @ Charlotte",
+      "away": "Philadelphia",
+      "home": "Charlotte",
+      "startText": "Dec 21, 2026, 4:10 PM PT",
+      "selection": "Philadelphia +1",
+      "avgMove": "3.36%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1 -108",
+          "to": "-1.5 -106"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+1 -112",
+          "to": "-1 -116"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+1 -101",
+          "to": "-1 -106"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|525|game spread|philadelphia +1|philadelphia @ charlotte|3.36%",
+      "coreId": "nba|525|game spread|philadelphia +1|philadelphia @ charlotte|3.36%"
+    },
+    {
       "toastId": "sharp_play_live_660_746_1797816953963_55208_message_popup",
       "capturedAt": "2026-12-21T01:35:53.997Z",
       "alertTime": "8:35:52 PM",
@@ -63510,85 +63584,6 @@
       "source": "toast",
       "id": "nba|513|game moneyline|washington +358|washington @ boston|40¢",
       "coreId": "nba|513|game moneyline|washington +358|washington @ boston|40¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_524_1797462539592_21351_message_popup",
-      "capturedAt": "2026-12-16T23:08:59.626Z",
-      "alertTime": "6:08:59 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "524",
-      "market": "Game Moneyline",
-      "matchup": "Sacramento @ Oklahoma City",
-      "away": "Sacramento",
-      "home": "Oklahoma City",
-      "startText": "Dec 16, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City -737",
-      "avgMove": "70¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-671",
-          "to": "-800"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-737",
-          "to": "-758"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-770",
-          "to": "-800"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-700",
-          "to": "-800"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|524|game moneyline|oklahoma city -737|sacramento @ oklahoma city|70¢",
-      "coreId": "nba|524|game moneyline|oklahoma city -737|sacramento @ oklahoma city|70¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_524_1797462472714_75874_message_popup",
-      "capturedAt": "2026-12-16T23:07:52.794Z",
-      "alertTime": "6:07:53 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "524",
-      "market": "Game Spread",
-      "matchup": "Sacramento @ Oklahoma City",
-      "away": "Sacramento",
-      "home": "Oklahoma City",
-      "startText": "Dec 16, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City -14",
-      "avgMove": "2.83%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14.5 -105",
-          "to": "-15.5 -102"
-        },
-        {
-          "name": "BetRivers",
-          "from": "-13.5 -114",
-          "to": "-14.5 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-14 -120",
-          "to": "-14 -138"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%",
-      "coreId": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%"
     }
   ]
 }
