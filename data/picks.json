@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:59:06.736Z",
+  "updatedAt": "2026-12-21T22:00:10.696Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61559,9 +61559,9 @@
       "market": "spread",
       "line": -28.5,
       "price": -106,
-      "tixFav": 37,
+      "tixFav": 36,
       "monFav": 26,
-      "reason": "Tix 37% + $ 26% on fav (<50)",
+      "reason": "Tix 36% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T16:01:13.940Z"
     },
     {
@@ -62036,6 +62036,29 @@
       "tixFav": 82,
       "monFav": 76,
       "reason": "Tix 82% + $ 76% on fav"
+    },
+    {
+      "pickKey": "m|859|vmi_at_virginia_tech|DOG|away|spread",
+      "matchupId": "859|vmi_at_virginia_tech|DOG|away|spread",
+      "loggedAt": "2026-12-21T21:59:09.791Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "VMI",
+      "home": "Virginia Tech",
+      "kick": "18:00",
+      "startAt": "2026-12-21T23:00:00.000Z",
+      "gameNumber": 859,
+      "takeRole": "DOG",
+      "takeTeam": "VMI",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 27.5,
+      "price": -110,
+      "tixFav": 97,
+      "monFav": 79,
+      "reason": "Tix 97% + $ 79% on fav"
     }
   ],
   "sharpPlays": [
