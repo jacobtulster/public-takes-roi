@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:13:12.746Z",
+  "updatedAt": "2026-12-21T16:13:56.283Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61811,6 +61811,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_866_1797869632734_60401_message_popup",
+      "capturedAt": "2026-12-21T16:13:52.786Z",
+      "alertTime": "11:13:52 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "866",
+      "market": "Game Spread",
+      "matchup": "Bradley @ Northern Iowa",
+      "away": "Bradley",
+      "home": "Northern Iowa",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Northern Iowa -4",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -106",
+          "to": "-4 -116"
+        },
+        {
+          "name": "BetWar",
+          "from": "-4 -106",
+          "to": "-4 -116"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3.5 -120",
+          "to": "-3.5 -131"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%",
+      "coreId": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%"
+    },
+    {
       "toastId": "sharp_play_live_660_870_1797868335133_55400_message_popup",
       "capturedAt": "2026-12-21T15:52:15.171Z",
       "alertTime": "10:52:15 AM",
@@ -64962,43 +64999,6 @@
       "source": "toast",
       "id": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%",
       "coreId": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%"
-    },
-    {
-      "toastId": "sharp_play_live_660_601_1797689454256_10918_message_popup",
-      "capturedAt": "2026-12-19T14:10:54.285Z",
-      "alertTime": "9:10:53 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "601",
-      "market": "Game Moneyline",
-      "matchup": "Providence @ Syracuse",
-      "away": "Providence",
-      "home": "Syracuse",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Providence -190",
-      "avgMove": "2.28%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-190",
-          "to": "-212"
-        },
-        {
-          "name": "Bet105",
-          "from": "-190",
-          "to": "-212"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-194",
-          "to": "-216"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|601|game moneyline|providence -190|providence @ syracuse|2.28%",
-      "coreId": "ncaam|601|game moneyline|providence -190|providence @ syracuse|2.28%"
     }
   ]
 }
