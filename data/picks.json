@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:56:09.067Z",
+  "updatedAt": "2026-12-21T13:58:42.750Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61021,9 +61021,10 @@
       "market": "spread",
       "line": 9,
       "price": -103,
-      "tixFav": 91,
-      "monFav": 95,
-      "reason": "Tix 91% + $ 95% on fav"
+      "tixFav": 92,
+      "monFav": 96,
+      "reason": "Tix 92% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-21T13:57:41.944Z"
     },
     {
       "pickKey": "m|861|george_washington_at_utah_state|DOG|away|ml",
@@ -61044,9 +61045,10 @@
       "market": "ml",
       "line": 356,
       "price": 356,
-      "tixFav": 91,
-      "monFav": 95,
-      "reason": "Tix 91% + $ 95% on fav"
+      "tixFav": 92,
+      "monFav": 96,
+      "reason": "Tix 92% + $ 96% on fav",
+      "leanUpdatedAt": "2026-12-21T13:57:41.946Z"
     },
     {
       "pickKey": "m|865|bradley_at_northern_iowa|DOG|away|spread",
@@ -61163,9 +61165,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 80,
-      "monFav": 92,
-      "reason": "Tix 80% + $ 92% on fav",
+      "tixFav": 75,
+      "monFav": 91,
+      "reason": "Tix 75% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.942Z"
     },
     {
@@ -61187,9 +61189,9 @@
       "market": "ml",
       "line": 141,
       "price": 141,
-      "tixFav": 80,
-      "monFav": 92,
-      "reason": "Tix 80% + $ 92% on fav",
+      "tixFav": 75,
+      "monFav": 91,
+      "reason": "Tix 75% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.944Z"
     },
     {
@@ -61474,6 +61476,52 @@
       "monFav": 74,
       "reason": "Tix 99% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:53.943Z"
+    },
+    {
+      "pickKey": "m|869|alabama_at_iowa|DOG|home|spread",
+      "matchupId": "869|alabama_at_iowa|DOG|home|spread",
+      "loggedAt": "2026-12-21T13:57:41.953Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Alabama",
+      "home": "Iowa",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 869,
+      "takeRole": "DOG",
+      "takeTeam": "Iowa",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 2,
+      "price": -108,
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|869|alabama_at_iowa|DOG|home|ml",
+      "matchupId": "869|alabama_at_iowa|DOG|home|ml",
+      "loggedAt": "2026-12-21T13:57:41.955Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Alabama",
+      "home": "Iowa",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 869,
+      "takeRole": "DOG",
+      "takeTeam": "Iowa",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 112,
+      "price": 112,
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
