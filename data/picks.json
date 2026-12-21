@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:24:08.556Z",
+  "updatedAt": "2026-12-21T22:26:16.905Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61559,9 +61559,9 @@
       "market": "spread",
       "line": -28.5,
       "price": -106,
-      "tixFav": 34,
+      "tixFav": 40,
       "monFav": 26,
-      "reason": "Tix 34% + $ 26% on fav (<50)",
+      "reason": "Tix 40% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T16:01:13.940Z"
     },
     {
@@ -62094,9 +62094,9 @@
       "line": 27.5,
       "price": -110,
       "tixFav": 97,
-      "monFav": 78,
-      "reason": "Tix 97% + $ 78% on fav",
-      "leanUpdatedAt": "2026-12-21T22:19:51.722Z"
+      "monFav": 81,
+      "reason": "Tix 97% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-21T22:25:11.737Z"
     },
     {
       "pickKey": "m|867|cornell_at_monmouth|DOG|away|spread",
@@ -62193,6 +62193,52 @@
       "monFav": 23,
       "reason": "Tix 38% + $ 23% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T22:13:31.725Z"
+    },
+    {
+      "pickKey": "m|857|california_baptist_at_purdue|DOG|away|spread",
+      "matchupId": "857|california_baptist_at_purdue|DOG|away|spread",
+      "loggedAt": "2026-12-21T22:25:11.733Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "California Baptist",
+      "home": "Purdue",
+      "kick": "18:00",
+      "startAt": "2026-12-21T23:00:00.000Z",
+      "gameNumber": 857,
+      "takeRole": "DOG",
+      "takeTeam": "California Baptist",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 23,
+      "price": -108,
+      "tixFav": 98,
+      "monFav": 97,
+      "reason": "Tix 98% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|875|cleveland_state_at_pittsburgh|FAV|home|spread",
+      "matchupId": "875|cleveland_state_at_pittsburgh|FAV|home|spread",
+      "loggedAt": "2026-12-21T22:25:15.735Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Cleveland State",
+      "home": "Pittsburgh",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 875,
+      "takeRole": "FAV",
+      "takeTeam": "Pittsburgh",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -25.5,
+      "price": -112,
+      "tixFav": 40,
+      "monFav": 9,
+      "reason": "Tix 40% + $ 9% on fav (<50)"
     }
   ],
   "sharpPlays": [
