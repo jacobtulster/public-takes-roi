@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:03:47.253Z",
+  "updatedAt": "2026-12-21T14:07:44.768Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61372,7 +61372,7 @@
       "takeRole": "DOG",
       "takeTeam": "L.A. Clippers",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 8.5,
@@ -61396,7 +61396,7 @@
       "takeRole": "DOG",
       "takeTeam": "L.A. Clippers",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 280,
@@ -61525,6 +61525,163 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_860_1797862061255_25698_message_popup",
+      "capturedAt": "2026-12-21T14:07:41.294Z",
+      "alertTime": "9:07:38 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "860",
+      "market": "Game Spread",
+      "matchup": "VMI @ Virginia Tech",
+      "away": "VMI",
+      "home": "Virginia Tech",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "Virginia Tech -26.5",
+      "avgMove": "3.44%",
+      "booksHeading": "27 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "Circa",
+          "from": "-26.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-26.5 -116",
+          "to": "-27.5 -108"
+        },
+        {
+          "name": "Jazz",
+          "from": "-26.5 -115",
+          "to": "-27.5 -105"
+        },
+        {
+          "name": "Buckeye",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-26.5 -123",
+          "to": "-27.5 -111"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-27 -110",
+          "to": "-28.5 -110"
+        },
+        {
+          "name": "BetUS",
+          "from": "-27 -110",
+          "to": "-28.5 -110"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "EZStreet",
+          "from": "-27 -110",
+          "to": "-28.5 -110"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "LP PH",
+          "from": "-26.5 -115",
+          "to": "-27.5 -105"
+        },
+        {
+          "name": "BetSTS",
+          "from": "-27 -110",
+          "to": "-28.5 -110"
+        },
+        {
+          "name": "PerHead",
+          "from": "-26.5 -110",
+          "to": "-27 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-27 -106",
+          "to": "-28.5 -106"
+        },
+        {
+          "name": "BetWar",
+          "from": "-26.5 -108",
+          "to": "-26.5 -118"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-26.5 -108",
+          "to": "-26.5 -118"
+        },
+        {
+          "name": "SweatAG",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "BPho",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "DS",
+          "from": "-26.5 -110",
+          "to": "-27 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "-26.5 -110",
+          "to": "-27 -110"
+        },
+        {
+          "name": "Tico",
+          "from": "-27 -110",
+          "to": "-28.5 -110"
+        },
+        {
+          "name": "PlayCR",
+          "from": "-26.5 -110",
+          "to": "-27 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%",
+      "coreId": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%"
+    },
     {
       "toastId": "sharp_play_live_660_871_1797860347999_86918_message_popup",
       "capturedAt": "2026-12-21T13:39:08.036Z",
@@ -64602,73 +64759,6 @@
       "source": "toast",
       "id": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts",
       "coreId": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_692_1797468483223_70828_message_popup",
-      "capturedAt": "2026-12-17T00:48:03.261Z",
-      "alertTime": "7:48:02 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "692",
-      "market": "Game Spread",
-      "matchup": "UL Monroe @ UL Lafayette",
-      "away": "UL Monroe",
-      "home": "UL Lafayette",
-      "startText": "Dec 16, 2026, 5:00 PM PT",
-      "selection": "UL Lafayette -10",
-      "avgMove": "2.83%",
-      "booksHeading": "9 sportsbooks moved",
-      "books": [
-        {
-          "name": "Buckeye",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -112",
-          "to": "-11 -104"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-10 -115",
-          "to": "-11 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-10 -115",
-          "to": "-11 -110"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-10 -111",
-          "to": "-11 -106"
-        },
-        {
-          "name": "VSO247",
-          "from": "-10 -115",
-          "to": "-11 -110"
-        },
-        {
-          "name": "NoLimit",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "-10 -110",
-          "to": "-10.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%",
-      "coreId": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%"
     }
   ]
 }
