@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:52:58.739Z",
+  "updatedAt": "2026-12-21T14:54:41.812Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61554,6 +61554,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_878_1797864878859_10634_message_popup",
+      "capturedAt": "2026-12-21T14:54:38.900Z",
+      "alertTime": "9:54:38 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "878",
+      "market": "Game Spread",
+      "matchup": "New Mexico @ Oregon State",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "startText": "Dec 21, 2026, 5:00 PM PT",
+      "selection": "Oregon State +1.5",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -105",
+          "to": "+1.5 -115"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+2 -119",
+          "to": "+2 -130"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -107",
+          "to": "+1.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|878|game spread|oregon state +1.5|new mexico @ oregon state|2.12%",
+      "coreId": "ncaam|878|game spread|oregon state +1.5|new mexico @ oregon state|2.12%"
+    },
+    {
       "toastId": "sharp_play_live_660_522_1797864180943_98608_message_popup",
       "capturedAt": "2026-12-21T14:43:00.983Z",
       "alertTime": "9:43:00 AM",
@@ -64705,43 +64742,6 @@
       "source": "toast",
       "id": "ncaam|882|game moneyline|bradley -106|belmont @ bradley|2.68%",
       "coreId": "ncaam|882|game moneyline|bradley -106|belmont @ bradley|2.68%"
-    },
-    {
-      "toastId": "sharp_play_live_660_553_1797639079004_40151_message_popup",
-      "capturedAt": "2026-12-19T00:11:19.045Z",
-      "alertTime": "7:11:20 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "553",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Lakers @ Minnesota",
-      "away": "L.A. Lakers",
-      "home": "Minnesota",
-      "startText": "Dec 18, 2026, 5:10 PM PT",
-      "selection": "L.A. Lakers -102",
-      "avgMove": "2.94%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-102",
-          "to": "-115"
-        },
-        {
-          "name": "BetWar",
-          "from": "+110",
-          "to": "-101"
-        },
-        {
-          "name": "Kalshi",
-          "from": "+113",
-          "to": "+100"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%",
-      "coreId": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%"
     }
   ]
 }
