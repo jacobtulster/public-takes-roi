@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:53:17.268Z",
+  "updatedAt": "2026-12-21T17:54:32.876Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62005,6 +62005,53 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_531_1797875669695_4767_message_popup",
+      "capturedAt": "2026-12-21T17:54:29.738Z",
+      "alertTime": "12:54:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "531",
+      "market": "Game Spread",
+      "matchup": "Milwaukee @ San Antonio",
+      "away": "Milwaukee",
+      "home": "San Antonio",
+      "startText": "Dec 21, 2026, 5:10 PM PT",
+      "selection": "Milwaukee +10",
+      "avgMove": "5.07%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10 -108",
+          "to": "+10 -120"
+        },
+        {
+          "name": "4caster",
+          "from": "+13.5 -183",
+          "to": "+10 -430"
+        },
+        {
+          "name": "ProphetX",
+          "from": "+12.5 -109",
+          "to": "+10.5 -109"
+        },
+        {
+          "name": "Kalshi",
+          "from": "+12.5 -108",
+          "to": "+11.5 +100"
+        },
+        {
+          "name": "Polymarket",
+          "from": "+12.5 -117",
+          "to": "+12.5 -127"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%",
+      "coreId": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%"
+    },
+    {
       "toastId": "sharp_play_live_660_858_1797873608963_97035_message_popup",
       "capturedAt": "2026-12-21T17:20:09.009Z",
       "alertTime": "12:20:08 PM",
@@ -65156,43 +65203,6 @@
       "source": "toast",
       "id": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%",
       "coreId": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%"
-    },
-    {
-      "toastId": "sharp_play_live_660_630_1797689508237_59725_message_popup",
-      "capturedAt": "2026-12-19T14:11:48.274Z",
-      "alertTime": "9:11:47 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "630",
-      "market": "Game Moneyline",
-      "matchup": "Mercer @ Chattanooga",
-      "away": "Mercer",
-      "home": "Chattanooga",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Chattanooga -199",
-      "avgMove": "2.49%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-178",
-          "to": "-199"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-179",
-          "to": "-199"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-181",
-          "to": "-203"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%",
-      "coreId": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%"
     }
   ]
 }
