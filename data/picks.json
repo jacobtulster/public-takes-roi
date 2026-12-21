@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:25:05.234Z",
+  "updatedAt": "2026-12-21T02:27:58.762Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60446,6 +60446,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_120_1797820075087_84309_message_popup",
+      "capturedAt": "2026-12-21T02:27:55.123Z",
+      "alertTime": "9:27:55 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "120",
+      "market": "Game Moneyline",
+      "matchup": "Cleveland @ Baltimore",
+      "away": "Cleveland",
+      "home": "Baltimore",
+      "startText": "Dec 27, 2026, 10:00 AM PT",
+      "selection": "Baltimore -125",
+      "avgMove": "2.05%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-115",
+          "to": "-125"
+        },
+        {
+          "name": "Bet105",
+          "from": "-115",
+          "to": "-125"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-119",
+          "to": "-130"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|120|game moneyline|baltimore -125|cleveland @ baltimore|2.05%",
+      "coreId": "nfl|120|game moneyline|baltimore -125|cleveland @ baltimore|2.05%"
+    },
+    {
+      "toastId": "sharp_play_live_660_120_1797820072896_34603_message_popup",
+      "capturedAt": "2026-12-21T02:27:52.934Z",
+      "alertTime": "9:27:53 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "120",
+      "market": "Game Spread",
+      "matchup": "Cleveland @ Baltimore",
+      "away": "Cleveland",
+      "home": "Baltimore",
+      "startText": "Dec 27, 2026, 10:00 AM PT",
+      "selection": "Baltimore -1",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -106",
+          "to": "-1 -116"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-1 -110",
+          "to": "-1 -120"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-1 +100",
+          "to": "-1 -109"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%",
+      "coreId": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%"
+    },
+    {
       "toastId": "sharp_play_live_660_525_1797819688178_10420_message_popup",
       "capturedAt": "2026-12-21T02:21:28.212Z",
       "alertTime": "9:21:28 PM",
@@ -63500,90 +63574,6 @@
       "source": "toast",
       "id": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%",
       "coreId": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%"
-    },
-    {
-      "toastId": "sharp_play_live_660_667_1797465312570_80896_message_popup",
-      "capturedAt": "2026-12-16T23:55:12.602Z",
-      "alertTime": "6:55:11 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "667",
-      "market": "Game Total",
-      "matchup": "Coastal Carolina @ Georgia Southern",
-      "away": "Coastal Carolina",
-      "home": "Georgia Southern",
-      "startText": "Dec 16, 2026, 4:00 PM PT",
-      "selection": "Over 155.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "155.5",
-          "to": "156.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "155.5",
-          "to": "156.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "156",
-          "to": "157.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "155.5",
-          "to": "156.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|667|game total|over 155.5|coastal carolina @ georgia southern|1 pt",
-      "coreId": "ncaam|667|game total|over 155.5|coastal carolina @ georgia southern|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_513_1797464369307_93045_message_popup",
-      "capturedAt": "2026-12-16T23:39:29.338Z",
-      "alertTime": "6:39:30 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "513",
-      "market": "Game Moneyline",
-      "matchup": "Washington @ Boston",
-      "away": "Washington",
-      "home": "Boston",
-      "startText": "Dec 16, 2026, 4:10 PM PT",
-      "selection": "Washington +358",
-      "avgMove": "40¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "-543",
-          "to": "-466"
-        },
-        {
-          "name": "Sports411",
-          "from": "-451",
-          "to": "-441"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-473",
-          "to": "-451"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-550",
-          "to": "-500"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|513|game moneyline|washington +358|washington @ boston|40¢",
-      "coreId": "nba|513|game moneyline|washington +358|washington @ boston|40¢"
     }
   ]
 }
