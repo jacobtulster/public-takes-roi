@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:08:50.558Z",
+  "updatedAt": "2026-12-21T22:12:25.087Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61889,9 +61889,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -105,
-      "tixFav": 17,
+      "tixFav": 21,
       "monFav": 31,
-      "reason": "Tix 17% + $ 31% on fav (<50)",
+      "reason": "Tix 21% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T17:30:51.952Z"
     },
     {
@@ -61913,9 +61913,9 @@
       "market": "ml",
       "line": -116,
       "price": -116,
-      "tixFav": 17,
+      "tixFav": 21,
       "monFav": 31,
-      "reason": "Tix 17% + $ 31% on fav (<50)",
+      "reason": "Tix 21% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T17:30:51.954Z"
     },
     {
@@ -62059,6 +62059,52 @@
       "tixFav": 97,
       "monFav": 79,
       "reason": "Tix 97% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|867|cornell_at_monmouth|DOG|away|spread",
+      "matchupId": "867|cornell_at_monmouth|DOG|away|spread",
+      "loggedAt": "2026-12-21T22:09:29.729Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Cornell",
+      "home": "Monmouth",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 867,
+      "takeRole": "DOG",
+      "takeTeam": "Cornell",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1,
+      "price": -109,
+      "tixFav": 71,
+      "monFav": 75,
+      "reason": "Tix 71% + $ 75% on fav"
+    },
+    {
+      "pickKey": "m|867|cornell_at_monmouth|DOG|away|ml",
+      "matchupId": "867|cornell_at_monmouth|DOG|away|ml",
+      "loggedAt": "2026-12-21T22:09:29.731Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Cornell",
+      "home": "Monmouth",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 867,
+      "takeRole": "DOG",
+      "takeTeam": "Cornell",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -103,
+      "price": -103,
+      "tixFav": 71,
+      "monFav": 75,
+      "reason": "Tix 71% + $ 75% on fav"
     }
   ],
   "sharpPlays": [
