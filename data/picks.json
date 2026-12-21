@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:59:01.192Z",
+  "updatedAt": "2026-12-21T17:01:11.151Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61501,9 +61501,9 @@
       "market": "spread",
       "line": 2,
       "price": -108,
-      "tixFav": 75,
+      "tixFav": 77,
       "monFav": 78,
-      "reason": "Tix 75% + $ 78% on fav",
+      "reason": "Tix 77% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-21T16:30:38.026Z"
     },
     {
@@ -61525,9 +61525,9 @@
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 75,
+      "tixFav": 77,
       "monFav": 78,
-      "reason": "Tix 75% + $ 78% on fav",
+      "reason": "Tix 77% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-21T16:30:38.028Z"
     },
     {
@@ -61857,6 +61857,52 @@
       "tixFav": 83,
       "monFav": 79,
       "reason": "Tix 83% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|877|new_mexico_at_oregon_state|FAV|away|spread",
+      "matchupId": "877|new_mexico_at_oregon_state|FAV|away|spread",
+      "loggedAt": "2026-12-21T16:59:54.009Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "kick": "20:00",
+      "startAt": "2026-12-22T01:00:00.000Z",
+      "gameNumber": 877,
+      "takeRole": "FAV",
+      "takeTeam": "New Mexico",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -105,
+      "tixFav": 8,
+      "monFav": 2,
+      "reason": "Tix 8% + $ 2% on fav (<50)"
+    },
+    {
+      "pickKey": "m|877|new_mexico_at_oregon_state|FAV|away|ml",
+      "matchupId": "877|new_mexico_at_oregon_state|FAV|away|ml",
+      "loggedAt": "2026-12-21T16:59:54.012Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "kick": "20:00",
+      "startAt": "2026-12-22T01:00:00.000Z",
+      "gameNumber": 877,
+      "takeRole": "FAV",
+      "takeTeam": "New Mexico",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -116,
+      "price": -116,
+      "tixFav": 8,
+      "monFav": 2,
+      "reason": "Tix 8% + $ 2% on fav (<50)"
     }
   ],
   "sharpPlays": [
