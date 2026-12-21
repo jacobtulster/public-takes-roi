@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:42:52.540Z",
+  "updatedAt": "2026-12-21T22:46:44.524Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60688,8 +60688,8 @@
       "line": -11.5,
       "price": -105,
       "tixFav": 34,
-      "monFav": 34,
-      "reason": "Tix 34% + $ 34% on fav (<50)",
+      "monFav": 35,
+      "reason": "Tix 34% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:48:23.911Z"
     },
     {
@@ -60712,8 +60712,8 @@
       "line": -446,
       "price": -446,
       "tixFav": 34,
-      "monFav": 34,
-      "reason": "Tix 34% + $ 34% on fav (<50)",
+      "monFav": 35,
+      "reason": "Tix 34% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:48:23.913Z"
     },
     {
@@ -60831,9 +60831,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -103,
-      "tixFav": 71,
+      "tixFav": 90,
       "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav",
+      "reason": "Tix 90% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:53.930Z"
     },
     {
@@ -60855,9 +60855,9 @@
       "market": "ml",
       "line": 200,
       "price": 200,
-      "tixFav": 71,
+      "tixFav": 90,
       "monFav": 95,
-      "reason": "Tix 71% + $ 95% on fav",
+      "reason": "Tix 90% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:53.932Z"
     },
     {
@@ -61368,8 +61368,8 @@
       "line": 1.5,
       "price": -106,
       "tixFav": 91,
-      "monFav": 88,
-      "reason": "Tix 91% + $ 88% on fav",
+      "monFav": 86,
+      "reason": "Tix 91% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-21T13:48:37.956Z"
     },
     {
@@ -62240,6 +62240,29 @@
       "monFav": 10,
       "reason": "Tix 40% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T22:36:07.736Z"
+    },
+    {
+      "pickKey": "m|61|carolina_at_vegas|DOG|home|ml",
+      "matchupId": "61|carolina_at_vegas|DOG|home|ml",
+      "loggedAt": "2026-12-21T22:45:43.743Z",
+      "sport": "NHL",
+      "league": "NHL - Monday, December 21st",
+      "away": "Carolina",
+      "home": "Vegas",
+      "kick": "22:07",
+      "startAt": "2026-12-22T03:07:00.000Z",
+      "gameNumber": 61,
+      "takeRole": "DOG",
+      "takeTeam": "Vegas",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 138,
+      "price": 138,
+      "tixFav": 70,
+      "monFav": 72,
+      "reason": "Tix 70% + $ 72% on fav"
     }
   ],
   "sharpPlays": [
