@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:28:00.764Z",
+  "updatedAt": "2026-12-21T14:29:01.635Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60975,9 +60975,9 @@
       "market": "spread",
       "line": 4,
       "price": -106,
-      "tixFav": 88,
-      "monFav": 74,
-      "reason": "Tix 88% + $ 74% on fav",
+      "tixFav": 90,
+      "monFav": 96,
+      "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-21T13:34:22.793Z"
     },
     {
@@ -60999,9 +60999,9 @@
       "market": "ml",
       "line": 158,
       "price": 158,
-      "tixFav": 88,
-      "monFav": 74,
-      "reason": "Tix 88% + $ 74% on fav",
+      "tixFav": 90,
+      "monFav": 96,
+      "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-21T13:34:22.795Z"
     },
     {
@@ -61552,6 +61552,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_858_1797863338331_15492_message_popup",
+      "capturedAt": "2026-12-21T14:28:58.369Z",
+      "alertTime": "9:28:58 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "858",
+      "market": "Game Spread",
+      "matchup": "California Baptist @ Purdue",
+      "away": "California Baptist",
+      "home": "Purdue",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "Purdue -22",
+      "avgMove": "2.36%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-22 -107",
+          "to": "-22.5 -109"
+        },
+        {
+          "name": "VSO247",
+          "from": "-22 -105",
+          "to": "-22 -115"
+        },
+        {
+          "name": "IAS",
+          "from": "-22 -105",
+          "to": "-22 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|858|game spread|purdue -22|california baptist @ purdue|2.36%",
+      "coreId": "ncaam|858|game spread|purdue -22|california baptist @ purdue|2.36%"
+    },
     {
       "toastId": "sharp_play_live_660_846_1797863277351_65999_message_popup",
       "capturedAt": "2026-12-21T14:27:57.390Z",
@@ -64699,78 +64736,6 @@
       "source": "toast",
       "id": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%",
       "coreId": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%"
-    },
-    {
-      "toastId": "sharp_play_live_660_863_1797636726082_89520_message_popup",
-      "capturedAt": "2026-12-18T23:32:06.115Z",
-      "alertTime": "6:32:08 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "863",
-      "market": "Game Spread",
-      "matchup": "Drake @ Davidson",
-      "away": "Drake",
-      "home": "Davidson",
-      "startText": "Dec 18, 2026, 4:00 PM PT",
-      "selection": "Drake +3.5",
-      "avgMove": "2.38%",
-      "booksHeading": "10 sportsbooks moved",
-      "books": [
-        {
-          "name": "Skybook",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "BetPhoenix",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+3.5 -107",
-          "to": "+2.5 -107"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "BetSTS",
-          "from": "+3.5 -115",
-          "to": "+2.5 -105"
-        },
-        {
-          "name": "NoLimit",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "BPho",
-          "from": "+3.5 -110",
-          "to": "+3 -110"
-        },
-        {
-          "name": "DS",
-          "from": "+3.5 -115",
-          "to": "+2.5 -105"
-        },
-        {
-          "name": "DSS",
-          "from": "+3.5 -115",
-          "to": "+2.5 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%",
-      "coreId": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%"
     }
   ]
 }
