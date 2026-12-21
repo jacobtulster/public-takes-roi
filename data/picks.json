@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:35:23.591Z",
+  "updatedAt": "2026-12-21T13:37:23.132Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60733,9 +60733,10 @@
       "market": "spread",
       "line": -1.5,
       "price": -110,
-      "tixFav": 28,
+      "tixFav": 26,
       "monFav": 1,
-      "reason": "Tix 28% + $ 1% on fav (<50)"
+      "reason": "Tix 26% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:36:37.914Z"
     },
     {
       "pickKey": "m|523|new_york_at_cleveland|FAV|home|ml",
@@ -60756,9 +60757,10 @@
       "market": "ml",
       "line": -118,
       "price": -118,
-      "tixFav": 28,
+      "tixFav": 26,
       "monFav": 1,
-      "reason": "Tix 28% + $ 1% on fav (<50)"
+      "reason": "Tix 26% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:36:37.916Z"
     },
     {
       "pickKey": "m|525|philadelphia_at_charlotte|DOG|home|spread",
@@ -60779,9 +60781,10 @@
       "market": "spread",
       "line": 2,
       "price": 104,
-      "tixFav": 78,
+      "tixFav": 80,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav"
+      "reason": "Tix 80% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-21T13:36:37.918Z"
     },
     {
       "pickKey": "m|525|philadelphia_at_charlotte|DOG|home|ml",
@@ -60802,9 +60805,10 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 78,
+      "tixFav": 80,
       "monFav": 99,
-      "reason": "Tix 78% + $ 99% on fav"
+      "reason": "Tix 80% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-21T13:36:37.919Z"
     },
     {
       "pickKey": "m|529|portland_at_brooklyn|DOG|home|spread",
@@ -60917,9 +60921,10 @@
       "market": "spread",
       "line": -9,
       "price": -110,
-      "tixFav": 29,
+      "tixFav": 27,
       "monFav": 34,
-      "reason": "Tix 29% + $ 34% on fav (<50)"
+      "reason": "Tix 27% + $ 34% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:36:37.929Z"
     },
     {
       "pickKey": "m|535|phoenix_at_minnesota|FAV|home|ml",
@@ -60940,9 +60945,10 @@
       "market": "ml",
       "line": -344,
       "price": -344,
-      "tixFav": 29,
+      "tixFav": 27,
       "monFav": 34,
-      "reason": "Tix 29% + $ 34% on fav (<50)"
+      "reason": "Tix 27% + $ 34% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:36:37.931Z"
     },
     {
       "pickKey": "m|853|santa_clara_at_boise_state|DOG|away|spread",
@@ -61144,14 +61150,15 @@
       "takeRole": "DOG",
       "takeTeam": "Texas Tech",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 3.5,
       "price": -109,
       "tixFav": 79,
       "monFav": 92,
-      "reason": "Tix 79% + $ 92% on fav"
+      "reason": "Tix 79% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-21T13:36:51.942Z"
     },
     {
       "pickKey": "m|873|duke_at_texas_tech|DOG|home|ml",
@@ -61167,14 +61174,15 @@
       "takeRole": "DOG",
       "takeTeam": "Texas Tech",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 141,
       "price": 141,
       "tixFav": 79,
       "monFav": 92,
-      "reason": "Tix 79% + $ 92% on fav"
+      "reason": "Tix 79% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-21T13:36:51.944Z"
     },
     {
       "pickKey": "m|879|green_bay_at_south_dakota_state|DOG|away|spread",
@@ -61290,9 +61298,74 @@
       "tixFav": 78,
       "monFav": 93,
       "reason": "Tix 78% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|53|washington_at_toronto|DOG|home|ml",
+      "matchupId": "53|washington_at_toronto|DOG|home|ml",
+      "loggedAt": "2026-12-21T13:36:47.951Z",
+      "sport": "NHL",
+      "league": "NHL - Monday, December 21st",
+      "away": "Washington",
+      "home": "Toronto",
+      "kick": "14:07",
+      "startAt": "2026-12-21T19:07:00.000Z",
+      "gameNumber": 53,
+      "takeRole": "DOG",
+      "takeTeam": "Toronto",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 133,
+      "price": 133,
+      "tixFav": 70,
+      "monFav": 90,
+      "reason": "Tix 70% + $ 90% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_857_1797860240154_17798_message_popup",
+      "capturedAt": "2026-12-21T13:37:20.216Z",
+      "alertTime": "8:37:20 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "857",
+      "market": "Game Spread",
+      "matchup": "California Baptist @ Purdue",
+      "away": "California Baptist",
+      "home": "Purdue",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "California Baptist +22.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-22.5",
+          "to": "-22"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-23.5",
+          "to": "-22.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-23",
+          "to": "-22.5"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-22.5",
+          "to": "-21.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt",
+      "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_120_1797820075087_84309_message_popup",
       "capturedAt": "2026-12-21T02:27:55.123Z",
@@ -64385,43 +64458,6 @@
       "source": "toast",
       "id": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%",
       "coreId": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%"
-    },
-    {
-      "toastId": "sharp_play_live_660_528_1797467439924_61132_message_popup",
-      "capturedAt": "2026-12-17T00:30:39.959Z",
-      "alertTime": "7:30:41 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "528",
-      "market": "Game Spread",
-      "matchup": "Milwaukee @ Houston",
-      "away": "Milwaukee",
-      "home": "Houston",
-      "startText": "Dec 16, 2026, 5:40 PM PT",
-      "selection": "Houston -15.5",
-      "avgMove": "2.79%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-15.5 -110",
-          "to": "-16.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-16 -103",
-          "to": "-16 -115"
-        },
-        {
-          "name": "Polymarket",
-          "from": "-15.5 -108",
-          "to": "-15.5 -113"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%",
-      "coreId": "nba|528|game spread|houston -15.5|milwaukee @ houston|2.79%"
     }
   ]
 }
