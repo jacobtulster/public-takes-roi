@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:00:26.758Z",
+  "updatedAt": "2026-12-21T16:02:14.768Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61547,9 +61547,10 @@
       "market": "spread",
       "line": -28.5,
       "price": -106,
-      "tixFav": 40,
+      "tixFav": 33,
       "monFav": 5,
-      "reason": "Tix 40% + $ 5% on fav (<50)"
+      "reason": "Tix 33% + $ 5% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T16:01:13.940Z"
     },
     {
       "pickKey": "m|57|columbus_at_philadelphia|FAV|away|ml",
@@ -61666,6 +61667,52 @@
       "tixFav": 75,
       "monFav": 99,
       "reason": "Tix 75% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|845|eastern_kentucky_at_air_force|DOG|away|spread",
+      "matchupId": "845|eastern_kentucky_at_air_force|DOG|away|spread",
+      "loggedAt": "2026-12-21T16:00:47.926Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Eastern Kentucky",
+      "home": "Air Force",
+      "kick": "15:00",
+      "startAt": "2026-12-21T20:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "DOG",
+      "takeTeam": "Eastern Kentucky",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6.5,
+      "price": -111,
+      "tixFav": 97,
+      "monFav": 93,
+      "reason": "Tix 97% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|845|eastern_kentucky_at_air_force|DOG|away|ml",
+      "matchupId": "845|eastern_kentucky_at_air_force|DOG|away|ml",
+      "loggedAt": "2026-12-21T16:00:47.928Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Eastern Kentucky",
+      "home": "Air Force",
+      "kick": "15:00",
+      "startAt": "2026-12-21T20:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "DOG",
+      "takeTeam": "Eastern Kentucky",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 217,
+      "price": 217,
+      "tixFav": 97,
+      "monFav": 93,
+      "reason": "Tix 97% + $ 93% on fav"
     }
   ],
   "sharpPlays": [
