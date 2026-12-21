@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:27:08.235Z",
+  "updatedAt": "2026-12-21T14:28:00.764Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61553,6 +61553,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_846_1797863277351_65999_message_popup",
+      "capturedAt": "2026-12-21T14:27:57.390Z",
+      "alertTime": "9:27:57 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "846",
+      "market": "Game Spread",
+      "matchup": "Eastern Kentucky @ Air Force",
+      "away": "Eastern Kentucky",
+      "home": "Air Force",
+      "startText": "Dec 21, 2026, 12:00 PM PT",
+      "selection": "Air Force -6",
+      "avgMove": "2.86%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6 -101",
+          "to": "-6 -114"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-6 -103",
+          "to": "-6 -116"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-6 +107",
+          "to": "-6 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%",
+      "coreId": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%"
+    },
+    {
       "toastId": "sharp_play_live_660_865_1797863224363_59334_message_popup",
       "capturedAt": "2026-12-21T14:27:04.404Z",
       "alertTime": "9:27:04 AM",
@@ -64734,48 +64771,6 @@
       "source": "toast",
       "id": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%",
       "coreId": "ncaam|863|game spread|drake +3.5|drake @ davidson|2.38%"
-    },
-    {
-      "toastId": "sharp_play_live_660_549_1797636397852_46431_message_popup",
-      "capturedAt": "2026-12-18T23:26:37.878Z",
-      "alertTime": "6:26:38 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "549",
-      "market": "Game Total",
-      "matchup": "Golden State @ Toronto",
-      "away": "Golden State",
-      "home": "Toronto",
-      "startText": "Dec 18, 2026, 4:10 PM PT",
-      "selection": "Over 226.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "226",
-          "to": "227"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "226.5",
-          "to": "227.5"
-        },
-        {
-          "name": "Fanduel",
-          "from": "225.5",
-          "to": "226.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "225.5",
-          "to": "226.5"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|549|game total|over 226.5|golden state @ toronto|1 pt",
-      "coreId": "nba|549|game total|over 226.5|golden state @ toronto|1 pt"
     }
   ]
 }
