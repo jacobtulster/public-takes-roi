@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:06:28.759Z",
+  "updatedAt": "2026-12-21T18:07:06.807Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62006,6 +62006,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_860_1797876423395_63527_message_popup",
+      "capturedAt": "2026-12-21T18:07:03.436Z",
+      "alertTime": "1:07:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "860",
+      "market": "Game Spread",
+      "matchup": "VMI @ Virginia Tech",
+      "away": "VMI",
+      "home": "Virginia Tech",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "Virginia Tech -28",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-28 -102",
+          "to": "-28 -114"
+        },
+        {
+          "name": "Bet105",
+          "from": "-28 -102",
+          "to": "-28 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-28 -104",
+          "to": "-28 -116"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%",
+      "coreId": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%"
+    },
+    {
       "toastId": "sharp_play_live_660_531_1797875669695_4767_message_popup",
       "capturedAt": "2026-12-21T17:54:29.738Z",
       "alertTime": "12:54:29 PM",
@@ -65167,43 +65204,6 @@
       "source": "toast",
       "id": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%",
       "coreId": "ncaam|624|game spread|akron -9|bowling green @ akron|2.64%"
-    },
-    {
-      "toastId": "sharp_play_live_660_644_1797689537450_77606_message_popup",
-      "capturedAt": "2026-12-19T14:12:17.484Z",
-      "alertTime": "9:12:17 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "644",
-      "market": "Game Spread",
-      "matchup": "Eastern Illinois @ Northern Illinois",
-      "away": "Eastern Illinois",
-      "home": "Northern Illinois",
-      "startText": "Dec 19, 2026, 12:00 PM PT",
-      "selection": "Northern Illinois -13.5",
-      "avgMove": "2.7%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-13.5 -107",
-          "to": "-14 -109"
-        },
-        {
-          "name": "BetWar",
-          "from": "-13.5 -108",
-          "to": "-14 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-13.5 -109",
-          "to": "-14 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%",
-      "coreId": "ncaam|644|game spread|northern illinois -13.5|eastern illinois @ northern illinois|2.7%"
     }
   ]
 }
