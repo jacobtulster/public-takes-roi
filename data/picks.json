@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:01:11.151Z",
+  "updatedAt": "2026-12-21T17:07:39.143Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55013,8 +55013,8 @@
       "line": -10.5,
       "price": -110,
       "tixFav": 19,
-      "monFav": 17,
-      "reason": "Tix 19% + $ 17% on fav (<50)",
+      "monFav": 16,
+      "reason": "Tix 19% + $ 16% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.925Z"
     },
     {
@@ -55037,8 +55037,8 @@
       "line": -637,
       "price": -637,
       "tixFav": 19,
-      "monFav": 17,
-      "reason": "Tix 19% + $ 17% on fav (<50)",
+      "monFav": 16,
+      "reason": "Tix 19% + $ 16% on fav (<50)",
       "leanUpdatedAt": "2026-12-19T16:40:11.927Z"
     },
     {
@@ -60687,9 +60687,9 @@
       "market": "spread",
       "line": -11.5,
       "price": -105,
-      "tixFav": 34,
+      "tixFav": 33,
       "monFav": 8,
-      "reason": "Tix 34% + $ 8% on fav (<50)",
+      "reason": "Tix 33% + $ 8% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:48:23.911Z"
     },
     {
@@ -60711,9 +60711,9 @@
       "market": "ml",
       "line": -446,
       "price": -446,
-      "tixFav": 34,
+      "tixFav": 33,
       "monFav": 8,
-      "reason": "Tix 34% + $ 8% on fav (<50)",
+      "reason": "Tix 33% + $ 8% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:48:23.913Z"
     },
     {
@@ -61381,9 +61381,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -102,
-      "tixFav": 86,
-      "monFav": 92,
-      "reason": "Tix 86% + $ 92% on fav",
+      "tixFav": 85,
+      "monFav": 91,
+      "reason": "Tix 85% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:47.938Z"
     },
     {
@@ -61405,9 +61405,9 @@
       "market": "ml",
       "line": 280,
       "price": 280,
-      "tixFav": 86,
-      "monFav": 92,
-      "reason": "Tix 86% + $ 92% on fav",
+      "tixFav": 85,
+      "monFav": 91,
+      "reason": "Tix 85% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:47.940Z"
     },
     {
@@ -61832,8 +61832,9 @@
       "line": 4.5,
       "price": -106,
       "tixFav": 83,
-      "monFav": 79,
-      "reason": "Tix 83% + $ 79% on fav"
+      "monFav": 91,
+      "reason": "Tix 83% + $ 91% on fav",
+      "leanUpdatedAt": "2026-12-21T17:06:32.018Z"
     },
     {
       "pickKey": "m|533|memphis_at_new_orleans|DOG|home|ml",
@@ -61855,8 +61856,9 @@
       "line": 154,
       "price": 154,
       "tixFav": 83,
-      "monFav": 79,
-      "reason": "Tix 83% + $ 79% on fav"
+      "monFav": 91,
+      "reason": "Tix 83% + $ 91% on fav",
+      "leanUpdatedAt": "2026-12-21T17:06:32.022Z"
     },
     {
       "pickKey": "m|877|new_mexico_at_oregon_state|FAV|away|spread",
@@ -61906,6 +61908,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_866_1797872855409_90475_message_popup",
+      "capturedAt": "2026-12-21T17:07:35.449Z",
+      "alertTime": "12:07:35 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "866",
+      "market": "Game Spread",
+      "matchup": "Bradley @ Northern Iowa",
+      "away": "Bradley",
+      "home": "Northern Iowa",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Northern Iowa -4",
+      "avgMove": "2.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -104",
+          "to": "-4 -114"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-4 -106",
+          "to": "-4 -116"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-4 +104",
+          "to": "-4 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.28%",
+      "coreId": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.28%"
+    },
     {
       "toastId": "sharp_play_live_660_866_1797869632734_60401_message_popup",
       "capturedAt": "2026-12-21T16:13:52.786Z",
@@ -65058,43 +65097,6 @@
       "source": "toast",
       "id": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%",
       "coreId": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%"
-    },
-    {
-      "toastId": "sharp_play_live_660_627_1797689474397_85734_message_popup",
-      "capturedAt": "2026-12-19T14:11:14.427Z",
-      "alertTime": "9:11:14 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "627",
-      "market": "Game Spread",
-      "matchup": "Kennesaw State @ South Florida",
-      "away": "Kennesaw State",
-      "home": "South Florida",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Kennesaw State +9.5",
-      "avgMove": "2.76%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+9.5 -107",
-          "to": "+9 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+9.5 -107",
-          "to": "+9 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+9.5 -109",
-          "to": "+9 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%",
-      "coreId": "ncaam|627|game spread|kennesaw state +9.5|kennesaw state @ south florida|2.76%"
     }
   ]
 }
