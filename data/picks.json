@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:45:46.755Z",
+  "updatedAt": "2026-12-21T13:49:39.200Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60687,9 +60687,10 @@
       "market": "spread",
       "line": -11.5,
       "price": -105,
-      "tixFav": 24,
+      "tixFav": 22,
       "monFav": 10,
-      "reason": "Tix 24% + $ 10% on fav (<50)"
+      "reason": "Tix 22% + $ 10% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:48:23.911Z"
     },
     {
       "pickKey": "m|521|sacramento_at_orlando|FAV|home|ml",
@@ -60710,9 +60711,10 @@
       "market": "ml",
       "line": -446,
       "price": -446,
-      "tixFav": 24,
+      "tixFav": 22,
       "monFav": 10,
-      "reason": "Tix 24% + $ 10% on fav (<50)"
+      "reason": "Tix 22% + $ 10% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T13:48:23.913Z"
     },
     {
       "pickKey": "m|523|new_york_at_cleveland|FAV|home|spread",
@@ -60733,9 +60735,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -110,
-      "tixFav": 26,
+      "tixFav": 25,
       "monFav": 1,
-      "reason": "Tix 26% + $ 1% on fav (<50)",
+      "reason": "Tix 25% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:36:37.914Z"
     },
     {
@@ -60757,9 +60759,9 @@
       "market": "ml",
       "line": -118,
       "price": -118,
-      "tixFav": 26,
+      "tixFav": 25,
       "monFav": 1,
-      "reason": "Tix 26% + $ 1% on fav (<50)",
+      "reason": "Tix 25% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:36:37.916Z"
     },
     {
@@ -60781,9 +60783,9 @@
       "market": "spread",
       "line": 2,
       "price": 104,
-      "tixFav": 80,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 80% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:37.918Z"
     },
     {
@@ -60805,9 +60807,9 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 80,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 80% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:37.919Z"
     },
     {
@@ -60921,9 +60923,9 @@
       "market": "spread",
       "line": -9,
       "price": -110,
-      "tixFav": 27,
+      "tixFav": 25,
       "monFav": 34,
-      "reason": "Tix 27% + $ 34% on fav (<50)",
+      "reason": "Tix 25% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:36:37.929Z"
     },
     {
@@ -60945,9 +60947,9 @@
       "market": "ml",
       "line": -344,
       "price": -344,
-      "tixFav": 27,
+      "tixFav": 25,
       "monFav": 34,
-      "reason": "Tix 27% + $ 34% on fav (<50)",
+      "reason": "Tix 25% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T13:36:37.931Z"
     },
     {
@@ -61299,9 +61301,9 @@
       "market": "ml",
       "line": 172,
       "price": 172,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 93,
-      "reason": "Tix 79% + $ 93% on fav",
+      "reason": "Tix 80% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-21T13:42:42.085Z"
     },
     {
@@ -61323,9 +61325,10 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 90,
-      "reason": "Tix 70% + $ 90% on fav"
+      "reason": "Tix 71% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-21T13:48:37.952Z"
     },
     {
       "pickKey": "m|59|utah_at_vancouver|DOG|home|spread",
@@ -61346,9 +61349,56 @@
       "market": "spread",
       "line": 1.5,
       "price": -106,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 71,
-      "reason": "Tix 85% + $ 71% on fav"
+      "reason": "Tix 86% + $ 71% on fav",
+      "leanUpdatedAt": "2026-12-21T13:48:37.956Z"
+    },
+    {
+      "pickKey": "m|539|denver_at_l_a_clippers|DOG|home|spread",
+      "matchupId": "539|denver_at_l_a_clippers|DOG|home|spread",
+      "loggedAt": "2026-12-21T13:48:23.927Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 21st",
+      "away": "Denver",
+      "home": "L.A. Clippers",
+      "kick": "22:40",
+      "startAt": "2026-12-22T03:40:00.000Z",
+      "gameNumber": 539,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8.5,
+      "price": -102,
+      "tixFav": 83,
+      "monFav": 70,
+      "reason": "Tix 83% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|539|denver_at_l_a_clippers|DOG|home|ml",
+      "matchupId": "539|denver_at_l_a_clippers|DOG|home|ml",
+      "loggedAt": "2026-12-21T13:48:23.929Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 21st",
+      "away": "Denver",
+      "home": "L.A. Clippers",
+      "kick": "22:40",
+      "startAt": "2026-12-22T03:40:00.000Z",
+      "gameNumber": 539,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 280,
+      "price": 280,
+      "tixFav": 83,
+      "monFav": 70,
+      "reason": "Tix 83% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
