@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:19:46.835Z",
+  "updatedAt": "2026-12-21T17:20:12.379Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61909,6 +61909,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_858_1797873608963_97035_message_popup",
+      "capturedAt": "2026-12-21T17:20:09.009Z",
+      "alertTime": "12:20:08 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "858",
+      "market": "Game Spread",
+      "matchup": "California Baptist @ Purdue",
+      "away": "California Baptist",
+      "home": "Purdue",
+      "startText": "Dec 21, 2026, 3:00 PM PT",
+      "selection": "Purdue -22.5",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-22.5 -116",
+          "to": "-23.5 -106"
+        },
+        {
+          "name": "BetWar",
+          "from": "-22.5 -116",
+          "to": "-23.5 -106"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-22.5 -118",
+          "to": "-23 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|858|game spread|purdue -22.5|california baptist @ purdue|2.09%",
+      "coreId": "ncaam|858|game spread|purdue -22.5|california baptist @ purdue|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_866_1797872855409_90475_message_popup",
       "capturedAt": "2026-12-21T17:07:35.449Z",
       "alertTime": "12:07:35 PM",
@@ -65060,43 +65097,6 @@
       "source": "toast",
       "id": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%",
       "coreId": "ncaam|630|game moneyline|chattanooga -199|mercer @ chattanooga|2.49%"
-    },
-    {
-      "toastId": "sharp_play_live_660_630_1797689507450_7235_message_popup",
-      "capturedAt": "2026-12-19T14:11:47.480Z",
-      "alertTime": "9:11:47 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "630",
-      "market": "Game Spread",
-      "matchup": "Mercer @ Chattanooga",
-      "away": "Mercer",
-      "home": "Chattanooga",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Chattanooga -4",
-      "avgMove": "2.67%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -109",
-          "to": "-4.5 -112"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-4 -109",
-          "to": "-4 -118"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4 -111",
-          "to": "-4 -127"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%",
-      "coreId": "ncaam|630|game spread|chattanooga -4|mercer @ chattanooga|2.67%"
     }
   ]
 }
