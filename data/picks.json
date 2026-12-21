@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:37:23.132Z",
+  "updatedAt": "2026-12-21T13:39:10.970Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61325,6 +61325,90 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_871_1797860347999_86918_message_popup",
+      "capturedAt": "2026-12-21T13:39:08.036Z",
+      "alertTime": "8:39:06 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "871",
+      "market": "Game Moneyline",
+      "matchup": "Jacksonville State @ Wichita State",
+      "away": "Jacksonville State",
+      "home": "Wichita State",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Jacksonville State +1100",
+      "avgMove": "166¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-1700",
+          "to": "-1500"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-1900",
+          "to": "-1680"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-1761",
+          "to": "-1718"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-2500",
+          "to": "-2300"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢",
+      "coreId": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢"
+    },
+    {
+      "toastId": "sharp_play_live_660_871_1797860346045_14967_message_popup",
+      "capturedAt": "2026-12-21T13:39:06.092Z",
+      "alertTime": "8:39:05 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "871",
+      "market": "Game Spread",
+      "matchup": "Jacksonville State @ Wichita State",
+      "away": "Jacksonville State",
+      "home": "Wichita State",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Jacksonville State +16.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-16.5",
+          "to": "-15.5"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-16.5",
+          "to": "-15.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-16.5",
+          "to": "-15.5"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-16.5",
+          "to": "-15.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt",
+      "coreId": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_857_1797860240154_17798_message_popup",
       "capturedAt": "2026-12-21T13:37:20.216Z",
       "alertTime": "8:37:20 AM",
@@ -64384,80 +64468,6 @@
       "source": "toast",
       "id": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%",
       "coreId": "ncaam|692|game spread|ul lafayette -10|ul monroe @ ul lafayette|2.83%"
-    },
-    {
-      "toastId": "sharp_play_live_660_529_1797467615588_15869_message_popup",
-      "capturedAt": "2026-12-17T00:33:35.625Z",
-      "alertTime": "7:33:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "529",
-      "market": "Game Spread",
-      "matchup": "L.A. Lakers @ Minnesota",
-      "away": "L.A. Lakers",
-      "home": "Minnesota",
-      "startText": "Dec 16, 2026, 6:40 PM PT",
-      "selection": "L.A. Lakers +2.5",
-      "avgMove": "3.14%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+2 -104",
-          "to": "+1 -104"
-        },
-        {
-          "name": "4caster",
-          "from": "+2.5 -107",
-          "to": "+2.5 -130"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+2 -108",
-          "to": "+1 -108"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|529|game spread|l.a. lakers +2.5|l.a. lakers @ minnesota|3.14%",
-      "coreId": "nba|529|game spread|l.a. lakers +2.5|l.a. lakers @ minnesota|3.14%"
-    },
-    {
-      "toastId": "sharp_play_live_660_529_1797467615465_14556_message_popup",
-      "capturedAt": "2026-12-17T00:33:35.497Z",
-      "alertTime": "7:33:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "529",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Lakers @ Minnesota",
-      "away": "L.A. Lakers",
-      "home": "Minnesota",
-      "startText": "Dec 16, 2026, 6:40 PM PT",
-      "selection": "L.A. Lakers +111",
-      "avgMove": "2.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+109",
-          "to": "-103"
-        },
-        {
-          "name": "4caster",
-          "from": "+111",
-          "to": "-103"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+105",
-          "to": "-107"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%",
-      "coreId": "nba|529|game moneyline|l.a. lakers +111|l.a. lakers @ minnesota|2.55%"
     }
   ]
 }
