@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:35:35.089Z",
+  "updatedAt": "2026-12-21T01:35:51.763Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60401,6 +60401,132 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_746_1797816948571_72011_message_popup",
+      "capturedAt": "2026-12-21T01:35:48.615Z",
+      "alertTime": "8:35:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Moneyline",
+      "matchup": "Nevada @ Loyola Chicago",
+      "away": "Nevada",
+      "home": "Loyola Chicago",
+      "startText": "Dec 20, 2026, 5:37 PM PT",
+      "selection": "Loyola Chicago +225",
+      "avgMove": "2.47%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "+248",
+          "to": "+212"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+255",
+          "to": "+220"
+        },
+        {
+          "name": "theScore",
+          "from": "+260",
+          "to": "+225"
+        },
+        {
+          "name": "Boomers",
+          "from": "+250",
+          "to": "+220"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%",
+      "coreId": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%"
+    },
+    {
+      "toastId": "sharp_play_live_660_746_1797816948506_20689_message_popup",
+      "capturedAt": "2026-12-21T01:35:48.538Z",
+      "alertTime": "8:35:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Spread",
+      "matchup": "Nevada @ Loyola Chicago",
+      "away": "Nevada",
+      "home": "Loyola Chicago",
+      "startText": "Dec 20, 2026, 5:37 PM PT",
+      "selection": "Loyola Chicago +6.5",
+      "avgMove": "2.92%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6.5 -105",
+          "to": "+6 -113"
+        },
+        {
+          "name": "Fanatics",
+          "from": "+7.5 -125",
+          "to": "+6.5 -115"
+        },
+        {
+          "name": "Polymarket",
+          "from": "+6.5 +100",
+          "to": "+7.5 -150"
+        },
+        {
+          "name": "Boomers",
+          "from": "+7 -110",
+          "to": "+6.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%",
+      "coreId": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%"
+    },
+    {
+      "toastId": "sharp_play_live_660_745_1797816947843_29068_message_popup",
+      "capturedAt": "2026-12-21T01:35:47.904Z",
+      "alertTime": "8:35:48 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "745",
+      "market": "Game Total",
+      "matchup": "Nevada @ Loyola Chicago",
+      "away": "Nevada",
+      "home": "Loyola Chicago",
+      "startText": "Dec 20, 2026, 5:37 PM PT",
+      "selection": "Under 141.5",
+      "avgMove": "3 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "141.5",
+          "to": "138.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "141",
+          "to": "138"
+        },
+        {
+          "name": "Fanduel",
+          "from": "141.5",
+          "to": "138.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "141.5",
+          "to": "139.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts",
+      "coreId": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_744_1797790361532_97048_message_popup",
       "capturedAt": "2026-12-20T18:12:41.585Z",
       "alertTime": "1:12:41 PM",
@@ -63413,117 +63539,6 @@
       "source": "toast",
       "id": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%",
       "coreId": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%"
-    },
-    {
-      "toastId": "sharp_play_live_660_35_1797378054566_43409_message_popup",
-      "capturedAt": "2026-12-15T23:40:54.602Z",
-      "alertTime": "6:40:56 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "35",
-      "market": "Game Moneyline",
-      "matchup": "Toronto @ Minnesota",
-      "away": "Toronto",
-      "home": "Minnesota",
-      "startText": "Dec 15, 2026, 5:07 PM PT",
-      "selection": "Toronto +160",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "+160",
-          "to": "+145"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+156",
-          "to": "+143"
-        },
-        {
-          "name": "Bet105",
-          "from": "+155",
-          "to": "+142"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|35|game moneyline|toronto +160|toronto @ minnesota|2.09%",
-      "coreId": "nhl|35|game moneyline|toronto +160|toronto @ minnesota|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_648_1797376919632_74558_message_popup",
-      "capturedAt": "2026-12-15T23:21:59.678Z",
-      "alertTime": "6:22:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "648",
-      "market": "Game Spread",
-      "matchup": "Austin Peay @ Seattle",
-      "away": "Austin Peay",
-      "home": "Seattle",
-      "startText": "Dec 15, 2026, 7:00 PM PT",
-      "selection": "Seattle -14.5",
-      "avgMove": "2.29%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14.5 -108",
-          "to": "-14.5 -118"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-14.5 -110",
-          "to": "-14.5 -121"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-14.5 +100",
-          "to": "-14.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|648|game spread|seattle -14.5|austin peay @ seattle|2.29%",
-      "coreId": "ncaam|648|game spread|seattle -14.5|austin peay @ seattle|2.29%"
-    },
-    {
-      "toastId": "sharp_play_live_660_625_1797375875186_14700_message_popup",
-      "capturedAt": "2026-12-15T23:04:35.228Z",
-      "alertTime": "6:04:38 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "625",
-      "market": "Game Spread",
-      "matchup": "Middle Tennessee St. @ Auburn",
-      "away": "Middle Tennessee St.",
-      "home": "Auburn",
-      "startText": "Dec 15, 2026, 5:00 PM PT",
-      "selection": "Middle Tennessee St. +22.5",
-      "avgMove": "2.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -100",
-          "to": "+22.5 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+22.5 -101",
-          "to": "+22.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22.5 -102",
-          "to": "+22.5 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%",
-      "coreId": "ncaam|625|game spread|middle tennessee st. +22.5|middle tennessee st. @ auburn|2.17%"
     }
   ]
 }
