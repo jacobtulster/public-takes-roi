@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:11:38.803Z",
+  "updatedAt": "2026-12-21T14:13:02.280Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61165,9 +61165,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 75,
-      "monFav": 91,
-      "reason": "Tix 75% + $ 91% on fav",
+      "tixFav": 71,
+      "monFav": 87,
+      "reason": "Tix 71% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.942Z"
     },
     {
@@ -61189,9 +61189,9 @@
       "market": "ml",
       "line": 141,
       "price": 141,
-      "tixFav": 75,
-      "monFav": 91,
-      "reason": "Tix 75% + $ 91% on fav",
+      "tixFav": 71,
+      "monFav": 87,
+      "reason": "Tix 71% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.944Z"
     },
     {
@@ -61522,9 +61522,106 @@
       "tixFav": 71,
       "monFav": 99,
       "reason": "Tix 71% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|855|northern_arizona_at_iowa_state|FAV|home|spread",
+      "matchupId": "855|northern_arizona_at_iowa_state|FAV|home|spread",
+      "loggedAt": "2026-12-21T14:12:23.941Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Northern Arizona",
+      "home": "Iowa State",
+      "kick": "18:00",
+      "startAt": "2026-12-21T23:00:00.000Z",
+      "gameNumber": 855,
+      "takeRole": "FAV",
+      "takeTeam": "Iowa State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -28.5,
+      "price": -106,
+      "tixFav": 40,
+      "monFav": 5,
+      "reason": "Tix 40% + $ 5% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_842_1797862378935_66653_message_popup",
+      "capturedAt": "2026-12-21T14:12:58.968Z",
+      "alertTime": "9:12:58 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "842",
+      "market": "Game Moneyline",
+      "matchup": "SIU Edwardsville @ UMKC",
+      "away": "SIU Edwardsville",
+      "home": "UMKC",
+      "startText": "Dec 21, 2026, 12:00 PM PT",
+      "selection": "UMKC -184",
+      "avgMove": "2.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-164",
+          "to": "-184"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-167",
+          "to": "-188"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-151",
+          "to": "-169"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%",
+      "coreId": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%"
+    },
+    {
+      "toastId": "sharp_play_live_660_842_1797862378400_72546_message_popup",
+      "capturedAt": "2026-12-21T14:12:58.438Z",
+      "alertTime": "9:12:58 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "842",
+      "market": "Game Spread",
+      "matchup": "SIU Edwardsville @ UMKC",
+      "away": "SIU Edwardsville",
+      "home": "UMKC",
+      "startText": "Dec 21, 2026, 12:00 PM PT",
+      "selection": "UMKC -3.5",
+      "avgMove": "2.14%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 -116",
+          "to": "-3 -127"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3 -118",
+          "to": "-3 -129"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-3.5 +104",
+          "to": "-3.5 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%",
+      "coreId": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%"
+    },
     {
       "toastId": "sharp_play_live_660_860_1797862061255_25698_message_popup",
       "capturedAt": "2026-12-21T14:07:41.294Z",
@@ -64675,90 +64772,6 @@
       "source": "toast",
       "id": "nhl|61|game moneyline|dallas +101|dallas @ edmonton|2.34%",
       "coreId": "nhl|61|game moneyline|dallas +101|dallas @ edmonton|2.34%"
-    },
-    {
-      "toastId": "sharp_play_live_660_713_1797548999676_30219_message_popup",
-      "capturedAt": "2026-12-17T23:09:59.706Z",
-      "alertTime": "6:10:03 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "713",
-      "market": "Game Total",
-      "matchup": "Green Bay @ North Dakota",
-      "away": "Green Bay",
-      "home": "North Dakota",
-      "startText": "Dec 17, 2026, 5:00 PM PT",
-      "selection": "Over 149.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "148.5",
-          "to": "149.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "149.5",
-          "to": "151"
-        },
-        {
-          "name": "Fanduel",
-          "from": "148.5",
-          "to": "149.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "149.5",
-          "to": "150.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|713|game total|over 149.5|green bay @ north dakota|1 pt",
-      "coreId": "ncaam|713|game total|over 149.5|green bay @ north dakota|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_715_1797546172895_72953_message_popup",
-      "capturedAt": "2026-12-17T22:22:52.950Z",
-      "alertTime": "5:22:56 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "715",
-      "market": "Game Total",
-      "matchup": "Idaho State @ UC Davis",
-      "away": "Idaho State",
-      "home": "UC Davis",
-      "startText": "Dec 17, 2026, 6:00 PM PT",
-      "selection": "Over 146.5",
-      "avgMove": "1.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "146.5",
-          "to": "147.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "146.5",
-          "to": "147.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "146",
-          "to": "148"
-        },
-        {
-          "name": "BetMGM",
-          "from": "146.5",
-          "to": "147.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts",
-      "coreId": "ncaam|715|game total|over 146.5|idaho state @ uc davis|1.5 pts"
     }
   ]
 }
