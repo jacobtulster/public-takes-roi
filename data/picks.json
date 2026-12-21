@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:42:44.744Z",
+  "updatedAt": "2026-12-21T16:48:49.014Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61381,9 +61381,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -102,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 92,
-      "reason": "Tix 86% + $ 92% on fav",
+      "reason": "Tix 85% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:47.938Z"
     },
     {
@@ -61405,9 +61405,9 @@
       "market": "ml",
       "line": 280,
       "price": 280,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 92,
-      "reason": "Tix 86% + $ 92% on fav",
+      "reason": "Tix 85% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-21T13:54:47.940Z"
     },
     {
@@ -61811,6 +61811,52 @@
       "tixFav": 72,
       "monFav": 96,
       "reason": "Tix 72% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|533|memphis_at_new_orleans|DOG|home|spread",
+      "matchupId": "533|memphis_at_new_orleans|DOG|home|spread",
+      "loggedAt": "2026-12-21T16:47:47.924Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 21st",
+      "away": "Memphis",
+      "home": "New Orleans",
+      "kick": "20:10",
+      "startAt": "2026-12-22T01:10:00.000Z",
+      "gameNumber": 533,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 4.5,
+      "price": -106,
+      "tixFav": 83,
+      "monFav": 79,
+      "reason": "Tix 83% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|533|memphis_at_new_orleans|DOG|home|ml",
+      "matchupId": "533|memphis_at_new_orleans|DOG|home|ml",
+      "loggedAt": "2026-12-21T16:47:47.927Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 21st",
+      "away": "Memphis",
+      "home": "New Orleans",
+      "kick": "20:10",
+      "startAt": "2026-12-22T01:10:00.000Z",
+      "gameNumber": 533,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 154,
+      "price": 154,
+      "tixFav": 83,
+      "monFav": 79,
+      "reason": "Tix 83% + $ 79% on fav"
     }
   ],
   "sharpPlays": [
