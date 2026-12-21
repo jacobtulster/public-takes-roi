@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:40:08.828Z",
+  "updatedAt": "2026-12-21T14:43:04.130Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61553,6 +61553,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_522_1797864180943_98608_message_popup",
+      "capturedAt": "2026-12-21T14:43:00.983Z",
+      "alertTime": "9:43:00 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "522",
+      "market": "Game Moneyline",
+      "matchup": "Sacramento @ Orlando",
+      "away": "Sacramento",
+      "home": "Orlando",
+      "startText": "Dec 21, 2026, 4:10 PM PT",
+      "selection": "Orlando -534",
+      "avgMove": "41¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-500",
+          "to": "-550"
+        },
+        {
+          "name": "Sports411",
+          "from": "-534",
+          "to": "-569"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-470",
+          "to": "-497"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-475",
+          "to": "-525"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|522|game moneyline|orlando -534|sacramento @ orlando|41¢",
+      "coreId": "nba|522|game moneyline|orlando -534|sacramento @ orlando|41¢"
+    },
+    {
       "toastId": "sharp_play_live_660_858_1797863338331_15492_message_popup",
       "capturedAt": "2026-12-21T14:28:58.369Z",
       "alertTime": "9:28:58 AM",
@@ -64699,43 +64741,6 @@
       "source": "toast",
       "id": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%",
       "coreId": "nba|553|game moneyline|l.a. lakers -102|l.a. lakers @ minnesota|2.94%"
-    },
-    {
-      "toastId": "sharp_play_live_660_553_1797639078861_95516_message_popup",
-      "capturedAt": "2026-12-19T00:11:18.895Z",
-      "alertTime": "7:11:20 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "553",
-      "market": "Game Spread",
-      "matchup": "L.A. Lakers @ Minnesota",
-      "away": "L.A. Lakers",
-      "home": "Minnesota",
-      "startText": "Dec 18, 2026, 5:10 PM PT",
-      "selection": "L.A. Lakers +1.5",
-      "avgMove": "3.08%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -111",
-          "to": "-1.5 -106"
-        },
-        {
-          "name": "Kalshi",
-          "from": "+1.5 +104",
-          "to": "+1.5 -113"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+1.5 +100",
-          "to": "+1.5 -111"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%",
-      "coreId": "nba|553|game spread|l.a. lakers +1.5|l.a. lakers @ minnesota|3.08%"
     }
   ]
 }
