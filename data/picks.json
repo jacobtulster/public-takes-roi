@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:27:36.523Z",
+  "updatedAt": "2026-12-21T23:28:34.389Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62313,6 +62313,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_887_1797895710633_79693_message_popup",
+      "capturedAt": "2026-12-21T23:28:30.677Z",
+      "alertTime": "6:28:30 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "887",
+      "market": "Game Spread",
+      "matchup": "Northern Illinois @ Arizona",
+      "away": "Northern Illinois",
+      "home": "Arizona",
+      "startText": "Dec 21, 2026, 6:00 PM PT",
+      "selection": "Northern Illinois +25",
+      "avgMove": "2.88%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+26 -118",
+          "to": "+25 -107"
+        },
+        {
+          "name": "Caesars",
+          "from": "+25.5 -110",
+          "to": "+24.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+25 +100",
+          "to": "+25 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%",
+      "coreId": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%"
+    },
+    {
       "toastId": "sharp_play_live_660_857_1797876636005_71028_message_popup",
       "capturedAt": "2026-12-21T18:10:36.059Z",
       "alertTime": "1:10:35 PM",
@@ -65474,43 +65511,6 @@
       "source": "toast",
       "id": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%",
       "coreId": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%"
-    },
-    {
-      "toastId": "sharp_play_live_660_683_1797690341729_51388_message_popup",
-      "capturedAt": "2026-12-19T14:25:41.767Z",
-      "alertTime": "9:25:41 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "683",
-      "market": "Game Spread",
-      "matchup": "Arkansas @ Arizona",
-      "away": "Arkansas",
-      "home": "Arizona",
-      "startText": "Dec 19, 2026, 3:30 PM PT",
-      "selection": "Arkansas +7",
-      "avgMove": "2.4%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -106",
-          "to": "+6.5 -108"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7 -108",
-          "to": "+6.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+7 -108",
-          "to": "+6.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%",
-      "coreId": "ncaam|683|game spread|arkansas +7|arkansas @ arizona|2.4%"
     }
   ]
 }
