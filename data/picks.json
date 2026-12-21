@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:52:18.844Z",
+  "updatedAt": "2026-12-21T15:56:17.211Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61620,6 +61620,52 @@
       "tixFav": 43,
       "monFav": 20,
       "reason": "Tix 43% + $ 20% on fav (<50)"
+    },
+    {
+      "pickKey": "m|863|quinnipiac_at_pepperdine|DOG|away|spread",
+      "matchupId": "863|quinnipiac_at_pepperdine|DOG|away|spread",
+      "loggedAt": "2026-12-21T15:53:00.270Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Quinnipiac",
+      "home": "Pepperdine",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 863,
+      "takeRole": "DOG",
+      "takeTeam": "Quinnipiac",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 14,
+      "price": -101,
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|863|quinnipiac_at_pepperdine|DOG|away|ml",
+      "matchupId": "863|quinnipiac_at_pepperdine|DOG|away|ml",
+      "loggedAt": "2026-12-21T15:53:00.272Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Quinnipiac",
+      "home": "Pepperdine",
+      "kick": "19:00",
+      "startAt": "2026-12-22T00:00:00.000Z",
+      "gameNumber": 863,
+      "takeRole": "DOG",
+      "takeTeam": "Quinnipiac",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 831,
+      "price": 831,
+      "tixFav": 75,
+      "monFav": 99,
+      "reason": "Tix 75% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
