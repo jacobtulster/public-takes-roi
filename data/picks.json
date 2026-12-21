@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:35:51.763Z",
+  "updatedAt": "2026-12-21T01:37:29.197Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -60161,9 +60161,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -106,
-      "tixFav": 37,
-      "monFav": 22,
-      "reason": "Tix 37% + $ 22% on fav (<50)",
+      "tixFav": 35,
+      "monFav": 21,
+      "reason": "Tix 35% + $ 21% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T16:50:17.556Z"
     },
     {
@@ -60185,9 +60185,9 @@
       "market": "ml",
       "line": -117,
       "price": -117,
-      "tixFav": 37,
-      "monFav": 22,
-      "reason": "Tix 37% + $ 22% on fav (<50)",
+      "tixFav": 35,
+      "monFav": 21,
+      "reason": "Tix 35% + $ 21% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T16:50:17.558Z"
     },
     {
@@ -60400,6 +60400,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_746_1797816953963_55208_message_popup",
+      "capturedAt": "2026-12-21T01:35:53.997Z",
+      "alertTime": "8:35:52 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Moneyline",
+      "matchup": "Nevada @ Loyola Chicago",
+      "away": "Nevada",
+      "home": "Loyola Chicago",
+      "startText": "Dec 20, 2026, 5:37 PM PT",
+      "selection": "Loyola Chicago +225",
+      "avgMove": "32¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "-309",
+          "to": "-283"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-310",
+          "to": "-265"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-310",
+          "to": "-280"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-325",
+          "to": "-300"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|32¢",
+      "coreId": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|32¢"
+    },
     {
       "toastId": "sharp_play_live_660_746_1797816948571_72011_message_popup",
       "capturedAt": "2026-12-21T01:35:48.615Z",
@@ -63502,43 +63544,6 @@
       "source": "toast",
       "id": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%",
       "coreId": "nba|524|game spread|oklahoma city -14|sacramento @ oklahoma city|2.83%"
-    },
-    {
-      "toastId": "sharp_play_live_660_644_1797380320693_68847_message_popup",
-      "capturedAt": "2026-12-16T00:18:40.728Z",
-      "alertTime": "7:18:44 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "644",
-      "market": "Game Moneyline",
-      "matchup": "Clemson @ South Carolina",
-      "away": "Clemson",
-      "home": "South Carolina",
-      "startText": "Dec 15, 2026, 6:00 PM PT",
-      "selection": "South Carolina -180",
-      "avgMove": "2.45%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-161",
-          "to": "-180"
-        },
-        {
-          "name": "Bet105",
-          "from": "-161",
-          "to": "-180"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-164",
-          "to": "-183"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%",
-      "coreId": "ncaam|644|game moneyline|south carolina -180|clemson @ south carolina|2.45%"
     }
   ]
 }
