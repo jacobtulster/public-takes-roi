@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:28:34.389Z",
+  "updatedAt": "2026-12-21T23:31:26.655Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62313,6 +62313,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_869_1797895883563_51230_message_popup",
+      "capturedAt": "2026-12-21T23:31:23.598Z",
+      "alertTime": "6:31:23 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "869",
+      "market": "Game Moneyline",
+      "matchup": "Alabama @ Iowa",
+      "away": "Alabama",
+      "home": "Iowa",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Alabama -129",
+      "avgMove": "3.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-127",
+          "to": "-147"
+        },
+        {
+          "name": "BetWar",
+          "from": "-129",
+          "to": "-147"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-130",
+          "to": "-149"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%",
+      "coreId": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%"
+    },
+    {
       "toastId": "sharp_play_live_660_887_1797895710633_79693_message_popup",
       "capturedAt": "2026-12-21T23:28:30.677Z",
       "alertTime": "6:28:30 PM",
@@ -65474,43 +65511,6 @@
       "source": "toast",
       "id": "ncaam|680|game spread|liberty +1.5|dayton @ liberty|2.73%",
       "coreId": "ncaam|680|game spread|liberty +1.5|dayton @ liberty|2.73%"
-    },
-    {
-      "toastId": "sharp_play_live_660_709_1797690498022_96694_message_popup",
-      "capturedAt": "2026-12-19T14:28:18.067Z",
-      "alertTime": "9:28:17 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "709",
-      "market": "Game Spread",
-      "matchup": "BYU @ San Diego State",
-      "away": "BYU",
-      "home": "San Diego State",
-      "startText": "Dec 19, 2026, 7:00 PM PT",
-      "selection": "BYU -5",
-      "avgMove": "2.08%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5.5 -106",
-          "to": "-5.5 -115"
-        },
-        {
-          "name": "WPH",
-          "from": "-5 -110",
-          "to": "-5.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-5 -120",
-          "to": "-5 -131"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%",
-      "coreId": "ncaam|709|game spread|byu -5|byu @ san diego state|2.08%"
     }
   ]
 }
