@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:02:29.134Z",
+  "updatedAt": "2026-12-21T15:05:46.820Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61167,9 +61167,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 71,
+      "tixFav": 78,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav",
+      "reason": "Tix 78% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.942Z"
     },
     {
@@ -61191,9 +61191,9 @@
       "market": "ml",
       "line": 141,
       "price": 141,
-      "tixFav": 71,
+      "tixFav": 78,
       "monFav": 87,
-      "reason": "Tix 71% + $ 87% on fav",
+      "reason": "Tix 78% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.944Z"
     },
     {
@@ -61573,6 +61573,52 @@
       "tixFav": 36,
       "monFav": 15,
       "reason": "Tix 36% + $ 15% on fav (<50)"
+    },
+    {
+      "pickKey": "m|845|eastern_kentucky_at_air_force|FAV|home|spread",
+      "matchupId": "845|eastern_kentucky_at_air_force|FAV|home|spread",
+      "loggedAt": "2026-12-21T15:04:21.937Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Eastern Kentucky",
+      "home": "Air Force",
+      "kick": "15:00",
+      "startAt": "2026-12-21T20:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "FAV",
+      "takeTeam": "Air Force",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -6.5,
+      "price": -105,
+      "tixFav": 43,
+      "monFav": 20,
+      "reason": "Tix 43% + $ 20% on fav (<50)"
+    },
+    {
+      "pickKey": "m|845|eastern_kentucky_at_air_force|FAV|home|ml",
+      "matchupId": "845|eastern_kentucky_at_air_force|FAV|home|ml",
+      "loggedAt": "2026-12-21T15:04:21.939Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "Eastern Kentucky",
+      "home": "Air Force",
+      "kick": "15:00",
+      "startAt": "2026-12-21T20:00:00.000Z",
+      "gameNumber": 845,
+      "takeRole": "FAV",
+      "takeTeam": "Air Force",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -262,
+      "price": -262,
+      "tixFav": 43,
+      "monFav": 20,
+      "reason": "Tix 43% + $ 20% on fav (<50)"
     }
   ],
   "sharpPlays": [
