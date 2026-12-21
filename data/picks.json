@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:29:54.831Z",
+  "updatedAt": "2026-12-21T17:32:15.012Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61879,9 +61879,10 @@
       "market": "spread",
       "line": -1.5,
       "price": -105,
-      "tixFav": 8,
-      "monFav": 2,
-      "reason": "Tix 8% + $ 2% on fav (<50)"
+      "tixFav": 15,
+      "monFav": 10,
+      "reason": "Tix 15% + $ 10% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T17:30:51.952Z"
     },
     {
       "pickKey": "m|877|new_mexico_at_oregon_state|FAV|away|ml",
@@ -61902,9 +61903,10 @@
       "market": "ml",
       "line": -116,
       "price": -116,
-      "tixFav": 8,
-      "monFav": 2,
-      "reason": "Tix 8% + $ 2% on fav (<50)"
+      "tixFav": 15,
+      "monFav": 10,
+      "reason": "Tix 15% + $ 10% on fav (<50)",
+      "leanUpdatedAt": "2026-12-21T17:30:51.954Z"
     },
     {
       "pickKey": "m|871|jacksonville_state_at_wichita_state|DOG|away|spread",
@@ -61951,6 +61953,29 @@
       "tixFav": 75,
       "monFav": 99,
       "reason": "Tix 75% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|883|the_citadel_at_north_carolina|DOG|away|spread",
+      "matchupId": "883|the_citadel_at_north_carolina|DOG|away|spread",
+      "loggedAt": "2026-12-21T17:31:13.964Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Monday, December 21st",
+      "away": "The Citadel",
+      "home": "North Carolina",
+      "kick": "20:00",
+      "startAt": "2026-12-22T01:00:00.000Z",
+      "gameNumber": 883,
+      "takeRole": "DOG",
+      "takeTeam": "The Citadel",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 26.5,
+      "price": -106,
+      "tixFav": 75,
+      "monFav": 95,
+      "reason": "Tix 75% + $ 95% on fav"
     }
   ],
   "sharpPlays": [
