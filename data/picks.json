@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:27:58.762Z",
+  "updatedAt": "2026-12-21T02:29:43.453Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -59915,7 +59915,16 @@
       "tixFav": 43,
       "monFav": 3,
       "reason": "Tix 43% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-12-20T15:02:51.464Z"
+      "leanUpdatedAt": "2026-12-20T15:02:51.464Z",
+      "result": "W",
+      "profit": 0.9804,
+      "awayScore": 120,
+      "homeScore": 110,
+      "gradedAt": "2026-12-21T02:28:14.828Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910154",
+      "espnAway": "Oklahoma City Thunder",
+      "espnHome": "Atlanta Hawks"
     },
     {
       "pickKey": "m|513|oklahoma_city_at_atlanta|FAV|away|ml",
@@ -59939,7 +59948,16 @@
       "tixFav": 43,
       "monFav": 3,
       "reason": "Tix 43% + $ 3% on fav (<50)",
-      "leanUpdatedAt": "2026-12-20T15:02:51.466Z"
+      "leanUpdatedAt": "2026-12-20T15:02:51.466Z",
+      "result": "W",
+      "profit": 0.9259,
+      "awayScore": 120,
+      "homeScore": 110,
+      "gradedAt": "2026-12-21T02:28:14.828Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910154",
+      "espnAway": "Oklahoma City Thunder",
+      "espnHome": "Atlanta Hawks"
     },
     {
       "pickKey": "m|519|indiana_at_l_a_clippers|FAV|away|spread",
@@ -60206,9 +60224,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -106,
-      "tixFav": 33,
+      "tixFav": 32,
       "monFav": 20,
-      "reason": "Tix 33% + $ 20% on fav (<50)",
+      "reason": "Tix 32% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T16:50:17.556Z"
     },
     {
@@ -60230,9 +60248,9 @@
       "market": "ml",
       "line": -117,
       "price": -117,
-      "tixFav": 33,
+      "tixFav": 32,
       "monFav": 20,
-      "reason": "Tix 33% + $ 20% on fav (<50)",
+      "reason": "Tix 32% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-20T16:50:17.558Z"
     },
     {
@@ -60256,7 +60274,16 @@
       "price": -102,
       "tixFav": 99,
       "monFav": 99,
-      "reason": "Tix 99% + $ 99% on fav"
+      "reason": "Tix 99% + $ 99% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 109,
+      "homeScore": 96,
+      "gradedAt": "2026-12-21T02:28:14.828Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910155",
+      "espnAway": "San Antonio Spurs",
+      "espnHome": "New Orleans Pelicans"
     },
     {
       "pickKey": "m|511|san_antonio_at_new_orleans|DOG|home|ml",
@@ -60279,7 +60306,16 @@
       "price": 334,
       "tixFav": 99,
       "monFav": 99,
-      "reason": "Tix 99% + $ 99% on fav"
+      "reason": "Tix 99% + $ 99% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 109,
+      "homeScore": 96,
+      "gradedAt": "2026-12-21T02:28:14.828Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910155",
+      "espnAway": "San Antonio Spurs",
+      "espnHome": "New Orleans Pelicans"
     },
     {
       "pickKey": "m|507|utah_at_cleveland|DOG|away|spread",
