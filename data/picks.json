@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:25:56.949Z",
+  "updatedAt": "2026-12-21T16:27:31.141Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61167,9 +61167,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -109,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 86,
-      "reason": "Tix 75% + $ 86% on fav",
+      "reason": "Tix 74% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.942Z"
     },
     {
@@ -61191,9 +61191,9 @@
       "market": "ml",
       "line": 141,
       "price": 141,
-      "tixFav": 75,
+      "tixFav": 74,
       "monFav": 86,
-      "reason": "Tix 75% + $ 86% on fav",
+      "reason": "Tix 74% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-21T13:36:51.944Z"
     },
     {
@@ -61424,7 +61424,7 @@
       "takeRole": "DOG",
       "takeTeam": "Detroit Mercy",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 36,
@@ -61496,14 +61496,15 @@
       "takeRole": "DOG",
       "takeTeam": "Iowa",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 2,
       "price": -108,
-      "tixFav": 71,
-      "monFav": 99,
-      "reason": "Tix 71% + $ 99% on fav"
+      "tixFav": 73,
+      "monFav": 77,
+      "reason": "Tix 73% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-21T16:26:21.952Z"
     },
     {
       "pickKey": "m|869|alabama_at_iowa|DOG|home|ml",
@@ -61519,14 +61520,15 @@
       "takeRole": "DOG",
       "takeTeam": "Iowa",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 71,
-      "monFav": 99,
-      "reason": "Tix 71% + $ 99% on fav"
+      "tixFav": 73,
+      "monFav": 77,
+      "reason": "Tix 73% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-21T16:26:21.954Z"
     },
     {
       "pickKey": "m|855|northern_arizona_at_iowa_state|FAV|home|spread",
@@ -61641,9 +61643,9 @@
       "market": "spread",
       "line": 14,
       "price": -101,
-      "tixFav": 80,
-      "monFav": 99,
-      "reason": "Tix 80% + $ 99% on fav",
+      "tixFav": 71,
+      "monFav": 97,
+      "reason": "Tix 71% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-21T16:18:53.936Z"
     },
     {
@@ -61665,9 +61667,9 @@
       "market": "ml",
       "line": 831,
       "price": 831,
-      "tixFav": 80,
-      "monFav": 99,
-      "reason": "Tix 80% + $ 99% on fav",
+      "tixFav": 71,
+      "monFav": 97,
+      "reason": "Tix 71% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-21T16:18:53.938Z"
     },
     {
