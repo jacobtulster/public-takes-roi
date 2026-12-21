@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:16:48.727Z",
+  "updatedAt": "2026-12-21T15:18:18.910Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61624,6 +61624,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_861_1797866295248_27602_message_popup",
+      "capturedAt": "2026-12-21T15:18:15.286Z",
+      "alertTime": "10:18:15 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "861",
+      "market": "Game Spread",
+      "matchup": "George Washington @ Utah State",
+      "away": "George Washington",
+      "home": "Utah State",
+      "startText": "Dec 21, 2026, 3:30 PM PT",
+      "selection": "George Washington +9.5",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+9.5 -108",
+          "to": "+9.5 -118"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "+9.5 -113",
+          "to": "+9.5 -123"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+9 +101",
+          "to": "+9 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|861|game spread|george washington +9.5|george washington @ utah state|2.22%",
+      "coreId": "ncaam|861|game spread|george washington +9.5|george washington @ utah state|2.22%"
+    },
+    {
       "toastId": "sharp_play_live_660_107_1797865976739_14888_message_popup",
       "capturedAt": "2026-12-21T15:12:56.778Z",
       "alertTime": "10:12:56 AM",
@@ -64775,43 +64812,6 @@
       "source": "toast",
       "id": "ncaam|601|game spread|providence -4|providence @ syracuse|2.8%",
       "coreId": "ncaam|601|game spread|providence -4|providence @ syracuse|2.8%"
-    },
-    {
-      "toastId": "sharp_play_live_660_703_1797689298482_85521_message_popup",
-      "capturedAt": "2026-12-19T14:08:18.543Z",
-      "alertTime": "9:08:18 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "703",
-      "market": "Game Spread",
-      "matchup": "Clemson @ Cincinnati",
-      "away": "Clemson",
-      "home": "Cincinnati",
-      "startText": "Dec 19, 2026, 6:00 PM PT",
-      "selection": "Clemson +7.5",
-      "avgMove": "2.75%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7.5 +101",
-          "to": "+7.5 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7.5 +101",
-          "to": "+7.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+7.5 -101",
-          "to": "+7.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|703|game spread|clemson +7.5|clemson @ cincinnati|2.75%",
-      "coreId": "ncaam|703|game spread|clemson +7.5|clemson @ cincinnati|2.75%"
     }
   ]
 }
