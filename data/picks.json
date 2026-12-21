@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:26:19.199Z",
+  "updatedAt": "2026-12-21T14:27:08.235Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61553,6 +61553,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_865_1797863224363_59334_message_popup",
+      "capturedAt": "2026-12-21T14:27:04.404Z",
+      "alertTime": "9:27:04 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "865",
+      "market": "Game Moneyline",
+      "matchup": "Bradley @ Northern Iowa",
+      "away": "Bradley",
+      "home": "Northern Iowa",
+      "startText": "Dec 21, 2026, 4:00 PM PT",
+      "selection": "Bradley +188",
+      "avgMove": "2.1%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+173",
+          "to": "+158"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+170",
+          "to": "+155"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+188",
+          "to": "+171"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%",
+      "coreId": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%"
+    },
+    {
       "toastId": "sharp_play_live_660_852_1797862931396_93043_message_popup",
       "capturedAt": "2026-12-21T14:22:11.437Z",
       "alertTime": "9:22:11 AM",
@@ -64739,43 +64776,6 @@
       "source": "toast",
       "id": "nba|549|game total|over 226.5|golden state @ toronto|1 pt",
       "coreId": "nba|549|game total|over 226.5|golden state @ toronto|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_549_1797636361362_88296_message_popup",
-      "capturedAt": "2026-12-18T23:26:01.419Z",
-      "alertTime": "6:26:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "549",
-      "market": "Game Moneyline",
-      "matchup": "Golden State @ Toronto",
-      "away": "Golden State",
-      "home": "Toronto",
-      "startText": "Dec 18, 2026, 4:10 PM PT",
-      "selection": "Golden State -154",
-      "avgMove": "2.19%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-154",
-          "to": "-170"
-        },
-        {
-          "name": "Bet105",
-          "from": "-154",
-          "to": "-170"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-160",
-          "to": "-176"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|549|game moneyline|golden state -154|golden state @ toronto|2.19%",
-      "coreId": "nba|549|game moneyline|golden state -154|golden state @ toronto|2.19%"
     }
   ]
 }
