@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:39:10.970Z",
+  "updatedAt": "2026-12-21T13:43:43.176Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -61065,7 +61065,8 @@
       "price": -113,
       "tixFav": 86,
       "monFav": 86,
-      "reason": "Tix 86% + $ 86% on fav"
+      "reason": "Tix 86% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-21T13:41:53.937Z"
     },
     {
       "pickKey": "m|865|bradley_at_northern_iowa|DOG|away|ml",
@@ -61088,7 +61089,8 @@
       "price": 176,
       "tixFav": 86,
       "monFav": 86,
-      "reason": "Tix 86% + $ 86% on fav"
+      "reason": "Tix 86% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-21T13:41:53.938Z"
     },
     {
       "pickKey": "m|867|cornell_at_monmouth|FAV|home|spread",
@@ -61109,9 +61111,10 @@
       "market": "spread",
       "line": 1,
       "price": -115,
-      "tixFav": 17,
-      "monFav": 14,
-      "reason": "Tix 17% + $ 14% on fav (<50)"
+      "tixFav": 83,
+      "monFav": 86,
+      "reason": "Tix 83% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-21T13:42:21.942Z"
     },
     {
       "pickKey": "m|867|cornell_at_monmouth|FAV|home|ml",
@@ -61132,9 +61135,10 @@
       "market": "ml",
       "line": -109,
       "price": -109,
-      "tixFav": 17,
-      "monFav": 14,
-      "reason": "Tix 17% + $ 14% on fav (<50)"
+      "tixFav": 83,
+      "monFav": 86,
+      "reason": "Tix 83% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-21T13:42:21.944Z"
     },
     {
       "pickKey": "m|873|duke_at_texas_tech|DOG|home|spread",
@@ -61295,9 +61299,10 @@
       "market": "ml",
       "line": 172,
       "price": 172,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 93,
-      "reason": "Tix 78% + $ 93% on fav"
+      "reason": "Tix 79% + $ 93% on fav",
+      "leanUpdatedAt": "2026-12-21T13:42:42.085Z"
     },
     {
       "pickKey": "m|53|washington_at_toronto|DOG|home|ml",
@@ -61321,6 +61326,29 @@
       "tixFav": 70,
       "monFav": 90,
       "reason": "Tix 70% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|59|utah_at_vancouver|DOG|home|spread",
+      "matchupId": "59|utah_at_vancouver|DOG|home|spread",
+      "loggedAt": "2026-12-21T13:42:42.085Z",
+      "sport": "NHL",
+      "league": "NHL - Monday, December 21st",
+      "away": "Utah",
+      "home": "Vancouver",
+      "kick": "21:07",
+      "startAt": "2026-12-22T02:07:00.000Z",
+      "gameNumber": 59,
+      "takeRole": "DOG",
+      "takeTeam": "Vancouver",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -106,
+      "tixFav": 85,
+      "monFav": 71,
+      "reason": "Tix 85% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
