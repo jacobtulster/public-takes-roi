@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:01:46.822Z",
+  "updatedAt": "2026-12-22T15:05:58.130Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62942,9 +62942,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -102,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 89,
-      "reason": "Tix 73% + $ 89% on fav",
+      "reason": "Tix 74% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-22T14:14:50.387Z"
     },
     {
@@ -62966,9 +62966,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 89,
-      "reason": "Tix 73% + $ 89% on fav",
+      "reason": "Tix 74% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-22T14:14:50.389Z"
     },
     {
@@ -63470,9 +63470,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -134,
-      "tixFav": 99,
-      "monFav": 99,
-      "reason": "Tix 99% + $ 99% on fav",
+      "tixFav": 98,
+      "monFav": 94,
+      "reason": "Tix 98% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.469Z"
     },
     {
@@ -63494,9 +63494,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 79,
-      "monFav": 90,
-      "reason": "Tix 79% + $ 90% on fav",
+      "tixFav": 77,
+      "monFav": 88,
+      "reason": "Tix 77% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
@@ -63542,9 +63542,9 @@
       "market": "ml",
       "line": 144,
       "price": 144,
-      "tixFav": 96,
+      "tixFav": 97,
       "monFav": 98,
-      "reason": "Tix 96% + $ 98% on fav",
+      "reason": "Tix 97% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-22T14:53:17.294Z"
     },
     {
@@ -63802,6 +63802,29 @@
       "tixFav": 20,
       "monFav": 7,
       "reason": "Tix 20% + $ 7% on fav (<50)"
+    },
+    {
+      "pickKey": "m|75|los_angeles_at_minnesota|DOG|away|ml",
+      "matchupId": "75|los_angeles_at_minnesota|DOG|away|ml",
+      "loggedAt": "2026-12-22T15:04:56.509Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 22nd",
+      "away": "Los Angeles",
+      "home": "Minnesota",
+      "kick": "1:07",
+      "startAt": "2026-12-23T01:07:00.000Z",
+      "gameNumber": 75,
+      "takeRole": "DOG",
+      "takeTeam": "Los Angeles",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 171,
+      "price": 171,
+      "tixFav": 93,
+      "monFav": 94,
+      "reason": "Tix 93% + $ 94% on fav"
     }
   ],
   "sharpPlays": [
