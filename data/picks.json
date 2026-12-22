@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:03:32.445Z",
+  "updatedAt": "2026-12-22T00:04:19.221Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62315,6 +62315,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_877_1797897855735_48456_message_popup",
+      "capturedAt": "2026-12-22T00:04:15.769Z",
+      "alertTime": "7:04:15 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "877",
+      "market": "Game Moneyline",
+      "matchup": "New Mexico @ Oregon State",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "startText": "Dec 21, 2026, 5:00 PM PT",
+      "selection": "New Mexico -129",
+      "avgMove": "3.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-131",
+          "to": "-154"
+        },
+        {
+          "name": "BetWar",
+          "from": "-129",
+          "to": "-148"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-133",
+          "to": "-157"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|877|game moneyline|new mexico -129|new mexico @ oregon state|3.55%",
+      "coreId": "ncaam|877|game moneyline|new mexico -129|new mexico @ oregon state|3.55%"
+    },
+    {
+      "toastId": "sharp_play_live_660_877_1797897853636_28029_message_popup",
+      "capturedAt": "2026-12-22T00:04:13.704Z",
+      "alertTime": "7:04:13 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "877",
+      "market": "Game Spread",
+      "matchup": "New Mexico @ Oregon State",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "startText": "Dec 21, 2026, 5:00 PM PT",
+      "selection": "New Mexico -2",
+      "avgMove": "2.85%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1.5 -118",
+          "to": "-3 -106"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-2 -115",
+          "to": "-2.5 -115"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-2 -105",
+          "to": "-2.5 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|877|game spread|new mexico -2|new mexico @ oregon state|2.85%",
+      "coreId": "ncaam|877|game spread|new mexico -2|new mexico @ oregon state|2.85%"
+    },
+    {
       "toastId": "sharp_play_live_660_882_1797896055008_56067_message_popup",
       "capturedAt": "2026-12-21T23:34:15.047Z",
       "alertTime": "6:34:15 PM",
@@ -65439,80 +65513,6 @@
       "source": "toast",
       "id": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%",
       "coreId": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_622_1797690722202_75199_message_popup",
-      "capturedAt": "2026-12-19T14:32:02.237Z",
-      "alertTime": "9:32:01 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "622",
-      "market": "Game Moneyline",
-      "matchup": "Wright State @ Temple",
-      "away": "Wright State",
-      "home": "Temple",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Temple -125",
-      "avgMove": "2.57%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-112",
-          "to": "-125"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-114",
-          "to": "-127"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-114",
-          "to": "-127"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|622|game moneyline|temple -125|wright state @ temple|2.57%",
-      "coreId": "ncaam|622|game moneyline|temple -125|wright state @ temple|2.57%"
-    },
-    {
-      "toastId": "sharp_play_live_660_680_1797690627431_38568_message_popup",
-      "capturedAt": "2026-12-19T14:30:27.468Z",
-      "alertTime": "9:30:27 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "680",
-      "market": "Game Moneyline",
-      "matchup": "Dayton @ Liberty",
-      "away": "Dayton",
-      "home": "Liberty",
-      "startText": "Dec 19, 2026, 3:00 PM PT",
-      "selection": "Liberty -115",
-      "avgMove": "2.87%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-102",
-          "to": "-115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-102",
-          "to": "-115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-104",
-          "to": "-117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|680|game moneyline|liberty -115|dayton @ liberty|2.87%",
-      "coreId": "ncaam|680|game moneyline|liberty -115|dayton @ liberty|2.87%"
     }
   ]
 }
