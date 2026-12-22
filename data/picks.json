@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:12:43.021Z",
+  "updatedAt": "2026-12-22T15:14:19.009Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63254,9 +63254,9 @@
       "market": "spread",
       "line": 4,
       "price": -108,
-      "tixFav": 86,
-      "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "tixFav": 75,
+      "monFav": 98,
+      "reason": "Tix 75% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.091Z"
     },
     {
@@ -63278,9 +63278,9 @@
       "market": "ml",
       "line": 151,
       "price": 151,
-      "tixFav": 86,
-      "monFav": 82,
-      "reason": "Tix 86% + $ 82% on fav",
+      "tixFav": 75,
+      "monFav": 98,
+      "reason": "Tix 75% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.093Z"
     },
     {
@@ -63829,6 +63829,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_630_1797952455491_44233_message_popup",
+      "capturedAt": "2026-12-22T15:14:15.527Z",
+      "alertTime": "3:14:15 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "630",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ LSU",
+      "away": "UL Lafayette",
+      "home": "LSU",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "LSU -27.5",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-27.5 +101",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-27.5 +101",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-27.5 -101",
+          "to": "-27.5 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|630|game spread|lsu -27.5|ul lafayette @ lsu|2.53%",
+      "coreId": "ncaam|630|game spread|lsu -27.5|ul lafayette @ lsu|2.53%"
+    },
     {
       "toastId": "sharp_play_live_660_626_1797952359003_40222_message_popup",
       "capturedAt": "2026-12-22T15:12:39.040Z",
@@ -67001,43 +67038,6 @@
       "source": "toast",
       "id": "ncaam|692|game spread|seattle -4|washington state @ seattle|2.01%",
       "coreId": "ncaam|692|game spread|seattle -4|washington state @ seattle|2.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_641_1797701625238_22354_message_popup",
-      "capturedAt": "2026-12-19T17:33:45.277Z",
-      "alertTime": "12:33:45 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "641",
-      "market": "Game Spread",
-      "matchup": "Lindenwood @ UMKC",
-      "away": "Lindenwood",
-      "home": "UMKC",
-      "startText": "Dec 19, 2026, 12:00 PM PT",
-      "selection": "Lindenwood +6",
-      "avgMove": "3.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6 -112",
-          "to": "+5 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "+6 -112",
-          "to": "+5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+5.5 -102",
-          "to": "+5 -107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|641|game spread|lindenwood +6|lindenwood @ umkc|3.12%",
-      "coreId": "ncaam|641|game spread|lindenwood +6|lindenwood @ umkc|3.12%"
     }
   ]
 }
