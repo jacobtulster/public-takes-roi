@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:23:01.984Z",
+  "updatedAt": "2026-12-22T00:25:36.210Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55007,7 +55007,7 @@
       "takeRole": "FAV",
       "takeTeam": "Kansas City",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -10.5,
@@ -55031,7 +55031,7 @@
       "takeRole": "FAV",
       "takeTeam": "Kansas City",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -637,
@@ -61972,9 +61972,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -105,
-      "tixFav": 27,
-      "monFav": 28,
-      "reason": "Tix 27% + $ 28% on fav (<50)",
+      "tixFav": 26,
+      "monFav": 27,
+      "reason": "Tix 26% + $ 27% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T17:30:51.952Z"
     },
     {
@@ -61996,9 +61996,9 @@
       "market": "ml",
       "line": -116,
       "price": -116,
-      "tixFav": 27,
-      "monFav": 28,
-      "reason": "Tix 27% + $ 28% on fav (<50)",
+      "tixFav": 26,
+      "monFav": 27,
+      "reason": "Tix 26% + $ 27% on fav (<50)",
       "leanUpdatedAt": "2026-12-21T17:30:51.954Z"
     },
     {
@@ -62068,9 +62068,9 @@
       "market": "spread",
       "line": 26.5,
       "price": -106,
-      "tixFav": 80,
-      "monFav": 95,
-      "reason": "Tix 80% + $ 95% on fav",
+      "tixFav": 88,
+      "monFav": 73,
+      "reason": "Tix 88% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-21T18:09:13.991Z"
     },
     {
@@ -62092,9 +62092,9 @@
       "market": "spread",
       "line": 26,
       "price": -118,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 90,
-      "reason": "Tix 71% + $ 90% on fav",
+      "reason": "Tix 72% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-21T18:00:33.960Z"
     },
     {
@@ -62314,6 +62314,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_883_1797898983817_59297_message_popup",
+      "capturedAt": "2026-12-22T00:23:03.855Z",
+      "alertTime": "7:23:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "883",
+      "market": "Game Spread",
+      "matchup": "The Citadel @ North Carolina",
+      "away": "The Citadel",
+      "home": "North Carolina",
+      "startText": "Dec 21, 2026, 5:00 PM PT",
+      "selection": "The Citadel +26",
+      "avgMove": "2.93%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+26.5 -125",
+          "to": "+25 -104"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+26 -117",
+          "to": "+25 -106"
+        },
+        {
+          "name": "Horizon",
+          "from": "+27 -115",
+          "to": "+26 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%",
+      "coreId": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%"
+    },
     {
       "toastId": "sharp_play_live_660_877_1797897855735_48456_message_popup",
       "capturedAt": "2026-12-22T00:04:15.769Z",
@@ -65476,43 +65513,6 @@
       "source": "toast",
       "id": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts",
       "coreId": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_621_1797690748165_84863_message_popup",
-      "capturedAt": "2026-12-19T14:32:28.201Z",
-      "alertTime": "9:32:27 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "621",
-      "market": "Game Spread",
-      "matchup": "Wright State @ Temple",
-      "away": "Wright State",
-      "home": "Temple",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Wright State +2",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "+2 -115",
-          "to": "+1 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+2 -113",
-          "to": "+1 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1 +102",
-          "to": "+1 -109"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%",
-      "coreId": "ncaam|621|game spread|wright state +2|wright state @ temple|2.53%"
     }
   ]
 }
