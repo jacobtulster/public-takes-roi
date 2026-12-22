@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:17:33.986Z",
+  "updatedAt": "2026-12-22T14:19:28.329Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63131,9 +63131,10 @@
       "market": "spread",
       "line": -1,
       "price": -117,
-      "tixFav": 30,
-      "monFav": 27,
-      "reason": "Tix 30% + $ 27% on fav (<50)"
+      "tixFav": 27,
+      "monFav": 17,
+      "reason": "Tix 27% + $ 17% on fav (<50)",
+      "leanUpdatedAt": "2026-12-22T14:17:52.404Z"
     },
     {
       "pickKey": "m|621|portland_at_long_beach_state|FAV|home|ml",
@@ -63154,9 +63155,10 @@
       "market": "ml",
       "line": -124,
       "price": -124,
-      "tixFav": 30,
-      "monFav": 27,
-      "reason": "Tix 30% + $ 27% on fav (<50)"
+      "tixFav": 27,
+      "monFav": 17,
+      "reason": "Tix 27% + $ 17% on fav (<50)",
+      "leanUpdatedAt": "2026-12-22T14:17:52.406Z"
     },
     {
       "pickKey": "m|631|oakland_at_michigan_state|FAV|home|spread",
@@ -63201,9 +63203,10 @@
       "market": "spread",
       "line": 1,
       "price": -101,
-      "tixFav": 94,
+      "tixFav": 95,
       "monFav": 97,
-      "reason": "Tix 94% + $ 97% on fav"
+      "reason": "Tix 95% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-22T14:18:42.409Z"
     },
     {
       "pickKey": "m|639|providence_at_villanova|DOG|away|ml",
@@ -63224,9 +63227,10 @@
       "market": "ml",
       "line": 104,
       "price": 104,
-      "tixFav": 94,
+      "tixFav": 95,
       "monFav": 97,
-      "reason": "Tix 94% + $ 97% on fav"
+      "reason": "Tix 95% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-22T14:18:42.411Z"
     },
     {
       "pickKey": "m|647|wright_state_at_miami_ohio|DOG|away|spread",
@@ -63536,6 +63540,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_635_1797949164978_74991_message_popup",
+      "capturedAt": "2026-12-22T14:19:25.011Z",
+      "alertTime": "9:19:24 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "635",
+      "market": "Game Spread",
+      "matchup": "Western Carolina @ Wofford",
+      "away": "Western Carolina",
+      "home": "Wofford",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "Western Carolina +1",
+      "avgMove": "2.36%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1 -114",
+          "to": "-1.5 -106"
+        },
+        {
+          "name": "Bet105",
+          "from": "+1 -110",
+          "to": "+1.5 -130"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1 -116",
+          "to": "-1.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|635|game spread|western carolina +1|western carolina @ wofford|2.36%",
+      "coreId": "ncaam|635|game spread|western carolina +1|western carolina @ wofford|2.36%"
+    },
+    {
+      "toastId": "sharp_play_live_660_635_1797949162481_98565_message_popup",
+      "capturedAt": "2026-12-22T14:19:22.532Z",
+      "alertTime": "9:19:22 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "635",
+      "market": "Game Moneyline",
+      "matchup": "Western Carolina @ Wofford",
+      "away": "Western Carolina",
+      "home": "Wofford",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "Western Carolina -106",
+      "avgMove": "2.72%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-104",
+          "to": "-117"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-106",
+          "to": "-119"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-106",
+          "to": "-119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%",
+      "coreId": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%"
+    },
     {
       "toastId": "sharp_play_live_660_694_1797949050671_83695_message_popup",
       "capturedAt": "2026-12-22T14:17:30.702Z",
@@ -66666,80 +66744,6 @@
       "source": "toast",
       "id": "ncaam|663|game moneyline|virginia tech -143|virginia tech @ central florida|2.78%",
       "coreId": "ncaam|663|game moneyline|virginia tech -143|virginia tech @ central florida|2.78%"
-    },
-    {
-      "toastId": "sharp_play_live_660_663_1797698615330_82342_message_popup",
-      "capturedAt": "2026-12-19T16:43:35.370Z",
-      "alertTime": "11:43:35 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "663",
-      "market": "Game Spread",
-      "matchup": "Virginia Tech @ Central Florida",
-      "away": "Virginia Tech",
-      "home": "Central Florida",
-      "startText": "Dec 19, 2026, 1:30 PM PT",
-      "selection": "Virginia Tech -2.5",
-      "avgMove": "3.19%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-3 +103",
-          "to": "-3 -106"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -107",
-          "to": "-3.5 -104"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-2.5 -109",
-          "to": "-3 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|663|game spread|virginia tech -2.5|virginia tech @ central florida|3.19%",
-      "coreId": "ncaam|663|game spread|virginia tech -2.5|virginia tech @ central florida|3.19%"
-    },
-    {
-      "toastId": "sharp_play_live_660_229_1797697688443_23707_message_popup",
-      "capturedAt": "2026-12-19T16:28:08.483Z",
-      "alertTime": "11:28:08 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "229",
-      "market": "Game Moneyline",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "Liberty -156",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-152",
-          "to": "-167"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-156",
-          "to": "-171"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-142",
-          "to": "-155"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%",
-      "coreId": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%"
     }
   ]
 }
