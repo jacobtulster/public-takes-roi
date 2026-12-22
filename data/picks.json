@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:16:50.138Z",
+  "updatedAt": "2026-12-22T02:25:51.989Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62536,6 +62536,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_612_1797906347990_81148_message_popup",
+      "capturedAt": "2026-12-22T02:25:48.041Z",
+      "alertTime": "9:25:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "612",
+      "market": "Game Spread",
+      "matchup": "North Dakota @ Colorado",
+      "away": "North Dakota",
+      "home": "Colorado",
+      "startText": "Dec 22, 2026, 12:00 PM PT",
+      "selection": "Colorado -20",
+      "avgMove": "3.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-20 -110",
+          "to": "-21 -105"
+        },
+        {
+          "name": "Bet105",
+          "from": "-20 -110",
+          "to": "-20 -127"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-20 -111",
+          "to": "-20 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%",
+      "coreId": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_877_1797900311172_83343_message_popup",
       "capturedAt": "2026-12-22T00:45:11.220Z",
       "alertTime": "7:45:11 PM",
@@ -65697,43 +65734,6 @@
       "source": "toast",
       "id": "ncaam|663|game moneyline|virginia tech -135|virginia tech @ central florida|2.68%",
       "coreId": "ncaam|663|game moneyline|virginia tech -135|virginia tech @ central florida|2.68%"
-    },
-    {
-      "toastId": "sharp_play_live_660_611_1797694690082_51267_message_popup",
-      "capturedAt": "2026-12-19T15:38:10.127Z",
-      "alertTime": "10:38:09 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "611",
-      "market": "Game Spread",
-      "matchup": "Tennessee Tech @ The Citadel",
-      "away": "Tennessee Tech",
-      "home": "The Citadel",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Tennessee Tech -14",
-      "avgMove": "2.84%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14 -117",
-          "to": "-15 -109"
-        },
-        {
-          "name": "Bet105",
-          "from": "-14 -117",
-          "to": "-15 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-14 -119",
-          "to": "-14.5 -121"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%",
-      "coreId": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%"
     }
   ]
 }
