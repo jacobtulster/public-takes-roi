@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:07:13.305Z",
+  "updatedAt": "2026-12-22T15:12:43.021Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63422,9 +63422,9 @@
       "market": "ml",
       "line": 105,
       "price": 105,
-      "tixFav": 85,
-      "monFav": 94,
-      "reason": "Tix 85% + $ 94% on fav",
+      "tixFav": 86,
+      "monFav": 95,
+      "reason": "Tix 86% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:22.433Z"
     },
     {
@@ -63446,9 +63446,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 73,
-      "monFav": 73,
-      "reason": "Tix 73% + $ 73% on fav",
+      "tixFav": 71,
+      "monFav": 84,
+      "reason": "Tix 71% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.467Z"
     },
     {
@@ -63494,9 +63494,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 77,
+      "tixFav": 78,
       "monFav": 88,
-      "reason": "Tix 77% + $ 88% on fav",
+      "reason": "Tix 78% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
@@ -63518,9 +63518,9 @@
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 76% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.473Z"
     },
     {
@@ -63543,8 +63543,8 @@
       "line": 144,
       "price": 144,
       "tixFav": 97,
-      "monFav": 98,
-      "reason": "Tix 97% + $ 98% on fav",
+      "monFav": 97,
+      "reason": "Tix 97% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-22T14:53:17.294Z"
     },
     {
@@ -63638,9 +63638,10 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 98,
+      "tixFav": 99,
       "monFav": 99,
-      "reason": "Tix 98% + $ 99% on fav"
+      "reason": "Tix 99% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-22T15:11:46.440Z"
     },
     {
       "pickKey": "m|603|coastal_carolina_at_william_mary|DOG|away|spread",
@@ -63828,6 +63829,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_626_1797952359003_40222_message_popup",
+      "capturedAt": "2026-12-22T15:12:39.040Z",
+      "alertTime": "3:12:38 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "626",
+      "market": "Game Spread",
+      "matchup": "Indiana State @ Kansas",
+      "away": "Indiana State",
+      "home": "Kansas",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "Kansas -31.5",
+      "avgMove": "2.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-31.5 -104",
+          "to": "-31.5 -114"
+        },
+        {
+          "name": "Bet105",
+          "from": "-31.5 -104",
+          "to": "-31.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-31.5 -106",
+          "to": "-31.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%",
+      "coreId": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%"
+    },
     {
       "toastId": "sharp_play_live_660_614_1797951701817_70108_message_popup",
       "capturedAt": "2026-12-22T15:01:41.847Z",
@@ -67000,43 +67038,6 @@
       "source": "toast",
       "id": "ncaam|641|game spread|lindenwood +6|lindenwood @ umkc|3.12%",
       "coreId": "ncaam|641|game spread|lindenwood +6|lindenwood @ umkc|3.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_619_1797699829752_26184_message_popup",
-      "capturedAt": "2026-12-19T17:03:49.793Z",
-      "alertTime": "12:03:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "619",
-      "market": "Game Spread",
-      "matchup": "Eastern Michigan @ Louisville",
-      "away": "Eastern Michigan",
-      "home": "Louisville",
-      "startText": "Dec 19, 2026, 10:30 AM PT",
-      "selection": "Eastern Michigan +23.5",
-      "avgMove": "2.23%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+23.5 -106",
-          "to": "+23.5 -117"
-        },
-        {
-          "name": "BetWar",
-          "from": "+23.5 -107",
-          "to": "+23.5 -117"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+23.5 -108",
-          "to": "+23.5 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%",
-      "coreId": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%"
     }
   ]
 }
