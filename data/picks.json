@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:23:41.225Z",
+  "updatedAt": "2026-12-22T15:26:13.621Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63900,6 +63900,88 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_680_1797953169911_21989_message_popup",
+      "capturedAt": "2026-12-22T15:26:09.949Z",
+      "alertTime": "3:26:09 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "680",
+      "market": "Game Spread",
+      "matchup": "La Salle @ BYU",
+      "away": "La Salle",
+      "home": "BYU",
+      "startText": "Dec 22, 2026, 6:00 PM PT",
+      "selection": "BYU -27",
+      "avgMove": "2.48%",
+      "booksHeading": "12 sportsbooks moved",
+      "books": [
+        {
+          "name": "Skybook",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "BetPhoenix",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "Circa",
+          "from": "-27 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "South Point",
+          "from": "-27 -110",
+          "to": "-27.5 -110"
+        },
+        {
+          "name": "Buckeye",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-27 -111",
+          "to": "-27.5 -112"
+        },
+        {
+          "name": "BOOKIE.ag",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "UCA",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "NoLimit",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "Crypto",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "BPho",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%",
+      "coreId": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%"
+    },
+    {
       "toastId": "sharp_play_live_660_662_1797952494785_68637_message_popup",
       "capturedAt": "2026-12-22T15:14:54.819Z",
       "alertTime": "3:14:54 PM",
@@ -67071,43 +67153,6 @@
       "source": "toast",
       "id": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%",
       "coreId": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%"
-    },
-    {
-      "toastId": "sharp_play_live_660_673_1797702138498_44945_message_popup",
-      "capturedAt": "2026-12-19T17:42:18.563Z",
-      "alertTime": "12:42:18 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "673",
-      "market": "Game Spread",
-      "matchup": "Wofford @ Samford",
-      "away": "Wofford",
-      "home": "Samford",
-      "startText": "Dec 19, 2026, 2:00 PM PT",
-      "selection": "Wofford +4",
-      "avgMove": "3.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4 +101",
-          "to": "+4 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "+4 +100",
-          "to": "+4 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4 -101",
-          "to": "+4 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%",
-      "coreId": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%"
     }
   ]
 }
