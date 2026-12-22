@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:12:47.321Z",
+  "updatedAt": "2026-12-22T02:15:26.302Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55172,9 +55172,9 @@
       "market": "spread",
       "line": 9,
       "price": -106,
-      "tixFav": 95,
-      "monFav": 96,
-      "reason": "Tix 95% + $ 96% on fav",
+      "tixFav": 94,
+      "monFav": 87,
+      "reason": "Tix 94% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.659Z"
     },
     {
@@ -55196,9 +55196,9 @@
       "market": "ml",
       "line": 268,
       "price": 268,
-      "tixFav": 95,
-      "monFav": 96,
-      "reason": "Tix 95% + $ 96% on fav",
+      "tixFav": 94,
+      "monFav": 87,
+      "reason": "Tix 94% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.661Z"
     },
     {
@@ -62509,6 +62509,29 @@
       "monFav": 72,
       "reason": "Tix 71% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-21T23:16:13.740Z"
+    },
+    {
+      "pickKey": "m|65|boston_at_ny_islanders|DOG|home|ml",
+      "matchupId": "65|boston_at_ny_islanders|DOG|home|ml",
+      "loggedAt": "2026-12-22T02:14:25.079Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 22nd",
+      "away": "Boston",
+      "home": "NY Islanders",
+      "kick": "19:07",
+      "startAt": "2026-12-23T00:07:00.000Z",
+      "gameNumber": 65,
+      "takeRole": "DOG",
+      "takeTeam": "NY Islanders",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": -102,
+      "price": -102,
+      "tixFav": 77,
+      "monFav": 96,
+      "reason": "Tix 77% + $ 96% on fav"
     }
   ],
   "sharpPlays": [
