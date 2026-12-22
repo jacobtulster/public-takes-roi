@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:12:16.568Z",
+  "updatedAt": "2026-12-22T16:15:51.874Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62894,9 +62894,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -108,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 81,
-      "reason": "Tix 88% + $ 81% on fav",
+      "reason": "Tix 89% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-22T14:16:34.398Z"
     },
     {
@@ -62918,9 +62918,9 @@
       "market": "ml",
       "line": 337,
       "price": 337,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 81,
-      "reason": "Tix 88% + $ 81% on fav",
+      "reason": "Tix 89% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-22T14:16:34.400Z"
     },
     {
@@ -62942,9 +62942,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -102,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 89,
-      "reason": "Tix 78% + $ 89% on fav",
+      "reason": "Tix 79% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-22T14:14:50.387Z"
     },
     {
@@ -62966,9 +62966,9 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 89,
-      "reason": "Tix 78% + $ 89% on fav",
+      "reason": "Tix 79% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-22T14:14:50.389Z"
     },
     {
@@ -63417,7 +63417,7 @@
       "takeRole": "DOG",
       "takeTeam": "Pittsburgh",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 105,
@@ -63518,9 +63518,9 @@
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 99,
-      "reason": "Tix 76% + $ 99% on fav",
+      "reason": "Tix 77% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.473Z"
     },
     {
@@ -63639,8 +63639,8 @@
       "line": 147,
       "price": 147,
       "tixFav": 99,
-      "monFav": 99,
-      "reason": "Tix 99% + $ 99% on fav",
+      "monFav": 97,
+      "reason": "Tix 99% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-22T15:11:46.440Z"
     },
     {
@@ -63825,8 +63825,8 @@
       "line": 171,
       "price": 171,
       "tixFav": 94,
-      "monFav": 94,
-      "reason": "Tix 94% + $ 94% on fav",
+      "monFav": 95,
+      "reason": "Tix 94% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-22T15:55:02.431Z"
     },
     {
@@ -63948,6 +63948,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_665_1797956148531_81092_message_popup",
+      "capturedAt": "2026-12-22T16:15:48.574Z",
+      "alertTime": "4:15:48 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "665",
+      "market": "Game Moneyline",
+      "matchup": "St. Thomas (MN) @ Stanford",
+      "away": "St. Thomas (MN)",
+      "home": "Stanford",
+      "startText": "Dec 22, 2026, 5:00 PM PT",
+      "selection": "St. Thomas (MN) +395",
+      "avgMove": "41¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-560",
+          "to": "-500"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-553",
+          "to": "-522"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-529",
+          "to": "-518"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-580",
+          "to": "-520"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|665|game moneyline|st. thomas (mn) +395|st. thomas (mn) @ stanford|41¢",
+      "coreId": "ncaam|665|game moneyline|st. thomas (mn) +395|st. thomas (mn) @ stanford|41¢"
+    },
     {
       "toastId": "sharp_play_live_660_626_1797955932478_16313_message_popup",
       "capturedAt": "2026-12-22T16:12:12.537Z",
@@ -67170,43 +67212,6 @@
       "source": "toast",
       "id": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%",
       "coreId": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%"
-    },
-    {
-      "toastId": "sharp_play_live_660_616_1797702802300_94764_message_popup",
-      "capturedAt": "2026-12-19T17:53:22.360Z",
-      "alertTime": "12:53:22 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "616",
-      "market": "Game Moneyline",
-      "matchup": "Rhode Island SC @ Northeastern",
-      "away": "Rhode Island SC",
-      "home": "Northeastern",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Northeastern +112",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+124",
-          "to": "+112"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "+124",
-          "to": "+112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+122",
-          "to": "+110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|616|game moneyline|northeastern +112|rhode island sc @ northeastern|2.43%",
-      "coreId": "ncaam|616|game moneyline|northeastern +112|rhode island sc @ northeastern|2.43%"
     }
   ]
 }
