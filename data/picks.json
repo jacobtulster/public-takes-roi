@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:56:03.812Z",
+  "updatedAt": "2026-12-22T15:56:23.471Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63949,6 +63949,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_614_1797954979069_42825_message_popup",
+      "capturedAt": "2026-12-22T15:56:19.107Z",
+      "alertTime": "3:56:19 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "614",
+      "market": "Game Spread",
+      "matchup": "Southern Miss @ Mississippi",
+      "away": "Southern Miss",
+      "home": "Mississippi",
+      "startText": "Dec 22, 2026, 1:00 PM PT",
+      "selection": "Mississippi -27",
+      "avgMove": "2.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-27 -113",
+          "to": "-27.5 -112"
+        },
+        {
+          "name": "BetWar",
+          "from": "-27 -113",
+          "to": "-27.5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-27 -115",
+          "to": "-27.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.08%",
+      "coreId": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.08%"
+    },
+    {
       "toastId": "sharp_play_live_660_629_1797953455037_83582_message_popup",
       "capturedAt": "2026-12-22T15:30:55.076Z",
       "alertTime": "3:30:54 PM",
@@ -67165,43 +67202,6 @@
       "source": "toast",
       "id": "ncaam|685|game spread|xavier +6.5|xavier @ marquette|3.46%",
       "coreId": "ncaam|685|game spread|xavier +6.5|xavier @ marquette|3.46%"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1797702324769_73530_message_popup",
-      "capturedAt": "2026-12-19T17:45:24.805Z",
-      "alertTime": "12:45:24 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "688",
-      "market": "Game Moneyline",
-      "matchup": "Sam Houston St. @ Utah",
-      "away": "Sam Houston St.",
-      "home": "Utah",
-      "startText": "Dec 19, 2026, 4:00 PM PT",
-      "selection": "Utah -237",
-      "avgMove": "2.43%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-220",
-          "to": "-240"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-216",
-          "to": "-245"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-221",
-          "to": "-251"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%",
-      "coreId": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%"
     }
   ]
 }
