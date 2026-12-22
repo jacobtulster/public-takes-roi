@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:19:28.329Z",
+  "updatedAt": "2026-12-22T14:23:05.581Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63541,6 +63541,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_217_1797949381711_13795_message_popup",
+      "capturedAt": "2026-12-22T14:23:01.748Z",
+      "alertTime": "9:23:01 AM",
+      "profile": "LINES",
+      "sport": "NCAAF",
+      "gameNum": "217",
+      "market": "Game Spread",
+      "matchup": "Delaware @ Miami Ohio",
+      "away": "Delaware",
+      "home": "Miami Ohio",
+      "startText": "Dec 22, 2026, 10:30 AM PT",
+      "selection": "Delaware -2.5",
+      "avgMove": "0.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-2.5",
+          "to": "-3"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-2.5",
+          "to": "-3"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5",
+          "to": "-3"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-2.5",
+          "to": "-3"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|217|game spread|delaware -2.5|delaware @ miami ohio|0.5 pts",
+      "coreId": "ncaaf|217|game spread|delaware -2.5|delaware @ miami ohio|0.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_635_1797949164978_74991_message_popup",
       "capturedAt": "2026-12-22T14:19:25.011Z",
       "alertTime": "9:19:24 AM",
@@ -66707,43 +66749,6 @@
       "source": "toast",
       "id": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%",
       "coreId": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%"
-    },
-    {
-      "toastId": "sharp_play_live_660_663_1797698620529_91653_message_popup",
-      "capturedAt": "2026-12-19T16:43:40.565Z",
-      "alertTime": "11:43:39 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "663",
-      "market": "Game Moneyline",
-      "matchup": "Virginia Tech @ Central Florida",
-      "away": "Virginia Tech",
-      "home": "Central Florida",
-      "startText": "Dec 19, 2026, 1:30 PM PT",
-      "selection": "Virginia Tech -143",
-      "avgMove": "2.78%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-143",
-          "to": "-164"
-        },
-        {
-          "name": "BetWar",
-          "from": "-143",
-          "to": "-158"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-146",
-          "to": "-167"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|663|game moneyline|virginia tech -143|virginia tech @ central florida|2.78%",
-      "coreId": "ncaam|663|game moneyline|virginia tech -143|virginia tech @ central florida|2.78%"
     }
   ]
 }
