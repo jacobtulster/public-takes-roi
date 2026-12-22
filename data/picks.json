@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:27:13.232Z",
+  "updatedAt": "2026-12-22T23:29:22.894Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63550,9 +63550,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 78,
-      "reason": "Tix 71% + $ 78% on fav",
+      "reason": "Tix 72% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
@@ -63574,9 +63574,9 @@
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 88,
-      "reason": "Tix 70% + $ 88% on fav",
+      "reason": "Tix 71% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.473Z"
     },
     {
@@ -63912,9 +63912,9 @@
       "market": "ml",
       "line": 171,
       "price": 171,
-      "tixFav": 92,
+      "tixFav": 93,
       "monFav": 79,
-      "reason": "Tix 92% + $ 79% on fav",
+      "reason": "Tix 93% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-22T15:55:02.431Z"
     },
     {
@@ -64697,6 +64697,52 @@
       "monFav": 77,
       "reason": "Tix 76% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-22T23:16:53.927Z"
+    },
+    {
+      "pickKey": "m|541|toronto_at_washington|FAV|away|spread",
+      "matchupId": "541|toronto_at_washington|FAV|away|spread",
+      "loggedAt": "2026-12-22T23:28:05.836Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 22nd",
+      "away": "Toronto",
+      "home": "Washington",
+      "kick": "0:10",
+      "startAt": "2026-12-23T00:10:00.000Z",
+      "gameNumber": 541,
+      "takeRole": "FAV",
+      "takeTeam": "Toronto",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -1.5,
+      "price": -106,
+      "tixFav": 43,
+      "monFav": 12,
+      "reason": "Tix 43% + $ 12% on fav (<50)"
+    },
+    {
+      "pickKey": "m|541|toronto_at_washington|FAV|away|ml",
+      "matchupId": "541|toronto_at_washington|FAV|away|ml",
+      "loggedAt": "2026-12-22T23:28:05.838Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 22nd",
+      "away": "Toronto",
+      "home": "Washington",
+      "kick": "0:10",
+      "startAt": "2026-12-23T00:10:00.000Z",
+      "gameNumber": 541,
+      "takeRole": "FAV",
+      "takeTeam": "Toronto",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -116,
+      "price": -116,
+      "tixFav": 43,
+      "monFav": 12,
+      "reason": "Tix 43% + $ 12% on fav (<50)"
     }
   ],
   "sharpPlays": [
