@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:44:57.562Z",
+  "updatedAt": "2026-12-22T23:48:01.446Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63305,7 +63305,7 @@
       "takeRole": "DOG",
       "takeTeam": "Wright State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 4,
@@ -63329,7 +63329,7 @@
       "takeRole": "DOG",
       "takeTeam": "Wright State",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 151,
@@ -63479,8 +63479,8 @@
       "line": 105,
       "price": 105,
       "tixFav": 77,
-      "monFav": 95,
-      "reason": "Tix 77% + $ 95% on fav",
+      "monFav": 93,
+      "reason": "Tix 77% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:22.433Z"
     },
     {
@@ -63502,9 +63502,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 77,
+      "tixFav": 76,
       "monFav": 75,
-      "reason": "Tix 77% + $ 75% on fav",
+      "reason": "Tix 76% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.467Z"
     },
     {
@@ -63550,9 +63550,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 77,
-      "reason": "Tix 70% + $ 77% on fav",
+      "reason": "Tix 71% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
@@ -63575,8 +63575,8 @@
       "line": 112,
       "price": 112,
       "tixFav": 71,
-      "monFav": 89,
-      "reason": "Tix 71% + $ 89% on fav",
+      "monFav": 88,
+      "reason": "Tix 71% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.473Z"
     },
     {
@@ -63704,9 +63704,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 98,
-      "reason": "Tix 92% + $ 98% on fav",
+      "reason": "Tix 91% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-22T15:11:46.440Z"
     },
     {
@@ -63912,9 +63912,9 @@
       "market": "ml",
       "line": 171,
       "price": 171,
-      "tixFav": 92,
-      "monFav": 80,
-      "reason": "Tix 92% + $ 80% on fav",
+      "tixFav": 93,
+      "monFav": 81,
+      "reason": "Tix 93% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-22T15:55:02.431Z"
     },
     {
@@ -64147,9 +64147,9 @@
       "market": "spread",
       "line": -2.5,
       "price": -112,
-      "tixFav": 32,
-      "monFav": 31,
-      "reason": "Tix 32% + $ 31% on fav (<50)",
+      "tixFav": 70,
+      "monFav": 81,
+      "reason": "Tix 70% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-22T16:49:32.427Z"
     },
     {
@@ -64171,9 +64171,9 @@
       "market": "ml",
       "line": -141,
       "price": -141,
-      "tixFav": 32,
-      "monFav": 31,
-      "reason": "Tix 32% + $ 31% on fav (<50)",
+      "tixFav": 70,
+      "monFav": 81,
+      "reason": "Tix 70% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-22T16:49:32.429Z"
     },
     {
@@ -64721,9 +64721,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -106,
-      "tixFav": 44,
+      "tixFav": 43,
       "monFav": 15,
-      "reason": "Tix 44% + $ 15% on fav (<50)",
+      "reason": "Tix 43% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T23:33:57.826Z"
     },
     {
@@ -64745,9 +64745,9 @@
       "market": "ml",
       "line": -116,
       "price": -116,
-      "tixFav": 44,
+      "tixFav": 43,
       "monFav": 15,
-      "reason": "Tix 44% + $ 15% on fav (<50)",
+      "reason": "Tix 43% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T23:33:57.829Z"
     },
     {
@@ -64844,6 +64844,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_648_1797983278011_86914_message_popup",
+      "capturedAt": "2026-12-22T23:47:58.049Z",
+      "alertTime": "11:47:58 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "648",
+      "market": "Game Moneyline",
+      "matchup": "Wright State @ Miami Ohio",
+      "away": "Wright State",
+      "home": "Miami Ohio",
+      "startText": "Dec 22, 2026, 4:00 PM PT",
+      "selection": "Miami Ohio -185",
+      "avgMove": "2.12%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-173",
+          "to": "-191"
+        },
+        {
+          "name": "Bet105",
+          "from": "-173",
+          "to": "-191"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-176",
+          "to": "-194"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|648|game moneyline|miami ohio -185|wright state @ miami ohio|2.12%",
+      "coreId": "ncaam|648|game moneyline|miami ohio -185|wright state @ miami ohio|2.12%"
+    },
     {
       "toastId": "sharp_play_live_660_650_1797983094050_13764_message_popup",
       "capturedAt": "2026-12-22T23:44:54.087Z",
@@ -68071,43 +68108,6 @@
       "source": "toast",
       "id": "ncaam|698|game spread|portland +10|wyoming @ portland|2.64%",
       "coreId": "ncaam|698|game spread|portland +10|wyoming @ portland|2.64%"
-    },
-    {
-      "toastId": "sharp_play_live_660_624_1797704535554_85546_message_popup",
-      "capturedAt": "2026-12-19T18:22:15.596Z",
-      "alertTime": "1:22:15 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "624",
-      "market": "Game Spread",
-      "matchup": "Bowling Green @ Akron",
-      "away": "Bowling Green",
-      "home": "Akron",
-      "startText": "Dec 19, 2026, 11:00 AM PT",
-      "selection": "Akron -8.5",
-      "avgMove": "2.02%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-8.5 -108",
-          "to": "-8.5 -117"
-        },
-        {
-          "name": "Bet105",
-          "from": "-8.5 -108",
-          "to": "-8.5 -117"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-8.5 -110",
-          "to": "-8.5 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|624|game spread|akron -8.5|bowling green @ akron|2.02%",
-      "coreId": "ncaam|624|game spread|akron -8.5|bowling green @ akron|2.02%"
     }
   ]
 }
