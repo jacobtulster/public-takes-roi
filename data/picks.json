@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:20:33.791Z",
+  "updatedAt": "2026-12-22T15:21:37.229Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63827,6 +63827,52 @@
       "tixFav": 93,
       "monFav": 94,
       "reason": "Tix 93% + $ 94% on fav"
+    },
+    {
+      "pickKey": "m|217|delaware_at_miami_ohio|DOG|home|spread",
+      "matchupId": "217|delaware_at_miami_ohio|DOG|home|spread",
+      "loggedAt": "2026-12-22T15:20:36.388Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - PUERTO RICO BOWL - Tuesday, December 22nd",
+      "away": "Delaware",
+      "home": "Miami Ohio",
+      "kick": "18:30",
+      "startAt": "2026-12-22T18:30:00.000Z",
+      "gameNumber": 217,
+      "takeRole": "DOG",
+      "takeTeam": "Miami Ohio",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -108,
+      "tixFav": 70,
+      "monFav": 91,
+      "reason": "Tix 70% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|217|delaware_at_miami_ohio|DOG|home|ml",
+      "matchupId": "217|delaware_at_miami_ohio|DOG|home|ml",
+      "loggedAt": "2026-12-22T15:20:36.391Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - PUERTO RICO BOWL - Tuesday, December 22nd",
+      "away": "Delaware",
+      "home": "Miami Ohio",
+      "kick": "18:30",
+      "startAt": "2026-12-22T18:30:00.000Z",
+      "gameNumber": 217,
+      "takeRole": "DOG",
+      "takeTeam": "Miami Ohio",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 132,
+      "price": 132,
+      "tixFav": 70,
+      "monFav": 91,
+      "reason": "Tix 70% + $ 91% on fav"
     }
   ],
   "sharpPlays": [
