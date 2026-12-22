@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:25:44.833Z",
+  "updatedAt": "2026-12-22T23:26:10.129Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -64701,6 +64701,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_676_1797981966630_1804_message_popup",
+      "capturedAt": "2026-12-22T23:26:06.676Z",
+      "alertTime": "11:26:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "676",
+      "market": "Game Spread",
+      "matchup": "Oklahoma @ SMU",
+      "away": "Oklahoma",
+      "home": "SMU",
+      "startText": "Dec 22, 2026, 5:30 PM PT",
+      "selection": "SMU -3",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 -106",
+          "to": "-3 -117"
+        },
+        {
+          "name": "WPH",
+          "from": "-3 -110",
+          "to": "-3.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3 -108",
+          "to": "-3 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|676|game spread|smu -3|oklahoma @ smu|2.24%",
+      "coreId": "ncaam|676|game spread|smu -3|oklahoma @ smu|2.24%"
+    },
+    {
       "toastId": "sharp_play_live_660_665_1797956148531_81092_message_popup",
       "capturedAt": "2026-12-22T16:15:48.574Z",
       "alertTime": "4:15:48 PM",
@@ -67927,43 +67964,6 @@
       "source": "toast",
       "id": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%",
       "coreId": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_616_1797702803756_19385_message_popup",
-      "capturedAt": "2026-12-19T17:53:23.810Z",
-      "alertTime": "12:53:23 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "616",
-      "market": "Game Spread",
-      "matchup": "Rhode Island SC @ Northeastern",
-      "away": "Rhode Island SC",
-      "home": "Northeastern",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Northeastern +3",
-      "avgMove": "2.94%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -112",
-          "to": "+2 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "+3 -112",
-          "to": "+2 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -114",
-          "to": "+2 -107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%",
-      "coreId": "ncaam|616|game spread|northeastern +3|rhode island sc @ northeastern|2.94%"
     }
   ]
 }
