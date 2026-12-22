@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:35:46.171Z",
+  "updatedAt": "2026-12-22T14:38:13.267Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63062,9 +63062,9 @@
       "market": "spread",
       "line": -29.5,
       "price": 100,
-      "tixFav": 33,
+      "tixFav": 36,
       "monFav": 4,
-      "reason": "Tix 33% + $ 4% on fav (<50)",
+      "reason": "Tix 36% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:09:46.409Z"
     },
     {
@@ -63182,9 +63182,9 @@
       "market": "spread",
       "line": -26,
       "price": -106,
-      "tixFav": 19,
-      "monFav": 44,
-      "reason": "Tix 19% + $ 44% on fav (<50)",
+      "tixFav": 30,
+      "monFav": 45,
+      "reason": "Tix 30% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:09:54.414Z"
     },
     {
@@ -63394,9 +63394,10 @@
       "market": "spread",
       "line": -21.5,
       "price": -107,
-      "tixFav": 8,
+      "tixFav": 14,
       "monFav": 1,
-      "reason": "Tix 8% + $ 1% on fav (<50)"
+      "reason": "Tix 14% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-22T14:37:12.426Z"
     },
     {
       "pickKey": "m|63|buffalo_at_pittsburgh|DOG|home|ml",
@@ -63586,6 +63587,29 @@
       "tixFav": 92,
       "monFav": 70,
       "reason": "Tix 92% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|611|north_dakota_at_colorado|FAV|home|spread",
+      "matchupId": "611|north_dakota_at_colorado|FAV|home|spread",
+      "loggedAt": "2026-12-22T14:36:38.394Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "North Dakota",
+      "home": "Colorado",
+      "kick": "20:00",
+      "startAt": "2026-12-22T20:00:00.000Z",
+      "gameNumber": 611,
+      "takeRole": "FAV",
+      "takeTeam": "Colorado",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -20,
+      "price": -104,
+      "tixFav": 31,
+      "monFav": 1,
+      "reason": "Tix 31% + $ 1% on fav (<50)"
     }
   ],
   "sharpPlays": [
