@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:13:26.777Z",
+  "updatedAt": "2026-12-22T14:15:40.637Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62870,9 +62870,9 @@
       "market": "ml",
       "line": -102,
       "price": -102,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 96,
-      "reason": "Tix 84% + $ 96% on fav",
+      "reason": "Tix 85% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-22T14:09:25.617Z"
     },
     {
@@ -62940,9 +62940,10 @@
       "market": "spread",
       "line": 1.5,
       "price": -102,
-      "tixFav": 75,
+      "tixFav": 71,
       "monFav": 90,
-      "reason": "Tix 75% + $ 90% on fav"
+      "reason": "Tix 71% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-22T14:14:50.387Z"
     },
     {
       "pickKey": "m|543|detroit_at_oklahoma_city|DOG|away|ml",
@@ -62963,9 +62964,10 @@
       "market": "ml",
       "line": 106,
       "price": 106,
-      "tixFav": 75,
+      "tixFav": 71,
       "monFav": 90,
-      "reason": "Tix 75% + $ 90% on fav"
+      "reason": "Tix 71% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-22T14:14:50.389Z"
     },
     {
       "pickKey": "m|605|towson_at_central_florida|DOG|away|spread",
@@ -63406,9 +63408,10 @@
       "market": "ml",
       "line": 105,
       "price": 105,
-      "tixFav": 81,
-      "monFav": 79,
-      "reason": "Tix 81% + $ 79% on fav"
+      "tixFav": 84,
+      "monFav": 71,
+      "reason": "Tix 84% + $ 71% on fav",
+      "leanUpdatedAt": "2026-12-22T14:15:22.433Z"
     },
     {
       "pickKey": "m|73|toronto_at_detroit|DOG|away|ml",
@@ -63429,9 +63432,10 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 83,
+      "tixFav": 76,
       "monFav": 72,
-      "reason": "Tix 83% + $ 72% on fav"
+      "reason": "Tix 76% + $ 72% on fav",
+      "leanUpdatedAt": "2026-12-22T14:15:06.467Z"
     },
     {
       "pickKey": "m|77|calgary_at_dallas|DOG|away|spread",
@@ -63452,9 +63456,10 @@
       "market": "spread",
       "line": 1.5,
       "price": -134,
-      "tixFav": 98,
+      "tixFav": 99,
       "monFav": 99,
-      "reason": "Tix 98% + $ 99% on fav"
+      "reason": "Tix 99% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-22T14:15:06.469Z"
     },
     {
       "pickKey": "m|79|winnipeg_at_nashville|DOG|away|ml",
@@ -63475,9 +63480,10 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 99,
-      "reason": "Tix 85% + $ 99% on fav"
+      "reason": "Tix 86% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
       "pickKey": "m|83|san_jose_at_seattle|DOG|home|ml",
@@ -63498,12 +63504,73 @@
       "market": "ml",
       "line": 112,
       "price": 112,
-      "tixFav": 89,
+      "tixFav": 81,
       "monFav": 98,
-      "reason": "Tix 89% + $ 98% on fav"
+      "reason": "Tix 81% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-22T14:15:06.473Z"
+    },
+    {
+      "pickKey": "m|67|new_jersey_at_ny_rangers|DOG|home|ml",
+      "matchupId": "67|new_jersey_at_ny_rangers|DOG|home|ml",
+      "loggedAt": "2026-12-22T14:15:22.435Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 22nd",
+      "away": "New Jersey",
+      "home": "NY Rangers",
+      "kick": "19:07",
+      "startAt": "2026-12-23T00:07:00.000Z",
+      "gameNumber": 67,
+      "takeRole": "DOG",
+      "takeTeam": "NY Rangers",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 144,
+      "price": 144,
+      "tixFav": 97,
+      "monFav": 97,
+      "reason": "Tix 97% + $ 97% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_616_1797948936498_73830_message_popup",
+      "capturedAt": "2026-12-22T14:15:36.536Z",
+      "alertTime": "9:15:36 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "616",
+      "market": "Game Spread",
+      "matchup": "CS Bakersfield @ San Diego",
+      "away": "CS Bakersfield",
+      "home": "San Diego",
+      "startText": "Dec 22, 2026, 1:00 PM PT",
+      "selection": "San Diego -9",
+      "avgMove": "2.51%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-9 -105",
+          "to": "-9 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "-9 +100",
+          "to": "-9 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-8.5 -119",
+          "to": "-8.5 -129"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%",
+      "coreId": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%"
+    },
     {
       "toastId": "sharp_play_live_660_633_1797948803154_35610_message_popup",
       "capturedAt": "2026-12-22T14:13:23.223Z",
@@ -66666,43 +66733,6 @@
       "source": "toast",
       "id": "ncaam|691|game spread|washington state +5|washington state @ seattle|2.74%",
       "coreId": "ncaam|691|game spread|washington state +5|washington state @ seattle|2.74%"
-    },
-    {
-      "toastId": "sharp_play_live_660_691_1797695104965_92159_message_popup",
-      "capturedAt": "2026-12-19T15:45:05.023Z",
-      "alertTime": "10:45:04 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "691",
-      "market": "Game Moneyline",
-      "matchup": "Washington State @ Seattle",
-      "away": "Washington State",
-      "home": "Seattle",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Washington State +181",
-      "avgMove": "2.27%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+181",
-          "to": "+164"
-        },
-        {
-          "name": "BetWar",
-          "from": "+181",
-          "to": "+164"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+178",
-          "to": "+161"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%",
-      "coreId": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%"
     }
   ]
 }
