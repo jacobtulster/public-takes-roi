@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:16:30.973Z",
+  "updatedAt": "2026-12-22T14:17:33.986Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62895,8 +62895,9 @@
       "line": 10.5,
       "price": -108,
       "tixFav": 90,
-      "monFav": 77,
-      "reason": "Tix 90% + $ 77% on fav"
+      "monFav": 76,
+      "reason": "Tix 90% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-22T14:16:34.398Z"
     },
     {
       "pickKey": "m|219|toledo_at_georgia_southern|DOG|away|ml",
@@ -62918,8 +62919,9 @@
       "line": 337,
       "price": 337,
       "tixFav": 90,
-      "monFav": 77,
-      "reason": "Tix 90% + $ 77% on fav"
+      "monFav": 76,
+      "reason": "Tix 90% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-22T14:16:34.400Z"
     },
     {
       "pickKey": "m|543|detroit_at_oklahoma_city|DOG|away|spread",
@@ -63534,6 +63536,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_694_1797949050671_83695_message_popup",
+      "capturedAt": "2026-12-22T14:17:30.702Z",
+      "alertTime": "9:17:30 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "694",
+      "market": "Game Moneyline",
+      "matchup": "North Dakota State @ CSU Northridge",
+      "away": "North Dakota State",
+      "home": "CSU Northridge",
+      "startText": "Dec 22, 2026, 7:00 PM PT",
+      "selection": "CSU Northridge -250",
+      "avgMove": "44¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "-268",
+          "to": "-278"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-298",
+          "to": "-309"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-245",
+          "to": "-350"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-250",
+          "to": "-300"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢",
+      "coreId": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢"
+    },
     {
       "toastId": "sharp_play_live_660_694_1797948987649_30459_message_popup",
       "capturedAt": "2026-12-22T14:16:27.679Z",
@@ -66696,43 +66740,6 @@
       "source": "toast",
       "id": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%",
       "coreId": "ncaaf|229|game moneyline|liberty -156|liberty @ new mexico|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_617_1797696663424_17138_message_popup",
-      "capturedAt": "2026-12-19T16:11:03.462Z",
-      "alertTime": "11:11:03 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "617",
-      "market": "Game Spread",
-      "matchup": "South Carolina @ Maryland",
-      "away": "South Carolina",
-      "home": "Maryland",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "South Carolina +5",
-      "avgMove": "2.4%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5 -110",
-          "to": "+4.5 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "+5 -110",
-          "to": "+4.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+5 -112",
-          "to": "+4.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|617|game spread|south carolina +5|south carolina @ maryland|2.4%",
-      "coreId": "ncaam|617|game spread|south carolina +5|south carolina @ maryland|2.4%"
     }
   ]
 }
