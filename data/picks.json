@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:42:19.985Z",
+  "updatedAt": "2026-12-22T00:45:14.255Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62333,6 +62333,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_877_1797900311172_83343_message_popup",
+      "capturedAt": "2026-12-22T00:45:11.220Z",
+      "alertTime": "7:45:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "877",
+      "market": "Game Spread",
+      "matchup": "New Mexico @ Oregon State",
+      "away": "New Mexico",
+      "home": "Oregon State",
+      "startText": "Dec 21, 2026, 5:00 PM PT",
+      "selection": "New Mexico -2.5",
+      "avgMove": "3.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 -103",
+          "to": "-2.5 -113"
+        },
+        {
+          "name": "HardRock",
+          "from": "-1.5 -120",
+          "to": "-2.5 -120"
+        },
+        {
+          "name": "BallyBet",
+          "from": "-1.5 -120",
+          "to": "-2.5 -121"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|877|game spread|new mexico -2.5|new mexico @ oregon state|3.55%",
+      "coreId": "ncaam|877|game spread|new mexico -2.5|new mexico @ oregon state|3.55%"
+    },
+    {
       "toastId": "sharp_play_live_660_532_1797899587534_35852_message_popup",
       "capturedAt": "2026-12-22T00:33:07.578Z",
       "alertTime": "7:33:07 PM",
@@ -65494,43 +65531,6 @@
       "source": "toast",
       "id": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%",
       "coreId": "ncaam|611|game spread|tennessee tech -14|tennessee tech @ the citadel|2.84%"
-    },
-    {
-      "toastId": "sharp_play_live_660_609_1797691768557_25689_message_popup",
-      "capturedAt": "2026-12-19T14:49:28.600Z",
-      "alertTime": "9:49:28 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "609",
-      "market": "Game Spread",
-      "matchup": "Murray State @ Indiana State",
-      "away": "Murray State",
-      "home": "Indiana State",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Murray State -16",
-      "avgMove": "3.32%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-16 -117",
-          "to": "-17 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "-16 -117",
-          "to": "-17 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-16 -119",
-          "to": "-16 -139"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|609|game spread|murray state -16|murray state @ indiana state|3.32%",
-      "coreId": "ncaam|609|game spread|murray state -16|murray state @ indiana state|3.32%"
     }
   ]
 }
