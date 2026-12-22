@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:28:51.476Z",
+  "updatedAt": "2026-12-22T16:30:28.202Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63398,9 +63398,9 @@
       "market": "spread",
       "line": -21.5,
       "price": -107,
-      "tixFav": 33,
+      "tixFav": 35,
       "monFav": 5,
-      "reason": "Tix 33% + $ 5% on fav (<50)",
+      "reason": "Tix 35% + $ 5% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:37:12.426Z"
     },
     {
@@ -63708,9 +63708,9 @@
       "market": "spread",
       "line": 31.5,
       "price": -113,
-      "tixFav": 92,
+      "tixFav": 93,
       "monFav": 94,
-      "reason": "Tix 92% + $ 94% on fav",
+      "reason": "Tix 93% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-22T15:14:34.402Z"
     },
     {
@@ -63993,6 +63993,29 @@
       "tixFav": 71,
       "monFav": 92,
       "reason": "Tix 71% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|631|oakland_at_michigan_state|DOG|away|spread",
+      "matchupId": "631|oakland_at_michigan_state|DOG|away|spread",
+      "loggedAt": "2026-12-22T16:29:14.406Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Oakland",
+      "home": "Michigan State",
+      "kick": "23:00",
+      "startAt": "2026-12-22T23:00:00.000Z",
+      "gameNumber": 631,
+      "takeRole": "DOG",
+      "takeTeam": "Oakland",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 26,
+      "price": -115,
+      "tixFav": 95,
+      "monFav": 82,
+      "reason": "Tix 95% + $ 82% on fav"
     }
   ],
   "sharpPlays": [
