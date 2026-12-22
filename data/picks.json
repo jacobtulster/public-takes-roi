@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:30:28.202Z",
+  "updatedAt": "2026-12-22T16:36:05.732Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55192,9 +55192,9 @@
       "market": "spread",
       "line": 9,
       "price": -106,
-      "tixFav": 94,
-      "monFav": 87,
-      "reason": "Tix 94% + $ 87% on fav",
+      "tixFav": 92,
+      "monFav": 82,
+      "reason": "Tix 92% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.659Z"
     },
     {
@@ -55216,9 +55216,9 @@
       "market": "ml",
       "line": 268,
       "price": 268,
-      "tixFav": 94,
-      "monFav": 87,
-      "reason": "Tix 94% + $ 87% on fav",
+      "tixFav": 92,
+      "monFav": 82,
+      "reason": "Tix 92% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-19T11:11:44.661Z"
     },
     {
@@ -62894,9 +62894,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -108,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 85,
-      "reason": "Tix 89% + $ 85% on fav",
+      "reason": "Tix 88% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-22T14:16:34.398Z"
     },
     {
@@ -62918,9 +62918,9 @@
       "market": "ml",
       "line": 337,
       "price": 337,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 85,
-      "reason": "Tix 89% + $ 85% on fav",
+      "reason": "Tix 88% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-22T14:16:34.400Z"
     },
     {
@@ -63848,9 +63848,9 @@
       "market": "spread",
       "line": 3,
       "price": -108,
-      "tixFav": 72,
+      "tixFav": 70,
       "monFav": 93,
-      "reason": "Tix 72% + $ 93% on fav",
+      "reason": "Tix 70% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-22T15:28:56.384Z"
     },
     {
@@ -63872,9 +63872,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 72,
+      "tixFav": 70,
       "monFav": 93,
-      "reason": "Tix 72% + $ 93% on fav",
+      "reason": "Tix 70% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-22T15:28:56.386Z"
     },
     {
@@ -64016,6 +64016,52 @@
       "tixFav": 95,
       "monFav": 82,
       "reason": "Tix 95% + $ 82% on fav"
+    },
+    {
+      "pickKey": "m|545|dallas_at_golden_state|FAV|home|spread",
+      "matchupId": "545|dallas_at_golden_state|FAV|home|spread",
+      "loggedAt": "2026-12-22T16:33:36.441Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 22nd",
+      "away": "Dallas",
+      "home": "Golden State",
+      "kick": "3:40",
+      "startAt": "2026-12-23T03:40:00.000Z",
+      "gameNumber": 545,
+      "takeRole": "FAV",
+      "takeTeam": "Golden State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -2.5,
+      "price": -112,
+      "tixFav": 33,
+      "monFav": 34,
+      "reason": "Tix 33% + $ 34% on fav (<50)"
+    },
+    {
+      "pickKey": "m|545|dallas_at_golden_state|FAV|home|ml",
+      "matchupId": "545|dallas_at_golden_state|FAV|home|ml",
+      "loggedAt": "2026-12-22T16:33:36.443Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 22nd",
+      "away": "Dallas",
+      "home": "Golden State",
+      "kick": "3:40",
+      "startAt": "2026-12-23T03:40:00.000Z",
+      "gameNumber": 545,
+      "takeRole": "FAV",
+      "takeTeam": "Golden State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -141,
+      "price": -141,
+      "tixFav": 33,
+      "monFav": 34,
+      "reason": "Tix 33% + $ 34% on fav (<50)"
     }
   ],
   "sharpPlays": [
