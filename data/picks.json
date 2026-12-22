@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:38:59.109Z",
+  "updatedAt": "2026-12-22T23:39:47.461Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63999,7 +63999,7 @@
       "takeRole": "FAV",
       "takeTeam": "Arkansas",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -29,
@@ -64796,6 +64796,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_649_1797982783918_34270_message_popup",
+      "capturedAt": "2026-12-22T23:39:43.954Z",
+      "alertTime": "11:39:44 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "649",
+      "market": "Game Spread",
+      "matchup": "Central Michigan @ Arkansas",
+      "away": "Central Michigan",
+      "home": "Arkansas",
+      "startText": "Dec 22, 2026, 4:00 PM PT",
+      "selection": "Central Michigan +29",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+29 -106",
+          "to": "+29 -118"
+        },
+        {
+          "name": "BetWar",
+          "from": "+29 -106",
+          "to": "+29 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+28.5 +102",
+          "to": "+28.5 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|649|game spread|central michigan +29|central michigan @ arkansas|2.53%",
+      "coreId": "ncaam|649|game spread|central michigan +29|central michigan @ arkansas|2.53%"
+    },
     {
       "toastId": "sharp_play_live_660_676_1797981971642_51441_message_popup",
       "capturedAt": "2026-12-22T23:26:11.678Z",
@@ -68023,43 +68060,6 @@
       "source": "toast",
       "id": "ncaam|652|game spread|wake forest +7|west virginia @ wake forest|2.39%",
       "coreId": "ncaam|652|game spread|wake forest +7|west virginia @ wake forest|2.39%"
-    },
-    {
-      "toastId": "sharp_play_live_660_610_1797703048164_68673_message_popup",
-      "capturedAt": "2026-12-19T17:57:28.207Z",
-      "alertTime": "12:57:27 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "610",
-      "market": "Game Spread",
-      "matchup": "Murray State @ Indiana State",
-      "away": "Murray State",
-      "home": "Indiana State",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Indiana State +16.5",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+17 -114",
-          "to": "+16 -104"
-        },
-        {
-          "name": "Caesars",
-          "from": "+17 -110",
-          "to": "+16.5 -110"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+16.5 -105",
-          "to": "+16.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%",
-      "coreId": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%"
     }
   ]
 }
