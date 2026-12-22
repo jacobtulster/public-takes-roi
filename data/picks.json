@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:57:39.832Z",
+  "updatedAt": "2026-12-22T15:01:46.822Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63422,9 +63422,9 @@
       "market": "ml",
       "line": 105,
       "price": 105,
-      "tixFav": 86,
-      "monFav": 71,
-      "reason": "Tix 86% + $ 71% on fav",
+      "tixFav": 85,
+      "monFav": 94,
+      "reason": "Tix 85% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:22.433Z"
     },
     {
@@ -63446,9 +63446,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 72,
+      "tixFav": 73,
       "monFav": 73,
-      "reason": "Tix 72% + $ 73% on fav",
+      "reason": "Tix 73% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.467Z"
     },
     {
@@ -63805,6 +63805,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_614_1797951701817_70108_message_popup",
+      "capturedAt": "2026-12-22T15:01:41.847Z",
+      "alertTime": "3:01:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "614",
+      "market": "Game Spread",
+      "matchup": "Southern Miss @ Mississippi",
+      "away": "Southern Miss",
+      "home": "Mississippi",
+      "startText": "Dec 22, 2026, 1:00 PM PT",
+      "selection": "Mississippi -27",
+      "avgMove": "2.03%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-27 -115",
+          "to": "-28 -103"
+        },
+        {
+          "name": "BetWar",
+          "from": "-27 -115",
+          "to": "-28 -103"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-27 -117",
+          "to": "-27.5 -116"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.03%",
+      "coreId": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.03%"
+    },
     {
       "toastId": "sharp_play_live_660_663_1797949507152_19731_message_popup",
       "capturedAt": "2026-12-22T14:25:07.186Z",
@@ -66977,43 +67014,6 @@
       "source": "toast",
       "id": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%",
       "coreId": "ncaam|619|game spread|eastern michigan +23.5|eastern michigan @ louisville|2.23%"
-    },
-    {
-      "toastId": "sharp_play_live_660_618_1797698931652_60634_message_popup",
-      "capturedAt": "2026-12-19T16:48:51.691Z",
-      "alertTime": "11:48:51 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "618",
-      "market": "Game Moneyline",
-      "matchup": "South Carolina @ Maryland",
-      "away": "South Carolina",
-      "home": "Maryland",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Maryland -214",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-193",
-          "to": "-217"
-        },
-        {
-          "name": "BetWar",
-          "from": "-193",
-          "to": "-217"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-197",
-          "to": "-222"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|618|game moneyline|maryland -214|south carolina @ maryland|2.53%",
-      "coreId": "ncaam|618|game moneyline|maryland -214|south carolina @ maryland|2.53%"
     }
   ]
 }
