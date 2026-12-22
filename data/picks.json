@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:24:59.408Z",
+  "updatedAt": "2026-12-22T14:25:12.768Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63541,6 +63541,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_663_1797949507152_19731_message_popup",
+      "capturedAt": "2026-12-22T14:25:07.186Z",
+      "alertTime": "9:25:07 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "663",
+      "market": "Game Spread",
+      "matchup": "Mercer @ Tennessee Tech",
+      "away": "Mercer",
+      "home": "Tennessee Tech",
+      "startText": "Dec 22, 2026, 4:30 PM PT",
+      "selection": "Mercer +14",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -111",
+          "to": "+14 -110"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+14 -102",
+          "to": "+14 -112"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+14 +107",
+          "to": "+14 -102"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|663|game spread|mercer +14|mercer @ tennessee tech|2.18%",
+      "coreId": "ncaam|663|game spread|mercer +14|mercer @ tennessee tech|2.18%"
+    },
+    {
       "toastId": "sharp_play_live_660_217_1797949381711_13795_message_popup",
       "capturedAt": "2026-12-22T14:23:01.748Z",
       "alertTime": "9:23:01 AM",
@@ -66712,43 +66749,6 @@
       "source": "toast",
       "id": "ncaam|618|game moneyline|maryland -214|south carolina @ maryland|2.53%",
       "coreId": "ncaam|618|game moneyline|maryland -214|south carolina @ maryland|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_606_1797698688106_6504_message_popup",
-      "capturedAt": "2026-12-19T16:44:48.144Z",
-      "alertTime": "11:44:47 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "606",
-      "market": "Game Spread",
-      "matchup": "Seton Hall @ Georgetown",
-      "away": "Seton Hall",
-      "home": "Georgetown",
-      "startText": "Dec 19, 2026, 9:00 AM PT",
-      "selection": "Georgetown -2.5",
-      "avgMove": "2.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -111",
-          "to": "-3 -111"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-2.5 -112",
-          "to": "-3 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-2.5 -113",
-          "to": "-2.5 -124"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%",
-      "coreId": "ncaam|606|game spread|georgetown -2.5|seton hall @ georgetown|2.17%"
     }
   ]
 }
