@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:48:19.359Z",
+  "updatedAt": "2026-12-22T15:50:33.331Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62991,8 +62991,8 @@
       "line": 10.5,
       "price": -117,
       "tixFav": 98,
-      "monFav": 79,
-      "reason": "Tix 98% + $ 79% on fav",
+      "monFav": 83,
+      "reason": "Tix 98% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-22T14:09:38.394Z"
     },
     {
@@ -63015,8 +63015,8 @@
       "line": 410,
       "price": 410,
       "tixFav": 98,
-      "monFav": 79,
-      "reason": "Tix 98% + $ 79% on fav",
+      "monFav": 83,
+      "reason": "Tix 98% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-22T14:09:38.396Z"
     },
     {
@@ -63038,9 +63038,9 @@
       "market": "spread",
       "line": -27,
       "price": -115,
-      "tixFav": 26,
+      "tixFav": 25,
       "monFav": 2,
-      "reason": "Tix 26% + $ 2% on fav (<50)",
+      "reason": "Tix 25% + $ 2% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:27:24.392Z"
     },
     {
@@ -63206,9 +63206,9 @@
       "market": "spread",
       "line": 1,
       "price": -101,
-      "tixFav": 95,
+      "tixFav": 90,
       "monFav": 97,
-      "reason": "Tix 95% + $ 97% on fav",
+      "reason": "Tix 90% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-22T14:18:42.409Z"
     },
     {
@@ -63230,9 +63230,9 @@
       "market": "ml",
       "line": 104,
       "price": 104,
-      "tixFav": 95,
+      "tixFav": 90,
       "monFav": 97,
-      "reason": "Tix 95% + $ 97% on fav",
+      "reason": "Tix 90% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-22T14:18:42.411Z"
     },
     {
@@ -63898,6 +63898,52 @@
       "tixFav": 7,
       "monFav": 1,
       "reason": "Tix 7% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|633|buffalo_at_rhode_island_sc|DOG|away|spread",
+      "matchupId": "633|buffalo_at_rhode_island_sc|DOG|away|spread",
+      "loggedAt": "2026-12-22T15:49:24.424Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Buffalo",
+      "home": "Rhode Island SC",
+      "kick": "23:00",
+      "startAt": "2026-12-22T23:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "Buffalo",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6,
+      "price": -103,
+      "tixFav": 90,
+      "monFav": 99,
+      "reason": "Tix 90% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|633|buffalo_at_rhode_island_sc|DOG|away|ml",
+      "matchupId": "633|buffalo_at_rhode_island_sc|DOG|away|ml",
+      "loggedAt": "2026-12-22T15:49:24.426Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Buffalo",
+      "home": "Rhode Island SC",
+      "kick": "23:00",
+      "startAt": "2026-12-22T23:00:00.000Z",
+      "gameNumber": 633,
+      "takeRole": "DOG",
+      "takeTeam": "Buffalo",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 227,
+      "price": 227,
+      "tixFav": 90,
+      "monFav": 99,
+      "reason": "Tix 90% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
