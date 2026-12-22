@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:29:57.182Z",
+  "updatedAt": "2026-12-22T15:30:58.736Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63038,9 +63038,9 @@
       "market": "spread",
       "line": -27,
       "price": -115,
-      "tixFav": 22,
+      "tixFav": 26,
       "monFav": 2,
-      "reason": "Tix 22% + $ 2% on fav (<50)",
+      "reason": "Tix 26% + $ 2% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:27:24.392Z"
     },
     {
@@ -63086,9 +63086,9 @@
       "market": "spread",
       "line": 5,
       "price": -101,
-      "tixFav": 80,
-      "monFav": 98,
-      "reason": "Tix 80% + $ 98% on fav",
+      "tixFav": 92,
+      "monFav": 99,
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-22T14:26:42.405Z"
     },
     {
@@ -63110,9 +63110,9 @@
       "market": "ml",
       "line": 189,
       "price": 189,
-      "tixFav": 80,
-      "monFav": 98,
-      "reason": "Tix 80% + $ 98% on fav",
+      "tixFav": 92,
+      "monFav": 99,
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-22T14:26:42.407Z"
     },
     {
@@ -63708,9 +63708,9 @@
       "market": "spread",
       "line": 31.5,
       "price": -113,
-      "tixFav": 89,
-      "monFav": 92,
-      "reason": "Tix 89% + $ 92% on fav",
+      "tixFav": 90,
+      "monFav": 93,
+      "reason": "Tix 90% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-22T15:14:34.402Z"
     },
     {
@@ -63901,6 +63901,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_629_1797953455037_83582_message_popup",
+      "capturedAt": "2026-12-22T15:30:55.076Z",
+      "alertTime": "3:30:54 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "629",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ LSU",
+      "away": "UL Lafayette",
+      "home": "LSU",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "UL Lafayette +27.5",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+27.5 -108",
+          "to": "+27.5 -118"
+        },
+        {
+          "name": "BetWar",
+          "from": "+27.5 -106",
+          "to": "+27.5 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+27.5 -110",
+          "to": "+27.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|629|game spread|ul lafayette +27.5|ul lafayette @ lsu|2.24%",
+      "coreId": "ncaam|629|game spread|ul lafayette +27.5|ul lafayette @ lsu|2.24%"
+    },
+    {
+      "toastId": "sharp_play_live_660_690_1797953399123_69730_message_popup",
+      "capturedAt": "2026-12-22T15:29:59.160Z",
+      "alertTime": "3:29:59 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "690",
+      "market": "Game Spread",
+      "matchup": "Cal Poly SLO @ UNLV",
+      "away": "Cal Poly SLO",
+      "home": "UNLV",
+      "startText": "Dec 22, 2026, 7:00 PM PT",
+      "selection": "UNLV -12",
+      "avgMove": "2.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-12 +101",
+          "to": "-12 -110"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-12 +101",
+          "to": "-12 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11 -124",
+          "to": "-11 -138"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%",
+      "coreId": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%"
+    },
     {
       "toastId": "sharp_play_live_660_680_1797953169911_21989_message_popup",
       "capturedAt": "2026-12-22T15:26:09.949Z",
@@ -67081,80 +67155,6 @@
       "source": "toast",
       "id": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%",
       "coreId": "ncaam|688|game moneyline|utah -237|sam houston st. @ utah|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_688_1797702322730_87381_message_popup",
-      "capturedAt": "2026-12-19T17:45:22.780Z",
-      "alertTime": "12:45:22 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "688",
-      "market": "Game Spread",
-      "matchup": "Sam Houston St. @ Utah",
-      "away": "Sam Houston St.",
-      "home": "Utah",
-      "startText": "Dec 19, 2026, 4:00 PM PT",
-      "selection": "Utah -5",
-      "avgMove": "2.84%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-5 -109",
-          "to": "-6 -104"
-        },
-        {
-          "name": "BetWar",
-          "from": "-5 -109",
-          "to": "-6 +100"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4.5 -123",
-          "to": "-4.5 -138"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|688|game spread|utah -5|sam houston st. @ utah|2.84%",
-      "coreId": "ncaam|688|game spread|utah -5|sam houston st. @ utah|2.84%"
-    },
-    {
-      "toastId": "sharp_play_live_660_673_1797702138701_56455_message_popup",
-      "capturedAt": "2026-12-19T17:42:18.750Z",
-      "alertTime": "12:42:18 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "673",
-      "market": "Game Moneyline",
-      "matchup": "Wofford @ Samford",
-      "away": "Wofford",
-      "home": "Samford",
-      "startText": "Dec 19, 2026, 2:00 PM PT",
-      "selection": "Wofford +160",
-      "avgMove": "2.88%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+160",
-          "to": "+141"
-        },
-        {
-          "name": "BetWar",
-          "from": "+160",
-          "to": "+141"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+157",
-          "to": "+139"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%",
-      "coreId": "ncaam|673|game moneyline|wofford +160|wofford @ samford|2.88%"
     }
   ]
 }
