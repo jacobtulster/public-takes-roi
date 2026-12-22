@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:11:11.247Z",
+  "updatedAt": "2026-12-22T14:13:26.777Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63505,6 +63505,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_633_1797948803154_35610_message_popup",
+      "capturedAt": "2026-12-22T14:13:23.223Z",
+      "alertTime": "9:13:23 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "633",
+      "market": "Game Spread",
+      "matchup": "Buffalo @ Rhode Island SC",
+      "away": "Buffalo",
+      "home": "Rhode Island SC",
+      "startText": "Dec 22, 2026, 3:00 PM PT",
+      "selection": "Buffalo +7",
+      "avgMove": "2.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+7 -114",
+          "to": "+6 -105"
+        },
+        {
+          "name": "BetWar",
+          "from": "+7 -115",
+          "to": "+6 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+7 -116",
+          "to": "+6 -107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%",
+      "coreId": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%"
+    },
+    {
       "toastId": "sharp_play_live_660_612_1797906347990_81148_message_popup",
       "capturedAt": "2026-12-22T02:25:48.041Z",
       "alertTime": "9:25:48 PM",
@@ -66666,43 +66703,6 @@
       "source": "toast",
       "id": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%",
       "coreId": "ncaam|691|game moneyline|washington state +181|washington state @ seattle|2.27%"
-    },
-    {
-      "toastId": "sharp_play_live_660_663_1797695014051_71414_message_popup",
-      "capturedAt": "2026-12-19T15:43:34.097Z",
-      "alertTime": "10:43:33 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "663",
-      "market": "Game Moneyline",
-      "matchup": "Virginia Tech @ Central Florida",
-      "away": "Virginia Tech",
-      "home": "Central Florida",
-      "startText": "Dec 19, 2026, 1:30 PM PT",
-      "selection": "Virginia Tech -135",
-      "avgMove": "2.68%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-133",
-          "to": "-150"
-        },
-        {
-          "name": "BetWar",
-          "from": "-135",
-          "to": "-150"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-136",
-          "to": "-153"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|663|game moneyline|virginia tech -135|virginia tech @ central florida|2.68%",
-      "coreId": "ncaam|663|game moneyline|virginia tech -135|virginia tech @ central florida|2.68%"
     }
   ]
 }
