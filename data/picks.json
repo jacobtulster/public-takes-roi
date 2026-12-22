@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:26:10.129Z",
+  "updatedAt": "2026-12-22T23:27:13.232Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -64701,6 +64701,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_676_1797981971642_51441_message_popup",
+      "capturedAt": "2026-12-22T23:26:11.678Z",
+      "alertTime": "11:26:12 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "676",
+      "market": "Game Moneyline",
+      "matchup": "Oklahoma @ SMU",
+      "away": "Oklahoma",
+      "home": "SMU",
+      "startText": "Dec 22, 2026, 5:30 PM PT",
+      "selection": "SMU -164",
+      "avgMove": "2.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-150",
+          "to": "-164"
+        },
+        {
+          "name": "Bet105",
+          "from": "-150",
+          "to": "-164"
+        },
+        {
+          "name": "BetWar",
+          "from": "-150",
+          "to": "-164"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|676|game moneyline|smu -164|oklahoma @ smu|2.08%",
+      "coreId": "ncaam|676|game moneyline|smu -164|oklahoma @ smu|2.08%"
+    },
+    {
       "toastId": "sharp_play_live_660_676_1797981966630_1804_message_popup",
       "capturedAt": "2026-12-22T23:26:06.676Z",
       "alertTime": "11:26:07 PM",
@@ -67927,43 +67964,6 @@
       "source": "toast",
       "id": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%",
       "coreId": "ncaam|610|game spread|indiana state +16.5|murray state @ indiana state|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_607_1797702840182_64340_message_popup",
-      "capturedAt": "2026-12-19T17:54:00.228Z",
-      "alertTime": "12:53:59 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "607",
-      "market": "Game Spread",
-      "matchup": "Monmouth @ Pennsylvania",
-      "away": "Monmouth",
-      "home": "Pennsylvania",
-      "startText": "Dec 19, 2026, 10:00 AM PT",
-      "selection": "Monmouth +7.5",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "+8 -110",
-          "to": "+7.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+8 -119",
-          "to": "+8 -130"
-        },
-        {
-          "name": "WPH",
-          "from": "+7.5 -110",
-          "to": "+7 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%",
-      "coreId": "ncaam|607|game spread|monmouth +7.5|monmouth @ pennsylvania|2.12%"
     }
   ]
 }
