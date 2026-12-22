@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:45:55.291Z",
+  "updatedAt": "2026-12-22T16:48:34.139Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63962,14 +63962,15 @@
       "takeRole": "DOG",
       "takeTeam": "UC San Diego",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 8,
       "price": -108,
       "tixFav": 71,
       "monFav": 92,
-      "reason": "Tix 71% + $ 92% on fav"
+      "reason": "Tix 71% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-22T16:47:32.436Z"
     },
     {
       "pickKey": "m|661|uc_san_diego_at_san_jose_state|DOG|away|ml",
@@ -63985,14 +63986,15 @@
       "takeRole": "DOG",
       "takeTeam": "UC San Diego",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 297,
       "price": 297,
       "tixFav": 71,
       "monFav": 92,
-      "reason": "Tix 71% + $ 92% on fav"
+      "reason": "Tix 71% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-22T16:47:32.438Z"
     },
     {
       "pickKey": "m|631|oakland_at_michigan_state|DOG|away|spread",
