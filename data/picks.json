@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:14:19.009Z",
+  "updatedAt": "2026-12-22T15:14:58.084Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63038,9 +63038,9 @@
       "market": "spread",
       "line": -27,
       "price": -115,
-      "tixFav": 18,
+      "tixFav": 22,
       "monFav": 2,
-      "reason": "Tix 18% + $ 2% on fav (<50)",
+      "reason": "Tix 22% + $ 2% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:27:24.392Z"
     },
     {
@@ -63062,9 +63062,9 @@
       "market": "spread",
       "line": -29.5,
       "price": 100,
-      "tixFav": 36,
+      "tixFav": 39,
       "monFav": 4,
-      "reason": "Tix 36% + $ 4% on fav (<50)",
+      "reason": "Tix 39% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:09:46.409Z"
     },
     {
@@ -63398,9 +63398,9 @@
       "market": "spread",
       "line": -21.5,
       "price": -107,
-      "tixFav": 14,
-      "monFav": 1,
-      "reason": "Tix 14% + $ 1% on fav (<50)",
+      "tixFav": 25,
+      "monFav": 5,
+      "reason": "Tix 25% + $ 5% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:37:12.426Z"
     },
     {
@@ -63708,9 +63708,10 @@
       "market": "spread",
       "line": 31.5,
       "price": -113,
-      "tixFav": 86,
-      "monFav": 84,
-      "reason": "Tix 86% + $ 84% on fav"
+      "tixFav": 89,
+      "monFav": 92,
+      "reason": "Tix 89% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-22T15:14:34.402Z"
     },
     {
       "pickKey": "m|635|western_carolina_at_wofford|FAV|away|spread",
@@ -63829,6 +63830,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_662_1797952494785_68637_message_popup",
+      "capturedAt": "2026-12-22T15:14:54.819Z",
+      "alertTime": "3:14:54 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "662",
+      "market": "Game Spread",
+      "matchup": "UC San Diego @ San Jose State",
+      "away": "UC San Diego",
+      "home": "San Jose State",
+      "startText": "Dec 22, 2026, 4:30 PM PT",
+      "selection": "San Jose State -7",
+      "avgMove": "2.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7 -116",
+          "to": "-8 -107"
+        },
+        {
+          "name": "BetWar",
+          "from": "-7 -117",
+          "to": "-8 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7 -118",
+          "to": "-7.5 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|662|game spread|san jose state -7|uc san diego @ san jose state|2.41%",
+      "coreId": "ncaam|662|game spread|san jose state -7|uc san diego @ san jose state|2.41%"
+    },
     {
       "toastId": "sharp_play_live_660_630_1797952455491_44233_message_popup",
       "capturedAt": "2026-12-22T15:14:15.527Z",
@@ -67001,43 +67039,6 @@
       "source": "toast",
       "id": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%",
       "coreId": "ncaam|673|game spread|wofford +4|wofford @ samford|3.59%"
-    },
-    {
-      "toastId": "sharp_play_live_660_692_1797701893255_17000_message_popup",
-      "capturedAt": "2026-12-19T17:38:13.295Z",
-      "alertTime": "12:38:13 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "692",
-      "market": "Game Spread",
-      "matchup": "Washington State @ Seattle",
-      "away": "Washington State",
-      "home": "Seattle",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Seattle -4",
-      "avgMove": "2.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -106",
-          "to": "-4 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-4 -106",
-          "to": "-4 -115"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-4 -106",
-          "to": "-4 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|692|game spread|seattle -4|washington state @ seattle|2.01%",
-      "coreId": "ncaam|692|game spread|seattle -4|washington state @ seattle|2.01%"
     }
   ]
 }
