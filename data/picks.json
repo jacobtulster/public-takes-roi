@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:29:43.946Z",
+  "updatedAt": "2026-12-22T00:33:10.558Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62315,6 +62315,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_532_1797899587534_35852_message_popup",
+      "capturedAt": "2026-12-22T00:33:07.578Z",
+      "alertTime": "7:33:07 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "532",
+      "market": "Game Moneyline",
+      "matchup": "Milwaukee @ San Antonio",
+      "away": "Milwaukee",
+      "home": "San Antonio",
+      "startText": "Dec 21, 2026, 5:10 PM PT",
+      "selection": "San Antonio -590",
+      "avgMove": "42¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-525",
+          "to": "-600"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-556",
+          "to": "-569"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-590",
+          "to": "-620"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-550",
+          "to": "-600"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|532|game moneyline|san antonio -590|milwaukee @ san antonio|42¢",
+      "coreId": "nba|532|game moneyline|san antonio -590|milwaukee @ san antonio|42¢"
+    },
+    {
       "toastId": "sharp_play_live_660_883_1797898983817_59297_message_popup",
       "capturedAt": "2026-12-22T00:23:03.855Z",
       "alertTime": "7:23:03 PM",
@@ -65471,48 +65513,6 @@
       "source": "toast",
       "id": "ncaam|609|game spread|murray state -16|murray state @ indiana state|3.32%",
       "coreId": "ncaam|609|game spread|murray state -16|murray state @ indiana state|3.32%"
-    },
-    {
-      "toastId": "sharp_play_live_660_565_1797691074302_60211_message_popup",
-      "capturedAt": "2026-12-19T14:37:54.341Z",
-      "alertTime": "9:37:52 AM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "565",
-      "market": "Game Total",
-      "matchup": "Chicago @ Dallas",
-      "away": "Chicago",
-      "home": "Dallas",
-      "startText": "Dec 19, 2026, 5:10 PM PT",
-      "selection": "Under 228.5",
-      "avgMove": "1.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "229",
-          "to": "227"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "228.5",
-          "to": "227.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "229",
-          "to": "228"
-        },
-        {
-          "name": "BetMGM",
-          "from": "228.5",
-          "to": "227.5"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts",
-      "coreId": "nba|565|game total|under 228.5|chicago @ dallas|1.5 pts"
     }
   ]
 }
