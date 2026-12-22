@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:15:51.874Z",
+  "updatedAt": "2026-12-22T16:18:22.778Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63038,9 +63038,9 @@
       "market": "spread",
       "line": -27,
       "price": -115,
-      "tixFav": 32,
-      "monFav": 10,
-      "reason": "Tix 32% + $ 10% on fav (<50)",
+      "tixFav": 35,
+      "monFav": 11,
+      "reason": "Tix 35% + $ 11% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:27:24.392Z"
     },
     {
@@ -63709,8 +63709,8 @@
       "line": 31.5,
       "price": -113,
       "tixFav": 92,
-      "monFav": 93,
-      "reason": "Tix 92% + $ 93% on fav",
+      "monFav": 94,
+      "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-22T15:14:34.402Z"
     },
     {
@@ -63945,6 +63945,52 @@
       "tixFav": 90,
       "monFav": 99,
       "reason": "Tix 90% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|661|uc_san_diego_at_san_jose_state|DOG|away|spread",
+      "matchupId": "661|uc_san_diego_at_san_jose_state|DOG|away|spread",
+      "loggedAt": "2026-12-22T16:17:20.457Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "UC San Diego",
+      "home": "San Jose State",
+      "kick": "0:30",
+      "startAt": "2026-12-23T00:30:00.000Z",
+      "gameNumber": 661,
+      "takeRole": "DOG",
+      "takeTeam": "UC San Diego",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8,
+      "price": -108,
+      "tixFav": 71,
+      "monFav": 92,
+      "reason": "Tix 71% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|661|uc_san_diego_at_san_jose_state|DOG|away|ml",
+      "matchupId": "661|uc_san_diego_at_san_jose_state|DOG|away|ml",
+      "loggedAt": "2026-12-22T16:17:20.459Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "UC San Diego",
+      "home": "San Jose State",
+      "kick": "0:30",
+      "startAt": "2026-12-23T00:30:00.000Z",
+      "gameNumber": 661,
+      "takeRole": "DOG",
+      "takeTeam": "UC San Diego",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 297,
+      "price": 297,
+      "tixFav": 71,
+      "monFav": 92,
+      "reason": "Tix 71% + $ 92% on fav"
     }
   ],
   "sharpPlays": [
