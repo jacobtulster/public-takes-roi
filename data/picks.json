@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:26:29.337Z",
+  "updatedAt": "2026-12-22T14:28:26.086Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63038,9 +63038,10 @@
       "market": "spread",
       "line": -27,
       "price": -115,
-      "tixFav": 12,
-      "monFav": 1,
-      "reason": "Tix 12% + $ 1% on fav (<50)"
+      "tixFav": 18,
+      "monFav": 2,
+      "reason": "Tix 18% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-22T14:27:24.392Z"
     },
     {
       "pickKey": "m|617|uc_riverside_at_ucla|FAV|home|spread",
@@ -63061,9 +63062,9 @@
       "market": "spread",
       "line": -29.5,
       "price": 100,
-      "tixFav": 30,
+      "tixFav": 33,
       "monFav": 4,
-      "reason": "Tix 30% + $ 4% on fav (<50)",
+      "reason": "Tix 33% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:09:46.409Z"
     },
     {
@@ -63086,8 +63087,9 @@
       "line": 5,
       "price": -101,
       "tixFav": 80,
-      "monFav": 97,
-      "reason": "Tix 80% + $ 97% on fav"
+      "monFav": 98,
+      "reason": "Tix 80% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-22T14:26:42.405Z"
     },
     {
       "pickKey": "m|619|stony_brook_at_brown|DOG|home|ml",
@@ -63109,8 +63111,9 @@
       "line": 189,
       "price": 189,
       "tixFav": 80,
-      "monFav": 97,
-      "reason": "Tix 80% + $ 97% on fav"
+      "monFav": 98,
+      "reason": "Tix 80% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-22T14:26:42.407Z"
     },
     {
       "pickKey": "m|621|portland_at_long_beach_state|FAV|home|spread",
@@ -63131,9 +63134,9 @@
       "market": "spread",
       "line": -1,
       "price": -117,
-      "tixFav": 27,
-      "monFav": 17,
-      "reason": "Tix 27% + $ 17% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 36,
+      "reason": "Tix 33% + $ 36% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:17:52.404Z"
     },
     {
@@ -63155,9 +63158,9 @@
       "market": "ml",
       "line": -124,
       "price": -124,
-      "tixFav": 27,
-      "monFav": 17,
-      "reason": "Tix 27% + $ 17% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 36,
+      "reason": "Tix 33% + $ 36% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T14:17:52.406Z"
     },
     {
@@ -63537,6 +63540,52 @@
       "tixFav": 97,
       "monFav": 97,
       "reason": "Tix 97% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|681|southern_utah_at_utah|DOG|away|spread",
+      "matchupId": "681|southern_utah_at_utah|DOG|away|spread",
+      "loggedAt": "2026-12-22T14:27:06.428Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Southern Utah",
+      "home": "Utah",
+      "kick": "21:00",
+      "startAt": "2026-12-23T02:00:00.000Z",
+      "gameNumber": 681,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 15,
+      "price": -107,
+      "tixFav": 92,
+      "monFav": 70,
+      "reason": "Tix 92% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|681|southern_utah_at_utah|DOG|away|ml",
+      "matchupId": "681|southern_utah_at_utah|DOG|away|ml",
+      "loggedAt": "2026-12-22T14:27:06.430Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Southern Utah",
+      "home": "Utah",
+      "kick": "21:00",
+      "startAt": "2026-12-23T02:00:00.000Z",
+      "gameNumber": 681,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 938,
+      "price": 938,
+      "tixFav": 92,
+      "monFav": 70,
+      "reason": "Tix 92% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
