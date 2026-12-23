@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:22:17.466Z",
+  "updatedAt": "2026-12-23T13:24:41.505Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66537,9 +66537,9 @@
       "market": "spread",
       "line": 6,
       "price": -107,
-      "tixFav": 83,
-      "monFav": 97,
-      "reason": "Tix 83% + $ 97% on fav",
+      "tixFav": 77,
+      "monFav": 96,
+      "reason": "Tix 77% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.682Z"
     },
     {
@@ -66561,9 +66561,9 @@
       "market": "ml",
       "line": 219,
       "price": 219,
-      "tixFav": 83,
-      "monFav": 97,
-      "reason": "Tix 83% + $ 97% on fav",
+      "tixFav": 77,
+      "monFav": 96,
+      "reason": "Tix 77% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.684Z"
     },
     {
@@ -66681,9 +66681,9 @@
       "market": "spread",
       "line": -8.5,
       "price": -103,
-      "tixFav": 35,
+      "tixFav": 37,
       "monFav": 45,
-      "reason": "Tix 35% + $ 45% on fav (<50)",
+      "reason": "Tix 37% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T12:17:24.710Z"
     },
     {
@@ -66705,9 +66705,9 @@
       "market": "ml",
       "line": -382,
       "price": -382,
-      "tixFav": 35,
+      "tixFav": 37,
       "monFav": 45,
-      "reason": "Tix 35% + $ 45% on fav (<50)",
+      "reason": "Tix 37% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T12:17:24.712Z"
     },
     {
@@ -66729,9 +66729,9 @@
       "market": "spread",
       "line": 15,
       "price": 102,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 74,
-      "reason": "Tix 83% + $ 74% on fav",
+      "reason": "Tix 84% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.686Z"
     },
     {
@@ -66753,9 +66753,9 @@
       "market": "ml",
       "line": 926,
       "price": 926,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 74,
-      "reason": "Tix 83% + $ 74% on fav",
+      "reason": "Tix 84% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.688Z"
     },
     {
@@ -66805,6 +66805,52 @@
       "monFav": 95,
       "reason": "Tix 70% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-23T12:56:20.656Z"
+    },
+    {
+      "pickKey": "m|707|oregon_state_at_santa_clara|DOG|home|spread",
+      "matchupId": "707|oregon_state_at_santa_clara|DOG|home|spread",
+      "loggedAt": "2026-12-23T13:23:40.672Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 23rd",
+      "away": "Oregon State",
+      "home": "Santa Clara",
+      "kick": "23:00",
+      "startAt": "2026-12-23T23:00:00.000Z",
+      "gameNumber": 707,
+      "takeRole": "DOG",
+      "takeTeam": "Santa Clara",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 2.5,
+      "price": -106,
+      "tixFav": 81,
+      "monFav": 88,
+      "reason": "Tix 81% + $ 88% on fav"
+    },
+    {
+      "pickKey": "m|707|oregon_state_at_santa_clara|DOG|home|ml",
+      "matchupId": "707|oregon_state_at_santa_clara|DOG|home|ml",
+      "loggedAt": "2026-12-23T13:23:40.674Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 23rd",
+      "away": "Oregon State",
+      "home": "Santa Clara",
+      "kick": "23:00",
+      "startAt": "2026-12-23T23:00:00.000Z",
+      "gameNumber": 707,
+      "takeRole": "DOG",
+      "takeTeam": "Santa Clara",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 124,
+      "price": 124,
+      "tixFav": 81,
+      "monFav": 88,
+      "reason": "Tix 81% + $ 88% on fav"
     }
   ],
   "sharpPlays": [
