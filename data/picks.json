@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:22:18.639Z",
+  "updatedAt": "2026-12-23T17:25:45.964Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67119,6 +67119,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_706_1798046742344_52830_message_popup",
+      "capturedAt": "2026-12-23T17:25:42.385Z",
+      "alertTime": "5:25:42 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "706",
+      "market": "Game Moneyline",
+      "matchup": "New Mexico @ Boise State",
+      "away": "New Mexico",
+      "home": "Boise State",
+      "startText": "Dec 23, 2026, 12:30 PM PT",
+      "selection": "Boise State +130",
+      "avgMove": "2.94%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+147",
+          "to": "+130"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+144",
+          "to": "+127"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+159",
+          "to": "+140"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|706|game moneyline|boise state +130|new mexico @ boise state|2.94%",
+      "coreId": "ncaam|706|game moneyline|boise state +130|new mexico @ boise state|2.94%"
+    },
+    {
       "toastId": "sharp_play_live_660_712_1798046159259_24874_message_popup",
       "capturedAt": "2026-12-23T17:15:59.295Z",
       "alertTime": "5:15:59 PM",
@@ -70345,43 +70382,6 @@
       "source": "toast",
       "id": "ncaam|740|game spread|nebraska omaha +10|kent state @ nebraska omaha|2.21%",
       "coreId": "ncaam|740|game spread|nebraska omaha +10|kent state @ nebraska omaha|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_742_1797786125906_68399_message_popup",
-      "capturedAt": "2026-12-20T17:02:05.947Z",
-      "alertTime": "12:02:05 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "742",
-      "market": "Game Spread",
-      "matchup": "San Diego @ Arizona State",
-      "away": "San Diego",
-      "home": "Arizona State",
-      "startText": "Dec 20, 2026, 4:00 PM PT",
-      "selection": "Arizona State -13.5",
-      "avgMove": "2.23%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-13.5 -113",
-          "to": "-14 -112"
-        },
-        {
-          "name": "BetWar",
-          "from": "-13.5 -113",
-          "to": "-14 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-13.5 -115",
-          "to": "-13.5 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|742|game spread|arizona state -13.5|san diego @ arizona state|2.23%",
-      "coreId": "ncaam|742|game spread|arizona state -13.5|san diego @ arizona state|2.23%"
     }
   ]
 }
