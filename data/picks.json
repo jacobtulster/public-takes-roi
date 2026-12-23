@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:02:14.826Z",
+  "updatedAt": "2026-12-23T00:04:48.005Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63193,7 +63193,16 @@
       "tixFav": 33,
       "monFav": 36,
       "reason": "Tix 33% + $ 36% on fav (<50)",
-      "leanUpdatedAt": "2026-12-22T14:17:52.404Z"
+      "leanUpdatedAt": "2026-12-22T14:17:52.404Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 83,
+      "homeScore": 75,
+      "gradedAt": "2026-12-23T00:04:20.346Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917587",
+      "espnAway": "Portland Pilots",
+      "espnHome": "Long Beach State Beach"
     },
     {
       "pickKey": "m|621|portland_at_long_beach_state|FAV|home|ml",
@@ -63217,7 +63226,16 @@
       "tixFav": 33,
       "monFav": 36,
       "reason": "Tix 33% + $ 36% on fav (<50)",
-      "leanUpdatedAt": "2026-12-22T14:17:52.406Z"
+      "leanUpdatedAt": "2026-12-22T14:17:52.406Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 83,
+      "homeScore": 75,
+      "gradedAt": "2026-12-23T00:04:20.346Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917587",
+      "espnAway": "Portland Pilots",
+      "espnHome": "Long Beach State Beach"
     },
     {
       "pickKey": "m|631|oakland_at_michigan_state|FAV|home|spread",
@@ -63310,9 +63328,9 @@
       "market": "spread",
       "line": 4,
       "price": -108,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 76,
-      "reason": "Tix 85% + $ 76% on fav",
+      "reason": "Tix 86% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.091Z"
     },
     {
@@ -63334,9 +63352,9 @@
       "market": "ml",
       "line": 151,
       "price": 151,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 76,
-      "reason": "Tix 85% + $ 76% on fav",
+      "reason": "Tix 86% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.093Z"
     },
     {
@@ -64572,7 +64590,7 @@
       "takeRole": "DOG",
       "takeTeam": "IPFW",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 25.5,
@@ -64865,9 +64883,9 @@
       "market": "spread",
       "line": -36,
       "price": -102,
-      "tixFav": 33,
-      "monFav": 5,
-      "reason": "Tix 33% + $ 5% on fav (<50)",
+      "tixFav": 40,
+      "monFav": 9,
+      "reason": "Tix 40% + $ 9% on fav (<50)",
       "leanUpdatedAt": "2026-12-22T23:56:33.851Z"
     },
     {
@@ -64893,9 +64911,92 @@
       "monFav": 90,
       "reason": "Tix 79% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-23T00:01:13.869Z"
+    },
+    {
+      "pickKey": "m|677|evansville_at_valparaiso|FAV|home|spread",
+      "matchupId": "677|evansville_at_valparaiso|FAV|home|spread",
+      "loggedAt": "2026-12-23T00:03:41.837Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Evansville",
+      "home": "Valparaiso",
+      "kick": "2:00",
+      "startAt": "2026-12-23T02:00:00.000Z",
+      "gameNumber": 677,
+      "takeRole": "FAV",
+      "takeTeam": "Valparaiso",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -10.5,
+      "price": -111,
+      "tixFav": 44,
+      "monFav": 13,
+      "reason": "Tix 44% + $ 13% on fav (<50)"
+    },
+    {
+      "pickKey": "m|677|evansville_at_valparaiso|FAV|home|ml",
+      "matchupId": "677|evansville_at_valparaiso|FAV|home|ml",
+      "loggedAt": "2026-12-23T00:03:41.839Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Evansville",
+      "home": "Valparaiso",
+      "kick": "2:00",
+      "startAt": "2026-12-23T02:00:00.000Z",
+      "gameNumber": 677,
+      "takeRole": "FAV",
+      "takeTeam": "Valparaiso",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -567,
+      "price": -567,
+      "tixFav": 44,
+      "monFav": 13,
+      "reason": "Tix 44% + $ 13% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_668_1797984284156_85708_message_popup",
+      "capturedAt": "2026-12-23T00:04:44.197Z",
+      "alertTime": "12:04:44 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "668",
+      "market": "Game Spread",
+      "matchup": "IPFW @ Wisconsin",
+      "away": "IPFW",
+      "home": "Wisconsin",
+      "startText": "Dec 22, 2026, 5:00 PM PT",
+      "selection": "Wisconsin -25.5",
+      "avgMove": "2.01%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-25.5 -102",
+          "to": "-25.5 -111"
+        },
+        {
+          "name": "Bet105",
+          "from": "-25.5 -102",
+          "to": "-25.5 -111"
+        },
+        {
+          "name": "BetWar",
+          "from": "-25.5 -102",
+          "to": "-25.5 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%",
+      "coreId": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%"
+    },
     {
       "toastId": "sharp_play_live_660_649_1797983498130_38830_message_popup",
       "capturedAt": "2026-12-22T23:51:38.199Z",
@@ -68123,43 +68224,6 @@
       "source": "toast",
       "id": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%",
       "coreId": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%"
-    },
-    {
-      "toastId": "sharp_play_live_660_686_1797721811214_66380_message_popup",
-      "capturedAt": "2026-12-19T23:10:11.252Z",
-      "alertTime": "6:10:11 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "686",
-      "market": "Game Spread",
-      "matchup": "Xavier @ Marquette",
-      "away": "Xavier",
-      "home": "Marquette",
-      "startText": "Dec 19, 2026, 3:30 PM PT",
-      "selection": "Marquette -6.5",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-6.5 -103",
-          "to": "-6.5 -113"
-        },
-        {
-          "name": "Bet105",
-          "from": "-6.5 -103",
-          "to": "-6.5 -113"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-6.5 -105",
-          "to": "-6.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|686|game spread|marquette -6.5|xavier @ marquette|2.21%",
-      "coreId": "ncaam|686|game spread|marquette -6.5|xavier @ marquette|2.21%"
     }
   ]
 }
