@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:32:03.746Z",
+  "updatedAt": "2026-12-23T12:33:31.531Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66339,7 +66339,8 @@
       "price": -103,
       "tixFav": 9,
       "monFav": 22,
-      "reason": "Tix 9% + $ 22% on fav (<50)"
+      "reason": "Tix 9% + $ 22% on fav (<50)",
+      "leanUpdatedAt": "2026-12-23T12:32:30.675Z"
     },
     {
       "pickKey": "m|567|oklahoma_city_at_new_orleans|FAV|home|ml",
@@ -66362,7 +66363,8 @@
       "price": -111,
       "tixFav": 9,
       "monFav": 22,
-      "reason": "Tix 9% + $ 22% on fav (<50)"
+      "reason": "Tix 9% + $ 22% on fav (<50)",
+      "leanUpdatedAt": "2026-12-23T12:32:30.677Z"
     },
     {
       "pickKey": "m|569|indiana_at_phoenix|DOG|away|spread",
@@ -66744,6 +66746,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_567_1798029149452_35687_message_popup",
+      "capturedAt": "2026-12-23T12:32:29.517Z",
+      "alertTime": "12:32:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "567",
+      "market": "Game Spread",
+      "matchup": "Oklahoma City @ New Orleans",
+      "away": "Oklahoma City",
+      "home": "New Orleans",
+      "startText": "Dec 23, 2026, 5:10 PM PT",
+      "selection": "Oklahoma City +1.5",
+      "avgMove": "2.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -109",
+          "to": "-1 -104"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -113",
+          "to": "-1 -108"
+        },
+        {
+          "name": "BetWar",
+          "from": "+1.5 -107",
+          "to": "-1 -104"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%",
+      "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%"
+    },
     {
       "toastId": "sharp_play_live_660_680_1797988781759_55721_message_popup",
       "capturedAt": "2026-12-23T01:19:41.802Z",
@@ -69936,98 +69975,6 @@
       "source": "toast",
       "id": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt",
       "coreId": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_710_1797725503471_61548_message_popup",
-      "capturedAt": "2026-12-20T00:11:43.512Z",
-      "alertTime": "7:11:42 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "710",
-      "market": "Game Spread",
-      "matchup": "BYU @ San Diego State",
-      "away": "BYU",
-      "home": "San Diego State",
-      "startText": "Dec 19, 2026, 7:00 PM PT",
-      "selection": "San Diego State +6.5",
-      "avgMove": "4.12%",
-      "booksHeading": "14 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6.5 -114",
-          "to": "+5.5 -105"
-        },
-        {
-          "name": "EZStreet",
-          "from": "+6.5 -110",
-          "to": "+5 -110"
-        },
-        {
-          "name": "BetSTS",
-          "from": "+6.5 -115",
-          "to": "+5 -110"
-        },
-        {
-          "name": "PerHead",
-          "from": "+6.5 -110",
-          "to": "+6 -110"
-        },
-        {
-          "name": "YouWager",
-          "from": "+6.5 -110",
-          "to": "+6 -110"
-        },
-        {
-          "name": "Horizon",
-          "from": "+6 -110",
-          "to": "+5 -110"
-        },
-        {
-          "name": "VSO247",
-          "from": "+6 -110",
-          "to": "+5 -110"
-        },
-        {
-          "name": "IAS",
-          "from": "+6 -110",
-          "to": "+5 -110"
-        },
-        {
-          "name": "Crypto",
-          "from": "+6.5 -110",
-          "to": "+6 -110"
-        },
-        {
-          "name": "Bone",
-          "from": "+6.5 -118",
-          "to": "+5.5 -118"
-        },
-        {
-          "name": "DS",
-          "from": "+6.5 -115",
-          "to": "+5 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "+6.5 -115",
-          "to": "+5 -110"
-        },
-        {
-          "name": "Tico",
-          "from": "+6 -110",
-          "to": "+5 -110"
-        },
-        {
-          "name": "Wynn",
-          "from": "+6.5 -110",
-          "to": "+6 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%",
-      "coreId": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%"
     }
   ]
 }
