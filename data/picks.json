@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:25:28.811Z",
+  "updatedAt": "2026-12-23T01:31:26.643Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -64730,9 +64730,9 @@
       "market": "spread",
       "line": 5,
       "price": -108,
-      "tixFav": 93,
-      "monFav": 77,
-      "reason": "Tix 93% + $ 77% on fav",
+      "tixFav": 91,
+      "monFav": 76,
+      "reason": "Tix 91% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.875Z"
     },
     {
@@ -64754,9 +64754,9 @@
       "market": "ml",
       "line": 167,
       "price": 167,
-      "tixFav": 93,
-      "monFav": 77,
-      "reason": "Tix 93% + $ 77% on fav",
+      "tixFav": 91,
+      "monFav": 76,
+      "reason": "Tix 91% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.878Z"
     },
     {
@@ -64994,9 +64994,9 @@
       "market": "spread",
       "line": -10.5,
       "price": -111,
-      "tixFav": 46,
+      "tixFav": 43,
       "monFav": 15,
-      "reason": "Tix 46% + $ 15% on fav (<50)",
+      "reason": "Tix 43% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T01:24:27.467Z"
     },
     {
@@ -65018,9 +65018,9 @@
       "market": "ml",
       "line": -567,
       "price": -567,
-      "tixFav": 46,
+      "tixFav": 43,
       "monFav": 15,
-      "reason": "Tix 46% + $ 15% on fav (<50)",
+      "reason": "Tix 43% + $ 15% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T01:24:27.469Z"
     },
     {
@@ -65091,8 +65091,8 @@
       "line": 5.5,
       "price": -101,
       "tixFav": 71,
-      "monFav": 85,
-      "reason": "Tix 71% + $ 85% on fav",
+      "monFav": 86,
+      "reason": "Tix 71% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-23T01:24:11.451Z"
     },
     {
@@ -65115,9 +65115,55 @@
       "line": 207,
       "price": 207,
       "tixFav": 71,
-      "monFav": 85,
-      "reason": "Tix 71% + $ 85% on fav",
+      "monFav": 86,
+      "reason": "Tix 71% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-23T01:24:11.454Z"
+    },
+    {
+      "pickKey": "m|687|uc_davis_at_seattle|FAV|home|spread",
+      "matchupId": "687|uc_davis_at_seattle|FAV|home|spread",
+      "loggedAt": "2026-12-23T01:30:25.453Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "UC Davis",
+      "home": "Seattle",
+      "kick": "3:00",
+      "startAt": "2026-12-23T03:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "FAV",
+      "takeTeam": "Seattle",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -15.5,
+      "price": -114,
+      "tixFav": 36,
+      "monFav": 8,
+      "reason": "Tix 36% + $ 8% on fav (<50)"
+    },
+    {
+      "pickKey": "m|687|uc_davis_at_seattle|FAV|home|ml",
+      "matchupId": "687|uc_davis_at_seattle|FAV|home|ml",
+      "loggedAt": "2026-12-23T01:30:25.455Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "UC Davis",
+      "home": "Seattle",
+      "kick": "3:00",
+      "startAt": "2026-12-23T03:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "FAV",
+      "takeTeam": "Seattle",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -1801,
+      "price": -1801,
+      "tixFav": 36,
+      "monFav": 8,
+      "reason": "Tix 36% + $ 8% on fav (<50)"
     }
   ],
   "sharpPlays": [
