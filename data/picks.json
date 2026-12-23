@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:59:36.612Z",
+  "updatedAt": "2026-12-23T18:01:09.984Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67117,6 +67117,52 @@
       "monFav": 78,
       "reason": "Tix 93% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-23T17:07:09.819Z"
+    },
+    {
+      "pickKey": "m|229|liberty_at_new_mexico|DOG|home|spread",
+      "matchupId": "229|liberty_at_new_mexico|DOG|home|spread",
+      "loggedAt": "2026-12-23T18:00:07.769Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - FRISCO BOWL - Wednesday, December 23rd",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "kick": "2:00",
+      "startAt": "2026-12-24T02:00:00.000Z",
+      "gameNumber": 229,
+      "takeRole": "DOG",
+      "takeTeam": "New Mexico",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 3,
+      "price": -108,
+      "tixFav": 73,
+      "monFav": 96,
+      "reason": "Tix 73% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|229|liberty_at_new_mexico|DOG|home|ml",
+      "matchupId": "229|liberty_at_new_mexico|DOG|home|ml",
+      "loggedAt": "2026-12-23T18:00:07.772Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - FRISCO BOWL - Wednesday, December 23rd",
+      "away": "Liberty",
+      "home": "New Mexico",
+      "kick": "2:00",
+      "startAt": "2026-12-24T02:00:00.000Z",
+      "gameNumber": 229,
+      "takeRole": "DOG",
+      "takeTeam": "New Mexico",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 134,
+      "price": 134,
+      "tixFav": 73,
+      "monFav": 96,
+      "reason": "Tix 73% + $ 96% on fav"
     }
   ],
   "sharpPlays": [
