@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:28:19.698Z",
+  "updatedAt": "2026-12-23T22:29:27.870Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66061,9 +66061,9 @@
       "market": "spread",
       "line": -7.5,
       "price": -107,
-      "tixFav": 32,
-      "monFav": 19,
-      "reason": "Tix 32% + $ 19% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 39,
+      "reason": "Tix 33% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T12:35:56.655Z"
     },
     {
@@ -66085,9 +66085,9 @@
       "market": "ml",
       "line": -281,
       "price": -281,
-      "tixFav": 32,
-      "monFav": 19,
-      "reason": "Tix 32% + $ 19% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 39,
+      "reason": "Tix 33% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T12:35:56.658Z"
     },
     {
@@ -66345,9 +66345,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -103,
-      "tixFav": 77,
-      "monFav": 77,
-      "reason": "Tix 77% + $ 77% on fav",
+      "tixFav": 83,
+      "monFav": 80,
+      "reason": "Tix 83% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.675Z"
     },
     {
@@ -66369,9 +66369,9 @@
       "market": "ml",
       "line": -111,
       "price": -111,
-      "tixFav": 77,
-      "monFav": 77,
-      "reason": "Tix 77% + $ 77% on fav",
+      "tixFav": 83,
+      "monFav": 80,
+      "reason": "Tix 83% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.677Z"
     },
     {
@@ -66545,12 +66545,12 @@
       "profit": -1,
       "awayScore": 92,
       "homeScore": 74,
-      "gradedAt": "2026-12-23T21:38:32.298557Z",
+      "gradedAt": "2026-12-23T22:28:26.955Z",
       "gradeSource": "espn",
-      "gradeDetail": "Final",
       "espnEventId": "401928827",
       "espnAway": "Ohio Bobcats",
-      "espnHome": "Robert Morris Colonials"
+      "espnHome": "Robert Morris Colonials",
+      "gradeDetail": "Final"
     },
     {
       "pickKey": "m|701|ohio_at_robert_morris|DOG|home|ml",
@@ -66579,12 +66579,12 @@
       "profit": -1,
       "awayScore": 92,
       "homeScore": 74,
-      "gradedAt": "2026-12-23T21:38:32.301641Z",
+      "gradedAt": "2026-12-23T22:28:26.955Z",
       "gradeSource": "espn",
-      "gradeDetail": "Final",
       "espnEventId": "401928827",
       "espnAway": "Ohio Bobcats",
-      "espnHome": "Robert Morris Colonials"
+      "espnHome": "Robert Morris Colonials",
+      "gradeDetail": "Final"
     },
     {
       "pickKey": "m|707|oregon_state_at_santa_clara|FAV|away|spread",
@@ -66752,7 +66752,16 @@
       "tixFav": 83,
       "monFav": 70,
       "reason": "Tix 83% + $ 70% on fav",
-      "leanUpdatedAt": "2026-12-23T12:31:02.686Z"
+      "leanUpdatedAt": "2026-12-23T12:31:02.686Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 63,
+      "homeScore": 87,
+      "gradedAt": "2026-12-23T22:28:26.956Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920578",
+      "espnAway": "Georgetown Hoyas",
+      "espnHome": "UConn Huskies"
     },
     {
       "pickKey": "m|703|georgetown_at_connecticut|DOG|away|ml",
@@ -66776,7 +66785,16 @@
       "tixFav": 83,
       "monFav": 70,
       "reason": "Tix 83% + $ 70% on fav",
-      "leanUpdatedAt": "2026-12-23T12:31:02.688Z"
+      "leanUpdatedAt": "2026-12-23T12:31:02.688Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 63,
+      "homeScore": 87,
+      "gradedAt": "2026-12-23T22:28:26.956Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920578",
+      "espnAway": "Georgetown Hoyas",
+      "espnHome": "UConn Huskies"
     },
     {
       "pickKey": "m|561|portland_at_boston|DOG|away|spread",
@@ -66792,14 +66810,14 @@
       "takeRole": "DOG",
       "takeTeam": "Portland",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 10,
       "price": -104,
       "tixFav": 95,
-      "monFav": 83,
-      "reason": "Tix 95% + $ 83% on fav",
+      "monFav": 78,
+      "reason": "Tix 95% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-23T12:56:20.654Z"
     },
     {
@@ -66816,14 +66834,14 @@
       "takeRole": "DOG",
       "takeTeam": "Portland",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 321,
       "price": 321,
       "tixFav": 95,
-      "monFav": 83,
-      "reason": "Tix 95% + $ 83% on fav",
+      "monFav": 78,
+      "reason": "Tix 95% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-23T12:56:20.656Z"
     },
     {
@@ -66845,9 +66863,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 81,
+      "tixFav": 77,
       "monFav": 93,
-      "reason": "Tix 81% + $ 93% on fav",
+      "reason": "Tix 77% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.699Z"
     },
     {
@@ -66869,9 +66887,9 @@
       "market": "ml",
       "line": 124,
       "price": 124,
-      "tixFav": 81,
+      "tixFav": 77,
       "monFav": 93,
-      "reason": "Tix 81% + $ 93% on fav",
+      "reason": "Tix 77% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.701Z"
     },
     {
@@ -66941,9 +66959,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -105,
-      "tixFav": 73,
-      "monFav": 71,
-      "reason": "Tix 73% + $ 71% on fav",
+      "tixFav": 72,
+      "monFav": 75,
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-23T17:18:53.787Z"
     },
     {
@@ -66965,9 +66983,9 @@
       "market": "ml",
       "line": 184,
       "price": 184,
-      "tixFav": 73,
-      "monFav": 71,
-      "reason": "Tix 73% + $ 71% on fav",
+      "tixFav": 72,
+      "monFav": 75,
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-23T17:18:53.789Z"
     },
     {
@@ -67085,9 +67103,9 @@
       "market": "spread",
       "line": -4.5,
       "price": -103,
-      "tixFav": 30,
-      "monFav": 15,
-      "reason": "Tix 30% + $ 15% on fav (<50)",
+      "tixFav": 35,
+      "monFav": 34,
+      "reason": "Tix 35% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T16:58:13.800Z"
     },
     {
@@ -67109,9 +67127,9 @@
       "market": "ml",
       "line": -168,
       "price": -168,
-      "tixFav": 30,
-      "monFav": 15,
-      "reason": "Tix 30% + $ 15% on fav (<50)",
+      "tixFav": 35,
+      "monFav": 34,
+      "reason": "Tix 35% + $ 34% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T16:58:13.802Z"
     },
     {
@@ -67185,6 +67203,98 @@
       "monFav": 96,
       "reason": "Tix 74% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-23T18:14:23.778Z"
+    },
+    {
+      "pickKey": "m|549|charlotte_at_orlando|DOG|away|spread",
+      "matchupId": "549|charlotte_at_orlando|DOG|away|spread",
+      "loggedAt": "2026-12-23T22:28:19.012Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Charlotte",
+      "home": "Orlando",
+      "kick": "0:10",
+      "startAt": "2026-12-24T00:10:00.000Z",
+      "gameNumber": 549,
+      "takeRole": "DOG",
+      "takeTeam": "Charlotte",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -110,
+      "tixFav": 73,
+      "monFav": 81,
+      "reason": "Tix 73% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|549|charlotte_at_orlando|DOG|away|ml",
+      "matchupId": "549|charlotte_at_orlando|DOG|away|ml",
+      "loggedAt": "2026-12-23T22:28:19.015Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Charlotte",
+      "home": "Orlando",
+      "kick": "0:10",
+      "startAt": "2026-12-24T00:10:00.000Z",
+      "gameNumber": 549,
+      "takeRole": "DOG",
+      "takeTeam": "Charlotte",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 141,
+      "price": 141,
+      "tixFav": 73,
+      "monFav": 81,
+      "reason": "Tix 73% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|555|san_antonio_at_brooklyn|DOG|home|spread",
+      "matchupId": "555|san_antonio_at_brooklyn|DOG|home|spread",
+      "loggedAt": "2026-12-23T22:28:19.026Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "San Antonio",
+      "home": "Brooklyn",
+      "kick": "0:40",
+      "startAt": "2026-12-24T00:40:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11,
+      "price": -104,
+      "tixFav": 97,
+      "monFav": 71,
+      "reason": "Tix 97% + $ 71% on fav"
+    },
+    {
+      "pickKey": "m|555|san_antonio_at_brooklyn|DOG|home|ml",
+      "matchupId": "555|san_antonio_at_brooklyn|DOG|home|ml",
+      "loggedAt": "2026-12-23T22:28:19.029Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "San Antonio",
+      "home": "Brooklyn",
+      "kick": "0:40",
+      "startAt": "2026-12-24T00:40:00.000Z",
+      "gameNumber": 555,
+      "takeRole": "DOG",
+      "takeTeam": "Brooklyn",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 381,
+      "price": 381,
+      "tixFav": 97,
+      "monFav": 71,
+      "reason": "Tix 97% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
