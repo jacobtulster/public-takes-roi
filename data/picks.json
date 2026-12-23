@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:07:45.438Z",
+  "updatedAt": "2026-12-23T17:09:13.237Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67115,6 +67115,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_709_1798045749621_69364_message_popup",
+      "capturedAt": "2026-12-23T17:09:09.655Z",
+      "alertTime": "5:09:09 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "709",
+      "market": "Game Moneyline",
+      "matchup": "Marquette @ Butler",
+      "away": "Marquette",
+      "home": "Butler",
+      "startText": "Dec 23, 2026, 3:00 PM PT",
+      "selection": "Marquette -320",
+      "avgMove": "32¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-372",
+          "to": "-390"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-335",
+          "to": "-368"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-325",
+          "to": "-350"
+        },
+        {
+          "name": "Circa",
+          "from": "-320",
+          "to": "-370"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|709|game moneyline|marquette -320|marquette @ butler|32¢",
+      "coreId": "ncaam|709|game moneyline|marquette -320|marquette @ butler|32¢"
+    },
+    {
       "toastId": "sharp_play_live_660_230_1798045661968_72406_message_popup",
       "capturedAt": "2026-12-23T17:07:42.045Z",
       "alertTime": "5:07:42 PM",
@@ -70336,43 +70378,6 @@
       "source": "toast",
       "id": "ncaam|718|game spread|oklahoma state -15.5|northwestern @ oklahoma state|2.25%",
       "coreId": "ncaam|718|game spread|oklahoma state -15.5|northwestern @ oklahoma state|2.25%"
-    },
-    {
-      "toastId": "sharp_play_live_660_518_1797779722803_3482_message_popup",
-      "capturedAt": "2026-12-20T15:15:22.837Z",
-      "alertTime": "10:15:22 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "518",
-      "market": "Game Spread",
-      "matchup": "Detroit @ Boston",
-      "away": "Detroit",
-      "home": "Boston",
-      "startText": "Dec 20, 2026, 5:10 PM PT",
-      "selection": "Boston -7.5",
-      "avgMove": "2.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7.5 -111",
-          "to": "-8.5 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "-7.5 -109",
-          "to": "-8.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7.5 -115",
-          "to": "-7.5 -129"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|518|game spread|boston -7.5|detroit @ boston|2.59%",
-      "coreId": "nba|518|game spread|boston -7.5|detroit @ boston|2.59%"
     }
   ]
 }
