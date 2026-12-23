@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:39:45.316Z",
+  "updatedAt": "2026-12-23T17:41:40.608Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66345,9 +66345,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -103,
-      "tixFav": 19,
-      "monFav": 24,
-      "reason": "Tix 19% + $ 24% on fav (<50)",
+      "tixFav": 81,
+      "monFav": 76,
+      "reason": "Tix 81% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.675Z"
     },
     {
@@ -66369,9 +66369,9 @@
       "market": "ml",
       "line": -111,
       "price": -111,
-      "tixFav": 19,
-      "monFav": 24,
-      "reason": "Tix 19% + $ 24% on fav (<50)",
+      "tixFav": 81,
+      "monFav": 76,
+      "reason": "Tix 81% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.677Z"
     },
     {
@@ -67118,6 +67118,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_567_1798047696641_2702_message_popup",
+      "capturedAt": "2026-12-23T17:41:36.677Z",
+      "alertTime": "5:41:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "567",
+      "market": "Game Moneyline",
+      "matchup": "Oklahoma City @ New Orleans",
+      "away": "Oklahoma City",
+      "home": "New Orleans",
+      "startText": "Dec 23, 2026, 5:10 PM PT",
+      "selection": "Oklahoma City +100",
+      "avgMove": "2.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-105",
+          "to": "-116"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-110",
+          "to": "-121"
+        },
+        {
+          "name": "4caster",
+          "from": "+100",
+          "to": "-113"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%",
+      "coreId": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%"
+    },
+    {
+      "toastId": "sharp_play_live_660_567_1798047696485_12097_message_popup",
+      "capturedAt": "2026-12-23T17:41:36.525Z",
+      "alertTime": "5:41:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "567",
+      "market": "Game Spread",
+      "matchup": "Oklahoma City @ New Orleans",
+      "away": "Oklahoma City",
+      "home": "New Orleans",
+      "startText": "Dec 23, 2026, 5:10 PM PT",
+      "selection": "Oklahoma City +1.5",
+      "avgMove": "2.52%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 +101",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 -104",
+          "to": "-1 -115"
+        },
+        {
+          "name": "ProphetX",
+          "from": "+1.5 -110",
+          "to": "+1.5 -110"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%",
+      "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%"
+    },
     {
       "toastId": "sharp_play_live_660_706_1798046742344_52830_message_popup",
       "capturedAt": "2026-12-23T17:25:42.385Z",
@@ -70308,80 +70382,6 @@
       "source": "toast",
       "id": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts",
       "coreId": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_744_1797790361532_97048_message_popup",
-      "capturedAt": "2026-12-20T18:12:41.585Z",
-      "alertTime": "1:12:41 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "744",
-      "market": "Game Spread",
-      "matchup": "Illinois @ Missouri",
-      "away": "Illinois",
-      "home": "Missouri",
-      "startText": "Dec 20, 2026, 4:30 PM PT",
-      "selection": "Missouri +19.5",
-      "avgMove": "3.26%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+19.5 -107",
-          "to": "+18.5 -103"
-        },
-        {
-          "name": "BetWar",
-          "from": "+19.5 -108",
-          "to": "+18.5 -102"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+19.5 -109",
-          "to": "+18.5 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|744|game spread|missouri +19.5|illinois @ missouri|3.26%",
-      "coreId": "ncaam|744|game spread|missouri +19.5|illinois @ missouri|3.26%"
-    },
-    {
-      "toastId": "sharp_play_live_660_740_1797786218684_6101_message_popup",
-      "capturedAt": "2026-12-20T17:03:38.720Z",
-      "alertTime": "12:03:38 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "740",
-      "market": "Game Spread",
-      "matchup": "Kent State @ Nebraska Omaha",
-      "away": "Kent State",
-      "home": "Nebraska Omaha",
-      "startText": "Dec 20, 2026, 4:00 PM PT",
-      "selection": "Nebraska Omaha +10",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10 -101",
-          "to": "+10 -111"
-        },
-        {
-          "name": "Bet105",
-          "from": "+10 -101",
-          "to": "+10 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+10 -103",
-          "to": "+10 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|740|game spread|nebraska omaha +10|kent state @ nebraska omaha|2.21%",
-      "coreId": "ncaam|740|game spread|nebraska omaha +10|kent state @ nebraska omaha|2.21%"
     }
   ]
 }
