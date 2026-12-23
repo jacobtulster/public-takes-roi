@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:37:02.526Z",
+  "updatedAt": "2026-12-23T00:38:56.648Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -64668,8 +64668,8 @@
       "line": 5,
       "price": -108,
       "tixFav": 97,
-      "monFav": 98,
-      "reason": "Tix 97% + $ 98% on fav",
+      "monFav": 96,
+      "reason": "Tix 97% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.875Z"
     },
     {
@@ -64692,8 +64692,8 @@
       "line": 167,
       "price": 167,
       "tixFav": 97,
-      "monFav": 98,
-      "reason": "Tix 97% + $ 98% on fav",
+      "monFav": 96,
+      "reason": "Tix 97% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.878Z"
     },
     {
@@ -64957,6 +64957,52 @@
       "tixFav": 44,
       "monFav": 13,
       "reason": "Tix 44% + $ 13% on fav (<50)"
+    },
+    {
+      "pickKey": "m|673|creighton_at_xavier|FAV|home|spread",
+      "matchupId": "673|creighton_at_xavier|FAV|home|spread",
+      "loggedAt": "2026-12-23T00:37:49.436Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Creighton",
+      "home": "Xavier",
+      "kick": "1:30",
+      "startAt": "2026-12-23T01:30:00.000Z",
+      "gameNumber": 673,
+      "takeRole": "FAV",
+      "takeTeam": "Xavier",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -4.5,
+      "price": -101,
+      "tixFav": 35,
+      "monFav": 40,
+      "reason": "Tix 35% + $ 40% on fav (<50)"
+    },
+    {
+      "pickKey": "m|673|creighton_at_xavier|FAV|home|ml",
+      "matchupId": "673|creighton_at_xavier|FAV|home|ml",
+      "loggedAt": "2026-12-23T00:37:49.438Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "Creighton",
+      "home": "Xavier",
+      "kick": "1:30",
+      "startAt": "2026-12-23T01:30:00.000Z",
+      "gameNumber": 673,
+      "takeRole": "FAV",
+      "takeTeam": "Xavier",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -178,
+      "price": -178,
+      "tixFav": 35,
+      "monFav": 40,
+      "reason": "Tix 35% + $ 40% on fav (<50)"
     }
   ],
   "sharpPlays": [
