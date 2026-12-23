@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:03:06.250Z",
+  "updatedAt": "2026-12-23T01:04:42.214Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63433,9 +63433,9 @@
       "market": "spread",
       "line": 3,
       "price": -108,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 74,
-      "reason": "Tix 71% + $ 74% on fav",
+      "reason": "Tix 72% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.100Z"
     },
     {
@@ -63457,9 +63457,9 @@
       "market": "ml",
       "line": 132,
       "price": 132,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 74,
-      "reason": "Tix 71% + $ 74% on fav",
+      "reason": "Tix 72% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.102Z"
     },
     {
@@ -64670,9 +64670,9 @@
       "market": "spread",
       "line": 18,
       "price": -111,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 87,
-      "reason": "Tix 87% + $ 87% on fav",
+      "reason": "Tix 88% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:51.865Z"
     },
     {
@@ -64695,8 +64695,8 @@
       "line": 5,
       "price": -108,
       "tixFav": 95,
-      "monFav": 81,
-      "reason": "Tix 95% + $ 81% on fav",
+      "monFav": 83,
+      "reason": "Tix 95% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.875Z"
     },
     {
@@ -64719,8 +64719,8 @@
       "line": 167,
       "price": 167,
       "tixFav": 95,
-      "monFav": 81,
-      "reason": "Tix 95% + $ 81% on fav",
+      "monFav": 83,
+      "reason": "Tix 95% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.878Z"
     },
     {
@@ -65032,6 +65032,52 @@
       "monFav": 40,
       "reason": "Tix 36% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T00:58:31.447Z"
+    },
+    {
+      "pickKey": "m|693|north_dakota_state_at_csu_northridge|DOG|away|spread",
+      "matchupId": "693|north_dakota_state_at_csu_northridge|DOG|away|spread",
+      "loggedAt": "2026-12-23T01:03:41.446Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "North Dakota State",
+      "home": "CSU Northridge",
+      "kick": "3:00",
+      "startAt": "2026-12-23T03:00:00.000Z",
+      "gameNumber": 693,
+      "takeRole": "DOG",
+      "takeTeam": "North Dakota State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -101,
+      "tixFav": 71,
+      "monFav": 94,
+      "reason": "Tix 71% + $ 94% on fav"
+    },
+    {
+      "pickKey": "m|693|north_dakota_state_at_csu_northridge|DOG|away|ml",
+      "matchupId": "693|north_dakota_state_at_csu_northridge|DOG|away|ml",
+      "loggedAt": "2026-12-23T01:03:41.448Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 22nd",
+      "away": "North Dakota State",
+      "home": "CSU Northridge",
+      "kick": "3:00",
+      "startAt": "2026-12-23T03:00:00.000Z",
+      "gameNumber": 693,
+      "takeRole": "DOG",
+      "takeTeam": "North Dakota State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 207,
+      "price": 207,
+      "tixFav": 71,
+      "monFav": 94,
+      "reason": "Tix 71% + $ 94% on fav"
     }
   ],
   "sharpPlays": [
