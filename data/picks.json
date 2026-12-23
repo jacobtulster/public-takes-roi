@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:34:25.650Z",
+  "updatedAt": "2026-12-23T14:37:02.337Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66056,7 +66056,7 @@
       "takeRole": "FAV",
       "takeTeam": "Cleveland",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -7.5,
@@ -66080,7 +66080,7 @@
       "takeRole": "FAV",
       "takeTeam": "Cleveland",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -281,
@@ -66537,9 +66537,9 @@
       "market": "spread",
       "line": 6,
       "price": -107,
-      "tixFav": 75,
-      "monFav": 96,
-      "reason": "Tix 75% + $ 96% on fav",
+      "tixFav": 72,
+      "monFav": 95,
+      "reason": "Tix 72% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.682Z"
     },
     {
@@ -66561,9 +66561,9 @@
       "market": "ml",
       "line": 219,
       "price": 219,
-      "tixFav": 75,
-      "monFav": 96,
-      "reason": "Tix 75% + $ 96% on fav",
+      "tixFav": 72,
+      "monFav": 95,
+      "reason": "Tix 72% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.684Z"
     },
     {
@@ -66825,9 +66825,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 88,
-      "reason": "Tix 80% + $ 88% on fav",
+      "reason": "Tix 81% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.699Z"
     },
     {
@@ -66849,9 +66849,9 @@
       "market": "ml",
       "line": 124,
       "price": 124,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 88,
-      "reason": "Tix 80% + $ 88% on fav",
+      "reason": "Tix 81% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.701Z"
     },
     {
@@ -66904,6 +66904,85 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_701_1798036618024_80586_message_popup",
+      "capturedAt": "2026-12-23T14:36:58.062Z",
+      "alertTime": "2:36:57 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "701",
+      "market": "Game Total",
+      "matchup": "Ohio @ Robert Morris",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "startText": "Dec 23, 2026, 11:00 AM PT",
+      "selection": "Over 148",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "148",
+          "to": "149"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "147.5",
+          "to": "148.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "147.5",
+          "to": "148.5"
+        },
+        {
+          "name": "Sports411",
+          "from": "148",
+          "to": "149"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|701|game total|over 148|ohio @ robert morris|1 pt",
+      "coreId": "ncaam|701|game total|over 148|ohio @ robert morris|1 pt"
+    },
+    {
+      "toastId": "sharp_play_live_660_703_1798036520730_43985_message_popup",
+      "capturedAt": "2026-12-23T14:35:20.761Z",
+      "alertTime": "2:35:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "703",
+      "market": "Game Spread",
+      "matchup": "Georgetown @ Connecticut",
+      "away": "Georgetown",
+      "home": "Connecticut",
+      "startText": "Dec 23, 2026, 12:00 PM PT",
+      "selection": "Georgetown +14",
+      "avgMove": "2.07%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -118",
+          "to": "+13.5 -106"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+14 -109",
+          "to": "+13.5 -108"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+14 +101",
+          "to": "+13.5 +102"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|703|game spread|georgetown +14|georgetown @ connecticut|2.07%",
+      "coreId": "ncaam|703|game spread|georgetown +14|georgetown @ connecticut|2.07%"
+    },
     {
       "toastId": "sharp_play_live_660_713_1798036387719_39818_message_popup",
       "capturedAt": "2026-12-23T14:33:07.748Z",
@@ -70079,80 +70158,6 @@
       "source": "toast",
       "id": "ncaam|730|game spread|harvard -6.5|northern kentucky @ harvard|2.42%",
       "coreId": "ncaam|730|game spread|harvard -6.5|northern kentucky @ harvard|2.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_739_1797776258995_96479_message_popup",
-      "capturedAt": "2026-12-20T14:17:39.065Z",
-      "alertTime": "9:17:38 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "739",
-      "market": "Game Spread",
-      "matchup": "Kent State @ Nebraska Omaha",
-      "away": "Kent State",
-      "home": "Nebraska Omaha",
-      "startText": "Dec 20, 2026, 4:00 PM PT",
-      "selection": "Kent State -9.5",
-      "avgMove": "2.72%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9.5 -111",
-          "to": "-10 -113"
-        },
-        {
-          "name": "BetWar",
-          "from": "-9.5 -111",
-          "to": "-10 -113"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-9.5 -113",
-          "to": "-9.5 -127"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|739|game spread|kent state -9.5|kent state @ nebraska omaha|2.72%",
-      "coreId": "ncaam|739|game spread|kent state -9.5|kent state @ nebraska omaha|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_708_1797731228820_54372_message_popup",
-      "capturedAt": "2026-12-20T01:47:08.874Z",
-      "alertTime": "8:47:09 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "708",
-      "market": "Game Moneyline",
-      "matchup": "Baylor @ Washington",
-      "away": "Baylor",
-      "home": "Washington",
-      "startText": "Dec 19, 2026, 7:00 PM PT",
-      "selection": "Washington +257",
-      "avgMove": "2.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+289",
-          "to": "+257"
-        },
-        {
-          "name": "BetWar",
-          "from": "+289",
-          "to": "+257"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+282",
-          "to": "+251"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%",
-      "coreId": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%"
     }
   ]
 }
