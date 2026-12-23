@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:35:13.588Z",
+  "updatedAt": "2026-12-23T13:36:33.473Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66855,6 +66855,68 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_704_1798032990122_92594_message_popup",
+      "capturedAt": "2026-12-23T13:36:30.159Z",
+      "alertTime": "1:36:30 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "704",
+      "market": "Game Spread",
+      "matchup": "Georgetown @ Connecticut",
+      "away": "Georgetown",
+      "home": "Connecticut",
+      "startText": "Dec 23, 2026, 12:00 PM PT",
+      "selection": "Connecticut -14",
+      "avgMove": "3.23%",
+      "booksHeading": "8 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-14 -115",
+          "to": "-15 -105"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-14 -117",
+          "to": "-15 -107"
+        },
+        {
+          "name": "BetWar",
+          "from": "-14 -111",
+          "to": "-15 -105"
+        },
+        {
+          "name": "Bet105",
+          "from": "-15 +109",
+          "to": "-15 -105"
+        },
+        {
+          "name": "MyB",
+          "from": "-14 -110",
+          "to": "-14.5 -110"
+        },
+        {
+          "name": "BetRivers",
+          "from": "-14.5 -108",
+          "to": "-15.5 -112"
+        },
+        {
+          "name": "Sports411",
+          "from": "-14 +109",
+          "to": "-14 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-14 -110",
+          "to": "-14.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%",
+      "coreId": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%"
+    },
+    {
       "toastId": "sharp_play_live_660_703_1798032690740_70521_message_popup",
       "capturedAt": "2026-12-23T13:31:30.796Z",
       "alertTime": "1:31:30 PM",
@@ -70041,43 +70103,6 @@
       "source": "toast",
       "id": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%",
       "coreId": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%"
-    },
-    {
-      "toastId": "sharp_play_live_660_510_1797728590474_21488_message_popup",
-      "capturedAt": "2026-12-20T01:03:10.514Z",
-      "alertTime": "8:03:11 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "510",
-      "market": "Game Spread",
-      "matchup": "Sacramento @ Miami",
-      "away": "Sacramento",
-      "home": "Miami",
-      "startText": "Dec 20, 2026, 3:10 PM PT",
-      "selection": "Miami -11.5",
-      "avgMove": "2.13%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -105",
-          "to": "-11.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11.5 -109",
-          "to": "-11.5 -119"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-11.5 +101",
-          "to": "-11.5 -108"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%",
-      "coreId": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%"
     }
   ]
 }
