@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:00:00.751Z",
+  "updatedAt": "2026-12-23T01:01:32.673Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63259,7 +63259,16 @@
       "tixFav": 30,
       "monFav": 45,
       "reason": "Tix 30% + $ 45% on fav (<50)",
-      "leanUpdatedAt": "2026-12-22T14:09:54.414Z"
+      "leanUpdatedAt": "2026-12-22T14:09:54.414Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 57,
+      "homeScore": 100,
+      "gradedAt": "2026-12-23T01:00:30.057Z",
+      "gradeSource": "espn",
+      "espnEventId": "401925759",
+      "espnAway": "Oakland Golden Grizzlies",
+      "espnHome": "Michigan State Spartans"
     },
     {
       "pickKey": "m|639|providence_at_villanova|DOG|away|spread",
@@ -64153,7 +64162,16 @@
       "price": -115,
       "tixFav": 95,
       "monFav": 82,
-      "reason": "Tix 95% + $ 82% on fav"
+      "reason": "Tix 95% + $ 82% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 57,
+      "homeScore": 100,
+      "gradedAt": "2026-12-23T01:00:30.622Z",
+      "gradeSource": "espn",
+      "espnEventId": "401925759",
+      "espnAway": "Oakland Golden Grizzlies",
+      "espnHome": "Michigan State Spartans"
     },
     {
       "pickKey": "m|545|dallas_at_golden_state|FAV|home|spread",
