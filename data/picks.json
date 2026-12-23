@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:23:04.656Z",
+  "updatedAt": "2026-12-23T18:23:18.160Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67169,6 +67169,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_705_1798050191590_19788_message_popup",
+      "capturedAt": "2026-12-23T18:23:11.631Z",
+      "alertTime": "6:23:11 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "705",
+      "market": "Game Total",
+      "matchup": "New Mexico @ Boise State",
+      "away": "New Mexico",
+      "home": "Boise State",
+      "startText": "Dec 23, 2026, 12:30 PM PT",
+      "selection": "Under 163.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "163.5",
+          "to": "162"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "163.5",
+          "to": "162"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "163.5",
+          "to": "162.5"
+        },
+        {
+          "name": "BetMGM",
+          "from": "163.5",
+          "to": "162.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts",
+      "coreId": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_567_1798047696641_2702_message_popup",
       "capturedAt": "2026-12-23T17:41:36.677Z",
       "alertTime": "5:41:36 PM",
@@ -70390,48 +70432,6 @@
       "source": "toast",
       "id": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%",
       "coreId": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%"
-    },
-    {
-      "toastId": "sharp_play_live_660_745_1797816947843_29068_message_popup",
-      "capturedAt": "2026-12-21T01:35:47.904Z",
-      "alertTime": "8:35:48 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "745",
-      "market": "Game Total",
-      "matchup": "Nevada @ Loyola Chicago",
-      "away": "Nevada",
-      "home": "Loyola Chicago",
-      "startText": "Dec 20, 2026, 5:37 PM PT",
-      "selection": "Under 141.5",
-      "avgMove": "3 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "141.5",
-          "to": "138.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "141",
-          "to": "138"
-        },
-        {
-          "name": "Fanduel",
-          "from": "141.5",
-          "to": "138.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "141.5",
-          "to": "139.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts",
-      "coreId": "ncaam|745|game total|under 141.5|nevada @ loyola chicago|3 pts"
     }
   ]
 }
