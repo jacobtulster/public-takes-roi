@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:21:59.030Z",
+  "updatedAt": "2026-12-23T00:24:58.597Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63568,9 +63568,9 @@
       "market": "ml",
       "line": 140,
       "price": 140,
-      "tixFav": 73,
-      "monFav": 83,
-      "reason": "Tix 73% + $ 83% on fav",
+      "tixFav": 74,
+      "monFav": 84,
+      "reason": "Tix 74% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-22T14:15:06.471Z"
     },
     {
@@ -64960,6 +64960,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_673_1797985495563_93778_message_popup",
+      "capturedAt": "2026-12-23T00:24:55.618Z",
+      "alertTime": "12:24:56 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "673",
+      "market": "Game Total",
+      "matchup": "Creighton @ Xavier",
+      "away": "Creighton",
+      "home": "Xavier",
+      "startText": "Dec 22, 2026, 5:30 PM PT",
+      "selection": "Under 160",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "160",
+          "to": "158"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "160.5",
+          "to": "159.5"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "160",
+          "to": "159"
+        },
+        {
+          "name": "Fanduel",
+          "from": "160.5",
+          "to": "159.5"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts",
+      "coreId": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts"
+    },
     {
       "toastId": "sharp_play_live_660_668_1797984284156_85708_message_popup",
       "capturedAt": "2026-12-23T00:04:44.197Z",
@@ -68187,43 +68229,6 @@
       "source": "toast",
       "id": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%",
       "coreId": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%"
-    },
-    {
-      "toastId": "sharp_play_live_660_700_1797723619750_72791_message_popup",
-      "capturedAt": "2026-12-19T23:40:19.786Z",
-      "alertTime": "6:40:20 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "700",
-      "market": "Game Spread",
-      "matchup": "Utah State @ Tulsa",
-      "away": "Utah State",
-      "home": "Tulsa",
-      "startText": "Dec 19, 2026, 5:30 PM PT",
-      "selection": "Tulsa +12",
-      "avgMove": "2.8%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+12 -115",
-          "to": "+11 -109"
-        },
-        {
-          "name": "Bone",
-          "from": "+12 -109",
-          "to": "+12 -119"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+12 -117",
-          "to": "+11 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%",
-      "coreId": "ncaam|700|game spread|tulsa +12|utah state @ tulsa|2.8%"
     }
   ]
 }
