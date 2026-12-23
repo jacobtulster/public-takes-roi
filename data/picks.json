@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:58:15.569Z",
+  "updatedAt": "2026-12-23T15:02:57.834Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55327,8 +55327,8 @@
       "line": 1,
       "price": -110,
       "tixFav": 70,
-      "monFav": 70,
-      "reason": "Tix 70% + $ 70% on fav",
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-23T12:16:30.633Z"
     },
     {
@@ -55351,8 +55351,8 @@
       "line": 101,
       "price": 101,
       "tixFav": 70,
-      "monFav": 70,
-      "reason": "Tix 70% + $ 70% on fav",
+      "monFav": 71,
+      "reason": "Tix 70% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-23T12:16:30.635Z"
     },
     {
@@ -66250,8 +66250,8 @@
       "line": 9.5,
       "price": -115,
       "tixFav": 94,
-      "monFav": 73,
-      "reason": "Tix 94% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 94% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-23T12:42:30.646Z"
     },
     {
@@ -66274,8 +66274,8 @@
       "line": 276,
       "price": 276,
       "tixFav": 94,
-      "monFav": 73,
-      "reason": "Tix 94% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 94% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-23T12:42:30.649Z"
     },
     {
@@ -66825,9 +66825,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 88,
-      "reason": "Tix 81% + $ 88% on fav",
+      "reason": "Tix 82% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.699Z"
     },
     {
@@ -66849,9 +66849,9 @@
       "market": "ml",
       "line": 124,
       "price": 124,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 88,
-      "reason": "Tix 81% + $ 88% on fav",
+      "reason": "Tix 82% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-23T13:38:50.701Z"
     },
     {
@@ -66904,6 +66904,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_564_1798037913834_10334_message_popup",
+      "capturedAt": "2026-12-23T14:58:33.863Z",
+      "alertTime": "2:58:33 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "564",
+      "market": "Game Moneyline",
+      "matchup": "Minnesota @ Milwaukee",
+      "away": "Minnesota",
+      "home": "Milwaukee",
+      "startText": "Dec 23, 2026, 5:10 PM PT",
+      "selection": "Milwaukee +312",
+      "avgMove": "26¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-435",
+          "to": "-410"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-401",
+          "to": "-387"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-480",
+          "to": "-460"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-449",
+          "to": "-404"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢",
+      "coreId": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢"
+    },
     {
       "toastId": "sharp_play_live_660_564_1798037853614_78719_message_popup",
       "capturedAt": "2026-12-23T14:57:33.648Z",
@@ -70121,43 +70163,6 @@
       "source": "toast",
       "id": "nba|516|game moneyline|milwaukee +156|golden state @ milwaukee|14¢",
       "coreId": "nba|516|game moneyline|milwaukee +156|golden state @ milwaukee|14¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_734_1797776631941_87368_message_popup",
-      "capturedAt": "2026-12-20T14:23:51.971Z",
-      "alertTime": "9:23:51 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "734",
-      "market": "Game Spread",
-      "matchup": "Utah Tech @ CS Fullerton",
-      "away": "Utah Tech",
-      "home": "CS Fullerton",
-      "startText": "Dec 20, 2026, 2:00 PM PT",
-      "selection": "CS Fullerton -9",
-      "avgMove": "2.64%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -104",
-          "to": "-10 -117"
-        },
-        {
-          "name": "WPH",
-          "from": "-9 -110",
-          "to": "-9.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-9 -130",
-          "to": "-9 -147"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|734|game spread|cs fullerton -9|utah tech @ cs fullerton|2.64%",
-      "coreId": "ncaam|734|game spread|cs fullerton -9|utah tech @ cs fullerton|2.64%"
     }
   ]
 }
