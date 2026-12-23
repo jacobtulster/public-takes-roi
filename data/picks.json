@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:37:26.587Z",
+  "updatedAt": "2026-12-23T01:43:06.606Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55148,7 +55148,16 @@
       "price": -108,
       "tixFav": 38,
       "monFav": 37,
-      "reason": "Tix 38% + $ 37% on fav (<50)"
+      "reason": "Tix 38% + $ 37% on fav (<50)",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 13,
+      "homeScore": 21,
+      "gradedAt": "2026-12-23T01:41:51.740Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874410",
+      "espnAway": "Toledo Rockets",
+      "espnHome": "Georgia Southern Eagles"
     },
     {
       "pickKey": "m|219|toledo_at_georgia_southern|FAV|home|ml",
@@ -55171,7 +55180,16 @@
       "price": -443,
       "tixFav": 38,
       "monFav": 37,
-      "reason": "Tix 38% + $ 37% on fav (<50)"
+      "reason": "Tix 38% + $ 37% on fav (<50)",
+      "result": "W",
+      "profit": 0.2257,
+      "awayScore": 13,
+      "homeScore": 21,
+      "gradedAt": "2026-12-23T01:41:51.740Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874410",
+      "espnAway": "Toledo Rockets",
+      "espnHome": "Georgia Southern Eagles"
     },
     {
       "pickKey": "m|221|arizona_state_at_washington|DOG|away|spread",
@@ -62897,7 +62915,16 @@
       "tixFav": 88,
       "monFav": 83,
       "reason": "Tix 88% + $ 83% on fav",
-      "leanUpdatedAt": "2026-12-22T14:16:34.398Z"
+      "leanUpdatedAt": "2026-12-22T14:16:34.398Z",
+      "result": "W",
+      "profit": 0.9259,
+      "awayScore": 13,
+      "homeScore": 21,
+      "gradedAt": "2026-12-23T01:41:53.814Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874410",
+      "espnAway": "Toledo Rockets",
+      "espnHome": "Georgia Southern Eagles"
     },
     {
       "pickKey": "m|219|toledo_at_georgia_southern|DOG|away|ml",
@@ -62921,7 +62948,16 @@
       "tixFav": 88,
       "monFav": 83,
       "reason": "Tix 88% + $ 83% on fav",
-      "leanUpdatedAt": "2026-12-22T14:16:34.400Z"
+      "leanUpdatedAt": "2026-12-22T14:16:34.400Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 13,
+      "homeScore": 21,
+      "gradedAt": "2026-12-23T01:41:53.814Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874410",
+      "espnAway": "Toledo Rockets",
+      "espnHome": "Georgia Southern Eagles"
     },
     {
       "pickKey": "m|543|detroit_at_oklahoma_city|DOG|away|spread",
@@ -64706,9 +64742,9 @@
       "market": "spread",
       "line": 18,
       "price": -111,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 90,
-      "reason": "Tix 89% + $ 90% on fav",
+      "reason": "Tix 90% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:51.865Z"
     },
     {
@@ -64994,9 +65030,9 @@
       "market": "spread",
       "line": -10.5,
       "price": -111,
-      "tixFav": 47,
-      "monFav": 15,
-      "reason": "Tix 47% + $ 15% on fav (<50)",
+      "tixFav": 44,
+      "monFav": 12,
+      "reason": "Tix 44% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T01:24:27.467Z"
     },
     {
@@ -65018,9 +65054,9 @@
       "market": "ml",
       "line": -567,
       "price": -567,
-      "tixFav": 47,
-      "monFav": 15,
-      "reason": "Tix 47% + $ 15% on fav (<50)",
+      "tixFav": 44,
+      "monFav": 12,
+      "reason": "Tix 44% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-23T01:24:27.469Z"
     },
     {
@@ -65090,9 +65126,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -101,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 81,
-      "reason": "Tix 71% + $ 81% on fav",
+      "reason": "Tix 72% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-23T01:24:11.451Z"
     },
     {
@@ -65114,9 +65150,9 @@
       "market": "ml",
       "line": 207,
       "price": 207,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 81,
-      "reason": "Tix 71% + $ 81% on fav",
+      "reason": "Tix 72% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-23T01:24:11.454Z"
     },
     {
@@ -65138,9 +65174,10 @@
       "market": "spread",
       "line": -15.5,
       "price": -114,
-      "tixFav": 36,
-      "monFav": 8,
-      "reason": "Tix 36% + $ 8% on fav (<50)"
+      "tixFav": 33,
+      "monFav": 7,
+      "reason": "Tix 33% + $ 7% on fav (<50)",
+      "leanUpdatedAt": "2026-12-23T01:42:05.438Z"
     },
     {
       "pickKey": "m|687|uc_davis_at_seattle|FAV|home|ml",
@@ -65161,9 +65198,10 @@
       "market": "ml",
       "line": -1801,
       "price": -1801,
-      "tixFav": 36,
-      "monFav": 8,
-      "reason": "Tix 36% + $ 8% on fav (<50)"
+      "tixFav": 33,
+      "monFav": 7,
+      "reason": "Tix 33% + $ 7% on fav (<50)",
+      "leanUpdatedAt": "2026-12-23T01:42:05.440Z"
     }
   ],
   "sharpPlays": [
