@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:31:19.455Z",
+  "updatedAt": "2026-12-23T13:33:01.484Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66537,9 +66537,9 @@
       "market": "spread",
       "line": 6,
       "price": -107,
-      "tixFav": 77,
+      "tixFav": 74,
       "monFav": 96,
-      "reason": "Tix 77% + $ 96% on fav",
+      "reason": "Tix 74% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.682Z"
     },
     {
@@ -66561,9 +66561,9 @@
       "market": "ml",
       "line": 219,
       "price": 219,
-      "tixFav": 77,
+      "tixFav": 74,
       "monFav": 96,
-      "reason": "Tix 77% + $ 96% on fav",
+      "reason": "Tix 74% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.684Z"
     },
     {
@@ -66724,14 +66724,14 @@
       "takeRole": "DOG",
       "takeTeam": "Georgetown",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 15,
       "price": 102,
       "tixFav": 82,
-      "monFav": 74,
-      "reason": "Tix 82% + $ 74% on fav",
+      "monFav": 71,
+      "reason": "Tix 82% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.686Z"
     },
     {
@@ -66748,14 +66748,14 @@
       "takeRole": "DOG",
       "takeTeam": "Georgetown",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 926,
       "price": 926,
       "tixFav": 82,
-      "monFav": 74,
-      "reason": "Tix 82% + $ 74% on fav",
+      "monFav": 71,
+      "reason": "Tix 82% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-23T12:31:02.688Z"
     },
     {
@@ -66854,6 +66854,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_703_1798032690740_70521_message_popup",
+      "capturedAt": "2026-12-23T13:31:30.796Z",
+      "alertTime": "1:31:30 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "703",
+      "market": "Game Spread",
+      "matchup": "Georgetown @ Connecticut",
+      "away": "Georgetown",
+      "home": "Connecticut",
+      "startText": "Dec 23, 2026, 12:00 PM PT",
+      "selection": "Georgetown +15",
+      "avgMove": "2.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Fanduel",
+          "from": "+15.5 -114",
+          "to": "+14.5 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+15 +102",
+          "to": "+15 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+15 +100",
+          "to": "+15 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%",
+      "coreId": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%"
+    },
     {
       "toastId": "sharp_play_live_660_567_1798029149452_35687_message_popup",
       "capturedAt": "2026-12-23T12:32:29.517Z",
@@ -70041,48 +70078,6 @@
       "source": "toast",
       "id": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%",
       "coreId": "nba|510|game spread|miami -11.5|sacramento @ miami|2.13%"
-    },
-    {
-      "toastId": "sharp_play_live_660_691_1797726426032_57338_message_popup",
-      "capturedAt": "2026-12-20T00:27:06.072Z",
-      "alertTime": "7:27:06 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "691",
-      "market": "Game Total",
-      "matchup": "Washington State @ Seattle",
-      "away": "Washington State",
-      "home": "Seattle",
-      "startText": "Dec 19, 2026, 4:30 PM PT",
-      "selection": "Over 141.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "142.5",
-          "to": "143.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "142.5",
-          "to": "144"
-        },
-        {
-          "name": "Fanduel",
-          "from": "141.5",
-          "to": "142.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "142.5",
-          "to": "143.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt",
-      "coreId": "ncaam|691|game total|over 141.5|washington state @ seattle|1 pt"
     }
   ]
 }
