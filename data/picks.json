@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:38:01.743Z",
+  "updatedAt": "2026-12-23T22:38:22.304Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67303,6 +67303,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_560_1798065499044_78765_message_popup",
+      "capturedAt": "2026-12-23T22:38:19.114Z",
+      "alertTime": "10:38:19 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "560",
+      "market": "Game Moneyline",
+      "matchup": "Utah @ New York",
+      "away": "Utah",
+      "home": "New York",
+      "startText": "Dec 23, 2026, 4:40 PM PT",
+      "selection": "New York -284",
+      "avgMove": "2.02%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-236",
+          "to": "-262"
+        },
+        {
+          "name": "WPH",
+          "from": "-236",
+          "to": "-262"
+        },
+        {
+          "name": "Bet105",
+          "from": "-236",
+          "to": "-262"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|560|game moneyline|new york -284|utah @ new york|2.02%",
+      "coreId": "nba|560|game moneyline|new york -284|utah @ new york|2.02%"
+    },
+    {
       "toastId": "sharp_play_live_660_705_1798050191590_19788_message_popup",
       "capturedAt": "2026-12-23T18:23:11.631Z",
       "alertTime": "6:23:11 PM",
@@ -70524,48 +70561,6 @@
       "source": "toast",
       "id": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%",
       "coreId": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%"
-    },
-    {
-      "toastId": "sharp_play_live_660_746_1797816948506_20689_message_popup",
-      "capturedAt": "2026-12-21T01:35:48.538Z",
-      "alertTime": "8:35:48 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "746",
-      "market": "Game Spread",
-      "matchup": "Nevada @ Loyola Chicago",
-      "away": "Nevada",
-      "home": "Loyola Chicago",
-      "startText": "Dec 20, 2026, 5:37 PM PT",
-      "selection": "Loyola Chicago +6.5",
-      "avgMove": "2.92%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+6.5 -105",
-          "to": "+6 -113"
-        },
-        {
-          "name": "Fanatics",
-          "from": "+7.5 -125",
-          "to": "+6.5 -115"
-        },
-        {
-          "name": "Polymarket",
-          "from": "+6.5 +100",
-          "to": "+7.5 -150"
-        },
-        {
-          "name": "Boomers",
-          "from": "+7 -110",
-          "to": "+6.5 -120"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%",
-      "coreId": "ncaam|746|game spread|loyola chicago +6.5|nevada @ loyola chicago|2.92%"
     }
   ]
 }
