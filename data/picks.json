@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:31:19.634Z",
+  "updatedAt": "2026-12-23T14:34:25.650Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66905,6 +66905,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_713_1798036387719_39818_message_popup",
+      "capturedAt": "2026-12-23T14:33:07.748Z",
+      "alertTime": "2:33:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "713",
+      "market": "Game Spread",
+      "matchup": "St. John's @ Seton Hall",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "startText": "Dec 23, 2026, 5:00 PM PT",
+      "selection": "St. John's -8",
+      "avgMove": "2.6%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-8.5 -102",
+          "to": "-8.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-8.5 -104",
+          "to": "-8.5 -117"
+        },
+        {
+          "name": "WPH",
+          "from": "-8 -110",
+          "to": "-8.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|713|game spread|st. john's -8|st. john's @ seton hall|2.6%",
+      "coreId": "ncaam|713|game spread|st. john's -8|st. john's @ seton hall|2.6%"
+    },
+    {
+      "toastId": "sharp_play_live_660_712_1798036286779_14000_message_popup",
+      "capturedAt": "2026-12-23T14:31:26.812Z",
+      "alertTime": "2:31:26 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "712",
+      "market": "Game Spread",
+      "matchup": "Idaho @ Arizona State",
+      "away": "Idaho",
+      "home": "Arizona State",
+      "startText": "Dec 23, 2026, 5:00 PM PT",
+      "selection": "Arizona State -21.5",
+      "avgMove": "2.62%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-21.5 +100",
+          "to": "-21.5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-21 -112",
+          "to": "-21 -127"
+        },
+        {
+          "name": "BetWar",
+          "from": "-21.5 +100",
+          "to": "-21.5 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%",
+      "coreId": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%"
+    },
+    {
       "toastId": "sharp_play_live_660_704_1798032990122_92594_message_popup",
       "capturedAt": "2026-12-23T13:36:30.159Z",
       "alertTime": "1:36:30 PM",
@@ -70079,80 +70153,6 @@
       "source": "toast",
       "id": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%",
       "coreId": "ncaam|708|game moneyline|washington +257|baylor @ washington|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_708_1797731228154_39544_message_popup",
-      "capturedAt": "2026-12-20T01:47:08.199Z",
-      "alertTime": "8:47:09 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "708",
-      "market": "Game Spread",
-      "matchup": "Baylor @ Washington",
-      "away": "Baylor",
-      "home": "Washington",
-      "startText": "Dec 19, 2026, 7:00 PM PT",
-      "selection": "Washington +7",
-      "avgMove": "3.15%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+8 -110",
-          "to": "+7 -108"
-        },
-        {
-          "name": "YouWager",
-          "from": "+8 -110",
-          "to": "+7.5 -110"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+7 +105",
-          "to": "+7 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|708|game spread|washington +7|baylor @ washington|3.15%",
-      "coreId": "ncaam|708|game spread|washington +7|baylor @ washington|3.15%"
-    },
-    {
-      "toastId": "sharp_play_live_660_702_1797730068091_33839_message_popup",
-      "capturedAt": "2026-12-20T01:27:48.132Z",
-      "alertTime": "8:27:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "702",
-      "market": "Game Spread",
-      "matchup": "DePaul @ St. John's",
-      "away": "DePaul",
-      "home": "St. John's",
-      "startText": "Dec 19, 2026, 5:30 PM PT",
-      "selection": "St. John's -11.5",
-      "avgMove": "2.82%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -101",
-          "to": "-11.5 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-11.5 -103",
-          "to": "-11.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11.5 -103",
-          "to": "-11.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%",
-      "coreId": "ncaam|702|game spread|st. john's -11.5|depaul @ st. john's|2.82%"
     }
   ]
 }
