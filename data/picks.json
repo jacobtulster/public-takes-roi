@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:12:58.142Z",
+  "updatedAt": "2026-12-23T01:19:45.574Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -63434,8 +63434,8 @@
       "line": 3,
       "price": -108,
       "tixFav": 73,
-      "monFav": 74,
-      "reason": "Tix 73% + $ 74% on fav",
+      "monFav": 75,
+      "reason": "Tix 73% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.100Z"
     },
     {
@@ -63458,8 +63458,8 @@
       "line": 132,
       "price": 132,
       "tixFav": 73,
-      "monFav": 74,
-      "reason": "Tix 73% + $ 74% on fav",
+      "monFav": 75,
+      "reason": "Tix 73% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-22T14:55:17.102Z"
     },
     {
@@ -64688,9 +64688,9 @@
       "market": "spread",
       "line": 18,
       "price": -111,
-      "tixFav": 88,
-      "monFav": 87,
-      "reason": "Tix 88% + $ 87% on fav",
+      "tixFav": 89,
+      "monFav": 90,
+      "reason": "Tix 89% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:51.865Z"
     },
     {
@@ -64713,8 +64713,8 @@
       "line": 5,
       "price": -108,
       "tixFav": 95,
-      "monFav": 83,
-      "reason": "Tix 95% + $ 83% on fav",
+      "monFav": 84,
+      "reason": "Tix 95% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.875Z"
     },
     {
@@ -64737,8 +64737,8 @@
       "line": 167,
       "price": 167,
       "tixFav": 95,
-      "monFav": 83,
-      "reason": "Tix 95% + $ 83% on fav",
+      "monFav": 84,
+      "reason": "Tix 95% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-22T23:18:31.878Z"
     },
     {
@@ -65099,6 +65099,58 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_680_1797988781759_55721_message_popup",
+      "capturedAt": "2026-12-23T01:19:41.802Z",
+      "alertTime": "1:19:42 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "680",
+      "market": "Game Spread",
+      "matchup": "La Salle @ BYU",
+      "away": "La Salle",
+      "home": "BYU",
+      "startText": "Dec 22, 2026, 6:00 PM PT",
+      "selection": "BYU -27.5",
+      "avgMove": "2.67%",
+      "booksHeading": "6 sportsbooks moved",
+      "books": [
+        {
+          "name": "Jazz",
+          "from": "-27 -115",
+          "to": "-28 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-27.5 -119",
+          "to": "-29 -107"
+        },
+        {
+          "name": "Caesars",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "LP PH",
+          "from": "-27 -115",
+          "to": "-28 -105"
+        },
+        {
+          "name": "PerHead",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        },
+        {
+          "name": "PlayCR",
+          "from": "-27.5 -110",
+          "to": "-28 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%",
+      "coreId": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%"
+    },
     {
       "toastId": "sharp_play_live_660_673_1797985495563_93778_message_popup",
       "capturedAt": "2026-12-23T00:24:55.618Z",
@@ -68331,43 +68383,6 @@
       "source": "toast",
       "id": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%",
       "coreId": "ncaam|710|game spread|san diego state +6.5|byu @ san diego state|4.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_696_1797723801819_50156_message_popup",
-      "capturedAt": "2026-12-19T23:43:21.855Z",
-      "alertTime": "6:43:22 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "696",
-      "market": "Game Spread",
-      "matchup": "Villanova @ Creighton",
-      "away": "Villanova",
-      "home": "Creighton",
-      "startText": "Dec 19, 2026, 5:00 PM PT",
-      "selection": "Creighton -5.5",
-      "avgMove": "2.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "South Point",
-          "from": "-5 -110",
-          "to": "-5.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-5.5 -109",
-          "to": "-6 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-5.5 -113",
-          "to": "-5.5 -127"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%",
-      "coreId": "ncaam|696|game spread|creighton -5.5|villanova @ creighton|2.55%"
     }
   ]
 }
