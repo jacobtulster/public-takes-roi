@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:35:27.234Z",
+  "updatedAt": "2026-12-24T02:48:08.362Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67534,14 +67534,14 @@
       "takeRole": "DOG",
       "takeTeam": "L.A. Clippers",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 4.5,
       "price": -106,
       "tixFav": 81,
-      "monFav": 85,
-      "reason": "Tix 81% + $ 85% on fav",
+      "monFav": 83,
+      "reason": "Tix 81% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-24T01:32:50.800Z"
     },
     {
@@ -67558,18 +67558,102 @@
       "takeRole": "DOG",
       "takeTeam": "L.A. Clippers",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 151,
       "price": 151,
       "tixFav": 81,
-      "monFav": 85,
-      "reason": "Tix 81% + $ 85% on fav",
+      "monFav": 83,
+      "reason": "Tix 81% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-24T01:32:50.803Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_575_1798080484228_12622_message_popup",
+      "capturedAt": "2026-12-24T02:48:04.277Z",
+      "alertTime": "2:48:02 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "575",
+      "market": "Game Spread",
+      "matchup": "Golden State @ L.A. Clippers",
+      "away": "Golden State",
+      "home": "L.A. Clippers",
+      "startText": "Dec 23, 2026, 7:40 PM PT",
+      "selection": "Golden State -5.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-4.5 -114",
+          "to": "-5 -114"
+        },
+        {
+          "name": "Circa",
+          "from": "-5 -110",
+          "to": "-6 -110"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-4.5 -108",
+          "to": "-5.5 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-5.5 -117",
+          "to": "-6 -108"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt",
+      "coreId": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt"
+    },
+    {
+      "toastId": "sharp_play_live_660_575_1798080482037_75882_message_popup",
+      "capturedAt": "2026-12-24T02:48:02.083Z",
+      "alertTime": "2:48:02 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "575",
+      "market": "Game Moneyline",
+      "matchup": "Golden State @ L.A. Clippers",
+      "away": "Golden State",
+      "home": "L.A. Clippers",
+      "startText": "Dec 23, 2026, 7:40 PM PT",
+      "selection": "Golden State -175",
+      "avgMove": "22¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-165",
+          "to": "-190"
+        },
+        {
+          "name": "Sports411",
+          "from": "-187",
+          "to": "-206"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-200",
+          "to": "-210"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-175",
+          "to": "-210"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|575|game moneyline|golden state -175|golden state @ l.a. clippers|22¢",
+      "coreId": "nba|575|game moneyline|golden state -175|golden state @ l.a. clippers|22¢"
+    },
     {
       "toastId": "sharp_play_live_660_230_1798076399757_3445_message_popup",
       "capturedAt": "2026-12-24T01:39:59.793Z",
@@ -70745,80 +70829,6 @@
       "source": "toast",
       "id": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%",
       "coreId": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_525_1797819688178_10420_message_popup",
-      "capturedAt": "2026-12-21T02:21:28.212Z",
-      "alertTime": "9:21:28 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "525",
-      "market": "Game Moneyline",
-      "matchup": "Philadelphia @ Charlotte",
-      "away": "Philadelphia",
-      "home": "Charlotte",
-      "startText": "Dec 21, 2026, 4:10 PM PT",
-      "selection": "Philadelphia +105",
-      "avgMove": "3.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-101",
-          "to": "-114"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-105",
-          "to": "-119"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+105",
-          "to": "-108"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|525|game moneyline|philadelphia +105|philadelphia @ charlotte|3.01%",
-      "coreId": "nba|525|game moneyline|philadelphia +105|philadelphia @ charlotte|3.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_525_1797819688052_84266_message_popup",
-      "capturedAt": "2026-12-21T02:21:28.088Z",
-      "alertTime": "9:21:28 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "525",
-      "market": "Game Spread",
-      "matchup": "Philadelphia @ Charlotte",
-      "away": "Philadelphia",
-      "home": "Charlotte",
-      "startText": "Dec 21, 2026, 4:10 PM PT",
-      "selection": "Philadelphia +1",
-      "avgMove": "3.36%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1 -108",
-          "to": "-1.5 -106"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+1 -112",
-          "to": "-1 -116"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+1 -101",
-          "to": "-1 -106"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|525|game spread|philadelphia +1|philadelphia @ charlotte|3.36%",
-      "coreId": "nba|525|game spread|philadelphia +1|philadelphia @ charlotte|3.36%"
     }
   ]
 }
