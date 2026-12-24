@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:55:42.423Z",
+  "updatedAt": "2026-12-24T01:12:39.290Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66656,7 +66656,16 @@
       "tixFav": 26,
       "monFav": 31,
       "reason": "Tix 26% + $ 31% on fav (<50)",
-      "leanUpdatedAt": "2026-12-23T12:31:02.690Z"
+      "leanUpdatedAt": "2026-12-23T12:31:02.690Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 80,
+      "homeScore": 77,
+      "gradedAt": "2026-12-24T01:11:38.163Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920576",
+      "espnAway": "Marquette Golden Eagles",
+      "espnHome": "Butler Bulldogs"
     },
     {
       "pickKey": "m|709|marquette_at_butler|FAV|away|ml",
@@ -66680,7 +66689,16 @@
       "tixFav": 26,
       "monFav": 31,
       "reason": "Tix 26% + $ 31% on fav (<50)",
-      "leanUpdatedAt": "2026-12-23T12:31:02.692Z"
+      "leanUpdatedAt": "2026-12-23T12:31:02.692Z",
+      "result": "W",
+      "profit": 0.2725,
+      "awayScore": 80,
+      "homeScore": 77,
+      "gradedAt": "2026-12-24T01:11:38.163Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920576",
+      "espnAway": "Marquette Golden Eagles",
+      "espnHome": "Butler Bulldogs"
     },
     {
       "pickKey": "m|713|st_john_s_at_seton_hall|FAV|away|spread",
@@ -67320,8 +67338,9 @@
       "line": 6.5,
       "price": -103,
       "tixFav": 83,
-      "monFav": 93,
-      "reason": "Tix 83% + $ 93% on fav"
+      "monFav": 77,
+      "reason": "Tix 83% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-24T01:10:50.794Z"
     },
     {
       "pickKey": "m|565|toronto_at_memphis|DOG|away|ml",
@@ -67343,8 +67362,9 @@
       "line": 211,
       "price": 211,
       "tixFav": 83,
-      "monFav": 93,
-      "reason": "Tix 83% + $ 93% on fav"
+      "monFav": 77,
+      "reason": "Tix 83% + $ 77% on fav",
+      "leanUpdatedAt": "2026-12-24T01:10:50.796Z"
     },
     {
       "pickKey": "m|713|st_john_s_at_seton_hall|DOG|home|spread",
