@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:40:57.990Z",
+  "updatedAt": "2026-12-24T00:52:31.567Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67345,6 +67345,52 @@
       "tixFav": 83,
       "monFav": 93,
       "reason": "Tix 83% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|713|st_john_s_at_seton_hall|DOG|home|spread",
+      "matchupId": "713|st_john_s_at_seton_hall|DOG|home|spread",
+      "loggedAt": "2026-12-24T00:51:30.807Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 23rd",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "kick": "1:00",
+      "startAt": "2026-12-24T01:00:00.000Z",
+      "gameNumber": 713,
+      "takeRole": "DOG",
+      "takeTeam": "Seton Hall",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 8,
+      "price": -105,
+      "tixFav": 78,
+      "monFav": 70,
+      "reason": "Tix 78% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|713|st_john_s_at_seton_hall|DOG|home|ml",
+      "matchupId": "713|st_john_s_at_seton_hall|DOG|home|ml",
+      "loggedAt": "2026-12-24T00:51:30.810Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 23rd",
+      "away": "St. John's",
+      "home": "Seton Hall",
+      "kick": "1:00",
+      "startAt": "2026-12-24T01:00:00.000Z",
+      "gameNumber": 713,
+      "takeRole": "DOG",
+      "takeTeam": "Seton Hall",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 301,
+      "price": 301,
+      "tixFav": 78,
+      "monFav": 70,
+      "reason": "Tix 78% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
