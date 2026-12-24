@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:05:45.563Z",
+  "updatedAt": "2026-12-24T00:07:29.682Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67303,6 +67303,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_711_1798070846599_70388_message_popup",
+      "capturedAt": "2026-12-24T00:07:26.638Z",
+      "alertTime": "12:07:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "711",
+      "market": "Game Spread",
+      "matchup": "Idaho @ Arizona State",
+      "away": "Idaho",
+      "home": "Arizona State",
+      "startText": "Dec 23, 2026, 5:00 PM PT",
+      "selection": "Idaho +21",
+      "avgMove": "2.38%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+21 -101",
+          "to": "+21 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+21 -103",
+          "to": "+21 -113"
+        },
+        {
+          "name": "BetWar",
+          "from": "+21 +100",
+          "to": "+21 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|711|game spread|idaho +21|idaho @ arizona state|2.38%",
+      "coreId": "ncaam|711|game spread|idaho +21|idaho @ arizona state|2.38%"
+    },
+    {
       "toastId": "sharp_play_live_660_560_1798065499044_78765_message_popup",
       "capturedAt": "2026-12-23T22:38:19.114Z",
       "alertTime": "10:38:19 PM",
@@ -70519,48 +70556,6 @@
       "source": "toast",
       "id": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|32¢",
       "coreId": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|32¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_746_1797816948571_72011_message_popup",
-      "capturedAt": "2026-12-21T01:35:48.615Z",
-      "alertTime": "8:35:48 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "746",
-      "market": "Game Moneyline",
-      "matchup": "Nevada @ Loyola Chicago",
-      "away": "Nevada",
-      "home": "Loyola Chicago",
-      "startText": "Dec 20, 2026, 5:37 PM PT",
-      "selection": "Loyola Chicago +225",
-      "avgMove": "2.47%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "+248",
-          "to": "+212"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+255",
-          "to": "+220"
-        },
-        {
-          "name": "theScore",
-          "from": "+260",
-          "to": "+225"
-        },
-        {
-          "name": "Boomers",
-          "from": "+250",
-          "to": "+220"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%",
-      "coreId": "ncaam|746|game moneyline|loyola chicago +225|nevada @ loyola chicago|2.47%"
     }
   ]
 }
