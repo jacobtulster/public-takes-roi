@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:21:51.281Z",
+  "updatedAt": "2026-12-24T01:29:48.096Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -67447,6 +67447,52 @@
       "tixFav": 78,
       "monFav": 70,
       "reason": "Tix 78% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|575|golden_state_at_l_a_clippers|DOG|home|spread",
+      "matchupId": "575|golden_state_at_l_a_clippers|DOG|home|spread",
+      "loggedAt": "2026-12-24T01:28:46.794Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Golden State",
+      "home": "L.A. Clippers",
+      "kick": "3:40",
+      "startAt": "2026-12-24T03:40:00.000Z",
+      "gameNumber": 575,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4.5,
+      "price": -106,
+      "tixFav": 83,
+      "monFav": 91,
+      "reason": "Tix 83% + $ 91% on fav"
+    },
+    {
+      "pickKey": "m|575|golden_state_at_l_a_clippers|DOG|home|ml",
+      "matchupId": "575|golden_state_at_l_a_clippers|DOG|home|ml",
+      "loggedAt": "2026-12-24T01:28:46.797Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Golden State",
+      "home": "L.A. Clippers",
+      "kick": "3:40",
+      "startAt": "2026-12-24T03:40:00.000Z",
+      "gameNumber": 575,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 151,
+      "price": 151,
+      "tixFav": 83,
+      "monFav": 91,
+      "reason": "Tix 83% + $ 91% on fav"
     }
   ],
   "sharpPlays": [
