@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:30:20.180Z",
+  "updatedAt": "2026-12-24T00:40:57.990Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -66345,9 +66345,9 @@
       "market": "spread",
       "line": -1.5,
       "price": -103,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 75,
-      "reason": "Tix 82% + $ 75% on fav",
+      "reason": "Tix 83% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.675Z"
     },
     {
@@ -66369,9 +66369,9 @@
       "market": "ml",
       "line": -111,
       "price": -111,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 75,
-      "reason": "Tix 82% + $ 75% on fav",
+      "reason": "Tix 83% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-23T12:32:30.677Z"
     },
     {
@@ -67299,6 +67299,52 @@
       "monFav": 97,
       "reason": "Tix 97% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-23T22:36:54.821Z"
+    },
+    {
+      "pickKey": "m|565|toronto_at_memphis|DOG|away|spread",
+      "matchupId": "565|toronto_at_memphis|DOG|away|spread",
+      "loggedAt": "2026-12-24T00:39:56.918Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Toronto",
+      "home": "Memphis",
+      "kick": "1:10",
+      "startAt": "2026-12-24T01:10:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "DOG",
+      "takeTeam": "Toronto",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 6.5,
+      "price": -103,
+      "tixFav": 83,
+      "monFav": 93,
+      "reason": "Tix 83% + $ 93% on fav"
+    },
+    {
+      "pickKey": "m|565|toronto_at_memphis|DOG|away|ml",
+      "matchupId": "565|toronto_at_memphis|DOG|away|ml",
+      "loggedAt": "2026-12-24T00:39:56.922Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 23rd",
+      "away": "Toronto",
+      "home": "Memphis",
+      "kick": "1:10",
+      "startAt": "2026-12-24T01:10:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "DOG",
+      "takeTeam": "Toronto",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 211,
+      "price": 211,
+      "tixFav": 83,
+      "monFav": 93,
+      "reason": "Tix 83% + $ 93% on fav"
     }
   ],
   "sharpPlays": [
