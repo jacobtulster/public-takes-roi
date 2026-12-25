@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:00:42.729Z",
+  "updatedAt": "2026-12-25T00:04:07.394Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -55473,7 +55473,7 @@
       "takeRole": "DOG",
       "takeTeam": "San Diego State",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 2.5,
@@ -55497,7 +55497,7 @@
       "takeRole": "DOG",
       "takeTeam": "San Diego State",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 113,
