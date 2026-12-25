@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:04:07.394Z",
+  "updatedAt": "2026-12-25T01:05:21.195Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68875,6 +68875,105 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_591_1798160717333_79869_message_popup",
+      "capturedAt": "2026-12-25T01:05:17.386Z",
+      "alertTime": "1:05:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "591",
+      "market": "Game Moneyline",
+      "matchup": "Philadelphia @ L.A. Lakers",
+      "away": "Philadelphia",
+      "home": "L.A. Lakers",
+      "startText": "Dec 25, 2026, 2:10 PM PT",
+      "selection": "Philadelphia +136",
+      "avgMove": "3.49%",
+      "booksHeading": "6 sportsbooks moved",
+      "books": [
+        {
+          "name": "4caster",
+          "from": "+131",
+          "to": "+109"
+        },
+        {
+          "name": "BetWar",
+          "from": "+137",
+          "to": "+120"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+115",
+          "to": "+103"
+        },
+        {
+          "name": "WPH",
+          "from": "+115",
+          "to": "+103"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+115",
+          "to": "+103"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+136",
+          "to": "+109"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%",
+      "coreId": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%"
+    },
+    {
+      "toastId": "sharp_play_live_660_591_1798160717179_46199_message_popup",
+      "capturedAt": "2026-12-25T01:05:17.226Z",
+      "alertTime": "1:05:16 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "591",
+      "market": "Game Spread",
+      "matchup": "Philadelphia @ L.A. Lakers",
+      "away": "Philadelphia",
+      "home": "L.A. Lakers",
+      "startText": "Dec 25, 2026, 2:10 PM PT",
+      "selection": "Philadelphia +3.5",
+      "avgMove": "3.71%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "SweatAG",
+          "from": "+3 -110",
+          "to": "+2 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "+3 -110",
+          "to": "+2 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+3.5 -104",
+          "to": "+3.5 -115"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+3 -110",
+          "to": "+2 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+3.5 -105",
+          "to": "+2 -102"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%",
+      "coreId": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%"
+    },
+    {
       "toastId": "sharp_play_live_660_575_1798080484228_12622_message_popup",
       "capturedAt": "2026-12-24T02:48:04.277Z",
       "alertTime": "2:48:02 AM",
@@ -72059,80 +72158,6 @@
       "source": "toast",
       "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt",
       "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_120_1797820075087_84309_message_popup",
-      "capturedAt": "2026-12-21T02:27:55.123Z",
-      "alertTime": "9:27:55 PM",
-      "profile": "DEFAULT",
-      "sport": "NFL",
-      "gameNum": "120",
-      "market": "Game Moneyline",
-      "matchup": "Cleveland @ Baltimore",
-      "away": "Cleveland",
-      "home": "Baltimore",
-      "startText": "Dec 27, 2026, 10:00 AM PT",
-      "selection": "Baltimore -125",
-      "avgMove": "2.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-115",
-          "to": "-125"
-        },
-        {
-          "name": "Bet105",
-          "from": "-115",
-          "to": "-125"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-119",
-          "to": "-130"
-        }
-      ],
-      "league": "1",
-      "source": "toast",
-      "id": "nfl|120|game moneyline|baltimore -125|cleveland @ baltimore|2.05%",
-      "coreId": "nfl|120|game moneyline|baltimore -125|cleveland @ baltimore|2.05%"
-    },
-    {
-      "toastId": "sharp_play_live_660_120_1797820072896_34603_message_popup",
-      "capturedAt": "2026-12-21T02:27:52.934Z",
-      "alertTime": "9:27:53 PM",
-      "profile": "DEFAULT",
-      "sport": "NFL",
-      "gameNum": "120",
-      "market": "Game Spread",
-      "matchup": "Cleveland @ Baltimore",
-      "away": "Cleveland",
-      "home": "Baltimore",
-      "startText": "Dec 27, 2026, 10:00 AM PT",
-      "selection": "Baltimore -1",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -106",
-          "to": "-1 -116"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-1 -110",
-          "to": "-1 -120"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-1 +100",
-          "to": "-1 -109"
-        }
-      ],
-      "league": "1",
-      "source": "toast",
-      "id": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%",
-      "coreId": "nfl|120|game spread|baltimore -1|cleveland @ baltimore|2.12%"
     }
   ]
 }
