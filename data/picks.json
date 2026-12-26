@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:40:14.423Z",
+  "updatedAt": "2026-12-26T01:48:31.385Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69091,6 +69091,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_596_1798249707671_3324_message_popup",
+      "capturedAt": "2026-12-26T01:48:27.715Z",
+      "alertTime": "1:48:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "596",
+      "market": "Game Spread",
+      "matchup": "Denver @ Golden State",
+      "away": "Denver",
+      "home": "Golden State",
+      "startText": "Dec 25, 2026, 7:40 PM PT",
+      "selection": "Golden State +4.5",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+4.5 -104",
+          "to": "+4.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+4.5 -108",
+          "to": "+4.5 -118"
+        },
+        {
+          "name": "BetWar",
+          "from": "+4.5 -106",
+          "to": "+4.5 -116"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%",
+      "coreId": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_591_1798160717333_79869_message_popup",
       "capturedAt": "2026-12-25T01:05:17.386Z",
       "alertTime": "1:05:17 AM",
@@ -72332,48 +72369,6 @@
       "source": "toast",
       "id": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt",
       "coreId": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_857_1797860240154_17798_message_popup",
-      "capturedAt": "2026-12-21T13:37:20.216Z",
-      "alertTime": "8:37:20 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "857",
-      "market": "Game Spread",
-      "matchup": "California Baptist @ Purdue",
-      "away": "California Baptist",
-      "home": "Purdue",
-      "startText": "Dec 21, 2026, 3:00 PM PT",
-      "selection": "California Baptist +22.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-22.5",
-          "to": "-22"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-23.5",
-          "to": "-22.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23",
-          "to": "-22.5"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-22.5",
-          "to": "-21.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt",
-      "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|1 pt"
     }
   ]
 }
