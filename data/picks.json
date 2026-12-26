@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:27:15.715Z",
+  "updatedAt": "2026-12-26T22:31:37.822Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69487,6 +69487,52 @@
       "monFav": 75,
       "reason": "Tix 75% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-26T22:16:54.882Z"
+    },
+    {
+      "pickKey": "m|511|phoenix_at_dallas|DOG|away|spread",
+      "matchupId": "511|phoenix_at_dallas|DOG|away|spread",
+      "loggedAt": "2026-12-26T22:30:36.883Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 26th",
+      "away": "Phoenix",
+      "home": "Dallas",
+      "kick": "1:10",
+      "startAt": "2026-12-27T01:10:00.000Z",
+      "gameNumber": 511,
+      "takeRole": "DOG",
+      "takeTeam": "Phoenix",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 2.5,
+      "price": -101,
+      "tixFav": 70,
+      "monFav": 86,
+      "reason": "Tix 70% + $ 86% on fav"
+    },
+    {
+      "pickKey": "m|511|phoenix_at_dallas|DOG|away|ml",
+      "matchupId": "511|phoenix_at_dallas|DOG|away|ml",
+      "loggedAt": "2026-12-26T22:30:36.886Z",
+      "sport": "NBA",
+      "league": "NBA - Saturday, December 26th",
+      "away": "Phoenix",
+      "home": "Dallas",
+      "kick": "1:10",
+      "startAt": "2026-12-27T01:10:00.000Z",
+      "gameNumber": 511,
+      "takeRole": "DOG",
+      "takeTeam": "Phoenix",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 128,
+      "price": 128,
+      "tixFav": 70,
+      "monFav": 86,
+      "reason": "Tix 70% + $ 86% on fav"
     }
   ],
   "sharpPlays": [
