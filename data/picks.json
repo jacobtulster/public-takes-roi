@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:37:23.732Z",
+  "updatedAt": "2026-12-26T21:41:53.202Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68498,8 +68498,8 @@
       "line": 7,
       "price": -103,
       "tixFav": 70,
-      "monFav": 81,
-      "reason": "Tix 70% + $ 81% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.008Z"
     },
     {
@@ -68522,8 +68522,8 @@
       "line": 279,
       "price": 279,
       "tixFav": 70,
-      "monFav": 81,
-      "reason": "Tix 70% + $ 81% on fav",
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.010Z"
     },
     {
@@ -69412,10 +69412,33 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 84,
+      "tixFav": 85,
       "monFav": 71,
-      "reason": "Tix 84% + $ 71% on fav",
+      "reason": "Tix 85% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-26T21:13:48.969Z"
+    },
+    {
+      "pickKey": "m|13|detroit_at_nashville|DOG|away|ml",
+      "matchupId": "13|detroit_at_nashville|DOG|away|ml",
+      "loggedAt": "2026-12-26T21:40:50.915Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, December 26th",
+      "away": "Detroit",
+      "home": "Nashville",
+      "kick": "0:07",
+      "startAt": "2026-12-27T00:07:00.000Z",
+      "gameNumber": 13,
+      "takeRole": "DOG",
+      "takeTeam": "Detroit",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 117,
+      "price": 117,
+      "tixFav": 70,
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav"
     }
   ],
   "sharpPlays": [
