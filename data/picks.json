@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:29:53.436Z",
+  "updatedAt": "2026-12-27T15:30:41.705Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -70410,6 +70410,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_245_1798385438244_74577_message_popup",
+      "capturedAt": "2026-12-27T15:30:38.305Z",
+      "alertTime": "3:30:36 PM",
+      "profile": "LINES",
+      "sport": "NCAAF",
+      "gameNum": "245",
+      "market": "Game Total",
+      "matchup": "Army @ Virginia Tech",
+      "away": "Army",
+      "home": "Virginia Tech",
+      "startText": "Dec 28, 2026, 11:00 AM PT",
+      "selection": "Under 45.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "46o -101",
+          "to": "45o -107"
+        },
+        {
+          "name": "Circa",
+          "from": "45o -110",
+          "to": "44o -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "45.5o -102",
+          "to": "44.5o -102"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "45.5o -108",
+          "to": "44.5o -120"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt",
+      "coreId": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_535_1798381676416_21196_message_popup",
       "capturedAt": "2026-12-27T14:27:56.526Z",
       "alertTime": "2:27:56 PM",
@@ -73646,48 +73688,6 @@
       "source": "toast",
       "id": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%",
       "coreId": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%"
-    },
-    {
-      "toastId": "sharp_play_live_660_871_1797860347999_86918_message_popup",
-      "capturedAt": "2026-12-21T13:39:08.036Z",
-      "alertTime": "8:39:06 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "871",
-      "market": "Game Moneyline",
-      "matchup": "Jacksonville State @ Wichita State",
-      "away": "Jacksonville State",
-      "home": "Wichita State",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Jacksonville State +1100",
-      "avgMove": "166¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-1700",
-          "to": "-1500"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-1900",
-          "to": "-1680"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-1761",
-          "to": "-1718"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-2500",
-          "to": "-2300"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢",
-      "coreId": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢"
     }
   ]
 }
