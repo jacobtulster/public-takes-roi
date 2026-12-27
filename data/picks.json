@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:17:21.373Z",
+  "updatedAt": "2026-12-27T19:22:28.367Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69951,9 +69951,9 @@
       "market": "spread",
       "line": -11.5,
       "price": -104,
-      "tixFav": 27,
+      "tixFav": 28,
       "monFav": 45,
-      "reason": "Tix 27% + $ 45% on fav (<50)",
+      "reason": "Tix 28% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T16:40:26.088Z"
     },
     {
@@ -69975,9 +69975,9 @@
       "market": "ml",
       "line": -495,
       "price": -495,
-      "tixFav": 27,
+      "tixFav": 28,
       "monFav": 45,
-      "reason": "Tix 27% + $ 45% on fav (<50)",
+      "reason": "Tix 28% + $ 45% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T16:40:26.090Z"
     },
     {
@@ -70047,9 +70047,9 @@
       "market": "spread",
       "line": -10,
       "price": -105,
-      "tixFav": 28,
+      "tixFav": 27,
       "monFav": 4,
-      "reason": "Tix 28% + $ 4% on fav (<50)",
+      "reason": "Tix 27% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T14:49:02.122Z"
     },
     {
@@ -70071,9 +70071,9 @@
       "market": "ml",
       "line": -397,
       "price": -397,
-      "tixFav": 28,
+      "tixFav": 27,
       "monFav": 4,
-      "reason": "Tix 28% + $ 4% on fav (<50)",
+      "reason": "Tix 27% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T14:49:02.124Z"
     },
     {
@@ -70191,9 +70191,9 @@
       "market": "ml",
       "line": 153,
       "price": 153,
-      "tixFav": 91,
+      "tixFav": 90,
       "monFav": 88,
-      "reason": "Tix 91% + $ 88% on fav",
+      "reason": "Tix 90% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-27T15:38:28.107Z"
     },
     {
@@ -70215,9 +70215,9 @@
       "market": "ml",
       "line": 164,
       "price": 164,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 75,
-      "reason": "Tix 86% + $ 75% on fav",
+      "reason": "Tix 85% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-27T15:02:58.183Z"
     },
     {
@@ -70462,6 +70462,63 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_248_1798399142854_74128_message_popup",
+      "capturedAt": "2026-12-27T19:19:02.925Z",
+      "alertTime": "7:19:00 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "248",
+      "market": "Game Spread",
+      "matchup": "Duke @ Arizona",
+      "away": "Duke",
+      "home": "Arizona",
+      "startText": "Dec 28, 2026, 2:00 PM PT",
+      "selection": "Arizona -7.5",
+      "avgMove": "3.05%",
+      "booksHeading": "7 sportsbooks moved",
+      "books": [
+        {
+          "name": "UCA",
+          "from": "-7.5 -110",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "EZStreet",
+          "from": "-7.5 -110",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "DS",
+          "from": "-7.5 -110",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "-7.5 -110",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "Tico",
+          "from": "-7.5 -110",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "theScore",
+          "from": "-7.5 -110",
+          "to": "-8.5 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-7.5 -115",
+          "to": "-9.5 -109"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|248|game spread|arizona -7.5|duke @ arizona|3.05%",
+      "coreId": "ncaaf|248|game spread|arizona -7.5|duke @ arizona|3.05%"
+    },
     {
       "toastId": "sharp_play_live_660_529_1798397536031_69514_message_popup",
       "capturedAt": "2026-12-27T18:52:16.067Z",
@@ -73589,43 +73646,6 @@
       "source": "toast",
       "id": "ncaam|852|game spread|vanderbilt -32|milwaukee @ vanderbilt|2.53%",
       "coreId": "ncaam|852|game spread|vanderbilt -32|milwaukee @ vanderbilt|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_842_1797862378935_66653_message_popup",
-      "capturedAt": "2026-12-21T14:12:58.968Z",
-      "alertTime": "9:12:58 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "842",
-      "market": "Game Moneyline",
-      "matchup": "SIU Edwardsville @ UMKC",
-      "away": "SIU Edwardsville",
-      "home": "UMKC",
-      "startText": "Dec 21, 2026, 12:00 PM PT",
-      "selection": "UMKC -184",
-      "avgMove": "2.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-164",
-          "to": "-184"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-167",
-          "to": "-188"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-151",
-          "to": "-169"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%",
-      "coreId": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%"
     }
   ]
 }
