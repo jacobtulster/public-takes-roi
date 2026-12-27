@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:43:51.823Z",
+  "updatedAt": "2026-12-27T02:50:23.100Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69500,7 +69500,16 @@
       "tixFav": 92,
       "monFav": 92,
       "reason": "Tix 92% + $ 92% on fav",
-      "leanUpdatedAt": "2026-12-26T20:37:24.913Z"
+      "leanUpdatedAt": "2026-12-26T20:37:24.913Z",
+      "result": "W",
+      "profit": 0.7299,
+      "awayScore": 3,
+      "homeScore": 2,
+      "gradedAt": "2026-12-27T02:49:21.692Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893001",
+      "espnAway": "Winnipeg Jets",
+      "espnHome": "Minnesota Wild"
     },
     {
       "pickKey": "m|21|vancouver_at_calgary|DOG|away|ml",
@@ -69686,7 +69695,7 @@
       "takeRole": "DOG",
       "takeTeam": "San Jose",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 146,
