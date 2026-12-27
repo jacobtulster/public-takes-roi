@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:49:47.002Z",
+  "updatedAt": "2026-12-27T17:53:44.898Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69904,8 +69904,8 @@
       "line": 9.5,
       "price": -102,
       "tixFav": 92,
-      "monFav": 83,
-      "reason": "Tix 92% + $ 83% on fav",
+      "monFav": 82,
+      "reason": "Tix 92% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-27T14:48:48.202Z"
     },
     {
@@ -69928,8 +69928,8 @@
       "line": 319,
       "price": 319,
       "tixFav": 92,
-      "monFav": 83,
-      "reason": "Tix 92% + $ 83% on fav",
+      "monFav": 82,
+      "reason": "Tix 92% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-27T14:48:48.208Z"
     },
     {
@@ -70047,9 +70047,9 @@
       "market": "spread",
       "line": -10,
       "price": -105,
-      "tixFav": 27,
+      "tixFav": 26,
       "monFav": 3,
-      "reason": "Tix 27% + $ 3% on fav (<50)",
+      "reason": "Tix 26% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T14:49:02.122Z"
     },
     {
@@ -70071,9 +70071,9 @@
       "market": "ml",
       "line": -397,
       "price": -397,
-      "tixFav": 27,
+      "tixFav": 26,
       "monFav": 3,
-      "reason": "Tix 27% + $ 3% on fav (<50)",
+      "reason": "Tix 26% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-27T14:49:02.124Z"
     },
     {
@@ -70143,9 +70143,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 78,
-      "monFav": 86,
-      "reason": "Tix 78% + $ 86% on fav",
+      "tixFav": 77,
+      "monFav": 76,
+      "reason": "Tix 77% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-27T14:49:30.096Z"
     },
     {
@@ -70167,9 +70167,9 @@
       "market": "ml",
       "line": 122,
       "price": 122,
-      "tixFav": 72,
+      "tixFav": 70,
       "monFav": 78,
-      "reason": "Tix 72% + $ 78% on fav",
+      "reason": "Tix 70% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-27T14:49:30.099Z"
     },
     {
@@ -70191,9 +70191,9 @@
       "market": "ml",
       "line": 153,
       "price": 153,
-      "tixFav": 91,
-      "monFav": 86,
-      "reason": "Tix 91% + $ 86% on fav",
+      "tixFav": 90,
+      "monFav": 85,
+      "reason": "Tix 90% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-27T15:38:28.107Z"
     },
     {
@@ -70263,9 +70263,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 81,
-      "reason": "Tix 90% + $ 81% on fav",
+      "reason": "Tix 89% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-27T15:02:58.188Z"
     },
     {
@@ -70462,6 +70462,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_527_1798394020659_41965_message_popup",
+      "capturedAt": "2026-12-27T17:53:40.712Z",
+      "alertTime": "5:53:40 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "527",
+      "market": "Game Spread",
+      "matchup": "Brooklyn @ New York",
+      "away": "Brooklyn",
+      "home": "New York",
+      "startText": "Dec 27, 2026, 3:10 PM PT",
+      "selection": "Brooklyn +11.5",
+      "avgMove": "2.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+11.5 -112",
+          "to": "+10.5 -106"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+11 -107",
+          "to": "+10.5 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+11.5 -110",
+          "to": "+10.5 -106"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%",
+      "coreId": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%"
+    },
     {
       "toastId": "sharp_play_live_660_245_1798385438244_74577_message_popup",
       "capturedAt": "2026-12-27T15:30:38.305Z",
@@ -73584,163 +73621,6 @@
       "source": "toast",
       "id": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%",
       "coreId": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%"
-    },
-    {
-      "toastId": "sharp_play_live_660_860_1797862061255_25698_message_popup",
-      "capturedAt": "2026-12-21T14:07:41.294Z",
-      "alertTime": "9:07:38 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "860",
-      "market": "Game Spread",
-      "matchup": "VMI @ Virginia Tech",
-      "away": "VMI",
-      "home": "Virginia Tech",
-      "startText": "Dec 21, 2026, 3:00 PM PT",
-      "selection": "Virginia Tech -26.5",
-      "avgMove": "3.44%",
-      "booksHeading": "27 sportsbooks moved",
-      "books": [
-        {
-          "name": "Skybook",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "BetPhoenix",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "Circa",
-          "from": "-26.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-26.5 -116",
-          "to": "-27.5 -108"
-        },
-        {
-          "name": "Jazz",
-          "from": "-26.5 -115",
-          "to": "-27.5 -105"
-        },
-        {
-          "name": "Buckeye",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-26.5 -123",
-          "to": "-27.5 -111"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-27 -110",
-          "to": "-28.5 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-27 -110",
-          "to": "-28.5 -110"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-27 -110",
-          "to": "-28.5 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "LP PH",
-          "from": "-26.5 -115",
-          "to": "-27.5 -105"
-        },
-        {
-          "name": "BetSTS",
-          "from": "-27 -110",
-          "to": "-28.5 -110"
-        },
-        {
-          "name": "PerHead",
-          "from": "-26.5 -110",
-          "to": "-27 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-27 -106",
-          "to": "-28.5 -106"
-        },
-        {
-          "name": "BetWar",
-          "from": "-26.5 -108",
-          "to": "-26.5 -118"
-        },
-        {
-          "name": "NoLimit",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-26.5 -108",
-          "to": "-26.5 -118"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "BPho",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "DS",
-          "from": "-26.5 -110",
-          "to": "-27 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "-26.5 -110",
-          "to": "-27 -110"
-        },
-        {
-          "name": "Tico",
-          "from": "-27 -110",
-          "to": "-28.5 -110"
-        },
-        {
-          "name": "PlayCR",
-          "from": "-26.5 -110",
-          "to": "-27 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%",
-      "coreId": "ncaam|860|game spread|virginia tech -26.5|vmi @ virginia tech|3.44%"
     }
   ]
 }
