@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:49:20.496Z",
+  "updatedAt": "2026-12-27T18:52:52.518Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -70463,6 +70463,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_529_1798397536031_69514_message_popup",
+      "capturedAt": "2026-12-27T18:52:16.067Z",
+      "alertTime": "6:52:15 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "529",
+      "market": "Game Total",
+      "matchup": "Atlanta @ San Antonio",
+      "away": "Atlanta",
+      "home": "San Antonio",
+      "startText": "Dec 27, 2026, 4:10 PM PT",
+      "selection": "Under 221.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "222o +100",
+          "to": "220.5o -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "222o +104",
+          "to": "221o -105"
+        },
+        {
+          "name": "Fanduel",
+          "from": "221.5o -110",
+          "to": "220.5o -115"
+        },
+        {
+          "name": "Circa",
+          "from": "221.5o -110",
+          "to": "220o -110"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|529|game total|under 221.5|atlanta @ san antonio|1.5 pts",
+      "coreId": "nba|529|game total|under 221.5|atlanta @ san antonio|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_527_1798394020659_41965_message_popup",
       "capturedAt": "2026-12-27T17:53:40.712Z",
       "alertTime": "5:53:40 PM",
@@ -73584,43 +73626,6 @@
       "source": "toast",
       "id": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%",
       "coreId": "ncaam|842|game moneyline|umkc -184|siu edwardsville @ umkc|2.59%"
-    },
-    {
-      "toastId": "sharp_play_live_660_842_1797862378400_72546_message_popup",
-      "capturedAt": "2026-12-21T14:12:58.438Z",
-      "alertTime": "9:12:58 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "842",
-      "market": "Game Spread",
-      "matchup": "SIU Edwardsville @ UMKC",
-      "away": "SIU Edwardsville",
-      "home": "UMKC",
-      "startText": "Dec 21, 2026, 12:00 PM PT",
-      "selection": "UMKC -3.5",
-      "avgMove": "2.14%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3 -116",
-          "to": "-3 -127"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-3 -118",
-          "to": "-3 -129"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-3.5 +104",
-          "to": "-3.5 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%",
-      "coreId": "ncaam|842|game spread|umkc -3.5|siu edwardsville @ umkc|2.14%"
     }
   ]
 }
