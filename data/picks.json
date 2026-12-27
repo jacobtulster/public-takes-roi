@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:07:21.688Z",
+  "updatedAt": "2026-12-27T00:11:38.545Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69467,9 +69467,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 85,
+      "tixFav": 84,
       "monFav": 80,
-      "reason": "Tix 85% + $ 80% on fav",
+      "reason": "Tix 84% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-26T21:13:48.969Z"
     },
     {
@@ -69563,8 +69563,8 @@
       "line": 2.5,
       "price": -101,
       "tixFav": 76,
-      "monFav": 81,
-      "reason": "Tix 76% + $ 81% on fav",
+      "monFav": 83,
+      "reason": "Tix 76% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-26T22:35:04.895Z"
     },
     {
@@ -69587,9 +69587,32 @@
       "line": 128,
       "price": 128,
       "tixFav": 76,
-      "monFav": 81,
-      "reason": "Tix 76% + $ 81% on fav",
+      "monFav": 83,
+      "reason": "Tix 76% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-26T22:35:04.897Z"
+    },
+    {
+      "pickKey": "m|19|vegas_at_san_jose|DOG|home|ml",
+      "matchupId": "19|vegas_at_san_jose|DOG|home|ml",
+      "loggedAt": "2026-12-27T00:10:36.894Z",
+      "sport": "NHL",
+      "league": "NHL - Saturday, December 26th",
+      "away": "Vegas",
+      "home": "San Jose",
+      "kick": "3:07",
+      "startAt": "2026-12-27T03:07:00.000Z",
+      "gameNumber": 19,
+      "takeRole": "DOG",
+      "takeTeam": "San Jose",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 146,
+      "price": 146,
+      "tixFav": 78,
+      "monFav": 75,
+      "reason": "Tix 78% + $ 75% on fav"
     }
   ],
   "sharpPlays": [
