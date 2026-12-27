@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:26:05.689Z",
+  "updatedAt": "2026-12-27T14:27:59.634Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69885,6 +69885,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_535_1798381676416_21196_message_popup",
+      "capturedAt": "2026-12-27T14:27:56.526Z",
+      "alertTime": "2:27:56 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "535",
+      "market": "Game Total",
+      "matchup": "Minnesota @ Golden State",
+      "away": "Minnesota",
+      "home": "Golden State",
+      "startText": "Dec 27, 2026, 5:40 PM PT",
+      "selection": "Over 226",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "226.5o -109",
+          "to": "228o -106"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "225.5o -115",
+          "to": "226.5o -110"
+        },
+        {
+          "name": "Circa",
+          "from": "226o -110",
+          "to": "227o -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "226o -123",
+          "to": "228o -110"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts",
+      "coreId": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_596_1798249707671_3324_message_popup",
       "capturedAt": "2026-12-26T01:48:27.715Z",
       "alertTime": "1:48:27 AM",
@@ -73121,48 +73163,6 @@
       "source": "toast",
       "id": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢",
       "coreId": "ncaam|871|game moneyline|jacksonville state +1100|jacksonville state @ wichita state|166¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_871_1797860346045_14967_message_popup",
-      "capturedAt": "2026-12-21T13:39:06.092Z",
-      "alertTime": "8:39:05 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "871",
-      "market": "Game Spread",
-      "matchup": "Jacksonville State @ Wichita State",
-      "away": "Jacksonville State",
-      "home": "Wichita State",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Jacksonville State +16.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-16.5",
-          "to": "-15.5"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-16.5",
-          "to": "-15.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-16.5",
-          "to": "-15.5"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-16.5",
-          "to": "-15.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt",
-      "coreId": "ncaam|871|game spread|jacksonville state +16.5|jacksonville state @ wichita state|1 pt"
     }
   ]
 }
