@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:36:30.344Z",
+  "updatedAt": "2026-12-28T18:42:40.757Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69116,8 +69116,8 @@
       "line": 5.5,
       "price": 101,
       "tixFav": 77,
-      "monFav": 79,
-      "reason": "Tix 77% + $ 79% on fav",
+      "monFav": 78,
+      "reason": "Tix 77% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.038Z"
     },
     {
@@ -69140,8 +69140,8 @@
       "line": 229,
       "price": 229,
       "tixFav": 77,
-      "monFav": 79,
-      "reason": "Tix 77% + $ 79% on fav",
+      "monFav": 78,
+      "reason": "Tix 77% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.040Z"
     },
     {
@@ -71007,9 +71007,9 @@
       "market": "ml",
       "line": 146,
       "price": 146,
-      "tixFav": 86,
-      "monFav": 85,
-      "reason": "Tix 86% + $ 85% on fav",
+      "tixFav": 87,
+      "monFav": 86,
+      "reason": "Tix 87% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-28T15:22:00.614Z"
     },
     {
@@ -71248,6 +71248,29 @@
       "tixFav": 47,
       "monFav": 13,
       "reason": "Tix 47% + $ 13% on fav (<50)"
+    },
+    {
+      "pickKey": "m|41|tampa_bay_at_carolina|DOG|away|spread",
+      "matchupId": "41|tampa_bay_at_carolina|DOG|away|spread",
+      "loggedAt": "2026-12-28T18:41:38.615Z",
+      "sport": "NHL",
+      "league": "NHL - Monday, December 28th",
+      "away": "Tampa Bay",
+      "home": "Carolina",
+      "kick": "0:07",
+      "startAt": "2026-12-29T00:07:00.000Z",
+      "gameNumber": 41,
+      "takeRole": "DOG",
+      "takeTeam": "Tampa Bay",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 1.5,
+      "price": -128,
+      "tixFav": 87,
+      "monFav": 99,
+      "reason": "Tix 87% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
