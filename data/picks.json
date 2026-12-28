@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:44:15.504Z",
+  "updatedAt": "2026-12-28T18:48:14.845Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71007,9 +71007,9 @@
       "market": "ml",
       "line": 146,
       "price": 146,
-      "tixFav": 87,
+      "tixFav": 86,
       "monFav": 86,
-      "reason": "Tix 87% + $ 86% on fav",
+      "reason": "Tix 86% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-28T15:22:00.614Z"
     },
     {
@@ -71055,9 +71055,9 @@
       "market": "ml",
       "line": 119,
       "price": 119,
-      "tixFav": 86,
+      "tixFav": 85,
       "monFav": 95,
-      "reason": "Tix 86% + $ 95% on fav",
+      "reason": "Tix 85% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-28T15:30:16.890Z"
     },
     {
@@ -71103,9 +71103,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -122,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 97,
-      "reason": "Tix 90% + $ 97% on fav",
+      "reason": "Tix 91% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-28T15:39:32.663Z"
     },
     {
@@ -71271,9 +71271,92 @@
       "tixFav": 87,
       "monFav": 99,
       "reason": "Tix 87% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|541|new_orleans_at_toronto|DOG|away|spread",
+      "matchupId": "541|new_orleans_at_toronto|DOG|away|spread",
+      "loggedAt": "2026-12-28T18:47:48.615Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 28th",
+      "away": "New Orleans",
+      "home": "Toronto",
+      "kick": "0:40",
+      "startAt": "2026-12-29T00:40:00.000Z",
+      "gameNumber": 541,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 4,
+      "price": -105,
+      "tixFav": 78,
+      "monFav": 73,
+      "reason": "Tix 78% + $ 73% on fav"
+    },
+    {
+      "pickKey": "m|541|new_orleans_at_toronto|DOG|away|ml",
+      "matchupId": "541|new_orleans_at_toronto|DOG|away|ml",
+      "loggedAt": "2026-12-28T18:47:48.618Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 28th",
+      "away": "New Orleans",
+      "home": "Toronto",
+      "kick": "0:40",
+      "startAt": "2026-12-29T00:40:00.000Z",
+      "gameNumber": 541,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 145,
+      "price": 145,
+      "tixFav": 78,
+      "monFav": 73,
+      "reason": "Tix 78% + $ 73% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_246_1798483690740_39531_message_popup",
+      "capturedAt": "2026-12-28T18:48:10.771Z",
+      "alertTime": "6:48:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "246",
+      "market": "Game Spread",
+      "matchup": "Army @ Virginia Tech",
+      "away": "Army",
+      "home": "Virginia Tech",
+      "startText": "Dec 28, 2026, 11:00 AM PT",
+      "selection": "Virginia Tech +5.5",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5.5 -102",
+          "to": "+5.5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5.5 -106",
+          "to": "+5.5 -116"
+        },
+        {
+          "name": "Bovada",
+          "from": "+5.5 -105",
+          "to": "+5 -110"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|246|game spread|virginia tech +5.5|army @ virginia tech|2.22%",
+      "coreId": "ncaaf|246|game spread|virginia tech +5.5|army @ virginia tech|2.22%"
+    },
     {
       "toastId": "sharp_play_live_660_44_1798474240696_42792_message_popup",
       "capturedAt": "2026-12-28T16:10:40.734Z",
@@ -74421,43 +74504,6 @@
       "source": "toast",
       "id": "ncaam|858|game spread|purdue -22|california baptist @ purdue|2.36%",
       "coreId": "ncaam|858|game spread|purdue -22|california baptist @ purdue|2.36%"
-    },
-    {
-      "toastId": "sharp_play_live_660_846_1797863277351_65999_message_popup",
-      "capturedAt": "2026-12-21T14:27:57.390Z",
-      "alertTime": "9:27:57 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "846",
-      "market": "Game Spread",
-      "matchup": "Eastern Kentucky @ Air Force",
-      "away": "Eastern Kentucky",
-      "home": "Air Force",
-      "startText": "Dec 21, 2026, 12:00 PM PT",
-      "selection": "Air Force -6",
-      "avgMove": "2.86%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-6 -101",
-          "to": "-6 -114"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-6 -103",
-          "to": "-6 -116"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-6 +107",
-          "to": "-6 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%",
-      "coreId": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%"
     }
   ]
 }
