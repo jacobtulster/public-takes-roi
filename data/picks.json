@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:05:17.456Z",
+  "updatedAt": "2026-12-28T16:10:43.706Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71107,6 +71107,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_44_1798474240696_42792_message_popup",
+      "capturedAt": "2026-12-28T16:10:40.734Z",
+      "alertTime": "4:10:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "44",
+      "market": "Game Moneyline",
+      "matchup": "Edmonton @ Washington",
+      "away": "Edmonton",
+      "home": "Washington",
+      "startText": "Dec 28, 2026, 4:07 PM PT",
+      "selection": "Washington -168",
+      "avgMove": "2.05%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-153",
+          "to": "-168"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-160",
+          "to": "-176"
+        },
+        {
+          "name": "Bet105",
+          "from": "-154",
+          "to": "-169"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|44|game moneyline|washington -168|edmonton @ washington|2.05%",
+      "coreId": "nhl|44|game moneyline|washington -168|edmonton @ washington|2.05%"
+    },
+    {
       "toastId": "sharp_play_live_660_537_1798423204845_93642_message_popup",
       "capturedAt": "2026-12-28T02:00:04.887Z",
       "alertTime": "2:00:04 AM",
@@ -74253,43 +74290,6 @@
       "source": "toast",
       "id": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%",
       "coreId": "ncaam|846|game spread|air force -6|eastern kentucky @ air force|2.86%"
-    },
-    {
-      "toastId": "sharp_play_live_660_865_1797863224363_59334_message_popup",
-      "capturedAt": "2026-12-21T14:27:04.404Z",
-      "alertTime": "9:27:04 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "865",
-      "market": "Game Moneyline",
-      "matchup": "Bradley @ Northern Iowa",
-      "away": "Bradley",
-      "home": "Northern Iowa",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Bradley +188",
-      "avgMove": "2.1%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+173",
-          "to": "+158"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+170",
-          "to": "+155"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+188",
-          "to": "+171"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%",
-      "coreId": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%"
     }
   ]
 }
