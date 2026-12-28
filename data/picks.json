@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:57:12.254Z",
+  "updatedAt": "2026-12-28T02:00:09.014Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -70719,6 +70719,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_537_1798423204845_93642_message_popup",
+      "capturedAt": "2026-12-28T02:00:04.887Z",
+      "alertTime": "2:00:04 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "537",
+      "market": "Game Spread",
+      "matchup": "Philadelphia @ L.A. Clippers",
+      "away": "Philadelphia",
+      "home": "L.A. Clippers",
+      "startText": "Dec 27, 2026, 6:10 PM PT",
+      "selection": "Philadelphia -11",
+      "avgMove": "2.52%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sharp",
+          "from": "-11 -109",
+          "to": "-11 -120"
+        },
+        {
+          "name": "BetRivers",
+          "from": "-10.5 -113",
+          "to": "-11.5 -109"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11 -111",
+          "to": "-12 -105"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|537|game spread|philadelphia -11|philadelphia @ l.a. clippers|2.52%",
+      "coreId": "nba|537|game spread|philadelphia -11|philadelphia @ l.a. clippers|2.52%"
+    },
+    {
       "toastId": "sharp_play_live_660_248_1798399142854_74128_message_popup",
       "capturedAt": "2026-12-27T19:19:02.925Z",
       "alertTime": "7:19:00 PM",
@@ -73865,43 +73902,6 @@
       "source": "toast",
       "id": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%",
       "coreId": "ncaam|865|game moneyline|bradley +188|bradley @ northern iowa|2.1%"
-    },
-    {
-      "toastId": "sharp_play_live_660_852_1797862931396_93043_message_popup",
-      "capturedAt": "2026-12-21T14:22:11.437Z",
-      "alertTime": "9:22:11 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "852",
-      "market": "Game Spread",
-      "matchup": "Milwaukee @ Vanderbilt",
-      "away": "Milwaukee",
-      "home": "Vanderbilt",
-      "startText": "Dec 21, 2026, 2:00 PM PT",
-      "selection": "Vanderbilt -32",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-32 -109",
-          "to": "-32.5 -110"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-32 -111",
-          "to": "-32 -124"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-32 -101",
-          "to": "-32 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|852|game spread|vanderbilt -32|milwaukee @ vanderbilt|2.53%",
-      "coreId": "ncaam|852|game spread|vanderbilt -32|milwaukee @ vanderbilt|2.53%"
     }
   ]
 }
