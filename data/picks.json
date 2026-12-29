@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:56:58.883Z",
+  "updatedAt": "2026-12-29T15:59:51.574Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71964,9 +71964,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 76,
-      "monFav": 79,
-      "reason": "Tix 76% + $ 79% on fav",
+      "tixFav": 71,
+      "monFav": 75,
+      "reason": "Tix 71% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -71988,9 +71988,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 76,
-      "monFav": 79,
-      "reason": "Tix 76% + $ 79% on fav",
+      "tixFav": 71,
+      "monFav": 75,
+      "reason": "Tix 71% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -72853,9 +72853,9 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 86,
-      "reason": "Tix 88% + $ 86% on fav",
+      "reason": "Tix 89% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.773Z"
     },
     {
@@ -72949,9 +72949,10 @@
       "market": "ml",
       "line": -108,
       "price": -108,
-      "tixFav": 33,
+      "tixFav": 31,
       "monFav": 7,
-      "reason": "Tix 33% + $ 7% on fav (<50)"
+      "reason": "Tix 31% + $ 7% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:58:50.720Z"
     },
     {
       "pickKey": "m|67|st_louis_at_colorado|DOG|away|spread",
@@ -72991,14 +72992,15 @@
       "takeRole": "FAV",
       "takeTeam": "Miami",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -1.5,
       "price": -108,
-      "tixFav": 43,
-      "monFav": 28,
-      "reason": "Tix 43% + $ 28% on fav (<50)"
+      "tixFav": 45,
+      "monFav": 29,
+      "reason": "Tix 45% + $ 29% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:58:20.643Z"
     },
     {
       "pickKey": "m|555|miami_at_dallas|FAV|away|ml",
@@ -73014,14 +73016,15 @@
       "takeRole": "FAV",
       "takeTeam": "Miami",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -117,
       "price": -117,
-      "tixFav": 43,
-      "monFav": 28,
-      "reason": "Tix 43% + $ 28% on fav (<50)"
+      "tixFav": 45,
+      "monFav": 29,
+      "reason": "Tix 45% + $ 29% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:58:20.645Z"
     },
     {
       "pickKey": "m|643|pacific_at_utah_state|DOG|away|spread",
@@ -73048,6 +73051,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_552_1798559912314_9185_message_popup",
+      "capturedAt": "2026-12-29T15:58:32.338Z",
+      "alertTime": "3:58:34 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "552",
+      "market": "Game Moneyline",
+      "matchup": "L.A. Clippers @ Indiana",
+      "away": "L.A. Clippers",
+      "home": "Indiana",
+      "startText": "Dec 29, 2026, 4:10 PM PT",
+      "selection": "Indiana -289",
+      "avgMove": "22¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-317",
+          "to": "-352"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-297",
+          "to": "-308"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-300",
+          "to": "-325"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-289",
+          "to": "-306"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢",
+      "coreId": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢"
+    },
     {
       "toastId": "sharp_play_live_660_552_1798559815413_80671_message_popup",
       "capturedAt": "2026-12-29T15:56:55.435Z",
@@ -76245,48 +76290,6 @@
       "source": "toast",
       "id": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%",
       "coreId": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_694_1797949050671_83695_message_popup",
-      "capturedAt": "2026-12-22T14:17:30.702Z",
-      "alertTime": "9:17:30 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "694",
-      "market": "Game Moneyline",
-      "matchup": "North Dakota State @ CSU Northridge",
-      "away": "North Dakota State",
-      "home": "CSU Northridge",
-      "startText": "Dec 22, 2026, 7:00 PM PT",
-      "selection": "CSU Northridge -250",
-      "avgMove": "44¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "-268",
-          "to": "-278"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-298",
-          "to": "-309"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-245",
-          "to": "-350"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-250",
-          "to": "-300"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢",
-      "coreId": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢"
     }
   ]
 }
