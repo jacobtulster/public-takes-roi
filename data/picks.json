@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:29:23.585Z",
+  "updatedAt": "2026-12-29T17:31:49.064Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72060,9 +72060,9 @@
       "market": "spread",
       "line": 2,
       "price": -103,
-      "tixFav": 71,
-      "monFav": 84,
-      "reason": "Tix 71% + $ 84% on fav",
+      "tixFav": 72,
+      "monFav": 73,
+      "reason": "Tix 72% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.658Z"
     },
     {
@@ -72084,9 +72084,9 @@
       "market": "ml",
       "line": 115,
       "price": 115,
-      "tixFav": 71,
-      "monFav": 84,
-      "reason": "Tix 71% + $ 84% on fav",
+      "tixFav": 72,
+      "monFav": 73,
+      "reason": "Tix 72% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.660Z"
     },
     {
@@ -72156,9 +72156,9 @@
       "market": "spread",
       "line": 4,
       "price": -102,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 96,
-      "reason": "Tix 79% + $ 96% on fav",
+      "reason": "Tix 80% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.681Z"
     },
     {
@@ -72180,9 +72180,9 @@
       "market": "ml",
       "line": 159,
       "price": 159,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 96,
-      "reason": "Tix 79% + $ 96% on fav",
+      "reason": "Tix 80% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.684Z"
     },
     {
@@ -72204,9 +72204,9 @@
       "market": "spread",
       "line": -2,
       "price": -113,
-      "tixFav": 41,
+      "tixFav": 42,
       "monFav": 21,
-      "reason": "Tix 41% + $ 21% on fav (<50)",
+      "reason": "Tix 42% + $ 21% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T16:01:44.664Z"
     },
     {
@@ -72228,9 +72228,9 @@
       "market": "ml",
       "line": -139,
       "price": -139,
-      "tixFav": 41,
+      "tixFav": 42,
       "monFav": 21,
-      "reason": "Tix 41% + $ 21% on fav (<50)",
+      "reason": "Tix 42% + $ 21% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T16:01:44.667Z"
     },
     {
@@ -72348,9 +72348,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -107,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 98,
-      "reason": "Tix 89% + $ 98% on fav",
+      "reason": "Tix 90% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:44.654Z"
     },
     {
@@ -72372,9 +72372,9 @@
       "market": "ml",
       "line": 227,
       "price": 227,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 98,
-      "reason": "Tix 89% + $ 98% on fav",
+      "reason": "Tix 90% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:44.657Z"
     },
     {
@@ -73377,6 +73377,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_416_1798565504957_2541_message_popup",
+      "capturedAt": "2026-12-29T17:31:44.985Z",
+      "alertTime": "5:31:47 PM",
+      "profile": "DEFAULT",
+      "sport": "NFL",
+      "gameNum": "416",
+      "market": "Game Spread",
+      "matchup": "N.Y. Giants @ Dallas",
+      "away": "N.Y. Giants",
+      "home": "Dallas",
+      "startText": "Jan 3, 2027, 10:00 AM PT",
+      "selection": "Dallas -3",
+      "avgMove": "2.02%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 -110",
+          "to": "-3 -119"
+        },
+        {
+          "name": "Bet105",
+          "from": "-3 -110",
+          "to": "-3 -119"
+        },
+        {
+          "name": "Bovada",
+          "from": "-3 -115",
+          "to": "-3.5 -103"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|416|game spread|dallas -3|n.y. giants @ dallas|2.02%",
+      "coreId": "nfl|416|game spread|dallas -3|n.y. giants @ dallas|2.02%"
+    },
     {
       "toastId": "sharp_play_live_660_306550_1798564687580_20687_message_popup",
       "capturedAt": "2026-12-29T17:18:07.606Z",
@@ -76534,43 +76571,6 @@
       "source": "toast",
       "id": "ncaam|676|game moneyline|smu -164|oklahoma @ smu|2.08%",
       "coreId": "ncaam|676|game moneyline|smu -164|oklahoma @ smu|2.08%"
-    },
-    {
-      "toastId": "sharp_play_live_660_676_1797981966630_1804_message_popup",
-      "capturedAt": "2026-12-22T23:26:06.676Z",
-      "alertTime": "11:26:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "676",
-      "market": "Game Spread",
-      "matchup": "Oklahoma @ SMU",
-      "away": "Oklahoma",
-      "home": "SMU",
-      "startText": "Dec 22, 2026, 5:30 PM PT",
-      "selection": "SMU -3",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3 -106",
-          "to": "-3 -117"
-        },
-        {
-          "name": "WPH",
-          "from": "-3 -110",
-          "to": "-3.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-3 -108",
-          "to": "-3 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|676|game spread|smu -3|oklahoma @ smu|2.24%",
-      "coreId": "ncaam|676|game spread|smu -3|oklahoma @ smu|2.24%"
     }
   ]
 }
