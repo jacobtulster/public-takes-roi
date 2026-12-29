@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:31:23.755Z",
+  "updatedAt": "2026-12-29T15:32:36.053Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73006,6 +73006,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_555_1798558352027_10747_message_popup",
+      "capturedAt": "2026-12-29T15:32:32.070Z",
+      "alertTime": "3:32:32 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "555",
+      "market": "Game Total",
+      "matchup": "Miami @ Dallas",
+      "away": "Miami",
+      "home": "Dallas",
+      "startText": "Dec 29, 2026, 5:10 PM PT",
+      "selection": "Under 232.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "232.5o +104",
+          "to": "231o -108"
+        },
+        {
+          "name": "Sports411",
+          "from": "233o -101",
+          "to": "232o -110"
+        },
+        {
+          "name": "BetMGM",
+          "from": "232.5o -110",
+          "to": "231.5o -118"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "232.5o -111",
+          "to": "231.5o -111"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|555|game total|under 232.5|miami @ dallas|1 pt",
+      "coreId": "nba|555|game total|under 232.5|miami @ dallas|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_558_1798513812410_52384_message_popup",
       "capturedAt": "2026-12-29T03:10:12.475Z",
       "alertTime": "3:10:13 AM",
@@ -76197,43 +76239,6 @@
       "source": "toast",
       "id": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%",
       "coreId": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_877_1797900311172_83343_message_popup",
-      "capturedAt": "2026-12-22T00:45:11.220Z",
-      "alertTime": "7:45:11 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "877",
-      "market": "Game Spread",
-      "matchup": "New Mexico @ Oregon State",
-      "away": "New Mexico",
-      "home": "Oregon State",
-      "startText": "Dec 21, 2026, 5:00 PM PT",
-      "selection": "New Mexico -2.5",
-      "avgMove": "3.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -103",
-          "to": "-2.5 -113"
-        },
-        {
-          "name": "HardRock",
-          "from": "-1.5 -120",
-          "to": "-2.5 -120"
-        },
-        {
-          "name": "BallyBet",
-          "from": "-1.5 -120",
-          "to": "-2.5 -121"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|877|game spread|new mexico -2.5|new mexico @ oregon state|3.55%",
-      "coreId": "ncaam|877|game spread|new mexico -2.5|new mexico @ oregon state|3.55%"
     }
   ]
 }
