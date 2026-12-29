@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:20:37.781Z",
+  "updatedAt": "2026-12-29T16:21:42.101Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73086,6 +73086,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306501_1798561297413_33805_message_popup",
+      "capturedAt": "2026-12-29T16:21:37.437Z",
+      "alertTime": "4:21:39 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306501",
+      "market": "Game Spread",
+      "matchup": "Harvard @ Bryant",
+      "away": "Harvard",
+      "home": "Bryant",
+      "startText": "Dec 29, 2026, 11:00 AM PT",
+      "selection": "Harvard -1",
+      "avgMove": "2.14%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -105",
+          "to": "-1 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 -107",
+          "to": "-1 -117"
+        },
+        {
+          "name": "Bet105",
+          "from": "-1 -105",
+          "to": "-1 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%",
+      "coreId": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%"
+    },
+    {
       "toastId": "sharp_play_live_660_634_1798561234774_5996_message_popup",
       "capturedAt": "2026-12-29T16:20:34.817Z",
       "alertTime": "4:20:36 PM",
@@ -76282,43 +76319,6 @@
       "source": "toast",
       "id": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%",
       "coreId": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_662_1797952494785_68637_message_popup",
-      "capturedAt": "2026-12-22T15:14:54.819Z",
-      "alertTime": "3:14:54 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "662",
-      "market": "Game Spread",
-      "matchup": "UC San Diego @ San Jose State",
-      "away": "UC San Diego",
-      "home": "San Jose State",
-      "startText": "Dec 22, 2026, 4:30 PM PT",
-      "selection": "San Jose State -7",
-      "avgMove": "2.41%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -116",
-          "to": "-8 -107"
-        },
-        {
-          "name": "BetWar",
-          "from": "-7 -117",
-          "to": "-8 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7 -118",
-          "to": "-7.5 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|662|game spread|san jose state -7|uc san diego @ san jose state|2.41%",
-      "coreId": "ncaam|662|game spread|san jose state -7|uc san diego @ san jose state|2.41%"
     }
   ]
 }
