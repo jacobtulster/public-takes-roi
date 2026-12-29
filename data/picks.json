@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:52:28.692Z",
+  "updatedAt": "2026-12-29T23:53:04.208Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73455,8 +73455,8 @@
       "line": 9.5,
       "price": -109,
       "tixFav": 89,
-      "monFav": 82,
-      "reason": "Tix 89% + $ 82% on fav",
+      "monFav": 81,
+      "reason": "Tix 89% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-29T18:07:32.638Z"
     },
     {
@@ -73479,8 +73479,8 @@
       "line": 286,
       "price": 286,
       "tixFav": 89,
-      "monFav": 82,
-      "reason": "Tix 89% + $ 82% on fav",
+      "monFav": 81,
+      "reason": "Tix 89% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-29T18:07:32.641Z"
     },
     {
@@ -73914,6 +73914,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_628_1798588380978_26930_message_popup",
+      "capturedAt": "2026-12-29T23:53:01.003Z",
+      "alertTime": "11:53:00 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "628",
+      "market": "Game Spread",
+      "matchup": "Nebraska Omaha @ Kansas State",
+      "away": "Nebraska Omaha",
+      "home": "Kansas State",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Kansas State -18.5",
+      "avgMove": "2.3%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "AcesHigh",
+          "from": "-18.5 -118",
+          "to": "-19.5 -109"
+        },
+        {
+          "name": "Bone",
+          "from": "-18.5 -110",
+          "to": "-18.5 -120"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-18.5 -112",
+          "to": "-19 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%",
+      "coreId": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%"
+    },
+    {
+      "toastId": "sharp_play_live_660_618_1798588350637_78013_message_popup",
+      "capturedAt": "2026-12-29T23:52:30.661Z",
+      "alertTime": "11:52:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "618",
+      "market": "Game Moneyline",
+      "matchup": "Siena @ Fairfield",
+      "away": "Siena",
+      "home": "Fairfield",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "Fairfield +143",
+      "avgMove": "2.03%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+156",
+          "to": "+143"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+153",
+          "to": "+140"
+        },
+        {
+          "name": "Bet105",
+          "from": "+156",
+          "to": "+143"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|618|game moneyline|fairfield +143|siena @ fairfield|2.03%",
+      "coreId": "ncaam|618|game moneyline|fairfield +143|siena @ fairfield|2.03%"
+    },
     {
       "toastId": "sharp_play_live_660_617_1798588345351_7359_message_popup",
       "capturedAt": "2026-12-29T23:52:25.376Z",
@@ -77019,90 +77093,6 @@
       "source": "toast",
       "id": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.77%",
       "coreId": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.77%"
-    },
-    {
-      "toastId": "sharp_play_live_660_709_1798045749621_69364_message_popup",
-      "capturedAt": "2026-12-23T17:09:09.655Z",
-      "alertTime": "5:09:09 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "709",
-      "market": "Game Moneyline",
-      "matchup": "Marquette @ Butler",
-      "away": "Marquette",
-      "home": "Butler",
-      "startText": "Dec 23, 2026, 3:00 PM PT",
-      "selection": "Marquette -320",
-      "avgMove": "32¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-372",
-          "to": "-390"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-335",
-          "to": "-368"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-325",
-          "to": "-350"
-        },
-        {
-          "name": "Circa",
-          "from": "-320",
-          "to": "-370"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|709|game moneyline|marquette -320|marquette @ butler|32¢",
-      "coreId": "ncaam|709|game moneyline|marquette -320|marquette @ butler|32¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_230_1798045661968_72406_message_popup",
-      "capturedAt": "2026-12-23T17:07:42.045Z",
-      "alertTime": "5:07:42 PM",
-      "profile": "LINES",
-      "sport": "NCAAF",
-      "gameNum": "230",
-      "market": "Game Spread",
-      "matchup": "Liberty @ New Mexico",
-      "away": "Liberty",
-      "home": "New Mexico",
-      "startText": "Dec 23, 2026, 6:00 PM PT",
-      "selection": "New Mexico +4",
-      "avgMove": "0.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-3.5",
-          "to": "-3"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-3.5",
-          "to": "-3"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-4",
-          "to": "-3.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "-4",
-          "to": "-3.5"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|230|game spread|new mexico +4|liberty @ new mexico|0.5 pts",
-      "coreId": "ncaaf|230|game spread|new mexico +4|liberty @ new mexico|0.5 pts"
     }
   ]
 }
