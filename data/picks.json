@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:23:28.281Z",
+  "updatedAt": "2026-12-29T01:24:22.580Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71532,6 +71532,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_634_1798507459258_11044_message_popup",
+      "capturedAt": "2026-12-29T01:24:19.286Z",
+      "alertTime": "1:24:19 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "634",
+      "market": "Game Spread",
+      "matchup": "UTSA @ Minnesota",
+      "away": "UTSA",
+      "home": "Minnesota",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Minnesota -21.5",
+      "avgMove": "2.07%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-21.5 -108",
+          "to": "-21.5 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-21.5 -109",
+          "to": "-21.5 -119"
+        },
+        {
+          "name": "Bet105",
+          "from": "-21.5 -108",
+          "to": "-21.5 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%",
+      "coreId": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%"
+    },
+    {
       "toastId": "sharp_play_live_660_633_1798506916547_41714_message_popup",
       "capturedAt": "2026-12-29T01:15:16.575Z",
       "alertTime": "1:15:17 AM",
@@ -74673,43 +74710,6 @@
       "source": "toast",
       "id": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%",
       "coreId": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%"
-    },
-    {
-      "toastId": "sharp_play_live_660_857_1797876636005_71028_message_popup",
-      "capturedAt": "2026-12-21T18:10:36.059Z",
-      "alertTime": "1:10:35 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "857",
-      "market": "Game Spread",
-      "matchup": "California Baptist @ Purdue",
-      "away": "California Baptist",
-      "home": "Purdue",
-      "startText": "Dec 21, 2026, 3:00 PM PT",
-      "selection": "California Baptist +22.5",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -105",
-          "to": "+22.5 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "+22.5 -105",
-          "to": "+22.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22.5 -107",
-          "to": "+22.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%",
-      "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%"
     }
   ]
 }
