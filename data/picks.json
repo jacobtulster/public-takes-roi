@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:53:18.445Z",
+  "updatedAt": "2026-12-29T16:59:37.535Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71964,9 +71964,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 73,
+      "tixFav": 70,
       "monFav": 92,
-      "reason": "Tix 73% + $ 92% on fav",
+      "reason": "Tix 70% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -71988,9 +71988,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 73,
+      "tixFav": 70,
       "monFav": 92,
-      "reason": "Tix 73% + $ 92% on fav",
+      "reason": "Tix 70% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -72916,9 +72916,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 33,
+      "tixFav": 26,
       "monFav": 4,
-      "reason": "Tix 33% + $ 4% on fav (<50)",
+      "reason": "Tix 26% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -72940,9 +72940,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 93,
-      "reason": "Tix 89% + $ 93% on fav",
+      "reason": "Tix 90% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:20.735Z"
     },
     {
@@ -73253,9 +73253,69 @@
       "monFav": 98,
       "reason": "Tix 97% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:51:34.686Z"
+    },
+    {
+      "pickKey": "m|51|detroit_at_ny_rangers|DOG|away|ml",
+      "matchupId": "51|detroit_at_ny_rangers|DOG|away|ml",
+      "loggedAt": "2026-12-29T16:58:22.727Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 29th",
+      "away": "Detroit",
+      "home": "NY Rangers",
+      "kick": "0:07",
+      "startAt": "2026-12-30T00:07:00.000Z",
+      "gameNumber": 51,
+      "takeRole": "DOG",
+      "takeTeam": "Detroit",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 133,
+      "price": 133,
+      "tixFav": 85,
+      "monFav": 71,
+      "reason": "Tix 85% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306507_1798563500386_58266_message_popup",
+      "capturedAt": "2026-12-29T16:58:20.414Z",
+      "alertTime": "4:58:22 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306507",
+      "market": "Game Spread",
+      "matchup": "Texas A&M CC @ Houston",
+      "away": "Texas A&M CC",
+      "home": "Houston",
+      "startText": "Dec 29, 2026, 11:00 AM PT",
+      "selection": "Texas A&M CC +34.5",
+      "avgMove": "2.13%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+34.5 -113",
+          "to": "+34 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+34.5 -115",
+          "to": "+34 -114"
+        },
+        {
+          "name": "Bet105",
+          "from": "+34.5 -113",
+          "to": "+34 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306507|game spread|texas a&m cc +34.5|texas a&m cc @ houston|2.13%",
+      "coreId": "ncaam|306507|game spread|texas a&m cc +34.5|texas a&m cc @ houston|2.13%"
+    },
     {
       "toastId": "sharp_play_live_660_306503_1798562587336_12886_message_popup",
       "capturedAt": "2026-12-29T16:43:07.364Z",
@@ -76413,43 +76473,6 @@
       "source": "toast",
       "id": "ncaam|629|game spread|ul lafayette +27.5|ul lafayette @ lsu|2.24%",
       "coreId": "ncaam|629|game spread|ul lafayette +27.5|ul lafayette @ lsu|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_690_1797953399123_69730_message_popup",
-      "capturedAt": "2026-12-22T15:29:59.160Z",
-      "alertTime": "3:29:59 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "690",
-      "market": "Game Spread",
-      "matchup": "Cal Poly SLO @ UNLV",
-      "away": "Cal Poly SLO",
-      "home": "UNLV",
-      "startText": "Dec 22, 2026, 7:00 PM PT",
-      "selection": "UNLV -12",
-      "avgMove": "2.42%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-12 +101",
-          "to": "-12 -110"
-        },
-        {
-          "name": "AcesHigh",
-          "from": "-12 +101",
-          "to": "-12 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-11 -124",
-          "to": "-11 -138"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%",
-      "coreId": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%"
     }
   ]
 }
