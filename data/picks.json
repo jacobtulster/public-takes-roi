@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:11:27.505Z",
+  "updatedAt": "2026-12-29T18:11:53.056Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73497,6 +73497,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_252_1798567909647_95149_message_popup",
+      "capturedAt": "2026-12-29T18:11:49.674Z",
+      "alertTime": "6:11:51 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAF",
+      "gameNum": "252",
+      "market": "Game Moneyline",
+      "matchup": "Oklahoma State @ Clemson",
+      "away": "Oklahoma State",
+      "home": "Clemson",
+      "startText": "Dec 29, 2026, 2:30 PM PT",
+      "selection": "Clemson -177",
+      "avgMove": "2.48%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-163",
+          "to": "-179"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-169",
+          "to": "-186"
+        },
+        {
+          "name": "Sharp",
+          "from": "-158",
+          "to": "-180"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%",
+      "coreId": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%"
+    },
+    {
       "toastId": "sharp_play_live_660_648_1798567780749_27681_message_popup",
       "capturedAt": "2026-12-29T18:09:40.784Z",
       "alertTime": "6:09:42 PM",
@@ -76653,48 +76690,6 @@
       "source": "toast",
       "id": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%",
       "coreId": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%"
-    },
-    {
-      "toastId": "sharp_play_live_660_673_1797985495563_93778_message_popup",
-      "capturedAt": "2026-12-23T00:24:55.618Z",
-      "alertTime": "12:24:56 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "673",
-      "market": "Game Total",
-      "matchup": "Creighton @ Xavier",
-      "away": "Creighton",
-      "home": "Xavier",
-      "startText": "Dec 22, 2026, 5:30 PM PT",
-      "selection": "Under 160",
-      "avgMove": "1.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "160",
-          "to": "158"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "160.5",
-          "to": "159.5"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "160",
-          "to": "159"
-        },
-        {
-          "name": "Fanduel",
-          "from": "160.5",
-          "to": "159.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts",
-      "coreId": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts"
     }
   ]
 }
