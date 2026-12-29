@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:38:30.719Z",
+  "updatedAt": "2026-12-29T01:45:12.666Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71596,6 +71596,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_637_1798508709674_15317_message_popup",
+      "capturedAt": "2026-12-29T01:45:09.702Z",
+      "alertTime": "1:45:10 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "637",
+      "market": "Game Spread",
+      "matchup": "South Dakota @ Iowa",
+      "away": "South Dakota",
+      "home": "Iowa",
+      "startText": "Dec 29, 2026, 5:30 PM PT",
+      "selection": "South Dakota +23",
+      "avgMove": "3.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+23 -102",
+          "to": "+22.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22.5 +106",
+          "to": "+22.5 -111"
+        },
+        {
+          "name": "WPH",
+          "from": "+23 -110",
+          "to": "+22.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%",
+      "coreId": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%"
+    },
+    {
       "toastId": "sharp_play_live_660_634_1798507459258_11044_message_popup",
       "capturedAt": "2026-12-29T01:24:19.286Z",
       "alertTime": "1:24:19 AM",
@@ -74737,43 +74774,6 @@
       "source": "toast",
       "id": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%",
       "coreId": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_887_1797895710633_79693_message_popup",
-      "capturedAt": "2026-12-21T23:28:30.677Z",
-      "alertTime": "6:28:30 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "887",
-      "market": "Game Spread",
-      "matchup": "Northern Illinois @ Arizona",
-      "away": "Northern Illinois",
-      "home": "Arizona",
-      "startText": "Dec 21, 2026, 6:00 PM PT",
-      "selection": "Northern Illinois +25",
-      "avgMove": "2.88%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+26 -118",
-          "to": "+25 -107"
-        },
-        {
-          "name": "Caesars",
-          "from": "+25.5 -110",
-          "to": "+24.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+25 +100",
-          "to": "+25 -109"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%",
-      "coreId": "ncaam|887|game spread|northern illinois +25|northern illinois @ arizona|2.88%"
     }
   ]
 }
