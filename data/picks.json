@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:56:17.873Z",
+  "updatedAt": "2026-12-29T22:58:58.108Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72929,9 +72929,9 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 87,
+      "tixFav": 86,
       "monFav": 79,
-      "reason": "Tix 87% + $ 79% on fav",
+      "reason": "Tix 86% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.773Z"
     },
     {
@@ -72953,9 +72953,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -124,
-      "tixFav": 91,
-      "monFav": 82,
-      "reason": "Tix 91% + $ 82% on fav",
+      "tixFav": 90,
+      "monFav": 81,
+      "reason": "Tix 90% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.776Z"
     },
     {
@@ -72978,8 +72978,8 @@
       "line": -122,
       "price": -122,
       "tixFav": 19,
-      "monFav": 12,
-      "reason": "Tix 19% + $ 12% on fav (<50)",
+      "monFav": 13,
+      "reason": "Tix 19% + $ 13% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -73335,9 +73335,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 82,
+      "tixFav": 81,
       "monFav": 79,
-      "reason": "Tix 82% + $ 79% on fav",
+      "reason": "Tix 81% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-29T17:17:06.718Z"
     },
     {
@@ -73407,8 +73407,8 @@
       "line": -3,
       "price": -106,
       "tixFav": 41,
-      "monFav": 24,
-      "reason": "Tix 41% + $ 24% on fav (<50)",
+      "monFav": 20,
+      "reason": "Tix 41% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T17:35:08.637Z"
     },
     {
@@ -73431,8 +73431,8 @@
       "line": -145,
       "price": -145,
       "tixFav": 41,
-      "monFav": 24,
-      "reason": "Tix 41% + $ 24% on fav (<50)",
+      "monFav": 20,
+      "reason": "Tix 41% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T17:35:08.640Z"
     },
     {
@@ -73863,6 +73863,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_623_1798585134715_59370_message_popup",
+      "capturedAt": "2026-12-29T22:58:54.746Z",
+      "alertTime": "10:58:57 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "623",
+      "market": "Game Spread",
+      "matchup": "Denver @ Colorado",
+      "away": "Denver",
+      "home": "Colorado",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Denver +14.5",
+      "avgMove": "2.31%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -106",
+          "to": "+14.5 -117"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+13.5 +113",
+          "to": "+13.5 +103"
+        },
+        {
+          "name": "Bet105",
+          "from": "+14.5 -106",
+          "to": "+14.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%",
+      "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%"
+    },
     {
       "toastId": "sharp_play_live_660_622_1798584371831_12210_message_popup",
       "capturedAt": "2026-12-29T22:46:11.854Z",
@@ -76995,68 +77032,6 @@
       "source": "toast",
       "id": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%",
       "coreId": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%"
-    },
-    {
-      "toastId": "sharp_play_live_660_704_1798032990122_92594_message_popup",
-      "capturedAt": "2026-12-23T13:36:30.159Z",
-      "alertTime": "1:36:30 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "704",
-      "market": "Game Spread",
-      "matchup": "Georgetown @ Connecticut",
-      "away": "Georgetown",
-      "home": "Connecticut",
-      "startText": "Dec 23, 2026, 12:00 PM PT",
-      "selection": "Connecticut -14",
-      "avgMove": "3.23%",
-      "booksHeading": "8 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-14 -115",
-          "to": "-15 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-14 -117",
-          "to": "-15 -107"
-        },
-        {
-          "name": "BetWar",
-          "from": "-14 -111",
-          "to": "-15 -105"
-        },
-        {
-          "name": "Bet105",
-          "from": "-15 +109",
-          "to": "-15 -105"
-        },
-        {
-          "name": "MyB",
-          "from": "-14 -110",
-          "to": "-14.5 -110"
-        },
-        {
-          "name": "BetRivers",
-          "from": "-14.5 -108",
-          "to": "-15.5 -112"
-        },
-        {
-          "name": "Sports411",
-          "from": "-14 +109",
-          "to": "-14 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-14 -110",
-          "to": "-14.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%",
-      "coreId": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%"
     }
   ]
 }
