@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:44:17.845Z",
+  "updatedAt": "2026-12-29T22:44:37.858Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73822,6 +73822,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306515_1798584274588_33519_message_popup",
+      "capturedAt": "2026-12-29T22:44:34.621Z",
+      "alertTime": "10:44:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306515",
+      "market": "Game Spread",
+      "matchup": "Delaware State @ Rutgers",
+      "away": "Delaware State",
+      "home": "Rutgers",
+      "startText": "Dec 29, 2026, 3:00 PM PT",
+      "selection": "Delaware State +28.5",
+      "avgMove": "2.45%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+28.5 -105",
+          "to": "+28.5 -114"
+        },
+        {
+          "name": "Fanatics",
+          "from": "+29.5 -115",
+          "to": "+28.5 -110"
+        },
+        {
+          "name": "Bovada",
+          "from": "+28.5 -105",
+          "to": "+28 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306515|game spread|delaware state +28.5|delaware state @ rutgers|2.45%",
+      "coreId": "ncaam|306515|game spread|delaware state +28.5|delaware state @ rutgers|2.45%"
+    },
+    {
       "toastId": "sharp_play_live_660_71_1798584151785_853_message_popup",
       "capturedAt": "2026-12-29T22:42:31.828Z",
       "alertTime": "10:42:34 PM",
@@ -76963,43 +77000,6 @@
       "source": "toast",
       "id": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%",
       "coreId": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%"
-    },
-    {
-      "toastId": "sharp_play_live_660_567_1798029149452_35687_message_popup",
-      "capturedAt": "2026-12-23T12:32:29.517Z",
-      "alertTime": "12:32:29 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "567",
-      "market": "Game Spread",
-      "matchup": "Oklahoma City @ New Orleans",
-      "away": "Oklahoma City",
-      "home": "New Orleans",
-      "startText": "Dec 23, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City +1.5",
-      "avgMove": "2.64%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -109",
-          "to": "-1 -104"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1.5 -113",
-          "to": "-1 -108"
-        },
-        {
-          "name": "BetWar",
-          "from": "+1.5 -107",
-          "to": "-1 -104"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%",
-      "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%"
     }
   ]
 }
