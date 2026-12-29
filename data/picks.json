@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:49:49.813Z",
+  "updatedAt": "2026-12-29T23:51:47.428Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73915,6 +73915,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_72_1798588304200_97582_message_popup",
+      "capturedAt": "2026-12-29T23:51:44.225Z",
+      "alertTime": "11:51:44 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "72",
+      "market": "Game Spread",
+      "matchup": "Toronto @ Anaheim",
+      "away": "Toronto",
+      "home": "Anaheim",
+      "startText": "Dec 29, 2026, 7:07 PM PT",
+      "selection": "Anaheim +1.5",
+      "avgMove": "2.55%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -257",
+          "to": "-1.5 +217"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -266",
+          "to": "-1.5 +210"
+        },
+        {
+          "name": "Sharp",
+          "from": "+1.5 -264",
+          "to": "-1.5 +205"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%",
+      "coreId": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%"
+    },
+    {
       "toastId": "sharp_play_live_660_640_1798588186143_50529_message_popup",
       "capturedAt": "2026-12-29T23:49:46.169Z",
       "alertTime": "11:49:46 PM",
@@ -77071,43 +77108,6 @@
       "source": "toast",
       "id": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢",
       "coreId": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_564_1798037853614_78719_message_popup",
-      "capturedAt": "2026-12-23T14:57:33.648Z",
-      "alertTime": "2:57:33 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "564",
-      "market": "Game Spread",
-      "matchup": "Minnesota @ Milwaukee",
-      "away": "Minnesota",
-      "home": "Milwaukee",
-      "startText": "Dec 23, 2026, 5:10 PM PT",
-      "selection": "Milwaukee +10.5",
-      "avgMove": "2.35%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10.5 -104",
-          "to": "+10.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+10.5 -108",
-          "to": "+10.5 -119"
-        },
-        {
-          "name": "Bet105",
-          "from": "+10.5 -104",
-          "to": "+10.5 -115"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|564|game spread|milwaukee +10.5|minnesota @ milwaukee|2.35%",
-      "coreId": "nba|564|game spread|milwaukee +10.5|minnesota @ milwaukee|2.35%"
     }
   ]
 }
