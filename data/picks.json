@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:52:33.554Z",
+  "updatedAt": "2026-12-29T17:56:11.549Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73277,9 +73277,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 84,
-      "monFav": 71,
-      "reason": "Tix 84% + $ 71% on fav",
+      "tixFav": 85,
+      "monFav": 72,
+      "reason": "Tix 85% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-29T17:17:06.718Z"
     },
     {
@@ -73376,6 +73376,52 @@
       "monFav": 30,
       "reason": "Tix 47% + $ 30% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T17:35:08.640Z"
+    },
+    {
+      "pickKey": "m|551|l_a_clippers_at_indiana|DOG|away|spread",
+      "matchupId": "551|l_a_clippers_at_indiana|DOG|away|spread",
+      "loggedAt": "2026-12-29T17:54:54.633Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 29th",
+      "away": "L.A. Clippers",
+      "home": "Indiana",
+      "kick": "0:10",
+      "startAt": "2026-12-30T00:10:00.000Z",
+      "gameNumber": 551,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 9.5,
+      "price": -109,
+      "tixFav": 86,
+      "monFav": 71,
+      "reason": "Tix 86% + $ 71% on fav"
+    },
+    {
+      "pickKey": "m|551|l_a_clippers_at_indiana|DOG|away|ml",
+      "matchupId": "551|l_a_clippers_at_indiana|DOG|away|ml",
+      "loggedAt": "2026-12-29T17:54:54.635Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 29th",
+      "away": "L.A. Clippers",
+      "home": "Indiana",
+      "kick": "0:10",
+      "startAt": "2026-12-30T00:10:00.000Z",
+      "gameNumber": 551,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 286,
+      "price": 286,
+      "tixFav": 86,
+      "monFav": 71,
+      "reason": "Tix 86% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
