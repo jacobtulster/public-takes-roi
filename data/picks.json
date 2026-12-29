@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:05:48.622Z",
+  "updatedAt": "2026-12-29T23:07:48.742Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73860,6 +73860,52 @@
       "tixFav": 70,
       "monFav": 96,
       "reason": "Tix 70% + $ 96% on fav"
+    },
+    {
+      "pickKey": "m|631|illinois_state_at_evansville|FAV|away|spread",
+      "matchupId": "631|illinois_state_at_evansville|FAV|away|spread",
+      "loggedAt": "2026-12-29T23:06:47.229Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Illinois State",
+      "home": "Evansville",
+      "kick": "1:00",
+      "startAt": "2026-12-30T01:00:00.000Z",
+      "gameNumber": 631,
+      "takeRole": "FAV",
+      "takeTeam": "Illinois State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -6.5,
+      "price": -112,
+      "tixFav": 18,
+      "monFav": 1,
+      "reason": "Tix 18% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|631|illinois_state_at_evansville|FAV|away|ml",
+      "matchupId": "631|illinois_state_at_evansville|FAV|away|ml",
+      "loggedAt": "2026-12-29T23:06:47.231Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Illinois State",
+      "home": "Evansville",
+      "kick": "1:00",
+      "startAt": "2026-12-30T01:00:00.000Z",
+      "gameNumber": 631,
+      "takeRole": "FAV",
+      "takeTeam": "Illinois State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -280,
+      "price": -280,
+      "tixFav": 18,
+      "monFav": 1,
+      "reason": "Tix 18% + $ 1% on fav (<50)"
     }
   ],
   "sharpPlays": [
