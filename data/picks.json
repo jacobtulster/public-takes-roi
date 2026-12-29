@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:48:44.643Z",
+  "updatedAt": "2026-12-29T23:49:49.813Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72146,9 +72146,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -102,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 71,
-      "reason": "Tix 86% + $ 71% on fav",
+      "reason": "Tix 87% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:34.653Z"
     },
     {
@@ -72170,9 +72170,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 86,
+      "tixFav": 87,
       "monFav": 71,
-      "reason": "Tix 86% + $ 71% on fav",
+      "reason": "Tix 87% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:34.655Z"
     },
     {
@@ -72881,9 +72881,9 @@
       "market": "spread",
       "line": 38,
       "price": -113,
-      "tixFav": 92,
-      "monFav": 95,
-      "reason": "Tix 92% + $ 95% on fav",
+      "tixFav": 93,
+      "monFav": 96,
+      "reason": "Tix 93% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.728Z"
     },
     {
@@ -72906,8 +72906,8 @@
       "line": 36,
       "price": -104,
       "tixFav": 87,
-      "monFav": 72,
-      "reason": "Tix 87% + $ 72% on fav",
+      "monFav": 73,
+      "reason": "Tix 87% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
     },
     {
@@ -73169,9 +73169,9 @@
       "market": "spread",
       "line": 28,
       "price": -103,
-      "tixFav": 85,
+      "tixFav": 86,
       "monFav": 73,
-      "reason": "Tix 85% + $ 73% on fav",
+      "reason": "Tix 86% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T16:44:22.697Z"
     },
     {
@@ -73287,9 +73287,9 @@
       "market": "spread",
       "line": 7,
       "price": -113,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 98,
-      "reason": "Tix 82% + $ 98% on fav",
+      "reason": "Tix 83% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:51:34.683Z"
     },
     {
@@ -73311,9 +73311,9 @@
       "market": "ml",
       "line": 237,
       "price": 237,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 98,
-      "reason": "Tix 82% + $ 98% on fav",
+      "reason": "Tix 83% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:51:34.686Z"
     },
     {
@@ -73643,9 +73643,9 @@
       "market": "spread",
       "line": 25,
       "price": -108,
-      "tixFav": 84,
-      "monFav": 78,
-      "reason": "Tix 84% + $ 78% on fav",
+      "tixFav": 83,
+      "monFav": 77,
+      "reason": "Tix 83% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:58.490Z"
     },
     {
@@ -73914,6 +73914,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_640_1798588186143_50529_message_popup",
+      "capturedAt": "2026-12-29T23:49:46.169Z",
+      "alertTime": "11:49:46 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "640",
+      "market": "Game Moneyline",
+      "matchup": "Valparaiso @ Bradley",
+      "away": "Valparaiso",
+      "home": "Bradley",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "Bradley +194",
+      "avgMove": "2.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+216",
+          "to": "+194"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+212",
+          "to": "+190"
+        },
+        {
+          "name": "BetWar",
+          "from": "+216",
+          "to": "+194"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%",
+      "coreId": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%"
+    },
     {
       "toastId": "sharp_play_live_660_615_1798587311497_63190_message_popup",
       "capturedAt": "2026-12-29T23:35:11.517Z",
@@ -77071,48 +77108,6 @@
       "source": "toast",
       "id": "nba|564|game spread|milwaukee +10.5|minnesota @ milwaukee|2.35%",
       "coreId": "nba|564|game spread|milwaukee +10.5|minnesota @ milwaukee|2.35%"
-    },
-    {
-      "toastId": "sharp_play_live_660_701_1798036618024_80586_message_popup",
-      "capturedAt": "2026-12-23T14:36:58.062Z",
-      "alertTime": "2:36:57 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "701",
-      "market": "Game Total",
-      "matchup": "Ohio @ Robert Morris",
-      "away": "Ohio",
-      "home": "Robert Morris",
-      "startText": "Dec 23, 2026, 11:00 AM PT",
-      "selection": "Over 148",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "148",
-          "to": "149"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "147.5",
-          "to": "148.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "147.5",
-          "to": "148.5"
-        },
-        {
-          "name": "Sports411",
-          "from": "148",
-          "to": "149"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|701|game total|over 148|ohio @ robert morris|1 pt",
-      "coreId": "ncaam|701|game total|over 148|ohio @ robert morris|1 pt"
     }
   ]
 }
