@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:15:36.427Z",
+  "updatedAt": "2026-12-29T17:16:03.150Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73272,14 +73272,15 @@
       "takeRole": "DOG",
       "takeTeam": "Detroit",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 133,
       "price": 133,
       "tixFav": 85,
       "monFav": 71,
-      "reason": "Tix 85% + $ 71% on fav"
+      "reason": "Tix 85% + $ 71% on fav",
+      "leanUpdatedAt": "2026-12-29T17:15:54.699Z"
     },
     {
       "pickKey": "m|306509|bethune_cookman_at_cincinnati|DOG|away|spread",
@@ -73330,6 +73331,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306504_1798564559735_52143_message_popup",
+      "capturedAt": "2026-12-29T17:15:59.763Z",
+      "alertTime": "5:16:01 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "306504",
+      "market": "Game Moneyline",
+      "matchup": "Stonehill @ Dartmouth",
+      "away": "Stonehill",
+      "home": "Dartmouth",
+      "startText": "Dec 29, 2026, 11:00 AM PT",
+      "selection": "Dartmouth -285",
+      "avgMove": "17¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-278",
+          "to": "-302"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-279",
+          "to": "-292"
+        },
+        {
+          "name": "Sports411",
+          "from": "-278",
+          "to": "-300"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-285",
+          "to": "-295"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306504|game moneyline|dartmouth -285|stonehill @ dartmouth|17¢",
+      "coreId": "ncaam|306504|game moneyline|dartmouth -285|stonehill @ dartmouth|17¢"
+    },
     {
       "toastId": "sharp_play_live_660_306504_1798564533462_57925_message_popup",
       "capturedAt": "2026-12-29T17:15:33.489Z",
@@ -76487,48 +76530,6 @@
       "source": "toast",
       "id": "ncaam|665|game moneyline|st. thomas (mn) +395|st. thomas (mn) @ stanford|41¢",
       "coreId": "ncaam|665|game moneyline|st. thomas (mn) +395|st. thomas (mn) @ stanford|41¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_626_1797955932478_16313_message_popup",
-      "capturedAt": "2026-12-22T16:12:12.537Z",
-      "alertTime": "4:12:12 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "626",
-      "market": "Game Spread",
-      "matchup": "Indiana State @ Kansas",
-      "away": "Indiana State",
-      "home": "Kansas",
-      "startText": "Dec 22, 2026, 3:00 PM PT",
-      "selection": "Kansas -31.5",
-      "avgMove": "2.57%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-31.5 -118",
-          "to": "-32.5 -107"
-        },
-        {
-          "name": "WPH",
-          "from": "-31.5 -110",
-          "to": "-32 -110"
-        },
-        {
-          "name": "Sharp",
-          "from": "-31.5 -104",
-          "to": "-31.5 -121"
-        },
-        {
-          "name": "Bone",
-          "from": "-32 -108",
-          "to": "-32 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.57%",
-      "coreId": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.57%"
     }
   ]
 }
