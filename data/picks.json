@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:10:19.706Z",
+  "updatedAt": "2026-12-29T00:13:09.030Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -70930,8 +70930,8 @@
       "line": 10.5,
       "price": -110,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "monFav": 72,
+      "reason": "Tix 88% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-28T17:13:22.605Z"
     },
     {
@@ -70954,8 +70954,8 @@
       "line": 328,
       "price": 328,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "monFav": 72,
+      "reason": "Tix 88% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-28T17:13:22.607Z"
     },
     {
@@ -70978,8 +70978,8 @@
       "line": -9.5,
       "price": -107,
       "tixFav": 35,
-      "monFav": 39,
-      "reason": "Tix 35% + $ 39% on fav (<50)",
+      "monFav": 40,
+      "reason": "Tix 35% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-28T15:08:58.610Z"
     },
     {
@@ -71002,8 +71002,8 @@
       "line": -360,
       "price": -360,
       "tixFav": 35,
-      "monFav": 39,
-      "reason": "Tix 35% + $ 39% on fav (<50)",
+      "monFav": 40,
+      "reason": "Tix 35% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-28T15:08:58.612Z"
     },
     {
@@ -71122,8 +71122,8 @@
       "line": 1.5,
       "price": -122,
       "tixFav": 93,
-      "monFav": 71,
-      "reason": "Tix 93% + $ 71% on fav",
+      "monFav": 89,
+      "reason": "Tix 93% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-28T15:39:32.663Z"
     },
     {
@@ -71529,6 +71529,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_542_1798503186022_28435_message_popup",
+      "capturedAt": "2026-12-29T00:13:06.043Z",
+      "alertTime": "12:13:06 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "542",
+      "market": "Game Spread",
+      "matchup": "New Orleans @ Toronto",
+      "away": "New Orleans",
+      "home": "Toronto",
+      "startText": "Dec 28, 2026, 4:40 PM PT",
+      "selection": "Toronto -4.5",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-4.5 -102",
+          "to": "-4.5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4 -116",
+          "to": "-4 -128"
+        },
+        {
+          "name": "Bet105",
+          "from": "-4.5 -102",
+          "to": "-4.5 -112"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%",
+      "coreId": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%"
+    },
     {
       "toastId": "sharp_play_live_660_306575_1798503016378_33060_message_popup",
       "capturedAt": "2026-12-29T00:10:16.398Z",
@@ -74681,43 +74718,6 @@
       "source": "toast",
       "id": "ncaam|861|game spread|george washington +9.5|george washington @ utah state|2.22%",
       "coreId": "ncaam|861|game spread|george washington +9.5|george washington @ utah state|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_107_1797865976739_14888_message_popup",
-      "capturedAt": "2026-12-21T15:12:56.778Z",
-      "alertTime": "10:12:56 AM",
-      "profile": "DEFAULT",
-      "sport": "NFL",
-      "gameNum": "107",
-      "market": "Game Spread",
-      "matchup": "L.A. Rams @ Seattle",
-      "away": "L.A. Rams",
-      "home": "Seattle",
-      "startText": "Dec 25, 2026, 5:15 PM PT",
-      "selection": "L.A. Rams +5",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+5 -106",
-          "to": "+5 -116"
-        },
-        {
-          "name": "Bet105",
-          "from": "+5 -106",
-          "to": "+5 -116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+5 -110",
-          "to": "+5 -120"
-        }
-      ],
-      "league": "1",
-      "source": "toast",
-      "id": "nfl|107|game spread|l.a. rams +5|l.a. rams @ seattle|2.12%",
-      "coreId": "nfl|107|game spread|l.a. rams +5|l.a. rams @ seattle|2.12%"
     }
   ]
 }
