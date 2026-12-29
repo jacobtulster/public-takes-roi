@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:42:55.398Z",
+  "updatedAt": "2026-12-29T02:45:01.886Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71070,7 +71070,16 @@
       "tixFav": 12,
       "monFav": 46,
       "reason": "Tix 12% + $ 46% on fav (<50)",
-      "leanUpdatedAt": "2026-12-28T15:09:22.618Z"
+      "leanUpdatedAt": "2026-12-28T15:09:22.618Z",
+      "result": "W",
+      "profit": 0.6536,
+      "awayScore": 2,
+      "homeScore": 4,
+      "gradedAt": "2026-12-29T02:43:26.287Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893015",
+      "espnAway": "Edmonton Oilers",
+      "espnHome": "Washington Capitals"
     },
     {
       "pickKey": "m|45|detroit_at_buffalo|DOG|away|ml",
@@ -71134,7 +71143,7 @@
       "takeRole": "DOG",
       "takeTeam": "Vancouver",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
@@ -71631,6 +71640,98 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_642_1798512298319_20970_message_popup",
+      "capturedAt": "2026-12-29T02:44:58.356Z",
+      "alertTime": "2:44:58 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "642",
+      "market": "Game Spread",
+      "matchup": "Southern Illinois @ Arizona State",
+      "away": "Southern Illinois",
+      "home": "Arizona State",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "Arizona State -17",
+      "avgMove": "4.53%",
+      "booksHeading": "14 sportsbooks moved",
+      "books": [
+        {
+          "name": "Kalshi",
+          "from": "-16.5 -104",
+          "to": "-16.5 -113"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-16.5 -110",
+          "to": "-18 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-16.5 -106",
+          "to": "-18 -106"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-16.5 -110",
+          "to": "-16.5 -124"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-16.5 +100",
+          "to": "-16.5 -113"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-16.5 -110",
+          "to": "-18 -110"
+        },
+        {
+          "name": "BetUS",
+          "from": "-16.5 -110",
+          "to": "-18 -110"
+        },
+        {
+          "name": "UCA",
+          "from": "-16.5 -110",
+          "to": "-18 -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "-16.5 -110",
+          "to": "-16.5 -123"
+        },
+        {
+          "name": "WPH",
+          "from": "-17 -110",
+          "to": "-17.5 -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-16.5 -113",
+          "to": "-17.5 -106"
+        },
+        {
+          "name": "SweatAG",
+          "from": "-17 -112",
+          "to": "-18 -112"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "-17 -112",
+          "to": "-18 -112"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-17 -117",
+          "to": "-17.5 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%",
+      "coreId": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%"
+    },
     {
       "toastId": "sharp_play_live_660_601_1798510488558_82321_message_popup",
       "capturedAt": "2026-12-29T02:14:48.595Z",
@@ -74773,43 +74874,6 @@
       "source": "toast",
       "id": "nba|532|game moneyline|san antonio -590|milwaukee @ san antonio|42¢",
       "coreId": "nba|532|game moneyline|san antonio -590|milwaukee @ san antonio|42¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_883_1797898983817_59297_message_popup",
-      "capturedAt": "2026-12-22T00:23:03.855Z",
-      "alertTime": "7:23:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "883",
-      "market": "Game Spread",
-      "matchup": "The Citadel @ North Carolina",
-      "away": "The Citadel",
-      "home": "North Carolina",
-      "startText": "Dec 21, 2026, 5:00 PM PT",
-      "selection": "The Citadel +26",
-      "avgMove": "2.93%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+26.5 -125",
-          "to": "+25 -104"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+26 -117",
-          "to": "+25 -106"
-        },
-        {
-          "name": "Horizon",
-          "from": "+27 -115",
-          "to": "+26 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%",
-      "coreId": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%"
     }
   ]
 }
