@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:03:31.381Z",
+  "updatedAt": "2026-12-29T23:04:04.200Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73864,6 +73864,73 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306552_1798585440719_72536_message_popup",
+      "capturedAt": "2026-12-29T23:04:00.752Z",
+      "alertTime": "11:04:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306552",
+      "market": "Game Spread",
+      "matchup": "Lamar @ Boise State",
+      "away": "Lamar",
+      "home": "Boise State",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "Boise State -19.5",
+      "avgMove": "3.32%",
+      "booksHeading": "9 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "-19 -110",
+          "to": "-20 -110"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "-19.5 -110",
+          "to": "-20 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "-19.5 -110",
+          "to": "-20 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "-19.5 -110",
+          "to": "-20 -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "-19 -107",
+          "to": "-19 -117"
+        },
+        {
+          "name": "BetOnline",
+          "from": "-19 -115",
+          "to": "-20.5 -115"
+        },
+        {
+          "name": "LowVig",
+          "from": "-19 -111",
+          "to": "-20.5 -111"
+        },
+        {
+          "name": "Heritage",
+          "from": "-19 -110",
+          "to": "-19.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-19.5 -100",
+          "to": "-19.5 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%",
+      "coreId": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%"
+    },
+    {
       "toastId": "sharp_play_live_660_623_1798585134715_59370_message_popup",
       "capturedAt": "2026-12-29T22:58:54.746Z",
       "alertTime": "10:58:57 PM",
@@ -76995,43 +77062,6 @@
       "source": "toast",
       "id": "ncaam|713|game spread|st. john's -8|st. john's @ seton hall|2.6%",
       "coreId": "ncaam|713|game spread|st. john's -8|st. john's @ seton hall|2.6%"
-    },
-    {
-      "toastId": "sharp_play_live_660_712_1798036286779_14000_message_popup",
-      "capturedAt": "2026-12-23T14:31:26.812Z",
-      "alertTime": "2:31:26 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "712",
-      "market": "Game Spread",
-      "matchup": "Idaho @ Arizona State",
-      "away": "Idaho",
-      "home": "Arizona State",
-      "startText": "Dec 23, 2026, 5:00 PM PT",
-      "selection": "Arizona State -21.5",
-      "avgMove": "2.62%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-21.5 +100",
-          "to": "-21.5 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-21 -112",
-          "to": "-21 -127"
-        },
-        {
-          "name": "BetWar",
-          "from": "-21.5 +100",
-          "to": "-21.5 -109"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%",
-      "coreId": "ncaam|712|game spread|arizona state -21.5|idaho @ arizona state|2.62%"
     }
   ]
 }
