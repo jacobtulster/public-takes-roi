@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:07:43.424Z",
+  "updatedAt": "2026-12-29T01:09:44.823Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -69133,9 +69133,9 @@
       "market": "spread",
       "line": 5.5,
       "price": 101,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 77,
-      "reason": "Tix 73% + $ 77% on fav",
+      "reason": "Tix 74% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.038Z"
     },
     {
@@ -69157,9 +69157,9 @@
       "market": "ml",
       "line": 229,
       "price": 229,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 77,
-      "reason": "Tix 73% + $ 77% on fav",
+      "reason": "Tix 74% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-26T01:39:13.040Z"
     },
     {
@@ -71531,6 +71531,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_633_1798506581848_2455_message_popup",
+      "capturedAt": "2026-12-29T01:09:41.873Z",
+      "alertTime": "1:09:42 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "633",
+      "market": "Game Spread",
+      "matchup": "UTSA @ Minnesota",
+      "away": "UTSA",
+      "home": "Minnesota",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "UTSA +22.5",
+      "avgMove": "2.83%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+22.5 -106",
+          "to": "+22.5 -119"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22.5 -107",
+          "to": "+22.5 -120"
+        },
+        {
+          "name": "Bet105",
+          "from": "+22.5 -106",
+          "to": "+22.5 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%",
+      "coreId": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%"
+    },
     {
       "toastId": "sharp_play_live_660_603_1798506460446_10125_message_popup",
       "capturedAt": "2026-12-29T01:07:40.472Z",
@@ -74673,53 +74710,6 @@
       "source": "toast",
       "id": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%",
       "coreId": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_531_1797875669695_4767_message_popup",
-      "capturedAt": "2026-12-21T17:54:29.738Z",
-      "alertTime": "12:54:29 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "531",
-      "market": "Game Spread",
-      "matchup": "Milwaukee @ San Antonio",
-      "away": "Milwaukee",
-      "home": "San Antonio",
-      "startText": "Dec 21, 2026, 5:10 PM PT",
-      "selection": "Milwaukee +10",
-      "avgMove": "5.07%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+10 -108",
-          "to": "+10 -120"
-        },
-        {
-          "name": "4caster",
-          "from": "+13.5 -183",
-          "to": "+10 -430"
-        },
-        {
-          "name": "ProphetX",
-          "from": "+12.5 -109",
-          "to": "+10.5 -109"
-        },
-        {
-          "name": "Kalshi",
-          "from": "+12.5 -108",
-          "to": "+11.5 +100"
-        },
-        {
-          "name": "Polymarket",
-          "from": "+12.5 -117",
-          "to": "+12.5 -127"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%",
-      "coreId": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%"
     }
   ]
 }
