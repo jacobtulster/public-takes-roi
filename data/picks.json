@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:51:50.185Z",
+  "updatedAt": "2026-12-29T15:56:58.883Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73049,6 +73049,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_552_1798559815413_80671_message_popup",
+      "capturedAt": "2026-12-29T15:56:55.435Z",
+      "alertTime": "3:56:57 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "552",
+      "market": "Game Spread",
+      "matchup": "L.A. Clippers @ Indiana",
+      "away": "L.A. Clippers",
+      "home": "Indiana",
+      "startText": "Dec 29, 2026, 4:10 PM PT",
+      "selection": "Indiana -7",
+      "avgMove": "4.33%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Fanduel",
+          "from": "-7.5 -105",
+          "to": "-9.5 -105"
+        },
+        {
+          "name": "Bracco",
+          "from": "-7.5 -103",
+          "to": "-7 -124"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-7 -112",
+          "to": "-8 -109"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%",
+      "coreId": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%"
+    },
+    {
       "toastId": "sharp_play_live_660_623_1798559506853_54016_message_popup",
       "capturedAt": "2026-12-29T15:51:46.874Z",
       "alertTime": "3:51:49 PM",
@@ -76250,43 +76287,6 @@
       "source": "toast",
       "id": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢",
       "coreId": "ncaam|694|game moneyline|csu northridge -250|north dakota state @ csu northridge|44¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_694_1797948987649_30459_message_popup",
-      "capturedAt": "2026-12-22T14:16:27.679Z",
-      "alertTime": "9:16:27 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "694",
-      "market": "Game Spread",
-      "matchup": "North Dakota State @ CSU Northridge",
-      "away": "North Dakota State",
-      "home": "CSU Northridge",
-      "startText": "Dec 22, 2026, 7:00 PM PT",
-      "selection": "CSU Northridge -6.5",
-      "avgMove": "2.69%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bovada",
-          "from": "-6.5 -105",
-          "to": "-7 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-6 -115",
-          "to": "-7 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-6 -117",
-          "to": "-6 -134"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|694|game spread|csu northridge -6.5|north dakota state @ csu northridge|2.69%",
-      "coreId": "ncaam|694|game spread|csu northridge -6.5|north dakota state @ csu northridge|2.69%"
     }
   ]
 }
