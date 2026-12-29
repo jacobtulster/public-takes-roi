@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:00:37.291Z",
+  "updatedAt": "2026-12-29T18:00:59.822Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73449,6 +73449,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_551_1798567256421_4216_message_popup",
+      "capturedAt": "2026-12-29T18:00:56.451Z",
+      "alertTime": "6:00:58 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "551",
+      "market": "Game Total",
+      "matchup": "L.A. Clippers @ Indiana",
+      "away": "L.A. Clippers",
+      "home": "Indiana",
+      "startText": "Dec 29, 2026, 4:10 PM PT",
+      "selection": "Under 223.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "223o -102",
+          "to": "222o -105"
+        },
+        {
+          "name": "Circa",
+          "from": "223o -110",
+          "to": "222o -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "223.5o -106",
+          "to": "222.5o -110"
+        },
+        {
+          "name": "BetMGM",
+          "from": "223.5o -108",
+          "to": "222.5o -118"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt",
+      "coreId": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_647_1798567234119_39952_message_popup",
       "capturedAt": "2026-12-29T18:00:34.193Z",
       "alertTime": "6:00:36 PM",
@@ -76605,43 +76647,6 @@
       "source": "toast",
       "id": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%",
       "coreId": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%"
-    },
-    {
-      "toastId": "sharp_play_live_660_649_1797983498130_38830_message_popup",
-      "capturedAt": "2026-12-22T23:51:38.199Z",
-      "alertTime": "11:51:38 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "649",
-      "market": "Game Spread",
-      "matchup": "Central Michigan @ Arkansas",
-      "away": "Central Michigan",
-      "home": "Arkansas",
-      "startText": "Dec 22, 2026, 4:00 PM PT",
-      "selection": "Central Michigan +28.5",
-      "avgMove": "2.15%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Heritage",
-          "from": "+29 -110",
-          "to": "+28.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+28.5 -106",
-          "to": "+28.5 -116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+28.5 -108",
-          "to": "+28.5 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|649|game spread|central michigan +28.5|central michigan @ arkansas|2.15%",
-      "coreId": "ncaam|649|game spread|central michigan +28.5|central michigan @ arkansas|2.15%"
     }
   ]
 }
