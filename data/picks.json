@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:21:27.812Z",
+  "updatedAt": "2026-12-29T17:29:23.585Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72871,9 +72871,9 @@
       "market": "ml",
       "line": 127,
       "price": 127,
-      "tixFav": 91,
+      "tixFav": 90,
       "monFav": 87,
-      "reason": "Tix 91% + $ 87% on fav",
+      "reason": "Tix 90% + $ 87% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.773Z"
     },
     {
@@ -72919,9 +72919,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 26,
+      "tixFav": 24,
       "monFav": 4,
-      "reason": "Tix 26% + $ 4% on fav (<50)",
+      "reason": "Tix 24% + $ 4% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -72943,9 +72943,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 93,
-      "reason": "Tix 89% + $ 93% on fav",
+      "reason": "Tix 88% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:20.735Z"
     },
     {
@@ -72991,9 +72991,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -141,
-      "tixFav": 94,
-      "monFav": 97,
-      "reason": "Tix 94% + $ 97% on fav",
+      "tixFav": 93,
+      "monFav": 98,
+      "reason": "Tix 93% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:04.743Z"
     },
     {
@@ -73010,7 +73010,7 @@
       "takeRole": "FAV",
       "takeTeam": "Miami",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -1.5,
@@ -73034,7 +73034,7 @@
       "takeRole": "FAV",
       "takeTeam": "Miami",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -117,
@@ -73277,9 +73277,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 85,
+      "tixFav": 84,
       "monFav": 71,
-      "reason": "Tix 85% + $ 71% on fav",
+      "reason": "Tix 84% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T17:17:06.718Z"
     },
     {
@@ -73328,6 +73328,52 @@
       "tixFav": 70,
       "monFav": 95,
       "reason": "Tix 70% + $ 95% on fav"
+    },
+    {
+      "pickKey": "m|565|houston_at_l_a_lakers|FAV|away|spread",
+      "matchupId": "565|houston_at_l_a_lakers|FAV|away|spread",
+      "loggedAt": "2026-12-29T17:27:50.627Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 29th",
+      "away": "Houston",
+      "home": "L.A. Lakers",
+      "kick": "3:40",
+      "startAt": "2026-12-30T03:40:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "FAV",
+      "takeTeam": "Houston",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -3,
+      "price": -106,
+      "tixFav": 47,
+      "monFav": 29,
+      "reason": "Tix 47% + $ 29% on fav (<50)"
+    },
+    {
+      "pickKey": "m|565|houston_at_l_a_lakers|FAV|away|ml",
+      "matchupId": "565|houston_at_l_a_lakers|FAV|away|ml",
+      "loggedAt": "2026-12-29T17:27:50.630Z",
+      "sport": "NBA",
+      "league": "NBA - Tuesday, December 29th",
+      "away": "Houston",
+      "home": "L.A. Lakers",
+      "kick": "3:40",
+      "startAt": "2026-12-30T03:40:00.000Z",
+      "gameNumber": 565,
+      "takeRole": "FAV",
+      "takeTeam": "Houston",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -145,
+      "price": -145,
+      "tixFav": 47,
+      "monFav": 29,
+      "reason": "Tix 47% + $ 29% on fav (<50)"
     }
   ],
   "sharpPlays": [
