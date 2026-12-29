@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:24:22.580Z",
+  "updatedAt": "2026-12-29T01:27:48.288Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71121,9 +71121,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -122,
-      "tixFav": 93,
-      "monFav": 89,
-      "reason": "Tix 93% + $ 89% on fav",
+      "tixFav": 92,
+      "monFav": 88,
+      "reason": "Tix 92% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-28T15:39:32.663Z"
     },
     {
@@ -71528,6 +71528,52 @@
       "tixFav": 94,
       "monFav": 86,
       "reason": "Tix 94% + $ 86% on fav"
+    },
+    {
+      "pickKey": "m|545|golden_state_at_phoenix|DOG|away|spread",
+      "matchupId": "545|golden_state_at_phoenix|DOG|away|spread",
+      "loggedAt": "2026-12-29T01:26:37.517Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 28th",
+      "away": "Golden State",
+      "home": "Phoenix",
+      "kick": "2:10",
+      "startAt": "2026-12-29T02:10:00.000Z",
+      "gameNumber": 545,
+      "takeRole": "DOG",
+      "takeTeam": "Golden State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 9,
+      "price": -108,
+      "tixFav": 74,
+      "monFav": 81,
+      "reason": "Tix 74% + $ 81% on fav"
+    },
+    {
+      "pickKey": "m|545|golden_state_at_phoenix|DOG|away|ml",
+      "matchupId": "545|golden_state_at_phoenix|DOG|away|ml",
+      "loggedAt": "2026-12-29T01:26:37.519Z",
+      "sport": "NBA",
+      "league": "NBA - Monday, December 28th",
+      "away": "Golden State",
+      "home": "Phoenix",
+      "kick": "2:10",
+      "startAt": "2026-12-29T02:10:00.000Z",
+      "gameNumber": 545,
+      "takeRole": "DOG",
+      "takeTeam": "Golden State",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 274,
+      "price": 274,
+      "tixFav": 74,
+      "monFav": 81,
+      "reason": "Tix 74% + $ 81% on fav"
     }
   ],
   "sharpPlays": [
