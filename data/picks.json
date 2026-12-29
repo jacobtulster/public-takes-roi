@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:45:01.886Z",
+  "updatedAt": "2026-12-29T02:47:30.566Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71103,7 +71103,16 @@
       "tixFav": 81,
       "monFav": 81,
       "reason": "Tix 81% + $ 81% on fav",
-      "leanUpdatedAt": "2026-12-28T15:30:16.890Z"
+      "leanUpdatedAt": "2026-12-28T15:30:16.890Z",
+      "result": "W",
+      "profit": 1.19,
+      "awayScore": 6,
+      "homeScore": 2,
+      "gradedAt": "2026-12-29T02:46:29.728Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893013",
+      "espnAway": "Detroit Red Wings",
+      "espnHome": "Buffalo Sabres"
     },
     {
       "pickKey": "m|47|san_jose_at_winnipeg|FAV|home|ml",
@@ -71127,7 +71136,16 @@
       "tixFav": 18,
       "monFav": 34,
       "reason": "Tix 18% + $ 34% on fav (<50)",
-      "leanUpdatedAt": "2026-12-28T15:09:22.623Z"
+      "leanUpdatedAt": "2026-12-28T15:09:22.623Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 5,
+      "homeScore": 0,
+      "gradedAt": "2026-12-29T02:46:29.728Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893017",
+      "espnAway": "San Jose Sharks",
+      "espnHome": "Winnipeg Jets"
     },
     {
       "pickKey": "m|49|los_angeles_at_vancouver|DOG|home|spread",
