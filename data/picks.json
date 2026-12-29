@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:03:30.254Z",
+  "updatedAt": "2026-12-29T16:04:31.452Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73058,6 +73058,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306550_1798560267574_2484_message_popup",
+      "capturedAt": "2026-12-29T16:04:27.600Z",
+      "alertTime": "4:04:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306550",
+      "market": "Game Spread",
+      "matchup": "Morgan State @ Auburn",
+      "away": "Morgan State",
+      "home": "Auburn",
+      "startText": "Dec 29, 2026, 5:30 PM PT",
+      "selection": "Auburn -39",
+      "avgMove": "2.56%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-39 -101",
+          "to": "-39 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-38.5 -113",
+          "to": "-38.5 -126"
+        },
+        {
+          "name": "Bet105",
+          "from": "-39 -101",
+          "to": "-39 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%",
+      "coreId": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%"
+    },
+    {
       "toastId": "sharp_play_live_660_552_1798559912314_9185_message_popup",
       "capturedAt": "2026-12-29T15:58:32.338Z",
       "alertTime": "3:58:34 PM",
@@ -76259,43 +76296,6 @@
       "source": "toast",
       "id": "ncaam|635|game spread|western carolina +1|western carolina @ wofford|2.36%",
       "coreId": "ncaam|635|game spread|western carolina +1|western carolina @ wofford|2.36%"
-    },
-    {
-      "toastId": "sharp_play_live_660_635_1797949162481_98565_message_popup",
-      "capturedAt": "2026-12-22T14:19:22.532Z",
-      "alertTime": "9:19:22 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "635",
-      "market": "Game Moneyline",
-      "matchup": "Western Carolina @ Wofford",
-      "away": "Western Carolina",
-      "home": "Wofford",
-      "startText": "Dec 22, 2026, 3:00 PM PT",
-      "selection": "Western Carolina -106",
-      "avgMove": "2.72%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-104",
-          "to": "-117"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-106",
-          "to": "-119"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-106",
-          "to": "-119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%",
-      "coreId": "ncaam|635|game moneyline|western carolina -106|western carolina @ wofford|2.72%"
     }
   ]
 }
