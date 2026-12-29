@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:36:01.440Z",
+  "updatedAt": "2026-12-29T16:37:39.568Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72202,9 +72202,9 @@
       "market": "spread",
       "line": -2,
       "price": -113,
-      "tixFav": 42,
-      "monFav": 18,
-      "reason": "Tix 42% + $ 18% on fav (<50)",
+      "tixFav": 46,
+      "monFav": 20,
+      "reason": "Tix 46% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T16:01:44.664Z"
     },
     {
@@ -72226,9 +72226,9 @@
       "market": "ml",
       "line": -139,
       "price": -139,
-      "tixFav": 42,
-      "monFav": 18,
-      "reason": "Tix 42% + $ 18% on fav (<50)",
+      "tixFav": 46,
+      "monFav": 20,
+      "reason": "Tix 46% + $ 20% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T16:01:44.667Z"
     },
     {
@@ -72344,9 +72344,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -107,
-      "tixFav": 86,
-      "monFav": 95,
-      "reason": "Tix 86% + $ 95% on fav",
+      "tixFav": 88,
+      "monFav": 98,
+      "reason": "Tix 88% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:44.654Z"
     },
     {
@@ -72368,9 +72368,9 @@
       "market": "ml",
       "line": 227,
       "price": 227,
-      "tixFav": 86,
-      "monFav": 95,
-      "reason": "Tix 86% + $ 95% on fav",
+      "tixFav": 88,
+      "monFav": 98,
+      "reason": "Tix 88% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T16:14:44.657Z"
     },
     {
@@ -73105,6 +73105,52 @@
       "tixFav": 91,
       "monFav": 98,
       "reason": "Tix 91% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|607|northern_iowa_at_belmont|DOG|away|spread",
+      "matchupId": "607|northern_iowa_at_belmont|DOG|away|spread",
+      "loggedAt": "2026-12-29T16:36:24.709Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Northern Iowa",
+      "home": "Belmont",
+      "kick": "0:00",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "gameNumber": 607,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Iowa",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 6,
+      "price": -104,
+      "tixFav": 95,
+      "monFav": 70,
+      "reason": "Tix 95% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|607|northern_iowa_at_belmont|DOG|away|ml",
+      "matchupId": "607|northern_iowa_at_belmont|DOG|away|ml",
+      "loggedAt": "2026-12-29T16:36:24.711Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Northern Iowa",
+      "home": "Belmont",
+      "kick": "0:00",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "gameNumber": 607,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Iowa",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 220,
+      "price": 220,
+      "tixFav": 95,
+      "monFav": 70,
+      "reason": "Tix 95% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
