@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:28:58.783Z",
+  "updatedAt": "2026-12-29T00:31:37.676Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71532,6 +71532,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_894_1798504294507_86563_message_popup",
+      "capturedAt": "2026-12-29T00:31:34.532Z",
+      "alertTime": "12:31:35 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "894",
+      "market": "Game Spread",
+      "matchup": "UL Monroe @ Oklahoma",
+      "away": "UL Monroe",
+      "home": "Oklahoma",
+      "startText": "Dec 28, 2026, 5:00 PM PT",
+      "selection": "Oklahoma -27.5",
+      "avgMove": "2.33%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "AcesHigh",
+          "from": "-27.5 -109",
+          "to": "-28 -111"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-27.5 -107",
+          "to": "-27.5 -117"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-27.5 -109",
+          "to": "-27.5 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%",
+      "coreId": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%"
+    },
+    {
       "toastId": "sharp_play_live_660_618_1798503851571_91003_message_popup",
       "capturedAt": "2026-12-29T00:24:11.594Z",
       "alertTime": "12:24:12 AM",
@@ -74683,43 +74720,6 @@
       "source": "toast",
       "id": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%",
       "coreId": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_870_1797868335133_55400_message_popup",
-      "capturedAt": "2026-12-21T15:52:15.171Z",
-      "alertTime": "10:52:15 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "870",
-      "market": "Game Moneyline",
-      "matchup": "Alabama @ Iowa",
-      "away": "Alabama",
-      "home": "Iowa",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Iowa +101",
-      "avgMove": "2.93%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+111",
-          "to": "-101"
-        },
-        {
-          "name": "BetWar",
-          "from": "+113",
-          "to": "-101"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+109",
-          "to": "-103"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|870|game moneyline|iowa +101|alabama @ iowa|2.93%",
-      "coreId": "ncaam|870|game moneyline|iowa +101|alabama @ iowa|2.93%"
     }
   ]
 }
