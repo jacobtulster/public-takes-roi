@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:51:47.428Z",
+  "updatedAt": "2026-12-29T23:52:28.692Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73915,6 +73915,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_617_1798588345351_7359_message_popup",
+      "capturedAt": "2026-12-29T23:52:25.376Z",
+      "alertTime": "11:52:25 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "617",
+      "market": "Game Spread",
+      "matchup": "Siena @ Fairfield",
+      "away": "Siena",
+      "home": "Fairfield",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "Siena -3.5",
+      "avgMove": "2.14%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetAnything",
+          "from": "-3.5 -115",
+          "to": "-4 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-3.5 -121",
+          "to": "-4.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3.5 -123",
+          "to": "-4 -123"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%",
+      "coreId": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%"
+    },
+    {
       "toastId": "sharp_play_live_660_72_1798588304200_97582_message_popup",
       "capturedAt": "2026-12-29T23:51:44.225Z",
       "alertTime": "11:51:44 PM",
@@ -77066,48 +77103,6 @@
       "source": "toast",
       "id": "ncaaf|230|game spread|new mexico +4|liberty @ new mexico|0.5 pts",
       "coreId": "ncaaf|230|game spread|new mexico +4|liberty @ new mexico|0.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_564_1798037913834_10334_message_popup",
-      "capturedAt": "2026-12-23T14:58:33.863Z",
-      "alertTime": "2:58:33 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "564",
-      "market": "Game Moneyline",
-      "matchup": "Minnesota @ Milwaukee",
-      "away": "Minnesota",
-      "home": "Milwaukee",
-      "startText": "Dec 23, 2026, 5:10 PM PT",
-      "selection": "Milwaukee +312",
-      "avgMove": "26¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-435",
-          "to": "-410"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-401",
-          "to": "-387"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-480",
-          "to": "-460"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-449",
-          "to": "-404"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢",
-      "coreId": "nba|564|game moneyline|milwaukee +312|minnesota @ milwaukee|26¢"
     }
   ]
 }
