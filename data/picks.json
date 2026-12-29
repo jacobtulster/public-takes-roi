@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:18:57.600Z",
+  "updatedAt": "2026-12-29T18:24:43.563Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72872,8 +72872,8 @@
       "line": 127,
       "price": 127,
       "tixFav": 91,
-      "monFav": 87,
-      "reason": "Tix 91% + $ 87% on fav",
+      "monFav": 88,
+      "reason": "Tix 91% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.773Z"
     },
     {
@@ -72943,9 +72943,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 89,
+      "tixFav": 88,
       "monFav": 93,
-      "reason": "Tix 89% + $ 93% on fav",
+      "reason": "Tix 88% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:20.735Z"
     },
     {
@@ -72991,9 +72991,9 @@
       "market": "spread",
       "line": 1.5,
       "price": -141,
-      "tixFav": 92,
+      "tixFav": 93,
       "monFav": 98,
-      "reason": "Tix 92% + $ 98% on fav",
+      "reason": "Tix 93% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:04.743Z"
     },
     {
@@ -73277,9 +73277,9 @@
       "market": "ml",
       "line": 133,
       "price": 133,
-      "tixFav": 84,
+      "tixFav": 80,
       "monFav": 72,
-      "reason": "Tix 84% + $ 72% on fav",
+      "reason": "Tix 80% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-29T17:17:06.718Z"
     },
     {
@@ -73494,6 +73494,29 @@
       "tixFav": 17,
       "monFav": 1,
       "reason": "Tix 17% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|55|nashville_at_tampa_bay|DOG|away|ml",
+      "matchupId": "55|nashville_at_tampa_bay|DOG|away|ml",
+      "loggedAt": "2026-12-29T18:23:42.705Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 29th",
+      "away": "Nashville",
+      "home": "Tampa Bay",
+      "kick": "0:07",
+      "startAt": "2026-12-30T00:07:00.000Z",
+      "gameNumber": 55,
+      "takeRole": "DOG",
+      "takeTeam": "Nashville",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 103,
+      "price": 103,
+      "tixFav": 80,
+      "monFav": 71,
+      "reason": "Tix 80% + $ 71% on fav"
     }
   ],
   "sharpPlays": [
