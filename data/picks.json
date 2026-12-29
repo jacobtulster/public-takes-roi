@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:35:04.027Z",
+  "updatedAt": "2026-12-29T17:36:09.705Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73343,14 +73343,15 @@
       "takeRole": "FAV",
       "takeTeam": "Houston",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -3,
       "price": -106,
       "tixFav": 47,
       "monFav": 29,
-      "reason": "Tix 47% + $ 29% on fav (<50)"
+      "reason": "Tix 47% + $ 29% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T17:35:08.637Z"
     },
     {
       "pickKey": "m|565|houston_at_l_a_lakers|FAV|away|ml",
@@ -73366,14 +73367,15 @@
       "takeRole": "FAV",
       "takeTeam": "Houston",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -145,
       "price": -145,
       "tixFav": 47,
       "monFav": 29,
-      "reason": "Tix 47% + $ 29% on fav (<50)"
+      "reason": "Tix 47% + $ 29% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T17:35:08.640Z"
     }
   ],
   "sharpPlays": [
