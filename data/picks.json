@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:09:47.827Z",
+  "updatedAt": "2026-12-29T02:14:53.227Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71605,6 +71605,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_601_1798510488558_82321_message_popup",
+      "capturedAt": "2026-12-29T02:14:48.595Z",
+      "alertTime": "2:14:49 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "601",
+      "market": "Game Spread",
+      "matchup": "Virginia @ Clemson",
+      "away": "Virginia",
+      "home": "Clemson",
+      "startText": "Dec 29, 2026, 9:00 AM PT",
+      "selection": "Virginia -10.5",
+      "avgMove": "3.5%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -103",
+          "to": "-10.5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-9.5 -117",
+          "to": "-9.5 -136"
+        },
+        {
+          "name": "Bet105",
+          "from": "-10.5 +107",
+          "to": "-10.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%",
+      "coreId": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%"
+    },
+    {
       "toastId": "sharp_play_live_660_644_1798509857569_50900_message_popup",
       "capturedAt": "2026-12-29T02:04:17.603Z",
       "alertTime": "2:04:18 AM",
@@ -74746,43 +74783,6 @@
       "source": "toast",
       "id": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%",
       "coreId": "ncaam|883|game spread|the citadel +26|the citadel @ north carolina|2.93%"
-    },
-    {
-      "toastId": "sharp_play_live_660_877_1797897855735_48456_message_popup",
-      "capturedAt": "2026-12-22T00:04:15.769Z",
-      "alertTime": "7:04:15 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "877",
-      "market": "Game Moneyline",
-      "matchup": "New Mexico @ Oregon State",
-      "away": "New Mexico",
-      "home": "Oregon State",
-      "startText": "Dec 21, 2026, 5:00 PM PT",
-      "selection": "New Mexico -129",
-      "avgMove": "3.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-131",
-          "to": "-154"
-        },
-        {
-          "name": "BetWar",
-          "from": "-129",
-          "to": "-148"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-133",
-          "to": "-157"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|877|game moneyline|new mexico -129|new mexico @ oregon state|3.55%",
-      "coreId": "ncaam|877|game moneyline|new mexico -129|new mexico @ oregon state|3.55%"
     }
   ]
 }
