@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:05:59.216Z",
+  "updatedAt": "2026-12-29T01:07:43.424Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71532,6 +71532,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_603_1798506460446_10125_message_popup",
+      "capturedAt": "2026-12-29T01:07:40.472Z",
+      "alertTime": "1:07:41 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "603",
+      "market": "Game Spread",
+      "matchup": "Syracuse @ Florida State",
+      "away": "Syracuse",
+      "home": "Florida State",
+      "startText": "Dec 29, 2026, 3:00 PM PT",
+      "selection": "Syracuse 0",
+      "avgMove": "2.72%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "UCA",
+          "from": "-1 -110",
+          "to": "-2 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+1 -118",
+          "to": "-1.5 -109"
+        },
+        {
+          "name": "JConsensus",
+          "from": "0 -113",
+          "to": "-1.5 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.72%",
+      "coreId": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.72%"
+    },
+    {
       "toastId": "sharp_play_live_660_624_1798506356010_14070_message_popup",
       "capturedAt": "2026-12-29T01:05:56.037Z",
       "alertTime": "1:05:56 AM",
@@ -74683,43 +74720,6 @@
       "source": "toast",
       "id": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%",
       "coreId": "nba|531|game spread|milwaukee +10|milwaukee @ san antonio|5.07%"
-    },
-    {
-      "toastId": "sharp_play_live_660_858_1797873608963_97035_message_popup",
-      "capturedAt": "2026-12-21T17:20:09.009Z",
-      "alertTime": "12:20:08 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "858",
-      "market": "Game Spread",
-      "matchup": "California Baptist @ Purdue",
-      "away": "California Baptist",
-      "home": "Purdue",
-      "startText": "Dec 21, 2026, 3:00 PM PT",
-      "selection": "Purdue -22.5",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-22.5 -116",
-          "to": "-23.5 -106"
-        },
-        {
-          "name": "BetWar",
-          "from": "-22.5 -116",
-          "to": "-23.5 -106"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-22.5 -118",
-          "to": "-23 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|858|game spread|purdue -22.5|california baptist @ purdue|2.09%",
-      "coreId": "ncaam|858|game spread|purdue -22.5|california baptist @ purdue|2.09%"
     }
   ]
 }
