@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:09:50.594Z",
+  "updatedAt": "2026-12-29T00:10:19.706Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71530,6 +71530,53 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306575_1798503016378_33060_message_popup",
+      "capturedAt": "2026-12-29T00:10:16.398Z",
+      "alertTime": "12:10:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306575",
+      "market": "Game Spread",
+      "matchup": "Stetson @ Central Arkansas",
+      "away": "Stetson",
+      "home": "Central Arkansas",
+      "startText": "Dec 28, 2026, 4:30 PM PT",
+      "selection": "Stetson +13",
+      "avgMove": "2.39%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "Fanatics",
+          "from": "+13.5 -105",
+          "to": "+13.5 -120"
+        },
+        {
+          "name": "Bet105",
+          "from": "+13.5 -112",
+          "to": "+13.5 -125"
+        },
+        {
+          "name": "MyB",
+          "from": "+14 -110",
+          "to": "+13.5 -110"
+        },
+        {
+          "name": "Bovada",
+          "from": "+13.5 -120",
+          "to": "+13 -120"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+13 -106",
+          "to": "+13 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%",
+      "coreId": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%"
+    },
+    {
       "toastId": "sharp_play_live_660_603_1798502987251_5444_message_popup",
       "capturedAt": "2026-12-29T00:09:47.272Z",
       "alertTime": "12:09:47 AM",
@@ -74671,43 +74718,6 @@
       "source": "toast",
       "id": "nfl|107|game spread|l.a. rams +5|l.a. rams @ seattle|2.12%",
       "coreId": "nfl|107|game spread|l.a. rams +5|l.a. rams @ seattle|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_878_1797864878859_10634_message_popup",
-      "capturedAt": "2026-12-21T14:54:38.900Z",
-      "alertTime": "9:54:38 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "878",
-      "market": "Game Spread",
-      "matchup": "New Mexico @ Oregon State",
-      "away": "New Mexico",
-      "home": "Oregon State",
-      "startText": "Dec 21, 2026, 5:00 PM PT",
-      "selection": "Oregon State +1.5",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -105",
-          "to": "+1.5 -115"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+2 -119",
-          "to": "+2 -130"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1.5 -107",
-          "to": "+1.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|878|game spread|oregon state +1.5|new mexico @ oregon state|2.12%",
-      "coreId": "ncaam|878|game spread|oregon state +1.5|new mexico @ oregon state|2.12%"
     }
   ]
 }
