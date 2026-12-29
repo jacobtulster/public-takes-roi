@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:17:08.354Z",
+  "updatedAt": "2026-12-29T16:17:59.835Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72739,7 +72739,7 @@
       "takeRole": "FAV",
       "takeTeam": "Georgia",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -26,
@@ -73050,14 +73050,15 @@
       "takeRole": "DOG",
       "takeTeam": "Pacific",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 22.5,
       "price": -107,
       "tixFav": 75,
       "monFav": 94,
-      "reason": "Tix 75% + $ 94% on fav"
+      "reason": "Tix 75% + $ 94% on fav",
+      "leanUpdatedAt": "2026-12-29T16:17:30.681Z"
     },
     {
       "pickKey": "m|71|toronto_at_anaheim|FAV|home|ml",
@@ -73084,6 +73085,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306528_1798561076210_17426_message_popup",
+      "capturedAt": "2026-12-29T16:17:56.232Z",
+      "alertTime": "4:17:58 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306528",
+      "market": "Game Spread",
+      "matchup": "North Florida @ Georgia",
+      "away": "North Florida",
+      "home": "Georgia",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "Georgia -25.5",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-25.5 -104",
+          "to": "-25.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-25.5 -106",
+          "to": "-25.5 -116"
+        },
+        {
+          "name": "BetWar",
+          "from": "-25.5 -104",
+          "to": "-25.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%",
+      "coreId": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%"
+    },
     {
       "toastId": "sharp_play_live_660_641_1798561025371_33170_message_popup",
       "capturedAt": "2026-12-29T16:17:05.394Z",
@@ -76281,43 +76319,6 @@
       "source": "toast",
       "id": "ncaam|630|game spread|lsu -27.5|ul lafayette @ lsu|2.53%",
       "coreId": "ncaam|630|game spread|lsu -27.5|ul lafayette @ lsu|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_626_1797952359003_40222_message_popup",
-      "capturedAt": "2026-12-22T15:12:39.040Z",
-      "alertTime": "3:12:38 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "626",
-      "market": "Game Spread",
-      "matchup": "Indiana State @ Kansas",
-      "away": "Indiana State",
-      "home": "Kansas",
-      "startText": "Dec 22, 2026, 3:00 PM PT",
-      "selection": "Kansas -31.5",
-      "avgMove": "2.08%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-31.5 -104",
-          "to": "-31.5 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "-31.5 -104",
-          "to": "-31.5 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-31.5 -106",
-          "to": "-31.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%",
-      "coreId": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%"
     }
   ]
 }
