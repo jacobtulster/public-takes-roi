@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:55:04.617Z",
+  "updatedAt": "2026-12-29T23:55:18.463Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73963,6 +73963,53 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_624_1798588512479_52624_message_popup",
+      "capturedAt": "2026-12-29T23:55:12.508Z",
+      "alertTime": "11:55:12 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "624",
+      "market": "Game Spread",
+      "matchup": "Denver @ Colorado",
+      "away": "Denver",
+      "home": "Colorado",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Colorado -13.5",
+      "avgMove": "2.31%",
+      "booksHeading": "5 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bone",
+          "from": "-14 -117",
+          "to": "-14 -127"
+        },
+        {
+          "name": "BetUS",
+          "from": "-14 -110",
+          "to": "-14.5 -110"
+        },
+        {
+          "name": "BetSTS",
+          "from": "-14 -110",
+          "to": "-14.5 -110"
+        },
+        {
+          "name": "4caster",
+          "from": "-14.5 +112",
+          "to": "-14 -109"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-13.5 -116",
+          "to": "-14.5 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|624|game spread|colorado -13.5|denver @ colorado|2.31%",
+      "coreId": "ncaam|624|game spread|colorado -13.5|denver @ colorado|2.31%"
+    },
+    {
       "toastId": "sharp_play_live_660_551_1798588501322_66834_message_popup",
       "capturedAt": "2026-12-29T23:55:01.350Z",
       "alertTime": "11:55:01 PM",
@@ -77104,43 +77151,6 @@
       "source": "toast",
       "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%",
       "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%"
-    },
-    {
-      "toastId": "sharp_play_live_660_706_1798046742344_52830_message_popup",
-      "capturedAt": "2026-12-23T17:25:42.385Z",
-      "alertTime": "5:25:42 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "706",
-      "market": "Game Moneyline",
-      "matchup": "New Mexico @ Boise State",
-      "away": "New Mexico",
-      "home": "Boise State",
-      "startText": "Dec 23, 2026, 12:30 PM PT",
-      "selection": "Boise State +130",
-      "avgMove": "2.94%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+147",
-          "to": "+130"
-        },
-        {
-          "name": "JConsensus",
-          "from": "+144",
-          "to": "+127"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+159",
-          "to": "+140"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|706|game moneyline|boise state +130|new mexico @ boise state|2.94%",
-      "coreId": "ncaam|706|game moneyline|boise state +130|new mexico @ boise state|2.94%"
     }
   ]
 }
