@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:08:33.548Z",
+  "updatedAt": "2026-12-29T18:09:44.519Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72060,9 +72060,9 @@
       "market": "spread",
       "line": 2,
       "price": -103,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 73,
-      "reason": "Tix 71% + $ 73% on fav",
+      "reason": "Tix 72% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.658Z"
     },
     {
@@ -72084,9 +72084,9 @@
       "market": "ml",
       "line": 115,
       "price": 115,
-      "tixFav": 71,
+      "tixFav": 72,
       "monFav": 73,
-      "reason": "Tix 71% + $ 73% on fav",
+      "reason": "Tix 72% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.660Z"
     },
     {
@@ -72156,9 +72156,9 @@
       "market": "spread",
       "line": 4,
       "price": -102,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 97,
-      "reason": "Tix 78% + $ 97% on fav",
+      "reason": "Tix 79% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.681Z"
     },
     {
@@ -72180,9 +72180,9 @@
       "market": "ml",
       "line": 159,
       "price": 159,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 97,
-      "reason": "Tix 78% + $ 97% on fav",
+      "reason": "Tix 79% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.684Z"
     },
     {
@@ -73450,6 +73450,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_648_1798567780749_27681_message_popup",
+      "capturedAt": "2026-12-29T18:09:40.784Z",
+      "alertTime": "6:09:42 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "648",
+      "market": "Game Spread",
+      "matchup": "South Dakota State @ Nevada",
+      "away": "South Dakota State",
+      "home": "Nevada",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "Nevada -17.5",
+      "avgMove": "2.98%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetRivers",
+          "from": "-16.5 -120",
+          "to": "-17.5 -118"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-17.5 -102",
+          "to": "-17.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-17.5 -104",
+          "to": "-17.5 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%",
+      "coreId": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%"
+    },
     {
       "toastId": "sharp_play_live_660_551_1798567256421_4216_message_popup",
       "capturedAt": "2026-12-29T18:00:56.451Z",
@@ -76612,43 +76649,6 @@
       "source": "toast",
       "id": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts",
       "coreId": "ncaam|673|game total|under 160|creighton @ xavier|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_668_1797984284156_85708_message_popup",
-      "capturedAt": "2026-12-23T00:04:44.197Z",
-      "alertTime": "12:04:44 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "668",
-      "market": "Game Spread",
-      "matchup": "IPFW @ Wisconsin",
-      "away": "IPFW",
-      "home": "Wisconsin",
-      "startText": "Dec 22, 2026, 5:00 PM PT",
-      "selection": "Wisconsin -25.5",
-      "avgMove": "2.01%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-25.5 -102",
-          "to": "-25.5 -111"
-        },
-        {
-          "name": "Bet105",
-          "from": "-25.5 -102",
-          "to": "-25.5 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "-25.5 -102",
-          "to": "-25.5 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%",
-      "coreId": "ncaam|668|game spread|wisconsin -25.5|ipfw @ wisconsin|2.01%"
     }
   ]
 }
