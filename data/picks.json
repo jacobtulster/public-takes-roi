@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:40:22.466Z",
+  "updatedAt": "2026-12-29T15:43:01.742Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72008,9 +72008,10 @@
       "market": "spread",
       "line": 10.5,
       "price": -114,
-      "tixFav": 77,
-      "monFav": 92,
-      "reason": "Tix 77% + $ 92% on fav"
+      "tixFav": 76,
+      "monFav": 93,
+      "reason": "Tix 76% + $ 93% on fav",
+      "leanUpdatedAt": "2026-12-29T15:41:50.643Z"
     },
     {
       "pickKey": "m|601|virginia_at_clemson|DOG|home|ml",
@@ -72031,9 +72032,10 @@
       "market": "ml",
       "line": 433,
       "price": 433,
-      "tixFav": 77,
-      "monFav": 92,
-      "reason": "Tix 77% + $ 92% on fav"
+      "tixFav": 76,
+      "monFav": 93,
+      "reason": "Tix 76% + $ 93% on fav",
+      "leanUpdatedAt": "2026-12-29T15:41:50.645Z"
     },
     {
       "pickKey": "m|603|syracuse_at_florida_state|DOG|home|spread",
@@ -72054,9 +72056,10 @@
       "market": "spread",
       "line": 2,
       "price": -103,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav"
+      "reason": "Tix 73% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-29T15:41:06.658Z"
     },
     {
       "pickKey": "m|603|syracuse_at_florida_state|DOG|home|ml",
@@ -72077,9 +72080,10 @@
       "market": "ml",
       "line": 115,
       "price": 115,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav"
+      "reason": "Tix 73% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-29T15:41:06.660Z"
     },
     {
       "pickKey": "m|605|drake_at_indiana_state|DOG|home|spread",
@@ -72238,9 +72242,10 @@
       "market": "spread",
       "line": 3.5,
       "price": -107,
-      "tixFav": 75,
-      "monFav": 75,
-      "reason": "Tix 75% + $ 75% on fav"
+      "tixFav": 78,
+      "monFav": 76,
+      "reason": "Tix 78% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-29T15:42:00.662Z"
     },
     {
       "pickKey": "m|617|siena_at_fairfield|DOG|home|ml",
@@ -72261,9 +72266,10 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 75,
-      "monFav": 75,
-      "reason": "Tix 75% + $ 75% on fav"
+      "tixFav": 78,
+      "monFav": 76,
+      "reason": "Tix 78% + $ 76% on fav",
+      "leanUpdatedAt": "2026-12-29T15:42:00.664Z"
     },
     {
       "pickKey": "m|621|illinois_chicago_at_murray_state|DOG|away|spread",
@@ -72578,14 +72584,15 @@
       "takeRole": "FAV",
       "takeTeam": "Brown",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -9.5,
       "price": -104,
       "tixFav": 36,
       "monFav": 15,
-      "reason": "Tix 36% + $ 15% on fav (<50)"
+      "reason": "Tix 36% + $ 15% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:41:50.698Z"
     },
     {
       "pickKey": "m|306517|maine_at_brown|FAV|home|ml",
@@ -72601,14 +72608,15 @@
       "takeRole": "FAV",
       "takeTeam": "Brown",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -497,
       "price": -497,
       "tixFav": 36,
       "monFav": 15,
-      "reason": "Tix 36% + $ 15% on fav (<50)"
+      "reason": "Tix 36% + $ 15% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:41:50.700Z"
     },
     {
       "pickKey": "m|306519|coppin_state_at_md_baltimore_county|DOG|away|spread",
