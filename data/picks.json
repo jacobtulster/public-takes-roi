@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:43:10.857Z",
+  "updatedAt": "2026-12-29T16:45:30.910Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72060,9 +72060,9 @@
       "market": "spread",
       "line": 2,
       "price": -103,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav",
+      "reason": "Tix 73% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.658Z"
     },
     {
@@ -72084,9 +72084,9 @@
       "market": "ml",
       "line": 115,
       "price": 115,
-      "tixFav": 74,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 74% + $ 76% on fav",
+      "reason": "Tix 73% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:06.660Z"
     },
     {
@@ -72298,9 +72298,10 @@
       "market": "spread",
       "line": 11.5,
       "price": -110,
-      "tixFav": 96,
-      "monFav": 97,
-      "reason": "Tix 96% + $ 97% on fav"
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-29T16:44:28.668Z"
     },
     {
       "pickKey": "m|621|illinois_chicago_at_murray_state|DOG|away|ml",
@@ -72321,9 +72322,10 @@
       "market": "ml",
       "line": 554,
       "price": 554,
-      "tixFav": 96,
-      "monFav": 97,
-      "reason": "Tix 96% + $ 97% on fav"
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-29T16:44:28.670Z"
     },
     {
       "pickKey": "m|631|illinois_state_at_evansville|DOG|home|spread",
@@ -72441,8 +72443,8 @@
       "line": 11.5,
       "price": -115,
       "tixFav": 94,
-      "monFav": 91,
-      "reason": "Tix 94% + $ 91% on fav",
+      "monFav": 93,
+      "reason": "Tix 94% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T16:01:54.679Z"
     },
     {
@@ -72465,8 +72467,8 @@
       "line": 516,
       "price": 516,
       "tixFav": 94,
-      "monFav": 91,
-      "reason": "Tix 94% + $ 91% on fav",
+      "monFav": 93,
+      "reason": "Tix 94% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T16:01:54.682Z"
     },
     {
@@ -72744,9 +72746,9 @@
       "market": "spread",
       "line": -26,
       "price": -107,
-      "tixFav": 33,
-      "monFav": 9,
-      "reason": "Tix 33% + $ 9% on fav (<50)",
+      "tixFav": 29,
+      "monFav": 7,
+      "reason": "Tix 29% + $ 7% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:47:14.893Z"
     },
     {
@@ -73102,9 +73104,10 @@
       "market": "spread",
       "line": 28,
       "price": -103,
-      "tixFav": 91,
-      "monFav": 98,
-      "reason": "Tix 91% + $ 98% on fav"
+      "tixFav": 92,
+      "monFav": 99,
+      "reason": "Tix 92% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-29T16:44:22.697Z"
     },
     {
       "pickKey": "m|607|northern_iowa_at_belmont|DOG|away|spread",
@@ -73126,8 +73129,9 @@
       "line": 6,
       "price": -104,
       "tixFav": 95,
-      "monFav": 70,
-      "reason": "Tix 95% + $ 70% on fav"
+      "monFav": 74,
+      "reason": "Tix 95% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-29T16:43:46.680Z"
     },
     {
       "pickKey": "m|607|northern_iowa_at_belmont|DOG|away|ml",
@@ -73149,8 +73153,9 @@
       "line": 220,
       "price": 220,
       "tixFav": 95,
-      "monFav": 70,
-      "reason": "Tix 95% + $ 70% on fav"
+      "monFav": 74,
+      "reason": "Tix 95% + $ 74% on fav",
+      "leanUpdatedAt": "2026-12-29T16:43:46.683Z"
     },
     {
       "pickKey": "m|549|chicago_at_atlanta|DOG|away|spread",
@@ -73197,6 +73202,52 @@
       "tixFav": 70,
       "monFav": 90,
       "reason": "Tix 70% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|615|quinnipiac_at_rider|DOG|home|spread",
+      "matchupId": "615|quinnipiac_at_rider|DOG|home|spread",
+      "loggedAt": "2026-12-29T16:44:22.705Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Quinnipiac",
+      "home": "Rider",
+      "kick": "0:00",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "gameNumber": 615,
+      "takeRole": "DOG",
+      "takeTeam": "Rider",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 7,
+      "price": -113,
+      "tixFav": 96,
+      "monFav": 98,
+      "reason": "Tix 96% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|615|quinnipiac_at_rider|DOG|home|ml",
+      "matchupId": "615|quinnipiac_at_rider|DOG|home|ml",
+      "loggedAt": "2026-12-29T16:44:22.710Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Quinnipiac",
+      "home": "Rider",
+      "kick": "0:00",
+      "startAt": "2026-12-30T00:00:00.000Z",
+      "gameNumber": 615,
+      "takeRole": "DOG",
+      "takeTeam": "Rider",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 237,
+      "price": 237,
+      "tixFav": 96,
+      "monFav": 98,
+      "reason": "Tix 96% + $ 98% on fav"
     }
   ],
   "sharpPlays": [
