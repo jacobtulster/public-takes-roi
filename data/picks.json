@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:32:36.053Z",
+  "updatedAt": "2026-12-29T15:33:34.958Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72744,9 +72744,10 @@
       "market": "spread",
       "line": 30,
       "price": 101,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 98,
-      "reason": "Tix 89% + $ 98% on fav"
+      "reason": "Tix 90% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-29T15:33:12.721Z"
     },
     {
       "pickKey": "m|306531|fairleigh_dickinson_at_villanova|DOG|away|spread",
@@ -72790,9 +72791,10 @@
       "market": "spread",
       "line": 38,
       "price": -113,
-      "tixFav": 83,
+      "tixFav": 86,
       "monFav": 92,
-      "reason": "Tix 83% + $ 92% on fav"
+      "reason": "Tix 86% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-29T15:33:22.728Z"
     },
     {
       "pickKey": "m|306545|east_texas_a_m_at_texas|DOG|away|spread",
@@ -72813,9 +72815,10 @@
       "market": "spread",
       "line": 36,
       "price": -104,
-      "tixFav": 80,
+      "tixFav": 82,
       "monFav": 97,
-      "reason": "Tix 80% + $ 97% on fav"
+      "reason": "Tix 82% + $ 97% on fav",
+      "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
     },
     {
       "pickKey": "m|57|columbus_at_montreal|DOG|away|ml",
@@ -73002,9 +73005,74 @@
       "tixFav": 43,
       "monFav": 28,
       "reason": "Tix 43% + $ 28% on fav (<50)"
+    },
+    {
+      "pickKey": "m|643|pacific_at_utah_state|DOG|away|spread",
+      "matchupId": "643|pacific_at_utah_state|DOG|away|spread",
+      "loggedAt": "2026-12-29T15:33:22.688Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Pacific",
+      "home": "Utah State",
+      "kick": "2:00",
+      "startAt": "2026-12-30T02:00:00.000Z",
+      "gameNumber": 643,
+      "takeRole": "DOG",
+      "takeTeam": "Pacific",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 22.5,
+      "price": -107,
+      "tixFav": 75,
+      "monFav": 94,
+      "reason": "Tix 75% + $ 94% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306525_1798558411292_45585_message_popup",
+      "capturedAt": "2026-12-29T15:33:31.314Z",
+      "alertTime": "3:33:33 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306525",
+      "market": "Game Spread",
+      "matchup": "Mississippi Valley St. @ Baylor",
+      "away": "Mississippi Valley St.",
+      "home": "Baylor",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "Mississippi Valley St. +37",
+      "avgMove": "2.43%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetSTS",
+          "from": "+37.5 -115",
+          "to": "+37 -115"
+        },
+        {
+          "name": "DS",
+          "from": "+37.5 -110",
+          "to": "+37 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+37.5 -110",
+          "to": "+37 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+37 -105",
+          "to": "+37 -119"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%",
+      "coreId": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%"
+    },
     {
       "toastId": "sharp_play_live_660_555_1798558352027_10747_message_popup",
       "capturedAt": "2026-12-29T15:32:32.070Z",
@@ -76202,43 +76270,6 @@
       "source": "toast",
       "id": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%",
       "coreId": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%"
-    },
-    {
-      "toastId": "sharp_play_live_660_612_1797906347990_81148_message_popup",
-      "capturedAt": "2026-12-22T02:25:48.041Z",
-      "alertTime": "9:25:48 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "612",
-      "market": "Game Spread",
-      "matchup": "North Dakota @ Colorado",
-      "away": "North Dakota",
-      "home": "Colorado",
-      "startText": "Dec 22, 2026, 12:00 PM PT",
-      "selection": "Colorado -20",
-      "avgMove": "3.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-20 -110",
-          "to": "-21 -105"
-        },
-        {
-          "name": "Bet105",
-          "from": "-20 -110",
-          "to": "-20 -127"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-20 -111",
-          "to": "-20 -126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%",
-      "coreId": "ncaam|612|game spread|colorado -20|north dakota @ colorado|3.09%"
     }
   ]
 }
