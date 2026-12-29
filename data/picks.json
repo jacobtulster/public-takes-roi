@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:09:44.519Z",
+  "updatedAt": "2026-12-29T18:11:27.505Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72252,9 +72252,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -107,
-      "tixFav": 71,
+      "tixFav": 73,
       "monFav": 85,
-      "reason": "Tix 71% + $ 85% on fav",
+      "reason": "Tix 73% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-29T15:42:00.662Z"
     },
     {
@@ -72276,9 +72276,9 @@
       "market": "ml",
       "line": 135,
       "price": 135,
-      "tixFav": 71,
+      "tixFav": 73,
       "monFav": 85,
-      "reason": "Tix 71% + $ 85% on fav",
+      "reason": "Tix 73% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-29T15:42:00.664Z"
     },
     {
@@ -73447,6 +73447,52 @@
       "tixFav": 9,
       "monFav": 39,
       "reason": "Tix 9% + $ 39% on fav (<50)"
+    },
+    {
+      "pickKey": "m|639|valparaiso_at_bradley|FAV|away|spread",
+      "matchupId": "639|valparaiso_at_bradley|FAV|away|spread",
+      "loggedAt": "2026-12-29T18:10:26.669Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Valparaiso",
+      "home": "Bradley",
+      "kick": "2:00",
+      "startAt": "2026-12-30T02:00:00.000Z",
+      "gameNumber": 639,
+      "takeRole": "FAV",
+      "takeTeam": "Valparaiso",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -6,
+      "price": -106,
+      "tixFav": 17,
+      "monFav": 1,
+      "reason": "Tix 17% + $ 1% on fav (<50)"
+    },
+    {
+      "pickKey": "m|639|valparaiso_at_bradley|FAV|away|ml",
+      "matchupId": "639|valparaiso_at_bradley|FAV|away|ml",
+      "loggedAt": "2026-12-29T18:10:26.672Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Valparaiso",
+      "home": "Bradley",
+      "kick": "2:00",
+      "startAt": "2026-12-30T02:00:00.000Z",
+      "gameNumber": 639,
+      "takeRole": "FAV",
+      "takeTeam": "Valparaiso",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -248,
+      "price": -248,
+      "tixFav": 17,
+      "monFav": 1,
+      "reason": "Tix 17% + $ 1% on fav (<50)"
     }
   ],
   "sharpPlays": [
