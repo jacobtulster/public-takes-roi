@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:12:49.529Z",
+  "updatedAt": "2026-12-29T16:13:54.148Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73081,6 +73081,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306502_1798560830767_81872_message_popup",
+      "capturedAt": "2026-12-29T16:13:50.807Z",
+      "alertTime": "4:13:52 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306502",
+      "market": "Game Moneyline",
+      "matchup": "Harvard @ Bryant",
+      "away": "Harvard",
+      "home": "Bryant",
+      "startText": "Dec 29, 2026, 11:00 AM PT",
+      "selection": "Bryant -107",
+      "avgMove": "2.3%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+103",
+          "to": "-107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+101",
+          "to": "-109"
+        },
+        {
+          "name": "Bet105",
+          "from": "+103",
+          "to": "-107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306502|game moneyline|bryant -107|harvard @ bryant|2.3%",
+      "coreId": "ncaam|306502|game moneyline|bryant -107|harvard @ bryant|2.3%"
+    },
+    {
       "toastId": "sharp_play_live_660_306501_1798560347698_85190_message_popup",
       "capturedAt": "2026-12-29T16:05:47.725Z",
       "alertTime": "4:05:49 PM",
@@ -76277,48 +76314,6 @@
       "source": "toast",
       "id": "ncaam|663|game spread|mercer +14|mercer @ tennessee tech|2.18%",
       "coreId": "ncaam|663|game spread|mercer +14|mercer @ tennessee tech|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_217_1797949381711_13795_message_popup",
-      "capturedAt": "2026-12-22T14:23:01.748Z",
-      "alertTime": "9:23:01 AM",
-      "profile": "LINES",
-      "sport": "NCAAF",
-      "gameNum": "217",
-      "market": "Game Spread",
-      "matchup": "Delaware @ Miami Ohio",
-      "away": "Delaware",
-      "home": "Miami Ohio",
-      "startText": "Dec 22, 2026, 10:30 AM PT",
-      "selection": "Delaware -2.5",
-      "avgMove": "0.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-2.5",
-          "to": "-3"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-2.5",
-          "to": "-3"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5",
-          "to": "-3"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-2.5",
-          "to": "-3"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|217|game spread|delaware -2.5|delaware @ miami ohio|0.5 pts",
-      "coreId": "ncaaf|217|game spread|delaware -2.5|delaware @ miami ohio|0.5 pts"
     }
   ]
 }
