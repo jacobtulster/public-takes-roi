@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:57:57.864Z",
+  "updatedAt": "2026-12-29T18:00:37.291Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73449,6 +73449,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_647_1798567234119_39952_message_popup",
+      "capturedAt": "2026-12-29T18:00:34.193Z",
+      "alertTime": "6:00:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "647",
+      "market": "Game Spread",
+      "matchup": "South Dakota State @ Nevada",
+      "away": "South Dakota State",
+      "home": "Nevada",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "South Dakota State +18",
+      "avgMove": "3.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetRivers",
+          "from": "+17.5 -105",
+          "to": "+16.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+18 -115",
+          "to": "+17.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+18 -117",
+          "to": "+17.5 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%",
+      "coreId": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%"
+    },
+    {
       "toastId": "sharp_play_live_660_552_1798565772793_60867_message_popup",
       "capturedAt": "2026-12-29T17:36:12.835Z",
       "alertTime": "5:36:14 PM",
@@ -76605,43 +76642,6 @@
       "source": "toast",
       "id": "ncaam|649|game spread|central michigan +28.5|central michigan @ arkansas|2.15%",
       "coreId": "ncaam|649|game spread|central michigan +28.5|central michigan @ arkansas|2.15%"
-    },
-    {
-      "toastId": "sharp_play_live_660_648_1797983278011_86914_message_popup",
-      "capturedAt": "2026-12-22T23:47:58.049Z",
-      "alertTime": "11:47:58 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "648",
-      "market": "Game Moneyline",
-      "matchup": "Wright State @ Miami Ohio",
-      "away": "Wright State",
-      "home": "Miami Ohio",
-      "startText": "Dec 22, 2026, 4:00 PM PT",
-      "selection": "Miami Ohio -185",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-173",
-          "to": "-191"
-        },
-        {
-          "name": "Bet105",
-          "from": "-173",
-          "to": "-191"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-176",
-          "to": "-194"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|648|game moneyline|miami ohio -185|wright state @ miami ohio|2.12%",
-      "coreId": "ncaam|648|game moneyline|miami ohio -185|wright state @ miami ohio|2.12%"
     }
   ]
 }
