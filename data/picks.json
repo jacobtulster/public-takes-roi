@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:45:12.666Z",
+  "updatedAt": "2026-12-29T01:49:37.840Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71596,6 +71596,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_633_1798508974720_33998_message_popup",
+      "capturedAt": "2026-12-29T01:49:34.749Z",
+      "alertTime": "1:49:35 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "633",
+      "market": "Game Spread",
+      "matchup": "UTSA @ Minnesota",
+      "away": "UTSA",
+      "home": "Minnesota",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "UTSA +21.5",
+      "avgMove": "2.29%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+21.5 -101",
+          "to": "+21.5 -112"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+21.5 -103",
+          "to": "+21.5 -113"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+21.5 +106",
+          "to": "+21.5 -103"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|633|game spread|utsa +21.5|utsa @ minnesota|2.29%",
+      "coreId": "ncaam|633|game spread|utsa +21.5|utsa @ minnesota|2.29%"
+    },
+    {
       "toastId": "sharp_play_live_660_637_1798508709674_15317_message_popup",
       "capturedAt": "2026-12-29T01:45:09.702Z",
       "alertTime": "1:45:10 AM",
@@ -74737,43 +74774,6 @@
       "source": "toast",
       "id": "ncaam|882|game spread|kansas state -18|lindenwood @ kansas state|2.31%",
       "coreId": "ncaam|882|game spread|kansas state -18|lindenwood @ kansas state|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_869_1797895883563_51230_message_popup",
-      "capturedAt": "2026-12-21T23:31:23.598Z",
-      "alertTime": "6:31:23 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "869",
-      "market": "Game Moneyline",
-      "matchup": "Alabama @ Iowa",
-      "away": "Alabama",
-      "home": "Iowa",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Alabama -129",
-      "avgMove": "3.22%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-127",
-          "to": "-147"
-        },
-        {
-          "name": "BetWar",
-          "from": "-129",
-          "to": "-147"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-130",
-          "to": "-149"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%",
-      "coreId": "ncaam|869|game moneyline|alabama -129|alabama @ iowa|3.22%"
     }
   ]
 }
