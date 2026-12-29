@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:55:18.463Z",
+  "updatedAt": "2026-12-29T23:57:30.632Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72189,7 +72189,7 @@
       "takeRole": "DOG",
       "takeTeam": "Iona",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 4,
@@ -72213,7 +72213,7 @@
       "takeRole": "DOG",
       "takeTeam": "Iona",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 159,
@@ -73962,6 +73962,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_610_1798588647351_62805_message_popup",
+      "capturedAt": "2026-12-29T23:57:27.382Z",
+      "alertTime": "11:57:27 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "610",
+      "market": "Game Moneyline",
+      "matchup": "Iona @ Merrimack",
+      "away": "Iona",
+      "home": "Merrimack",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "Merrimack -188",
+      "avgMove": "2.9%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-167",
+          "to": "-190"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-170",
+          "to": "-194"
+        },
+        {
+          "name": "Bet105",
+          "from": "-167",
+          "to": "-190"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%",
+      "coreId": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%"
+    },
     {
       "toastId": "sharp_play_live_660_624_1798588512479_52624_message_popup",
       "capturedAt": "2026-12-29T23:55:12.508Z",
@@ -77114,43 +77151,6 @@
       "source": "toast",
       "id": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%",
       "coreId": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_567_1798047696485_12097_message_popup",
-      "capturedAt": "2026-12-23T17:41:36.525Z",
-      "alertTime": "5:41:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "567",
-      "market": "Game Spread",
-      "matchup": "Oklahoma City @ New Orleans",
-      "away": "Oklahoma City",
-      "home": "New Orleans",
-      "startText": "Dec 23, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City +1.5",
-      "avgMove": "2.52%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 +101",
-          "to": "-1 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1 -104",
-          "to": "-1 -115"
-        },
-        {
-          "name": "ProphetX",
-          "from": "+1.5 -110",
-          "to": "+1.5 -110"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%",
-      "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.52%"
     }
   ]
 }
