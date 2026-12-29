@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:41:40.772Z",
+  "updatedAt": "2026-12-29T00:42:01.083Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71532,6 +71532,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_891_1798504912863_86998_message_popup",
+      "capturedAt": "2026-12-29T00:41:52.892Z",
+      "alertTime": "12:41:53 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "891",
+      "market": "Game Spread",
+      "matchup": "Washington State @ LSU",
+      "away": "Washington State",
+      "home": "LSU",
+      "startText": "Dec 28, 2026, 5:00 PM PT",
+      "selection": "Washington State +20",
+      "avgMove": "3.64%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+19.5 -111",
+          "to": "+19 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+19.5 -113",
+          "to": "+19 -113"
+        },
+        {
+          "name": "BetOnline",
+          "from": "+20 -113",
+          "to": "+18.5 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|891|game spread|washington state +20|washington state @ lsu|3.64%",
+      "coreId": "ncaam|891|game spread|washington state +20|washington state @ lsu|3.64%"
+    },
+    {
       "toastId": "sharp_play_live_660_894_1798504294507_86563_message_popup",
       "capturedAt": "2026-12-29T00:31:34.532Z",
       "alertTime": "12:31:35 AM",
@@ -74683,43 +74720,6 @@
       "source": "toast",
       "id": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.28%",
       "coreId": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.28%"
-    },
-    {
-      "toastId": "sharp_play_live_660_866_1797869632734_60401_message_popup",
-      "capturedAt": "2026-12-21T16:13:52.786Z",
-      "alertTime": "11:13:52 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "866",
-      "market": "Game Spread",
-      "matchup": "Bradley @ Northern Iowa",
-      "away": "Bradley",
-      "home": "Northern Iowa",
-      "startText": "Dec 21, 2026, 4:00 PM PT",
-      "selection": "Northern Iowa -4",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4 -106",
-          "to": "-4 -116"
-        },
-        {
-          "name": "BetWar",
-          "from": "-4 -106",
-          "to": "-4 -116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-3.5 -120",
-          "to": "-3.5 -131"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%",
-      "coreId": "ncaam|866|game spread|northern iowa -4|bradley @ northern iowa|2.18%"
     }
   ]
 }
