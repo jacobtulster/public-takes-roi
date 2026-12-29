@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:38:29.768Z",
+  "updatedAt": "2026-12-29T22:42:35.303Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71964,9 +71964,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 80,
-      "reason": "Tix 71% + $ 80% on fav",
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -71988,9 +71988,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 80,
-      "reason": "Tix 71% + $ 80% on fav",
+      "reason": "Tix 70% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -72912,8 +72912,8 @@
       "line": 127,
       "price": 127,
       "tixFav": 87,
-      "monFav": 76,
-      "reason": "Tix 87% + $ 76% on fav",
+      "monFav": 77,
+      "reason": "Tix 87% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-29T15:30:22.773Z"
     },
     {
@@ -72959,9 +72959,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 20,
+      "tixFav": 19,
       "monFav": 12,
-      "reason": "Tix 20% + $ 12% on fav (<50)",
+      "reason": "Tix 19% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -73026,14 +73026,14 @@
       "takeRole": "DOG",
       "takeTeam": "St. Louis",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 1.5,
       "price": -141,
       "tixFav": 91,
-      "monFav": 92,
-      "reason": "Tix 91% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:04.743Z"
     },
     {
@@ -73383,14 +73383,14 @@
       "takeRole": "FAV",
       "takeTeam": "Houston",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -3,
       "price": -106,
-      "tixFav": 38,
-      "monFav": 21,
-      "reason": "Tix 38% + $ 21% on fav (<50)",
+      "tixFav": 40,
+      "monFav": 26,
+      "reason": "Tix 40% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T17:35:08.637Z"
     },
     {
@@ -73407,14 +73407,14 @@
       "takeRole": "FAV",
       "takeTeam": "Houston",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -145,
       "price": -145,
-      "tixFav": 38,
-      "monFav": 21,
-      "reason": "Tix 38% + $ 21% on fav (<50)",
+      "tixFav": 40,
+      "monFav": 26,
+      "reason": "Tix 40% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T17:35:08.640Z"
     },
     {
@@ -73797,6 +73797,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_71_1798584151785_853_message_popup",
+      "capturedAt": "2026-12-29T22:42:31.828Z",
+      "alertTime": "10:42:34 PM",
+      "profile": "DEFAULT",
+      "sport": "NHL",
+      "gameNum": "71",
+      "market": "Game Spread",
+      "matchup": "Toronto @ Anaheim",
+      "away": "Toronto",
+      "home": "Anaheim",
+      "startText": "Dec 29, 2026, 7:07 PM PT",
+      "selection": "Toronto +1.5",
+      "avgMove": "2.63%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -252",
+          "to": "-1.5 +221"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -262",
+          "to": "-1.5 +213"
+        },
+        {
+          "name": "Bracco",
+          "from": "+1.5 -256",
+          "to": "-1.5 +207"
+        }
+      ],
+      "league": "7",
+      "source": "toast",
+      "id": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%",
+      "coreId": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%"
+    },
     {
       "toastId": "sharp_play_live_660_252_1798567909647_95149_message_popup",
       "capturedAt": "2026-12-29T18:11:49.674Z",
@@ -76939,58 +76976,6 @@
       "source": "toast",
       "id": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%",
       "coreId": "nba|567|game spread|oklahoma city +1.5|oklahoma city @ new orleans|2.64%"
-    },
-    {
-      "toastId": "sharp_play_live_660_680_1797988781759_55721_message_popup",
-      "capturedAt": "2026-12-23T01:19:41.802Z",
-      "alertTime": "1:19:42 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "680",
-      "market": "Game Spread",
-      "matchup": "La Salle @ BYU",
-      "away": "La Salle",
-      "home": "BYU",
-      "startText": "Dec 22, 2026, 6:00 PM PT",
-      "selection": "BYU -27.5",
-      "avgMove": "2.67%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "Jazz",
-          "from": "-27 -115",
-          "to": "-28 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-27.5 -119",
-          "to": "-29 -107"
-        },
-        {
-          "name": "Caesars",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "LP PH",
-          "from": "-27 -115",
-          "to": "-28 -105"
-        },
-        {
-          "name": "PerHead",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "PlayCR",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%",
-      "coreId": "ncaam|680|game spread|byu -27.5|la salle @ byu|2.67%"
     }
   ]
 }
