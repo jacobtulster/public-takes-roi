@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:42:35.303Z",
+  "updatedAt": "2026-12-29T22:44:17.845Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72176,9 +72176,9 @@
       "market": "spread",
       "line": 4,
       "price": -102,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 91,
-      "reason": "Tix 76% + $ 91% on fav",
+      "reason": "Tix 77% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.681Z"
     },
     {
@@ -72200,9 +72200,9 @@
       "market": "ml",
       "line": 159,
       "price": 159,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 91,
-      "reason": "Tix 76% + $ 91% on fav",
+      "reason": "Tix 77% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.684Z"
     },
     {
@@ -72815,9 +72815,9 @@
       "market": "spread",
       "line": 30,
       "price": 101,
-      "tixFav": 88,
+      "tixFav": 89,
       "monFav": 99,
-      "reason": "Tix 88% + $ 99% on fav",
+      "reason": "Tix 89% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:12.721Z"
     },
     {
@@ -72840,8 +72840,8 @@
       "line": 27.5,
       "price": -103,
       "tixFav": 95,
-      "monFav": 80,
-      "reason": "Tix 95% + $ 80% on fav",
+      "monFav": 85,
+      "reason": "Tix 95% + $ 85% on fav",
       "leanUpdatedAt": "2026-12-29T17:01:18.718Z"
     },
     {
@@ -72863,9 +72863,9 @@
       "market": "spread",
       "line": 38,
       "price": -113,
-      "tixFav": 91,
-      "monFav": 92,
-      "reason": "Tix 91% + $ 92% on fav",
+      "tixFav": 92,
+      "monFav": 94,
+      "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.728Z"
     },
     {
@@ -73649,9 +73649,10 @@
       "market": "spread",
       "line": 22,
       "price": -115,
-      "tixFav": 75,
-      "monFav": 80,
-      "reason": "Tix 75% + $ 80% on fav"
+      "tixFav": 80,
+      "monFav": 81,
+      "reason": "Tix 80% + $ 81% on fav",
+      "leanUpdatedAt": "2026-12-29T22:43:12.506Z"
     },
     {
       "pickKey": "m|649|yale_at_san_francisco|DOG|away|spread",
@@ -73794,6 +73795,29 @@
       "tixFav": 93,
       "monFav": 99,
       "reason": "Tix 93% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|306551|lamar_at_boise_state|FAV|home|spread",
+      "matchupId": "306551|lamar_at_boise_state|FAV|home|spread",
+      "loggedAt": "2026-12-29T22:43:16.554Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Tuesday, December 29th",
+      "away": "Lamar",
+      "home": "Boise State",
+      "kick": "2:00",
+      "startAt": "2026-12-30T02:00:00.000Z",
+      "gameNumber": 306551,
+      "takeRole": "FAV",
+      "takeTeam": "Boise State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -19.5,
+      "price": -100,
+      "tixFav": 20,
+      "monFav": 2,
+      "reason": "Tix 20% + $ 2% on fav (<50)"
     }
   ],
   "sharpPlays": [
