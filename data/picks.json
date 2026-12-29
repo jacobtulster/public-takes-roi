@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:49:00.089Z",
+  "updatedAt": "2026-12-29T15:51:50.185Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72012,9 +72012,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -114,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 93,
-      "reason": "Tix 76% + $ 93% on fav",
+      "reason": "Tix 77% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:50.643Z"
     },
     {
@@ -72036,9 +72036,9 @@
       "market": "ml",
       "line": 433,
       "price": 433,
-      "tixFav": 76,
+      "tixFav": 77,
       "monFav": 93,
-      "reason": "Tix 76% + $ 93% on fav",
+      "reason": "Tix 77% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T15:41:50.645Z"
     },
     {
@@ -72547,9 +72547,10 @@
       "market": "spread",
       "line": -22.5,
       "price": -106,
-      "tixFav": 17,
+      "tixFav": 23,
       "monFav": 4,
-      "reason": "Tix 17% + $ 4% on fav (<50)"
+      "reason": "Tix 23% + $ 4% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:51:36.684Z"
     },
     {
       "pickKey": "m|306515|delaware_state_at_rutgers|FAV|home|spread",
@@ -73047,6 +73048,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_623_1798559506853_54016_message_popup",
+      "capturedAt": "2026-12-29T15:51:46.874Z",
+      "alertTime": "3:51:49 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "623",
+      "market": "Game Spread",
+      "matchup": "Denver @ Colorado",
+      "away": "Denver",
+      "home": "Colorado",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Denver +14.5",
+      "avgMove": "2.48%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -117",
+          "to": "+13.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+14 -107",
+          "to": "+13.5 -109"
+        },
+        {
+          "name": "WPH",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.48%",
+      "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.48%"
+    },
     {
       "toastId": "sharp_play_live_660_306527_1798559229874_75102_message_popup",
       "capturedAt": "2026-12-29T15:47:09.902Z",
@@ -76249,43 +76287,6 @@
       "source": "toast",
       "id": "ncaam|694|game spread|csu northridge -6.5|north dakota state @ csu northridge|2.69%",
       "coreId": "ncaam|694|game spread|csu northridge -6.5|north dakota state @ csu northridge|2.69%"
-    },
-    {
-      "toastId": "sharp_play_live_660_616_1797948936498_73830_message_popup",
-      "capturedAt": "2026-12-22T14:15:36.536Z",
-      "alertTime": "9:15:36 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "616",
-      "market": "Game Spread",
-      "matchup": "CS Bakersfield @ San Diego",
-      "away": "CS Bakersfield",
-      "home": "San Diego",
-      "startText": "Dec 22, 2026, 1:00 PM PT",
-      "selection": "San Diego -9",
-      "avgMove": "2.51%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9 -105",
-          "to": "-9 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "-9 +100",
-          "to": "-9 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-8.5 -119",
-          "to": "-8.5 -129"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%",
-      "coreId": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%"
     }
   ]
 }
