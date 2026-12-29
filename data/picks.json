@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:49:37.840Z",
+  "updatedAt": "2026-12-29T01:50:36.930Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71596,6 +71596,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306580_1798509033637_31625_message_popup",
+      "capturedAt": "2026-12-29T01:50:33.666Z",
+      "alertTime": "1:50:34 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306580",
+      "market": "Game Spread",
+      "matchup": "Incarnate Word @ Arizona",
+      "away": "Incarnate Word",
+      "home": "Arizona",
+      "startText": "Dec 28, 2026, 6:00 PM PT",
+      "selection": "Arizona -36.5",
+      "avgMove": "3.67%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetRivers",
+          "from": "-35.5 -118",
+          "to": "-37.5 -108"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-36.5 -116",
+          "to": "-36.5 -127"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-36.5 -118",
+          "to": "-36.5 -129"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306580|game spread|arizona -36.5|incarnate word @ arizona|3.67%",
+      "coreId": "ncaam|306580|game spread|arizona -36.5|incarnate word @ arizona|3.67%"
+    },
+    {
       "toastId": "sharp_play_live_660_633_1798508974720_33998_message_popup",
       "capturedAt": "2026-12-29T01:49:34.749Z",
       "alertTime": "1:49:35 AM",
@@ -74737,43 +74774,6 @@
       "source": "toast",
       "id": "ncaam|877|game spread|new mexico -2|new mexico @ oregon state|2.85%",
       "coreId": "ncaam|877|game spread|new mexico -2|new mexico @ oregon state|2.85%"
-    },
-    {
-      "toastId": "sharp_play_live_660_882_1797896055008_56067_message_popup",
-      "capturedAt": "2026-12-21T23:34:15.047Z",
-      "alertTime": "6:34:15 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "882",
-      "market": "Game Spread",
-      "matchup": "Lindenwood @ Kansas State",
-      "away": "Lindenwood",
-      "home": "Kansas State",
-      "startText": "Dec 21, 2026, 5:00 PM PT",
-      "selection": "Kansas State -18",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-18.5 -102",
-          "to": "-18.5 -112"
-        },
-        {
-          "name": "Caesars",
-          "from": "-18 -110",
-          "to": "-18.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-18.5 -104",
-          "to": "-18.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|882|game spread|kansas state -18|lindenwood @ kansas state|2.31%",
-      "coreId": "ncaam|882|game spread|kansas state -18|lindenwood @ kansas state|2.31%"
     }
   ]
 }
