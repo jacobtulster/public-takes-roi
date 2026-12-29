@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:15:51.941Z",
+  "updatedAt": "2026-12-29T16:17:08.354Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73085,6 +73085,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_641_1798561025371_33170_message_popup",
+      "capturedAt": "2026-12-29T16:17:05.394Z",
+      "alertTime": "4:17:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "641",
+      "market": "Game Spread",
+      "matchup": "Southern Illinois @ Arizona State",
+      "away": "Southern Illinois",
+      "home": "Arizona State",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "Southern Illinois +17.5",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+19 -112",
+          "to": "+18.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+18.5 -102",
+          "to": "+18.5 -113"
+        },
+        {
+          "name": "Bracco",
+          "from": "+17.5 +105",
+          "to": "+17.5 -104"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%",
+      "coreId": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%"
+    },
+    {
       "toastId": "sharp_play_live_660_659_1798560948276_47736_message_popup",
       "capturedAt": "2026-12-29T16:15:48.296Z",
       "alertTime": "4:15:50 PM",
@@ -76281,43 +76318,6 @@
       "source": "toast",
       "id": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%",
       "coreId": "ncaam|626|game spread|kansas -31.5|indiana state @ kansas|2.08%"
-    },
-    {
-      "toastId": "sharp_play_live_660_614_1797951701817_70108_message_popup",
-      "capturedAt": "2026-12-22T15:01:41.847Z",
-      "alertTime": "3:01:41 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "614",
-      "market": "Game Spread",
-      "matchup": "Southern Miss @ Mississippi",
-      "away": "Southern Miss",
-      "home": "Mississippi",
-      "startText": "Dec 22, 2026, 1:00 PM PT",
-      "selection": "Mississippi -27",
-      "avgMove": "2.03%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-27 -115",
-          "to": "-28 -103"
-        },
-        {
-          "name": "BetWar",
-          "from": "-27 -115",
-          "to": "-28 -103"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-27 -117",
-          "to": "-27.5 -116"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.03%",
-      "coreId": "ncaam|614|game spread|mississippi -27|southern miss @ mississippi|2.03%"
     }
   ]
 }
