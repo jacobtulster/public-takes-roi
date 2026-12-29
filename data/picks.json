@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:42:47.515Z",
+  "updatedAt": "2026-12-29T16:43:10.857Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73201,6 +73201,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306503_1798562587336_12886_message_popup",
+      "capturedAt": "2026-12-29T16:43:07.364Z",
+      "alertTime": "4:43:09 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "306503",
+      "market": "Game Total",
+      "matchup": "Stonehill @ Dartmouth",
+      "away": "Stonehill",
+      "home": "Dartmouth",
+      "startText": "Dec 29, 2026, 11:00 AM PT",
+      "selection": "Under 140.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Circa",
+          "from": "141o -110",
+          "to": "140o -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "140.5o -107",
+          "to": "139.5o -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "140.5o -101",
+          "to": "138o -111"
+        },
+        {
+          "name": "Fanduel",
+          "from": "140.5o -110",
+          "to": "138.5o -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306503|game total|under 140.5|stonehill @ dartmouth|1.5 pts",
+      "coreId": "ncaam|306503|game total|under 140.5|stonehill @ dartmouth|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_306501_1798561297413_33805_message_popup",
       "capturedAt": "2026-12-29T16:21:37.437Z",
       "alertTime": "4:21:39 PM",
@@ -76352,88 +76394,6 @@
       "source": "toast",
       "id": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%",
       "coreId": "ncaam|690|game spread|unlv -12|cal poly slo @ unlv|2.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_680_1797953169911_21989_message_popup",
-      "capturedAt": "2026-12-22T15:26:09.949Z",
-      "alertTime": "3:26:09 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "680",
-      "market": "Game Spread",
-      "matchup": "La Salle @ BYU",
-      "away": "La Salle",
-      "home": "BYU",
-      "startText": "Dec 22, 2026, 6:00 PM PT",
-      "selection": "BYU -27",
-      "avgMove": "2.48%",
-      "booksHeading": "12 sportsbooks moved",
-      "books": [
-        {
-          "name": "Skybook",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "BetPhoenix",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "Circa",
-          "from": "-27 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "South Point",
-          "from": "-27 -110",
-          "to": "-27.5 -110"
-        },
-        {
-          "name": "Buckeye",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-27 -111",
-          "to": "-27.5 -112"
-        },
-        {
-          "name": "BOOKIE.ag",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "UCA",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "NoLimit",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "BetAnything",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "Crypto",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        },
-        {
-          "name": "BPho",
-          "from": "-27.5 -110",
-          "to": "-28 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%",
-      "coreId": "ncaam|680|game spread|byu -27|la salle @ byu|2.48%"
     }
   ]
 }
