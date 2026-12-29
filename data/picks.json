@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:44:37.858Z",
+  "updatedAt": "2026-12-29T22:46:14.991Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73822,6 +73822,58 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_622_1798584371831_12210_message_popup",
+      "capturedAt": "2026-12-29T22:46:11.854Z",
+      "alertTime": "10:46:14 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "622",
+      "market": "Game Spread",
+      "matchup": "Illinois Chicago @ Murray State",
+      "away": "Illinois Chicago",
+      "home": "Murray State",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Murray State -11.5",
+      "avgMove": "3.11%",
+      "booksHeading": "6 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetOnline",
+          "from": "-11.5 -105",
+          "to": "-12 -110"
+        },
+        {
+          "name": "LowVig",
+          "from": "-11.5 -101",
+          "to": "-12 -106"
+        },
+        {
+          "name": "Circa",
+          "from": "-11 -105",
+          "to": "-11 -115"
+        },
+        {
+          "name": "Tico",
+          "from": "-11.5 -105",
+          "to": "-12 -110"
+        },
+        {
+          "name": "EZStreet",
+          "from": "-11.5 -105",
+          "to": "-12 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -104",
+          "to": "-12 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%",
+      "coreId": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%"
+    },
+    {
       "toastId": "sharp_play_live_660_306515_1798584274588_33519_message_popup",
       "capturedAt": "2026-12-29T22:44:34.621Z",
       "alertTime": "10:44:36 PM",
@@ -76963,43 +77015,6 @@
       "source": "toast",
       "id": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%",
       "coreId": "ncaam|704|game spread|connecticut -14|georgetown @ connecticut|3.23%"
-    },
-    {
-      "toastId": "sharp_play_live_660_703_1798032690740_70521_message_popup",
-      "capturedAt": "2026-12-23T13:31:30.796Z",
-      "alertTime": "1:31:30 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "703",
-      "market": "Game Spread",
-      "matchup": "Georgetown @ Connecticut",
-      "away": "Georgetown",
-      "home": "Connecticut",
-      "startText": "Dec 23, 2026, 12:00 PM PT",
-      "selection": "Georgetown +15",
-      "avgMove": "2.17%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Fanduel",
-          "from": "+15.5 -114",
-          "to": "+14.5 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+15 +102",
-          "to": "+15 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+15 +100",
-          "to": "+15 -109"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%",
-      "coreId": "ncaam|703|game spread|georgetown +15|georgetown @ connecticut|2.17%"
     }
   ]
 }
