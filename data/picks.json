@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:14:45.784Z",
+  "updatedAt": "2026-12-29T01:15:19.831Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71532,6 +71532,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_633_1798506916547_41714_message_popup",
+      "capturedAt": "2026-12-29T01:15:16.575Z",
+      "alertTime": "1:15:17 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "633",
+      "market": "Game Spread",
+      "matchup": "UTSA @ Minnesota",
+      "away": "UTSA",
+      "home": "Minnesota",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "UTSA +22.5",
+      "avgMove": "2.31%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+22.5 -116",
+          "to": "+21.5 -106"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+22 -106",
+          "to": "+21.5 -107"
+        },
+        {
+          "name": "Heritage",
+          "from": "+22.5 -110",
+          "to": "+22 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.31%",
+      "coreId": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.31%"
+    },
+    {
       "toastId": "sharp_play_live_660_633_1798506581848_2455_message_popup",
       "capturedAt": "2026-12-29T01:09:41.873Z",
       "alertTime": "1:09:42 AM",
@@ -74673,43 +74710,6 @@
       "source": "toast",
       "id": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%",
       "coreId": "ncaam|857|game spread|california baptist +22.5|california baptist @ purdue|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_860_1797876423395_63527_message_popup",
-      "capturedAt": "2026-12-21T18:07:03.436Z",
-      "alertTime": "1:07:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "860",
-      "market": "Game Spread",
-      "matchup": "VMI @ Virginia Tech",
-      "away": "VMI",
-      "home": "Virginia Tech",
-      "startText": "Dec 21, 2026, 3:00 PM PT",
-      "selection": "Virginia Tech -28",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-28 -102",
-          "to": "-28 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "-28 -102",
-          "to": "-28 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-28 -104",
-          "to": "-28 -116"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%",
-      "coreId": "ncaam|860|game spread|virginia tech -28|vmi @ virginia tech|2.53%"
     }
   ]
 }
