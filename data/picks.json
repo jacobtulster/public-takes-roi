@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:43:01.742Z",
+  "updatedAt": "2026-12-29T15:47:13.163Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72724,14 +72724,15 @@
       "takeRole": "FAV",
       "takeTeam": "Georgia",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -26,
       "price": -107,
       "tixFav": 40,
       "monFav": 9,
-      "reason": "Tix 40% + $ 9% on fav (<50)"
+      "reason": "Tix 40% + $ 9% on fav (<50)",
+      "leanUpdatedAt": "2026-12-29T15:47:06.711Z"
     },
     {
       "pickKey": "m|306529|norfolk_state_at_tennessee|DOG|away|spread",
@@ -73042,6 +73043,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306527_1798559229874_75102_message_popup",
+      "capturedAt": "2026-12-29T15:47:09.902Z",
+      "alertTime": "3:47:12 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306527",
+      "market": "Game Spread",
+      "matchup": "North Florida @ Georgia",
+      "away": "North Florida",
+      "home": "Georgia",
+      "startText": "Dec 29, 2026, 4:00 PM PT",
+      "selection": "North Florida +26",
+      "avgMove": "2.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+26 -111",
+          "to": "+25.5 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+26 -113",
+          "to": "+25.5 -114"
+        },
+        {
+          "name": "BetWar",
+          "from": "+26 -111",
+          "to": "+25.5 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306527|game spread|north florida +26|north florida @ georgia|2.41%",
+      "coreId": "ncaam|306527|game spread|north florida +26|north florida @ georgia|2.41%"
+    },
     {
       "toastId": "sharp_play_live_660_306525_1798558411292_45585_message_popup",
       "capturedAt": "2026-12-29T15:33:31.314Z",
@@ -76244,43 +76282,6 @@
       "source": "toast",
       "id": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%",
       "coreId": "ncaam|616|game spread|san diego -9|cs bakersfield @ san diego|2.51%"
-    },
-    {
-      "toastId": "sharp_play_live_660_633_1797948803154_35610_message_popup",
-      "capturedAt": "2026-12-22T14:13:23.223Z",
-      "alertTime": "9:13:23 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "633",
-      "market": "Game Spread",
-      "matchup": "Buffalo @ Rhode Island SC",
-      "away": "Buffalo",
-      "home": "Rhode Island SC",
-      "startText": "Dec 22, 2026, 3:00 PM PT",
-      "selection": "Buffalo +7",
-      "avgMove": "2.64%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+7 -114",
-          "to": "+6 -105"
-        },
-        {
-          "name": "BetWar",
-          "from": "+7 -115",
-          "to": "+6 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+7 -116",
-          "to": "+6 -107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%",
-      "coreId": "ncaam|633|game spread|buffalo +7|buffalo @ rhode island sc|2.64%"
     }
   ]
 }
