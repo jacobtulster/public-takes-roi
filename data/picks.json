@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:56:21.112Z",
+  "updatedAt": "2026-12-30T14:56:52.300Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76430,7 +76430,7 @@
       "takeRole": "FAV",
       "takeTeam": "Army",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -2.5,
@@ -76454,7 +76454,7 @@
       "takeRole": "FAV",
       "takeTeam": "Army",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -135,
@@ -76578,7 +76578,7 @@
       "tixFav": 79,
       "monFav": 78,
       "reason": "Tix 79% + $ 78% on fav",
-      "leanUpdatedAt": "2026-12-30T14:56:00.679Z"
+      "leanUpdatedAt": "2026-12-30T14:56:23.024Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|spread",
@@ -76602,7 +76602,7 @@
       "tixFav": 86,
       "monFav": 91,
       "reason": "Tix 86% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T14:56:00.662Z"
+      "leanUpdatedAt": "2026-12-30T14:56:23.004Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|ml",
@@ -76626,10 +76626,47 @@
       "tixFav": 86,
       "monFav": 91,
       "reason": "Tix 86% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T14:56:00.664Z"
+      "leanUpdatedAt": "2026-12-30T14:56:23.008Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306560_1798642609093_52414_message_popup",
+      "capturedAt": "2026-12-30T14:56:49.117Z",
+      "alertTime": "2:56:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306560",
+      "market": "Game Moneyline",
+      "matchup": "Army @ Holy Cross",
+      "away": "Army",
+      "home": "Holy Cross",
+      "startText": "Dec 30, 2026, 11:00 AM PT",
+      "selection": "Holy Cross +110",
+      "avgMove": "2.06%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+120",
+          "to": "+110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+119",
+          "to": "+109"
+        },
+        {
+          "name": "Bet105",
+          "from": "+120",
+          "to": "+110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306560|game moneyline|holy cross +110|army @ holy cross|2.06%",
+      "coreId": "ncaam|306560|game moneyline|holy cross +110|army @ holy cross|2.06%"
+    },
     {
       "toastId": "sharp_play_live_660_306568_1798642577677_44801_message_popup",
       "capturedAt": "2026-12-30T14:56:17.699Z",
@@ -79892,43 +79929,6 @@
       "source": "toast",
       "id": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%",
       "coreId": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%"
-    },
-    {
-      "toastId": "sharp_play_live_660_634_1798507459258_11044_message_popup",
-      "capturedAt": "2026-12-29T01:24:19.286Z",
-      "alertTime": "1:24:19 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "634",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Minnesota",
-      "away": "UTSA",
-      "home": "Minnesota",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Minnesota -21.5",
-      "avgMove": "2.07%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-21.5 -108",
-          "to": "-21.5 -118"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-21.5 -109",
-          "to": "-21.5 -119"
-        },
-        {
-          "name": "Bet105",
-          "from": "-21.5 -108",
-          "to": "-21.5 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%",
-      "coreId": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%"
     }
   ]
 }
