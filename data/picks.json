@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:33:00.996Z",
+  "updatedAt": "2026-12-30T23:33:08.313Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -78073,6 +78073,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_700_1798673584886_84695_message_popup",
+      "capturedAt": "2026-12-30T23:33:04.911Z",
+      "alertTime": "11:33:05 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "700",
+      "market": "Game Spread",
+      "matchup": "Rhode Island SC @ St. Joseph's",
+      "away": "Rhode Island SC",
+      "home": "St. Joseph's",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "St. Joseph's -5.5",
+      "avgMove": "2.32%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bone",
+          "from": "-6 -105",
+          "to": "-6 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-6 +101",
+          "to": "-6 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5.5 -112",
+          "to": "-5.5 -124"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|700|game spread|st. joseph's -5.5|rhode island sc @ st. joseph's|2.32%",
+      "coreId": "ncaam|700|game spread|st. joseph's -5.5|rhode island sc @ st. joseph's|2.32%"
+    },
+    {
       "toastId": "sharp_play_live_660_306570_1798672639789_89917_message_popup",
       "capturedAt": "2026-12-30T23:17:19.809Z",
       "alertTime": "11:17:20 PM",
@@ -81384,48 +81421,6 @@
       "source": "toast",
       "id": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%",
       "coreId": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%"
-    },
-    {
-      "toastId": "sharp_play_live_660_551_1798567256421_4216_message_popup",
-      "capturedAt": "2026-12-29T18:00:56.451Z",
-      "alertTime": "6:00:58 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "551",
-      "market": "Game Total",
-      "matchup": "L.A. Clippers @ Indiana",
-      "away": "L.A. Clippers",
-      "home": "Indiana",
-      "startText": "Dec 29, 2026, 4:10 PM PT",
-      "selection": "Under 223.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "223o -102",
-          "to": "222o -105"
-        },
-        {
-          "name": "Circa",
-          "from": "223o -110",
-          "to": "222o -110"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "223.5o -106",
-          "to": "222.5o -110"
-        },
-        {
-          "name": "BetMGM",
-          "from": "223.5o -108",
-          "to": "222.5o -118"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt",
-      "coreId": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt"
     }
   ]
 }
