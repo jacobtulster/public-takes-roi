@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:43:50.303Z",
+  "updatedAt": "2026-12-30T15:46:10.931Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77198,6 +77198,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_733_1798645567550_71762_message_popup",
+      "capturedAt": "2026-12-30T15:46:07.589Z",
+      "alertTime": "3:46:07 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "733",
+      "market": "Game Total",
+      "matchup": "East Carolina @ Memphis",
+      "away": "East Carolina",
+      "home": "Memphis",
+      "startText": "Dec 30, 2026, 6:30 PM PT",
+      "selection": "Under 158.5",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "158.5o -105",
+          "to": "157o -109"
+        },
+        {
+          "name": "Circa",
+          "from": "158.5o -110",
+          "to": "157o -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "158.5o -109",
+          "to": "157.5o -110"
+        },
+        {
+          "name": "Fanduel",
+          "from": "158.5o -115",
+          "to": "156.5o -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|733|game total|under 158.5|east carolina @ memphis|1.5 pts",
+      "coreId": "ncaam|733|game total|under 158.5|east carolina @ memphis|1.5 pts"
+    },
+    {
       "toastId": "sharp_play_live_660_708_1798645268292_85949_message_popup",
       "capturedAt": "2026-12-30T15:41:08.329Z",
       "alertTime": "3:41:08 PM",
@@ -80404,48 +80446,6 @@
       "source": "toast",
       "id": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%",
       "coreId": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%"
-    },
-    {
-      "toastId": "sharp_play_live_660_555_1798558352027_10747_message_popup",
-      "capturedAt": "2026-12-29T15:32:32.070Z",
-      "alertTime": "3:32:32 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "555",
-      "market": "Game Total",
-      "matchup": "Miami @ Dallas",
-      "away": "Miami",
-      "home": "Dallas",
-      "startText": "Dec 29, 2026, 5:10 PM PT",
-      "selection": "Under 232.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "232.5o +104",
-          "to": "231o -108"
-        },
-        {
-          "name": "Sports411",
-          "from": "233o -101",
-          "to": "232o -110"
-        },
-        {
-          "name": "BetMGM",
-          "from": "232.5o -110",
-          "to": "231.5o -118"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "232.5o -111",
-          "to": "231.5o -111"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|555|game total|under 232.5|miami @ dallas|1 pt",
-      "coreId": "nba|555|game total|under 232.5|miami @ dallas|1 pt"
     }
   ]
 }
