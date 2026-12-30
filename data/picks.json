@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:52:33.629Z",
+  "updatedAt": "2026-12-30T17:55:38.398Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77562,6 +77562,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_675_1798653334874_15304_message_popup",
+      "capturedAt": "2026-12-30T17:55:34.906Z",
+      "alertTime": "5:55:34 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "675",
+      "market": "Game Spread",
+      "matchup": "Oregon @ Ohio State",
+      "away": "Oregon",
+      "home": "Ohio State",
+      "startText": "Dec 30, 2026, 1:00 PM PT",
+      "selection": "Oregon +9.5",
+      "avgMove": "2.77%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10 -119",
+          "to": "+9 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+9 +101",
+          "to": "+9 -113"
+        },
+        {
+          "name": "WPH",
+          "from": "+9.5 -110",
+          "to": "+9 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|675|game spread|oregon +9.5|oregon @ ohio state|2.77%",
+      "coreId": "ncaam|675|game spread|oregon +9.5|oregon @ ohio state|2.77%"
+    },
+    {
       "toastId": "sharp_play_live_660_715_1798653076747_2972_message_popup",
       "capturedAt": "2026-12-30T17:51:16.781Z",
       "alertTime": "5:51:16 PM",
@@ -80783,43 +80820,6 @@
       "source": "toast",
       "id": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%",
       "coreId": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%"
-    },
-    {
-      "toastId": "sharp_play_live_660_634_1798561234774_5996_message_popup",
-      "capturedAt": "2026-12-29T16:20:34.817Z",
-      "alertTime": "4:20:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "634",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Minnesota",
-      "away": "UTSA",
-      "home": "Minnesota",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Minnesota -21.5",
-      "avgMove": "2.63%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-21.5 -112",
-          "to": "-22.5 -105"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-21.5 -114",
-          "to": "-21.5 -128"
-        },
-        {
-          "name": "Fanatics",
-          "from": "-21.5 -110",
-          "to": "-22 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.63%",
-      "coreId": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.63%"
     }
   ]
 }
