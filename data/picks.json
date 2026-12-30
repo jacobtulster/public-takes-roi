@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:36:40.904Z",
+  "updatedAt": "2026-12-30T15:38:19.373Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77196,6 +77196,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_690_1798645095732_91891_message_popup",
+      "capturedAt": "2026-12-30T15:38:15.764Z",
+      "alertTime": "3:38:15 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "690",
+      "market": "Game Spread",
+      "matchup": "Furman @ VMI",
+      "away": "Furman",
+      "home": "VMI",
+      "startText": "Dec 30, 2026, 3:00 PM PT",
+      "selection": "VMI +6.5",
+      "avgMove": "2.27%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "South Point",
+          "from": "+7 -110",
+          "to": "+6.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+7 -110",
+          "to": "+6.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+6.5 -101",
+          "to": "+6.5 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|690|game spread|vmi +6.5|furman @ vmi|2.27%",
+      "coreId": "ncaam|690|game spread|vmi +6.5|furman @ vmi|2.27%"
+    },
+    {
       "toastId": "sharp_play_live_660_306560_1798642609093_52414_message_popup",
       "capturedAt": "2026-12-30T14:56:49.117Z",
       "alertTime": "2:56:48 PM",
@@ -80457,43 +80494,6 @@
       "source": "toast",
       "id": "ncaam|633|game spread|utsa +21.5|utsa @ minnesota|2.29%",
       "coreId": "ncaam|633|game spread|utsa +21.5|utsa @ minnesota|2.29%"
-    },
-    {
-      "toastId": "sharp_play_live_660_637_1798508709674_15317_message_popup",
-      "capturedAt": "2026-12-29T01:45:09.702Z",
-      "alertTime": "1:45:10 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "637",
-      "market": "Game Spread",
-      "matchup": "South Dakota @ Iowa",
-      "away": "South Dakota",
-      "home": "Iowa",
-      "startText": "Dec 29, 2026, 5:30 PM PT",
-      "selection": "South Dakota +23",
-      "avgMove": "3.28%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+23 -102",
-          "to": "+22.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22.5 +106",
-          "to": "+22.5 -111"
-        },
-        {
-          "name": "WPH",
-          "from": "+23 -110",
-          "to": "+22.5 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%",
-      "coreId": "ncaam|637|game spread|south dakota +23|south dakota @ iowa|3.28%"
     }
   ]
 }
