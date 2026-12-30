@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:12:04.925Z",
+  "updatedAt": "2026-12-30T01:13:30.536Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74223,6 +74223,123 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306549_1798593207353_93977_message_popup",
+      "capturedAt": "2026-12-30T01:13:27.397Z",
+      "alertTime": "1:13:26 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306549",
+      "market": "Game Spread",
+      "matchup": "Morgan State @ Auburn",
+      "away": "Morgan State",
+      "home": "Auburn",
+      "startText": "Dec 29, 2026, 5:30 PM PT",
+      "selection": "Morgan State +40.5",
+      "avgMove": "2.62%",
+      "booksHeading": "19 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetSTS",
+          "from": "+41 -115",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "VSO247",
+          "from": "+41 -115",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "IAS",
+          "from": "+41 -115",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "UCA",
+          "from": "+41 -115",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "Crypto",
+          "from": "+41 -110",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "+40.5 +100",
+          "to": "+40.5 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+40.5 -110",
+          "to": "+40 -110"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+40.5 -110",
+          "to": "+40 -110"
+        },
+        {
+          "name": "YouWager",
+          "from": "+41 -110",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "DS",
+          "from": "+41 -110",
+          "to": "+40.5 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+41 -110",
+          "to": "+40.5 -110"
+        },
+        {
+          "name": "EZStreet",
+          "from": "+41 -110",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "LP PH",
+          "from": "+41 -112",
+          "to": "+40.5 -111"
+        },
+        {
+          "name": "Jazz",
+          "from": "+41 -112",
+          "to": "+40.5 -111"
+        },
+        {
+          "name": "Tico",
+          "from": "+41 -115",
+          "to": "+40.5 -115"
+        },
+        {
+          "name": "Circa",
+          "from": "+40.5 -110",
+          "to": "+39.5 -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "+40.5 -112",
+          "to": "+40.5 -124"
+        },
+        {
+          "name": "WPH",
+          "from": "+40.5 -110",
+          "to": "+40 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+40.5 -107",
+          "to": "+40 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%",
+      "coreId": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%"
+    },
+    {
       "toastId": "sharp_play_live_660_306548_1798591913499_67000_message_popup",
       "capturedAt": "2026-12-30T00:51:53.529Z",
       "alertTime": "12:51:53 AM",
@@ -77359,48 +77476,6 @@
       "source": "toast",
       "id": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt",
       "coreId": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_535_1798381676416_21196_message_popup",
-      "capturedAt": "2026-12-27T14:27:56.526Z",
-      "alertTime": "2:27:56 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "535",
-      "market": "Game Total",
-      "matchup": "Minnesota @ Golden State",
-      "away": "Minnesota",
-      "home": "Golden State",
-      "startText": "Dec 27, 2026, 5:40 PM PT",
-      "selection": "Over 226",
-      "avgMove": "1.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "226.5o -109",
-          "to": "228o -106"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "225.5o -115",
-          "to": "226.5o -110"
-        },
-        {
-          "name": "Circa",
-          "from": "226o -110",
-          "to": "227o -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "226o -123",
-          "to": "228o -110"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts",
-      "coreId": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts"
     }
   ]
 }
