@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:32:44.504Z",
+  "updatedAt": "2026-12-30T00:33:44.697Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72194,9 +72194,9 @@
       "market": "spread",
       "line": 4,
       "price": -102,
-      "tixFav": 78,
+      "tixFav": 77,
       "monFav": 86,
-      "reason": "Tix 78% + $ 86% on fav",
+      "reason": "Tix 77% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.681Z"
     },
     {
@@ -72218,9 +72218,9 @@
       "market": "ml",
       "line": 159,
       "price": 159,
-      "tixFav": 78,
+      "tixFav": 77,
       "monFav": 86,
-      "reason": "Tix 78% + $ 86% on fav",
+      "reason": "Tix 77% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-29T16:52:16.684Z"
     },
     {
@@ -73783,9 +73783,9 @@
       "market": "spread",
       "line": 23,
       "price": -104,
-      "tixFav": 85,
-      "monFav": 72,
-      "reason": "Tix 85% + $ 72% on fav",
+      "tixFav": 81,
+      "monFav": 73,
+      "reason": "Tix 81% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-29T22:31:04.524Z"
     },
     {
@@ -74092,13 +74092,50 @@
       "market": "spread",
       "line": 19.5,
       "price": -110,
-      "tixFav": 86,
+      "tixFav": 88,
       "monFav": 98,
-      "reason": "Tix 86% + $ 98% on fav",
+      "reason": "Tix 88% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-30T00:19:23.210Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306545_1798590821320_44323_message_popup",
+      "capturedAt": "2026-12-30T00:33:41.368Z",
+      "alertTime": "12:33:41 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306545",
+      "market": "Game Spread",
+      "matchup": "East Texas A&M @ Texas",
+      "away": "East Texas A&M",
+      "home": "Texas",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "East Texas A&M +37",
+      "avgMove": "3.78%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "+36.5 +116",
+          "to": "+36.5 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "+37.5 -110",
+          "to": "+37 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+37 -106",
+          "to": "+36.5 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306545|game spread|east texas a&m +37|east texas a&m @ texas|3.78%",
+      "coreId": "ncaam|306545|game spread|east texas a&m +37|east texas a&m @ texas|3.78%"
+    },
     {
       "toastId": "sharp_play_live_660_306543_1798590442501_88463_message_popup",
       "capturedAt": "2026-12-30T00:27:22.554Z",
@@ -77256,53 +77293,6 @@
       "source": "toast",
       "id": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%",
       "coreId": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%"
-    },
-    {
-      "toastId": "sharp_play_live_660_591_1798160717179_46199_message_popup",
-      "capturedAt": "2026-12-25T01:05:17.226Z",
-      "alertTime": "1:05:16 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "591",
-      "market": "Game Spread",
-      "matchup": "Philadelphia @ L.A. Lakers",
-      "away": "Philadelphia",
-      "home": "L.A. Lakers",
-      "startText": "Dec 25, 2026, 2:10 PM PT",
-      "selection": "Philadelphia +3.5",
-      "avgMove": "3.71%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "SweatAG",
-          "from": "+3 -110",
-          "to": "+2 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "+3 -110",
-          "to": "+2 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+3.5 -104",
-          "to": "+3.5 -115"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+3 -110",
-          "to": "+2 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+3.5 -105",
-          "to": "+2 -102"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%",
-      "coreId": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%"
     }
   ]
 }
