@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:49:26.201Z",
+  "updatedAt": "2026-12-30T00:51:56.914Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71982,9 +71982,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 76,
-      "reason": "Tix 71% + $ 76% on fav",
+      "reason": "Tix 70% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -72006,9 +72006,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 71,
+      "tixFav": 70,
       "monFav": 76,
-      "reason": "Tix 71% + $ 76% on fav",
+      "reason": "Tix 70% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -73019,9 +73019,9 @@
       "market": "ml",
       "line": 147,
       "price": 147,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 99,
-      "reason": "Tix 91% + $ 99% on fav",
+      "reason": "Tix 92% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:20.735Z"
     },
     {
@@ -73068,8 +73068,8 @@
       "line": 1.5,
       "price": -141,
       "tixFav": 92,
-      "monFav": 91,
-      "reason": "Tix 92% + $ 91% on fav",
+      "monFav": 94,
+      "reason": "Tix 92% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-29T15:39:04.743Z"
     },
     {
@@ -74154,6 +74154,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306548_1798591913499_67000_message_popup",
+      "capturedAt": "2026-12-30T00:51:53.529Z",
+      "alertTime": "12:51:53 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306548",
+      "market": "Game Spread",
+      "matchup": "Texas Rio Grande Valley @ Arkansas",
+      "away": "Texas Rio Grande Valley",
+      "home": "Arkansas",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Arkansas -24",
+      "avgMove": "2.67%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "EZStreet",
+          "from": "-24 -110",
+          "to": "-24.5 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-23.5 -117",
+          "to": "-24.5 -108"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-24 +100",
+          "to": "-24.5 +100"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306548|game spread|arkansas -24|texas rio grande valley @ arkansas|2.67%",
+      "coreId": "ncaam|306548|game spread|arkansas -24|texas rio grande valley @ arkansas|2.67%"
+    },
     {
       "toastId": "sharp_play_live_660_306537_1798591762827_40175_message_popup",
       "capturedAt": "2026-12-30T00:49:22.859Z",
@@ -77296,43 +77333,6 @@
       "source": "toast",
       "id": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts",
       "coreId": "nba|535|game total|over 226|minnesota @ golden state|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_596_1798249707671_3324_message_popup",
-      "capturedAt": "2026-12-26T01:48:27.715Z",
-      "alertTime": "1:48:27 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "596",
-      "market": "Game Spread",
-      "matchup": "Denver @ Golden State",
-      "away": "Denver",
-      "home": "Golden State",
-      "startText": "Dec 25, 2026, 7:40 PM PT",
-      "selection": "Golden State +4.5",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+4.5 -104",
-          "to": "+4.5 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+4.5 -108",
-          "to": "+4.5 -118"
-        },
-        {
-          "name": "BetWar",
-          "from": "+4.5 -106",
-          "to": "+4.5 -116"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%",
-      "coreId": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%"
     }
   ]
 }
