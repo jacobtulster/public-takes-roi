@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:54:56.201Z",
+  "updatedAt": "2026-12-30T15:55:15.725Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77340,6 +77340,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_577_1798646112298_46460_message_popup",
+      "capturedAt": "2026-12-30T15:55:12.343Z",
+      "alertTime": "3:55:12 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "577",
+      "market": "Game Spread",
+      "matchup": "Houston @ Golden State",
+      "away": "Houston",
+      "home": "Golden State",
+      "startText": "Dec 30, 2026, 7:10 PM PT",
+      "selection": "Houston -7",
+      "avgMove": "2.16%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7 -116",
+          "to": "-8 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7 -120",
+          "to": "-7 -133"
+        },
+        {
+          "name": "BetWar",
+          "from": "-7 -114",
+          "to": "-8 -106"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|577|game spread|houston -7|houston @ golden state|2.16%",
+      "coreId": "nba|577|game spread|houston -7|houston @ golden state|2.16%"
+    },
+    {
       "toastId": "sharp_play_live_660_733_1798645567550_71762_message_popup",
       "capturedAt": "2026-12-30T15:46:07.589Z",
       "alertTime": "3:46:07 PM",
@@ -80546,48 +80583,6 @@
       "source": "toast",
       "id": "ncaam|306527|game spread|north florida +26|north florida @ georgia|2.41%",
       "coreId": "ncaam|306527|game spread|north florida +26|north florida @ georgia|2.41%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306525_1798558411292_45585_message_popup",
-      "capturedAt": "2026-12-29T15:33:31.314Z",
-      "alertTime": "3:33:33 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306525",
-      "market": "Game Spread",
-      "matchup": "Mississippi Valley St. @ Baylor",
-      "away": "Mississippi Valley St.",
-      "home": "Baylor",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Mississippi Valley St. +37",
-      "avgMove": "2.43%",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetSTS",
-          "from": "+37.5 -115",
-          "to": "+37 -115"
-        },
-        {
-          "name": "DS",
-          "from": "+37.5 -110",
-          "to": "+37 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "+37.5 -110",
-          "to": "+37 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+37 -105",
-          "to": "+37 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%",
-      "coreId": "ncaam|306525|game spread|mississippi valley st. +37|mississippi valley st. @ baylor|2.43%"
     }
   ]
 }
