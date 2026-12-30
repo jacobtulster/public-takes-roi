@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:59:11.513Z",
+  "updatedAt": "2026-12-30T15:00:50.460Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75613,9 +75613,10 @@
       "market": "spread",
       "line": 5,
       "price": -106,
-      "tixFav": 77,
+      "tixFav": 74,
       "monFav": 94,
-      "reason": "Tix 77% + $ 94% on fav"
+      "reason": "Tix 74% + $ 94% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:38.572Z"
     },
     {
       "pickKey": "m|673|california_at_north_carolina|DOG|away|ml",
@@ -75636,9 +75637,10 @@
       "market": "ml",
       "line": 185,
       "price": 185,
-      "tixFav": 77,
+      "tixFav": 74,
       "monFav": 94,
-      "reason": "Tix 77% + $ 94% on fav"
+      "reason": "Tix 74% + $ 94% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:38.576Z"
     },
     {
       "pickKey": "m|675|oregon_at_ohio_state|DOG|away|spread",
@@ -75843,9 +75845,10 @@
       "market": "spread",
       "line": 10.5,
       "price": -108,
-      "tixFav": 97,
+      "tixFav": 98,
       "monFav": 82,
-      "reason": "Tix 97% + $ 82% on fav"
+      "reason": "Tix 98% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:16.846Z"
     },
     {
       "pickKey": "m|691|la_salle_at_dayton|DOG|away|ml",
@@ -75866,9 +75869,10 @@
       "market": "ml",
       "line": 448,
       "price": 448,
-      "tixFav": 97,
+      "tixFav": 98,
       "monFav": 82,
-      "reason": "Tix 97% + $ 82% on fav"
+      "reason": "Tix 98% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:16.849Z"
     },
     {
       "pickKey": "m|695|davidson_at_duquesne|DOG|home|spread",
@@ -76027,9 +76031,10 @@
       "market": "spread",
       "line": 7,
       "price": -102,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 98,
-      "reason": "Tix 91% + $ 98% on fav"
+      "reason": "Tix 92% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:20.607Z"
     },
     {
       "pickKey": "m|701|the_citadel_at_unc_greensboro|DOG|away|ml",
@@ -76050,9 +76055,10 @@
       "market": "ml",
       "line": 259,
       "price": 259,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 98,
-      "reason": "Tix 91% + $ 98% on fav"
+      "reason": "Tix 92% + $ 98% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:20.609Z"
     },
     {
       "pickKey": "m|707|green_bay_at_oakland|FAV|home|spread",
@@ -76304,8 +76310,9 @@
       "line": 10.5,
       "price": -106,
       "tixFav": 83,
-      "monFav": 88,
-      "reason": "Tix 83% + $ 88% on fav"
+      "monFav": 89,
+      "reason": "Tix 83% + $ 89% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:26.636Z"
     },
     {
       "pickKey": "m|723|colorado_state_at_wisconsin|DOG|away|ml",
@@ -76327,8 +76334,9 @@
       "line": 434,
       "price": 434,
       "tixFav": 83,
-      "monFav": 88,
-      "reason": "Tix 83% + $ 88% on fav"
+      "monFav": 89,
+      "reason": "Tix 83% + $ 89% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:26.639Z"
     },
     {
       "pickKey": "m|725|xavier_at_georgetown|FAV|away|spread",
@@ -76489,9 +76497,10 @@
       "market": "spread",
       "line": 37.5,
       "price": -105,
-      "tixFav": 80,
-      "monFav": 94,
-      "reason": "Tix 80% + $ 94% on fav"
+      "tixFav": 82,
+      "monFav": 95,
+      "reason": "Tix 82% + $ 95% on fav",
+      "leanUpdatedAt": "2026-12-30T14:59:38.668Z"
     },
     {
       "pickKey": "m|306569|stetson_at_little_rock|DOG|away|spread",
@@ -76634,6 +76643,98 @@
       "monFav": 91,
       "reason": "Tix 86% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-30T14:57:56.676Z"
+    },
+    {
+      "pickKey": "m|687|tennessee_tech_at_wofford|FAV|away|spread",
+      "matchupId": "687|tennessee_tech_at_wofford|FAV|away|spread",
+      "loggedAt": "2026-12-30T14:59:42.579Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Tennessee Tech",
+      "home": "Wofford",
+      "kick": "23:00",
+      "startAt": "2026-12-30T23:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "FAV",
+      "takeTeam": "Tennessee Tech",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -11,
+      "price": -106,
+      "tixFav": 33,
+      "monFav": 19,
+      "reason": "Tix 33% + $ 19% on fav (<50)"
+    },
+    {
+      "pickKey": "m|687|tennessee_tech_at_wofford|FAV|away|ml",
+      "matchupId": "687|tennessee_tech_at_wofford|FAV|away|ml",
+      "loggedAt": "2026-12-30T14:59:42.581Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Tennessee Tech",
+      "home": "Wofford",
+      "kick": "23:00",
+      "startAt": "2026-12-30T23:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "FAV",
+      "takeTeam": "Tennessee Tech",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "ml",
+      "line": -586,
+      "price": -586,
+      "tixFav": 33,
+      "monFav": 19,
+      "reason": "Tix 33% + $ 19% on fav (<50)"
+    },
+    {
+      "pickKey": "m|693|saint_louis_at_fordham|FAV|away|spread",
+      "matchupId": "693|saint_louis_at_fordham|FAV|away|spread",
+      "loggedAt": "2026-12-30T14:59:48.607Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Saint Louis",
+      "home": "Fordham",
+      "kick": "0:00",
+      "startAt": "2026-12-31T00:00:00.000Z",
+      "gameNumber": 693,
+      "takeRole": "FAV",
+      "takeTeam": "Saint Louis",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -5.5,
+      "price": 101,
+      "tixFav": 30,
+      "monFav": 23,
+      "reason": "Tix 30% + $ 23% on fav (<50)"
+    },
+    {
+      "pickKey": "m|693|saint_louis_at_fordham|FAV|away|ml",
+      "matchupId": "693|saint_louis_at_fordham|FAV|away|ml",
+      "loggedAt": "2026-12-30T14:59:48.610Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Saint Louis",
+      "home": "Fordham",
+      "kick": "0:00",
+      "startAt": "2026-12-31T00:00:00.000Z",
+      "gameNumber": 693,
+      "takeRole": "FAV",
+      "takeTeam": "Saint Louis",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -221,
+      "price": -221,
+      "tixFav": 30,
+      "monFav": 23,
+      "reason": "Tix 30% + $ 23% on fav (<50)"
     }
   ],
   "sharpPlays": [
