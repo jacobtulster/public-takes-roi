@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:33:24.750Z",
+  "updatedAt": "2026-12-30T02:36:39.988Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73720,7 +73720,16 @@
       "tixFav": 89,
       "monFav": 82,
       "reason": "Tix 89% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-29T18:07:32.638Z"
+      "leanUpdatedAt": "2026-12-29T18:07:32.638Z",
+      "result": "W",
+      "profit": 0.9174,
+      "awayScore": 118,
+      "homeScore": 120,
+      "gradedAt": "2026-12-30T02:35:25.807Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910213",
+      "espnAway": "LA Clippers",
+      "espnHome": "Indiana Pacers"
     },
     {
       "pickKey": "m|551|l_a_clippers_at_indiana|DOG|away|ml",
@@ -73744,7 +73753,16 @@
       "tixFav": 89,
       "monFav": 82,
       "reason": "Tix 89% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-29T18:07:32.641Z"
+      "leanUpdatedAt": "2026-12-29T18:07:32.641Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 118,
+      "homeScore": 120,
+      "gradedAt": "2026-12-30T02:35:25.807Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910213",
+      "espnAway": "LA Clippers",
+      "espnHome": "Indiana Pacers"
     },
     {
       "pickKey": "m|306511|south_carolina_state_at_south_carolina|FAV|home|spread",
@@ -73963,9 +73981,9 @@
       "market": "spread",
       "line": 6,
       "price": -112,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 92,
-      "reason": "Tix 92% + $ 92% on fav",
+      "reason": "Tix 91% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.543Z"
     },
     {
@@ -73987,9 +74005,9 @@
       "market": "ml",
       "line": 204,
       "price": 204,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 92,
-      "reason": "Tix 92% + $ 92% on fav",
+      "reason": "Tix 91% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.545Z"
     },
     {
@@ -74677,6 +74695,63 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_655_1798598196230_50544_message_popup",
+      "capturedAt": "2026-12-30T02:36:36.264Z",
+      "alertTime": "2:36:34 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "655",
+      "market": "Game Spread",
+      "matchup": "Princeton @ Saint Mary's CA",
+      "away": "Princeton",
+      "home": "Saint Mary's CA",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "Princeton +14",
+      "avgMove": "2.72%",
+      "booksHeading": "7 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "+14.5 -115",
+          "to": "+13.5 -107"
+        },
+        {
+          "name": "DS",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        },
+        {
+          "name": "UCA",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        },
+        {
+          "name": "YouWager",
+          "from": "+14.5 -110",
+          "to": "+14 -110"
+        },
+        {
+          "name": "WPH",
+          "from": "+14 -110",
+          "to": "+13.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+14 -110",
+          "to": "+13 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%",
+      "coreId": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%"
+    },
     {
       "toastId": "sharp_play_live_660_565_1798597931480_5576_message_popup",
       "capturedAt": "2026-12-30T02:32:11.512Z",
@@ -77889,43 +77964,6 @@
       "source": "toast",
       "id": "ncaam|603|game moneyline|syracuse +105|syracuse @ florida state|2.18%",
       "coreId": "ncaam|603|game moneyline|syracuse +105|syracuse @ florida state|2.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_603_1798502987138_3142_message_popup",
-      "capturedAt": "2026-12-29T00:09:47.181Z",
-      "alertTime": "12:09:47 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "603",
-      "market": "Game Spread",
-      "matchup": "Syracuse @ Florida State",
-      "away": "Syracuse",
-      "home": "Florida State",
-      "startText": "Dec 29, 2026, 3:00 PM PT",
-      "selection": "Syracuse 0",
-      "avgMove": "2.11%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1 -109",
-          "to": "+1 -119"
-        },
-        {
-          "name": "JConsensus",
-          "from": "0 -104",
-          "to": "0 -113"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "0 +106",
-          "to": "0 -103"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.11%",
-      "coreId": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.11%"
     }
   ]
 }
