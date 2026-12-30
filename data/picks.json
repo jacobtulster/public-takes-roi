@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:33:35.771Z",
+  "updatedAt": "2026-12-30T16:35:08.462Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75613,9 +75613,9 @@
       "market": "spread",
       "line": 5,
       "price": -106,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 98,
-      "reason": "Tix 70% + $ 98% on fav",
+      "reason": "Tix 71% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:38.572Z"
     },
     {
@@ -75637,9 +75637,9 @@
       "market": "ml",
       "line": 185,
       "price": 185,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 98,
-      "reason": "Tix 70% + $ 98% on fav",
+      "reason": "Tix 71% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:38.576Z"
     },
     {
@@ -76277,9 +76277,10 @@
       "market": "spread",
       "line": -1.5,
       "price": -101,
-      "tixFav": 38,
+      "tixFav": 36,
       "monFav": 2,
-      "reason": "Tix 38% + $ 2% on fav (<50)"
+      "reason": "Tix 36% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T16:34:48.639Z"
     },
     {
       "pickKey": "m|721|louisville_at_virginia_tech|FAV|away|ml",
@@ -76300,9 +76301,10 @@
       "market": "ml",
       "line": -110,
       "price": -110,
-      "tixFav": 38,
+      "tixFav": 36,
       "monFav": 2,
-      "reason": "Tix 38% + $ 2% on fav (<50)"
+      "reason": "Tix 36% + $ 2% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T16:34:48.642Z"
     },
     {
       "pickKey": "m|723|colorado_state_at_wisconsin|DOG|away|spread",
@@ -77392,6 +77394,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_733_1798648503962_49392_message_popup",
+      "capturedAt": "2026-12-30T16:35:03.995Z",
+      "alertTime": "4:35:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "733",
+      "market": "Game Spread",
+      "matchup": "East Carolina @ Memphis",
+      "away": "East Carolina",
+      "home": "Memphis",
+      "startText": "Dec 30, 2026, 6:30 PM PT",
+      "selection": "East Carolina +17",
+      "avgMove": "3.65%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetRivers",
+          "from": "+17.5 -107",
+          "to": "+16.5 -109"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+17.5 -113",
+          "to": "+16.5 -106"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+17 -104",
+          "to": "+16.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|733|game spread|east carolina +17|east carolina @ memphis|3.65%",
+      "coreId": "ncaam|733|game spread|east carolina +17|east carolina @ memphis|3.65%"
+    },
     {
       "toastId": "sharp_play_live_660_665_1798647267682_18159_message_popup",
       "capturedAt": "2026-12-30T16:14:27.714Z",
@@ -80604,43 +80643,6 @@
       "source": "toast",
       "id": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢",
       "coreId": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_552_1798559815413_80671_message_popup",
-      "capturedAt": "2026-12-29T15:56:55.435Z",
-      "alertTime": "3:56:57 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "552",
-      "market": "Game Spread",
-      "matchup": "L.A. Clippers @ Indiana",
-      "away": "L.A. Clippers",
-      "home": "Indiana",
-      "startText": "Dec 29, 2026, 4:10 PM PT",
-      "selection": "Indiana -7",
-      "avgMove": "4.33%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Fanduel",
-          "from": "-7.5 -105",
-          "to": "-9.5 -105"
-        },
-        {
-          "name": "Bracco",
-          "from": "-7.5 -103",
-          "to": "-7 -124"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -112",
-          "to": "-8 -109"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%",
-      "coreId": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%"
     }
   ]
 }
