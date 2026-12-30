@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:32:49.882Z",
+  "updatedAt": "2026-12-30T15:36:40.904Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75325,9 +75325,9 @@
       "market": "spread",
       "line": 14.5,
       "price": -103,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 86,
-      "reason": "Tix 91% + $ 86% on fav",
+      "reason": "Tix 92% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-30T14:53:22.531Z"
     },
     {
@@ -75349,9 +75349,9 @@
       "market": "ml",
       "line": 418,
       "price": 418,
-      "tixFav": 91,
+      "tixFav": 92,
       "monFav": 86,
-      "reason": "Tix 91% + $ 86% on fav",
+      "reason": "Tix 92% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-30T14:53:22.534Z"
     },
     {
@@ -77169,6 +77169,29 @@
       "monFav": 96,
       "reason": "Tix 91% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-30T15:21:28.573Z"
+    },
+    {
+      "pickKey": "m|73|washington_at_ny_islanders|DOG|home|ml",
+      "matchupId": "73|washington_at_ny_islanders|DOG|home|ml",
+      "loggedAt": "2026-12-30T15:35:10.708Z",
+      "sport": "NHL",
+      "league": "NHL - Wednesday, December 30th",
+      "away": "Washington",
+      "home": "NY Islanders",
+      "kick": "21:07",
+      "startAt": "2026-12-30T21:07:00.000Z",
+      "gameNumber": 73,
+      "takeRole": "DOG",
+      "takeTeam": "NY Islanders",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 129,
+      "price": 129,
+      "tixFav": 72,
+      "monFav": 70,
+      "reason": "Tix 72% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
