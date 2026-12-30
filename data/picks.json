@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:13:48.004Z",
+  "updatedAt": "2026-12-30T17:14:06.390Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77422,6 +77422,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_688_1798650843043_25423_message_popup",
+      "capturedAt": "2026-12-30T17:14:03.075Z",
+      "alertTime": "5:14:02 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "688",
+      "market": "Game Spread",
+      "matchup": "Tennessee Tech @ Wofford",
+      "away": "Tennessee Tech",
+      "home": "Wofford",
+      "startText": "Dec 30, 2026, 3:00 PM PT",
+      "selection": "Wofford +11",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+11 -108",
+          "to": "+11 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+11 -110",
+          "to": "+11 -120"
+        },
+        {
+          "name": "Bet105",
+          "from": "+11 -108",
+          "to": "+11 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|688|game spread|wofford +11|tennessee tech @ wofford|2.09%",
+      "coreId": "ncaam|688|game spread|wofford +11|tennessee tech @ wofford|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_733_1798650502272_12236_message_popup",
       "capturedAt": "2026-12-30T17:08:22.306Z",
       "alertTime": "5:08:20 PM",
@@ -80643,43 +80680,6 @@
       "source": "toast",
       "id": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%",
       "coreId": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_659_1798560948276_47736_message_popup",
-      "capturedAt": "2026-12-29T16:15:48.296Z",
-      "alertTime": "4:15:50 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "659",
-      "market": "Game Spread",
-      "matchup": "Pepperdine @ Loyola Marymount",
-      "away": "Pepperdine",
-      "home": "Loyola Marymount",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "Pepperdine -2.5",
-      "avgMove": "2.65%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -109",
-          "to": "-3 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-2.5 -111",
-          "to": "-2.5 -128"
-        },
-        {
-          "name": "WPH",
-          "from": "-2.5 -110",
-          "to": "-3 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|659|game spread|pepperdine -2.5|pepperdine @ loyola marymount|2.65%",
-      "coreId": "ncaam|659|game spread|pepperdine -2.5|pepperdine @ loyola marymount|2.65%"
     }
   ]
 }
