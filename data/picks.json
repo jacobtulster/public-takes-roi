@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:25:38.187Z",
+  "updatedAt": "2026-12-30T00:27:26.236Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72914,9 +72914,9 @@
       "market": "spread",
       "line": 36,
       "price": -104,
-      "tixFav": 82,
+      "tixFav": 83,
       "monFav": 74,
-      "reason": "Tix 82% + $ 74% on fav",
+      "reason": "Tix 83% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
     },
     {
@@ -73951,9 +73951,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -107,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 71,
-      "reason": "Tix 80% + $ 71% on fav",
+      "reason": "Tix 81% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T23:54:51.225Z"
     },
     {
@@ -73975,9 +73975,9 @@
       "market": "ml",
       "line": 359,
       "price": 359,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 71,
-      "reason": "Tix 80% + $ 71% on fav",
+      "reason": "Tix 81% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T23:54:51.227Z"
     },
     {
@@ -74022,9 +74022,10 @@
       "market": "spread",
       "line": -17.5,
       "price": -106,
-      "tixFav": 30,
+      "tixFav": 27,
       "monFav": 1,
-      "reason": "Tix 30% + $ 1% on fav (<50)"
+      "reason": "Tix 27% + $ 1% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T00:26:35.277Z"
     },
     {
       "pickKey": "m|609|iona_at_merrimack|FAV|home|spread",
@@ -74098,6 +74099,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306543_1798590442501_88463_message_popup",
+      "capturedAt": "2026-12-30T00:27:22.554Z",
+      "alertTime": "12:27:22 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306543",
+      "market": "Game Spread",
+      "matchup": "Prairie View A&M @ Texas A&M",
+      "away": "Prairie View A&M",
+      "home": "Texas A&M",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Prairie View A&M +36.5",
+      "avgMove": "2.28%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "SweatAG",
+          "from": "+36.5 -115",
+          "to": "+35.5 -105"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "+36.5 -115",
+          "to": "+35.5 -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+36.5 -117",
+          "to": "+35.5 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%",
+      "coreId": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%"
+    },
     {
       "toastId": "sharp_play_live_660_306537_1798589846691_15883_message_popup",
       "capturedAt": "2026-12-30T00:17:26.722Z",
@@ -77265,48 +77303,6 @@
       "source": "toast",
       "id": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%",
       "coreId": "nba|591|game spread|philadelphia +3.5|philadelphia @ l.a. lakers|3.71%"
-    },
-    {
-      "toastId": "sharp_play_live_660_575_1798080484228_12622_message_popup",
-      "capturedAt": "2026-12-24T02:48:04.277Z",
-      "alertTime": "2:48:02 AM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "575",
-      "market": "Game Spread",
-      "matchup": "Golden State @ L.A. Clippers",
-      "away": "Golden State",
-      "home": "L.A. Clippers",
-      "startText": "Dec 23, 2026, 7:40 PM PT",
-      "selection": "Golden State -5.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-4.5 -114",
-          "to": "-5 -114"
-        },
-        {
-          "name": "Circa",
-          "from": "-5 -110",
-          "to": "-6 -110"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-4.5 -108",
-          "to": "-5.5 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-5.5 -117",
-          "to": "-6 -108"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt",
-      "coreId": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt"
     }
   ]
 }
