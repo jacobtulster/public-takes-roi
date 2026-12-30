@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:11:25.879Z",
+  "updatedAt": "2026-12-30T15:13:53.608Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75613,9 +75613,9 @@
       "market": "spread",
       "line": 5,
       "price": -106,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav",
+      "reason": "Tix 72% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:38.572Z"
     },
     {
@@ -75637,9 +75637,9 @@
       "market": "ml",
       "line": 185,
       "price": 185,
-      "tixFav": 74,
+      "tixFav": 72,
       "monFav": 94,
-      "reason": "Tix 74% + $ 94% on fav",
+      "reason": "Tix 72% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:38.576Z"
     },
     {
@@ -75799,9 +75799,10 @@
       "market": "spread",
       "line": 7,
       "price": -110,
-      "tixFav": 81,
-      "monFav": 86,
-      "reason": "Tix 81% + $ 86% on fav"
+      "tixFav": 82,
+      "monFav": 87,
+      "reason": "Tix 82% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-30T15:12:52.613Z"
     },
     {
       "pickKey": "m|689|furman_at_vmi|DOG|home|ml",
@@ -75822,9 +75823,10 @@
       "market": "ml",
       "line": 227,
       "price": 227,
-      "tixFav": 81,
-      "monFav": 86,
-      "reason": "Tix 81% + $ 86% on fav"
+      "tixFav": 82,
+      "monFav": 87,
+      "reason": "Tix 82% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-30T15:12:52.616Z"
     },
     {
       "pickKey": "m|691|la_salle_at_dayton|DOG|away|spread",
@@ -76664,8 +76666,9 @@
       "line": -11,
       "price": -106,
       "tixFav": 33,
-      "monFav": 19,
-      "reason": "Tix 33% + $ 19% on fav (<50)"
+      "monFav": 21,
+      "reason": "Tix 33% + $ 21% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:12:52.608Z"
     },
     {
       "pickKey": "m|687|tennessee_tech_at_wofford|FAV|away|ml",
@@ -76687,8 +76690,9 @@
       "line": -586,
       "price": -586,
       "tixFav": 33,
-      "monFav": 19,
-      "reason": "Tix 33% + $ 19% on fav (<50)"
+      "monFav": 21,
+      "reason": "Tix 33% + $ 21% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:12:52.610Z"
     },
     {
       "pickKey": "m|693|saint_louis_at_fordham|FAV|away|spread",
@@ -76755,9 +76759,9 @@
       "market": "spread",
       "line": -5,
       "price": -106,
-      "tixFav": 33,
-      "monFav": 9,
-      "reason": "Tix 33% + $ 9% on fav (<50)",
+      "tixFav": 31,
+      "monFav": 10,
+      "reason": "Tix 31% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:07:58.568Z"
     },
     {
@@ -76779,9 +76783,9 @@
       "market": "ml",
       "line": -208,
       "price": -208,
-      "tixFav": 33,
-      "monFav": 9,
-      "reason": "Tix 33% + $ 9% on fav (<50)",
+      "tixFav": 31,
+      "monFav": 10,
+      "reason": "Tix 31% + $ 10% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:07:58.571Z"
     },
     {
@@ -77059,6 +77063,52 @@
       "tixFav": 93,
       "monFav": 99,
       "reason": "Tix 93% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|306557|boston_u_at_loyola_maryland|DOG|home|spread",
+      "matchupId": "306557|boston_u_at_loyola_maryland|DOG|home|spread",
+      "loggedAt": "2026-12-30T15:12:52.698Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Wednesday, December 30th",
+      "away": "Boston U",
+      "home": "Loyola Maryland",
+      "kick": "19:00",
+      "startAt": "2026-12-30T19:00:00.000Z",
+      "gameNumber": 306557,
+      "takeRole": "DOG",
+      "takeTeam": "Loyola Maryland",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 10,
+      "price": -106,
+      "tixFav": 71,
+      "monFav": 73,
+      "reason": "Tix 71% + $ 73% on fav"
+    },
+    {
+      "pickKey": "m|306557|boston_u_at_loyola_maryland|DOG|home|ml",
+      "matchupId": "306557|boston_u_at_loyola_maryland|DOG|home|ml",
+      "loggedAt": "2026-12-30T15:12:52.700Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Wednesday, December 30th",
+      "away": "Boston U",
+      "home": "Loyola Maryland",
+      "kick": "19:00",
+      "startAt": "2026-12-30T19:00:00.000Z",
+      "gameNumber": 306557,
+      "takeRole": "DOG",
+      "takeTeam": "Loyola Maryland",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 453,
+      "price": 453,
+      "tixFav": 71,
+      "monFav": 73,
+      "reason": "Tix 71% + $ 73% on fav"
     }
   ],
   "sharpPlays": [
