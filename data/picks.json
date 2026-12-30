@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:38:34.082Z",
+  "updatedAt": "2026-12-30T17:42:55.640Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68350,8 +68350,8 @@
       "line": -1.5,
       "price": -105,
       "tixFav": 36,
-      "monFav": 30,
-      "reason": "Tix 36% + $ 30% on fav (<50)",
+      "monFav": 31,
+      "reason": "Tix 36% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.532Z"
     },
     {
@@ -68374,8 +68374,8 @@
       "line": -116,
       "price": -116,
       "tixFav": 36,
-      "monFav": 30,
-      "reason": "Tix 36% + $ 30% on fav (<50)",
+      "monFav": 31,
+      "reason": "Tix 36% + $ 31% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.534Z"
     },
     {
@@ -77364,7 +77364,7 @@
       "takeRole": "DOG",
       "takeTeam": "Massachusetts",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 3.5,
@@ -77388,7 +77388,7 @@
       "takeRole": "DOG",
       "takeTeam": "Massachusetts",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 140,
@@ -77466,6 +77466,52 @@
       "tixFav": 20,
       "monFav": 39,
       "reason": "Tix 20% + $ 39% on fav (<50)"
+    },
+    {
+      "pickKey": "m|567|new_orleans_at_detroit|DOG|away|spread",
+      "matchupId": "567|new_orleans_at_detroit|DOG|away|spread",
+      "loggedAt": "2026-12-30T17:41:02.537Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "New Orleans",
+      "home": "Detroit",
+      "kick": "0:10",
+      "startAt": "2026-12-31T00:10:00.000Z",
+      "gameNumber": 567,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 10,
+      "price": -111,
+      "tixFav": 90,
+      "monFav": 80,
+      "reason": "Tix 90% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|567|new_orleans_at_detroit|DOG|away|ml",
+      "matchupId": "567|new_orleans_at_detroit|DOG|away|ml",
+      "loggedAt": "2026-12-30T17:41:02.540Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "New Orleans",
+      "home": "Detroit",
+      "kick": "0:10",
+      "startAt": "2026-12-31T00:10:00.000Z",
+      "gameNumber": 567,
+      "takeRole": "DOG",
+      "takeTeam": "New Orleans",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 312,
+      "price": 312,
+      "tixFav": 90,
+      "monFav": 80,
+      "reason": "Tix 90% + $ 80% on fav"
     }
   ],
   "sharpPlays": [
