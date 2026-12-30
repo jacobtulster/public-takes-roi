@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:04:31.567Z",
+  "updatedAt": "2026-12-30T15:06:00.136Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76735,6 +76735,52 @@
       "tixFav": 30,
       "monFav": 23,
       "reason": "Tix 30% + $ 23% on fav (<50)"
+    },
+    {
+      "pickKey": "m|677|seton_hall_at_depaul|FAV|home|spread",
+      "matchupId": "677|seton_hall_at_depaul|FAV|home|spread",
+      "loggedAt": "2026-12-30T15:04:58.596Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Seton Hall",
+      "home": "DePaul",
+      "kick": "21:00",
+      "startAt": "2026-12-30T21:00:00.000Z",
+      "gameNumber": 677,
+      "takeRole": "FAV",
+      "takeTeam": "DePaul",
+      "takeSide": "home",
+      "ocLean": "flat",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -5,
+      "price": -106,
+      "tixFav": 33,
+      "monFav": 9,
+      "reason": "Tix 33% + $ 9% on fav (<50)"
+    },
+    {
+      "pickKey": "m|677|seton_hall_at_depaul|FAV|home|ml",
+      "matchupId": "677|seton_hall_at_depaul|FAV|home|ml",
+      "loggedAt": "2026-12-30T15:04:58.598Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Seton Hall",
+      "home": "DePaul",
+      "kick": "21:00",
+      "startAt": "2026-12-30T21:00:00.000Z",
+      "gameNumber": 677,
+      "takeRole": "FAV",
+      "takeTeam": "DePaul",
+      "takeSide": "home",
+      "ocLean": "flat",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -208,
+      "price": -208,
+      "tixFav": 33,
+      "monFav": 9,
+      "reason": "Tix 33% + $ 9% on fav (<50)"
     }
   ],
   "sharpPlays": [
