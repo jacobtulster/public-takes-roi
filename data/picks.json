@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:27:06.024Z",
+  "updatedAt": "2026-12-30T01:30:46.683Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74226,6 +74226,58 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_646_1798594243684_14390_message_popup",
+      "capturedAt": "2026-12-30T01:30:43.719Z",
+      "alertTime": "1:30:43 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "646",
+      "market": "Game Spread",
+      "matchup": "Fresno State @ UC Irvine",
+      "away": "Fresno State",
+      "home": "UC Irvine",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "UC Irvine -11.5",
+      "avgMove": "3.07%",
+      "booksHeading": "6 sportsbooks moved",
+      "books": [
+        {
+          "name": "Caesars",
+          "from": "-11 -110",
+          "to": "-11.5 -110"
+        },
+        {
+          "name": "Sports411",
+          "from": "-11 -110",
+          "to": "-11.5 -110"
+        },
+        {
+          "name": "SweatAG",
+          "from": "-12 -104",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "ParadiseWager",
+          "from": "-12 -104",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "HardRock",
+          "from": "-10.5 -115",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -110",
+          "to": "-12.5 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|646|game spread|uc irvine -11.5|fresno state @ uc irvine|3.07%",
+      "coreId": "ncaam|646|game spread|uc irvine -11.5|fresno state @ uc irvine|3.07%"
+    },
+    {
       "toastId": "sharp_play_live_660_306549_1798593207353_93977_message_popup",
       "capturedAt": "2026-12-30T01:13:27.397Z",
       "alertTime": "1:13:26 AM",
@@ -77437,48 +77489,6 @@
       "source": "toast",
       "id": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%",
       "coreId": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_245_1798385438244_74577_message_popup",
-      "capturedAt": "2026-12-27T15:30:38.305Z",
-      "alertTime": "3:30:36 PM",
-      "profile": "LINES",
-      "sport": "NCAAF",
-      "gameNum": "245",
-      "market": "Game Total",
-      "matchup": "Army @ Virginia Tech",
-      "away": "Army",
-      "home": "Virginia Tech",
-      "startText": "Dec 28, 2026, 11:00 AM PT",
-      "selection": "Under 45.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "46o -101",
-          "to": "45o -107"
-        },
-        {
-          "name": "Circa",
-          "from": "45o -110",
-          "to": "44o -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "45.5o -102",
-          "to": "44.5o -102"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "45.5o -108",
-          "to": "44.5o -120"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt",
-      "coreId": "ncaaf|245|game total|under 45.5|army @ virginia tech|1 pt"
     }
   ]
 }
