@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:39:11.278Z",
+  "updatedAt": "2026-12-30T15:39:27.717Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77196,6 +77196,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_733_1798645164088_84798_message_popup",
+      "capturedAt": "2026-12-30T15:39:24.141Z",
+      "alertTime": "3:39:23 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "733",
+      "market": "Game Spread",
+      "matchup": "East Carolina @ Memphis",
+      "away": "East Carolina",
+      "home": "Memphis",
+      "startText": "Dec 30, 2026, 6:30 PM PT",
+      "selection": "East Carolina +18",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+18 -112",
+          "to": "+17.5 -113"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+18 -114",
+          "to": "+17.5 -115"
+        },
+        {
+          "name": "Bet105",
+          "from": "+18 -112",
+          "to": "+18 -126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|733|game spread|east carolina +18|east carolina @ memphis|2.49%",
+      "coreId": "ncaam|733|game spread|east carolina +18|east carolina @ memphis|2.49%"
+    },
+    {
       "toastId": "sharp_play_live_660_698_1798645147741_67969_message_popup",
       "capturedAt": "2026-12-30T15:39:07.776Z",
       "alertTime": "3:39:07 PM",
@@ -80457,43 +80494,6 @@
       "source": "toast",
       "id": "ncaam|644|game spread|utah state -22|pacific @ utah state|2.38%",
       "coreId": "ncaam|644|game spread|utah state -22|pacific @ utah state|2.38%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306580_1798509033637_31625_message_popup",
-      "capturedAt": "2026-12-29T01:50:33.666Z",
-      "alertTime": "1:50:34 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306580",
-      "market": "Game Spread",
-      "matchup": "Incarnate Word @ Arizona",
-      "away": "Incarnate Word",
-      "home": "Arizona",
-      "startText": "Dec 28, 2026, 6:00 PM PT",
-      "selection": "Arizona -36.5",
-      "avgMove": "3.67%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetRivers",
-          "from": "-35.5 -118",
-          "to": "-37.5 -108"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-36.5 -116",
-          "to": "-36.5 -127"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-36.5 -118",
-          "to": "-36.5 -129"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306580|game spread|arizona -36.5|incarnate word @ arizona|3.67%",
-      "coreId": "ncaam|306580|game spread|arizona -36.5|incarnate word @ arizona|3.67%"
     }
   ]
 }
