@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:01:09.731Z",
+  "updatedAt": "2026-12-30T00:03:11.676Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71977,7 +71977,7 @@
       "takeRole": "DOG",
       "takeTeam": "Memphis",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 4.5,
@@ -72001,7 +72001,7 @@
       "takeRole": "DOG",
       "takeTeam": "Memphis",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 154,
@@ -73284,7 +73284,7 @@
       "takeRole": "DOG",
       "takeTeam": "Rider",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 7,
@@ -73308,7 +73308,7 @@
       "takeRole": "DOG",
       "takeTeam": "Rider",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 237,
@@ -74010,6 +74010,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_559_1798588988365_80948_message_popup",
+      "capturedAt": "2026-12-30T00:03:08.393Z",
+      "alertTime": "12:03:08 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "559",
+      "market": "Game Moneyline",
+      "matchup": "San Antonio @ Memphis",
+      "away": "San Antonio",
+      "home": "Memphis",
+      "startText": "Dec 29, 2026, 5:10 PM PT",
+      "selection": "San Antonio -174",
+      "avgMove": "2.4%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-174",
+          "to": "-195"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-181",
+          "to": "-202"
+        },
+        {
+          "name": "WPH",
+          "from": "-174",
+          "to": "-195"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|559|game moneyline|san antonio -174|san antonio @ memphis|2.4%",
+      "coreId": "nba|559|game moneyline|san antonio -174|san antonio @ memphis|2.4%"
+    },
+    {
+      "toastId": "sharp_play_live_660_559_1798588988011_83574_message_popup",
+      "capturedAt": "2026-12-30T00:03:08.040Z",
+      "alertTime": "12:03:07 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "559",
+      "market": "Game Spread",
+      "matchup": "San Antonio @ Memphis",
+      "away": "San Antonio",
+      "home": "Memphis",
+      "startText": "Dec 29, 2026, 5:10 PM PT",
+      "selection": "San Antonio -4",
+      "avgMove": "2.97%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Polymarket",
+          "from": "-4.5 +104",
+          "to": "-4.5 -108"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-4 -103",
+          "to": "-4 -117"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-4 -107",
+          "to": "-4 -121"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|559|game spread|san antonio -4|san antonio @ memphis|2.97%",
+      "coreId": "nba|559|game spread|san antonio -4|san antonio @ memphis|2.97%"
+    },
     {
       "toastId": "sharp_play_live_660_622_1798588866119_77773_message_popup",
       "capturedAt": "2026-12-30T00:01:06.149Z",
@@ -77145,85 +77219,6 @@
       "source": "toast",
       "id": "ncaam|711|game spread|idaho +21|idaho @ arizona state|2.38%",
       "coreId": "ncaam|711|game spread|idaho +21|idaho @ arizona state|2.38%"
-    },
-    {
-      "toastId": "sharp_play_live_660_560_1798065499044_78765_message_popup",
-      "capturedAt": "2026-12-23T22:38:19.114Z",
-      "alertTime": "10:38:19 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "560",
-      "market": "Game Moneyline",
-      "matchup": "Utah @ New York",
-      "away": "Utah",
-      "home": "New York",
-      "startText": "Dec 23, 2026, 4:40 PM PT",
-      "selection": "New York -284",
-      "avgMove": "2.02%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-236",
-          "to": "-262"
-        },
-        {
-          "name": "WPH",
-          "from": "-236",
-          "to": "-262"
-        },
-        {
-          "name": "Bet105",
-          "from": "-236",
-          "to": "-262"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|560|game moneyline|new york -284|utah @ new york|2.02%",
-      "coreId": "nba|560|game moneyline|new york -284|utah @ new york|2.02%"
-    },
-    {
-      "toastId": "sharp_play_live_660_705_1798050191590_19788_message_popup",
-      "capturedAt": "2026-12-23T18:23:11.631Z",
-      "alertTime": "6:23:11 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "705",
-      "market": "Game Total",
-      "matchup": "New Mexico @ Boise State",
-      "away": "New Mexico",
-      "home": "Boise State",
-      "startText": "Dec 23, 2026, 12:30 PM PT",
-      "selection": "Under 163.5",
-      "avgMove": "1.5 pts",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "163.5",
-          "to": "162"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "163.5",
-          "to": "162"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "163.5",
-          "to": "162.5"
-        },
-        {
-          "name": "BetMGM",
-          "from": "163.5",
-          "to": "162.5"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts",
-      "coreId": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts"
     }
   ]
 }
