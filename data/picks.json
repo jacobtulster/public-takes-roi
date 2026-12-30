@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:39:27.717Z",
+  "updatedAt": "2026-12-30T15:39:45.220Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77196,6 +77196,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_255_1798645181433_95402_message_popup",
+      "capturedAt": "2026-12-30T15:39:41.472Z",
+      "alertTime": "3:39:41 PM",
+      "profile": "LINES",
+      "sport": "NCAAF",
+      "gameNum": "255",
+      "market": "Game Total",
+      "matchup": "Louisville @ Auburn",
+      "away": "Louisville",
+      "home": "Auburn",
+      "startText": "Dec 30, 2026, 8:30 AM PT",
+      "selection": "Over 51",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "50.5o -118",
+          "to": "51.5o -102"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "51o -118",
+          "to": "52o -108"
+        },
+        {
+          "name": "Fanduel",
+          "from": "50.5o -115",
+          "to": "51.5o -108"
+        },
+        {
+          "name": "Circa",
+          "from": "51o -110",
+          "to": "52.5o -110"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|255|game total|over 51|louisville @ auburn|1 pt",
+      "coreId": "ncaaf|255|game total|over 51|louisville @ auburn|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_733_1798645164088_84798_message_popup",
       "capturedAt": "2026-12-30T15:39:24.141Z",
       "alertTime": "3:39:23 PM",
@@ -80457,43 +80499,6 @@
       "source": "toast",
       "id": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%",
       "coreId": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%"
-    },
-    {
-      "toastId": "sharp_play_live_660_644_1798509857569_50900_message_popup",
-      "capturedAt": "2026-12-29T02:04:17.603Z",
-      "alertTime": "2:04:18 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "644",
-      "market": "Game Spread",
-      "matchup": "Pacific @ Utah State",
-      "away": "Pacific",
-      "home": "Utah State",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "Utah State -22",
-      "avgMove": "2.38%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-22 -109",
-          "to": "-22.5 -110"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-22 -110",
-          "to": "-22 -122"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-22 +100",
-          "to": "-22 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|644|game spread|utah state -22|pacific @ utah state|2.38%",
-      "coreId": "ncaam|644|game spread|utah state -22|pacific @ utah state|2.38%"
     }
   ]
 }
