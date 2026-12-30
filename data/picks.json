@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:13:29.696Z",
+  "updatedAt": "2026-12-30T23:16:40.396Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76733,8 +76733,8 @@
       "line": 145,
       "price": 145,
       "tixFav": 82,
-      "monFav": 81,
-      "reason": "Tix 82% + $ 81% on fav",
+      "monFav": 79,
+      "reason": "Tix 82% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.682Z"
     },
     {
@@ -78050,6 +78050,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_567_1798672596996_23682_message_popup",
+      "capturedAt": "2026-12-30T23:16:37.026Z",
+      "alertTime": "11:16:37 PM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "567",
+      "market": "Game Moneyline",
+      "matchup": "New Orleans @ Detroit",
+      "away": "New Orleans",
+      "home": "Detroit",
+      "startText": "Dec 30, 2026, 4:10 PM PT",
+      "selection": "New Orleans +335",
+      "avgMove": "20¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-404",
+          "to": "-391"
+        },
+        {
+          "name": "Circa",
+          "from": "-460",
+          "to": "-420"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-460",
+          "to": "-450"
+        },
+        {
+          "name": "Sports411",
+          "from": "-488",
+          "to": "-470"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|567|game moneyline|new orleans +335|new orleans @ detroit|20¢",
+      "coreId": "nba|567|game moneyline|new orleans +335|new orleans @ detroit|20¢"
+    },
     {
       "toastId": "sharp_play_live_660_679_1798671586280_8911_message_popup",
       "capturedAt": "2026-12-30T22:59:46.312Z",
@@ -81362,43 +81404,6 @@
       "source": "toast",
       "id": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%",
       "coreId": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%"
-    },
-    {
-      "toastId": "sharp_play_live_660_552_1798565772793_60867_message_popup",
-      "capturedAt": "2026-12-29T17:36:12.835Z",
-      "alertTime": "5:36:14 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "552",
-      "market": "Game Spread",
-      "matchup": "L.A. Clippers @ Indiana",
-      "away": "L.A. Clippers",
-      "home": "Indiana",
-      "startText": "Dec 29, 2026, 4:10 PM PT",
-      "selection": "Indiana -8.5",
-      "avgMove": "2.63%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "theScore",
-          "from": "-8.5 -105",
-          "to": "-9.5 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-9 -111",
-          "to": "-10 -103"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-8.5 -125",
-          "to": "-8.5 -137"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|552|game spread|indiana -8.5|l.a. clippers @ indiana|2.63%",
-      "coreId": "nba|552|game spread|indiana -8.5|l.a. clippers @ indiana|2.63%"
     }
   ]
 }
