@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:50:27.612Z",
+  "updatedAt": "2026-12-30T14:54:56.898Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68350,8 +68350,8 @@
       "line": -1.5,
       "price": -105,
       "tixFav": 36,
-      "monFav": 45,
-      "reason": "Tix 36% + $ 45% on fav (<50)",
+      "monFav": 39,
+      "reason": "Tix 36% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.532Z"
     },
     {
@@ -68374,8 +68374,8 @@
       "line": -116,
       "price": -116,
       "tixFav": 36,
-      "monFav": 45,
-      "reason": "Tix 36% + $ 45% on fav (<50)",
+      "monFav": 39,
+      "reason": "Tix 36% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.534Z"
     },
     {
@@ -75325,9 +75325,10 @@
       "market": "spread",
       "line": 14.5,
       "price": -103,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 85,
-      "reason": "Tix 92% + $ 85% on fav"
+      "reason": "Tix 91% + $ 85% on fav",
+      "leanUpdatedAt": "2026-12-30T14:53:22.531Z"
     },
     {
       "pickKey": "m|255|louisville_at_auburn|DOG|away|ml",
@@ -75348,9 +75349,10 @@
       "market": "ml",
       "line": 418,
       "price": 418,
-      "tixFav": 92,
+      "tixFav": 91,
       "monFav": 85,
-      "reason": "Tix 92% + $ 85% on fav"
+      "reason": "Tix 91% + $ 85% on fav",
+      "leanUpdatedAt": "2026-12-30T14:53:22.534Z"
     },
     {
       "pickKey": "m|567|new_orleans_at_detroit|FAV|home|spread",
@@ -75557,9 +75559,10 @@
       "market": "spread",
       "line": 6,
       "price": -118,
-      "tixFav": 93,
+      "tixFav": 94,
       "monFav": 99,
-      "reason": "Tix 93% + $ 99% on fav"
+      "reason": "Tix 94% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-30T14:54:26.564Z"
     },
     {
       "pickKey": "m|671|stanford_at_notre_dame|DOG|away|ml",
@@ -75580,9 +75583,10 @@
       "market": "ml",
       "line": 201,
       "price": 201,
-      "tixFav": 93,
+      "tixFav": 94,
       "monFav": 99,
-      "reason": "Tix 93% + $ 99% on fav"
+      "reason": "Tix 94% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-30T14:54:26.567Z"
     },
     {
       "pickKey": "m|673|california_at_north_carolina|DOG|away|spread",
@@ -76426,7 +76430,7 @@
       "takeRole": "FAV",
       "takeTeam": "Army",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -2.5,
@@ -76450,7 +76454,7 @@
       "takeRole": "FAV",
       "takeTeam": "Army",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -135,
@@ -76566,14 +76570,15 @@
       "takeRole": "DOG",
       "takeTeam": "Vancouver",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": -103,
       "price": -103,
       "tixFav": 79,
       "monFav": 78,
-      "reason": "Tix 79% + $ 78% on fav"
+      "reason": "Tix 79% + $ 78% on fav",
+      "leanUpdatedAt": "2026-12-30T14:52:40.673Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|spread",
@@ -76594,9 +76599,10 @@
       "market": "spread",
       "line": -1.5,
       "price": -104,
-      "tixFav": 14,
-      "monFav": 9,
-      "reason": "Tix 14% + $ 9% on fav (<50)"
+      "tixFav": 86,
+      "monFav": 91,
+      "reason": "Tix 86% + $ 91% on fav",
+      "leanUpdatedAt": "2026-12-30T14:54:52.692Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|ml",
@@ -76617,12 +76623,87 @@
       "market": "ml",
       "line": -115,
       "price": -115,
-      "tixFav": 14,
-      "monFav": 9,
-      "reason": "Tix 14% + $ 9% on fav (<50)"
+      "tixFav": 86,
+      "monFav": 91,
+      "reason": "Tix 86% + $ 91% on fav",
+      "leanUpdatedAt": "2026-12-30T14:54:52.696Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306564_1798642492944_74163_message_popup",
+      "capturedAt": "2026-12-30T14:54:52.962Z",
+      "alertTime": "2:54:52 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306564",
+      "market": "Game Moneyline",
+      "matchup": "Lafayette @ Navy",
+      "away": "Lafayette",
+      "home": "Navy",
+      "startText": "Dec 30, 2026, 1:00 PM PT",
+      "selection": "Navy -116",
+      "avgMove": "2.85%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-103",
+          "to": "-116"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-104",
+          "to": "-117"
+        },
+        {
+          "name": "Bet105",
+          "from": "-103",
+          "to": "-116"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306564|game moneyline|navy -116|lafayette @ navy|2.85%",
+      "coreId": "ncaam|306564|game moneyline|navy -116|lafayette @ navy|2.85%"
+    },
+    {
+      "toastId": "sharp_play_live_660_306564_1798642492816_3363_message_popup",
+      "capturedAt": "2026-12-30T14:54:52.859Z",
+      "alertTime": "2:54:52 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306564",
+      "market": "Game Spread",
+      "matchup": "Lafayette @ Navy",
+      "away": "Lafayette",
+      "home": "Navy",
+      "startText": "Dec 30, 2026, 1:00 PM PT",
+      "selection": "Navy +1.5",
+      "avgMove": "3.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -114",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -115",
+          "to": "-1 -111"
+        },
+        {
+          "name": "Bet105",
+          "from": "+1.5 -114",
+          "to": "+1 -128"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306564|game spread|navy +1.5|lafayette @ navy|3.42%",
+      "coreId": "ncaam|306564|game spread|navy +1.5|lafayette @ navy|3.42%"
+    },
     {
       "toastId": "sharp_play_live_660_704_1798599923239_7846_message_popup",
       "capturedAt": "2026-12-30T03:05:23.275Z",
@@ -79848,80 +79929,6 @@
       "source": "toast",
       "id": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%",
       "coreId": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%"
-    },
-    {
-      "toastId": "sharp_play_live_660_603_1798506460446_10125_message_popup",
-      "capturedAt": "2026-12-29T01:07:40.472Z",
-      "alertTime": "1:07:41 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "603",
-      "market": "Game Spread",
-      "matchup": "Syracuse @ Florida State",
-      "away": "Syracuse",
-      "home": "Florida State",
-      "startText": "Dec 29, 2026, 3:00 PM PT",
-      "selection": "Syracuse 0",
-      "avgMove": "2.72%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "UCA",
-          "from": "-1 -110",
-          "to": "-2 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+1 -118",
-          "to": "-1.5 -109"
-        },
-        {
-          "name": "JConsensus",
-          "from": "0 -113",
-          "to": "-1.5 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.72%",
-      "coreId": "ncaam|603|game spread|syracuse 0|syracuse @ florida state|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_624_1798506356010_14070_message_popup",
-      "capturedAt": "2026-12-29T01:05:56.037Z",
-      "alertTime": "1:05:56 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "624",
-      "market": "Game Spread",
-      "matchup": "Denver @ Colorado",
-      "away": "Denver",
-      "home": "Colorado",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Colorado -16.5",
-      "avgMove": "2.54%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-16.5 -103",
-          "to": "-16.5 -115"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-16.5 -105",
-          "to": "-16.5 -116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-16.5 -104",
-          "to": "-16.5 -116"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|624|game spread|colorado -16.5|denver @ colorado|2.54%",
-      "coreId": "ncaam|624|game spread|colorado -16.5|denver @ colorado|2.54%"
     }
   ]
 }
