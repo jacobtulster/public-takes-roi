@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:59:47.586Z",
+  "updatedAt": "2026-12-30T18:03:49.521Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75560,7 +75560,7 @@
       "takeRole": "DOG",
       "takeTeam": "Stanford",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 6,
@@ -75584,7 +75584,7 @@
       "takeRole": "DOG",
       "takeTeam": "Stanford",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 201,
@@ -77561,6 +77561,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_711_1798653825992_99299_message_popup",
+      "capturedAt": "2026-12-30T18:03:46.025Z",
+      "alertTime": "6:03:45 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "711",
+      "market": "Game Spread",
+      "matchup": "Milwaukee @ Detroit Mercy",
+      "away": "Milwaukee",
+      "home": "Detroit Mercy",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Milwaukee -2.5",
+      "avgMove": "2.27%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 +101",
+          "to": "-3 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3 -101",
+          "to": "-3 -111"
+        },
+        {
+          "name": "Caesars",
+          "from": "-2.5 -110",
+          "to": "-3 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|711|game spread|milwaukee -2.5|milwaukee @ detroit mercy|2.27%",
+      "coreId": "ncaam|711|game spread|milwaukee -2.5|milwaukee @ detroit mercy|2.27%"
+    },
     {
       "toastId": "sharp_play_live_660_675_1798653334874_15304_message_popup",
       "capturedAt": "2026-12-30T17:55:34.906Z",
@@ -80783,43 +80820,6 @@
       "source": "toast",
       "id": "ncaam|306503|game total|under 140.5|stonehill @ dartmouth|1.5 pts",
       "coreId": "ncaam|306503|game total|under 140.5|stonehill @ dartmouth|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_306501_1798561297413_33805_message_popup",
-      "capturedAt": "2026-12-29T16:21:37.437Z",
-      "alertTime": "4:21:39 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306501",
-      "market": "Game Spread",
-      "matchup": "Harvard @ Bryant",
-      "away": "Harvard",
-      "home": "Bryant",
-      "startText": "Dec 29, 2026, 11:00 AM PT",
-      "selection": "Harvard -1",
-      "avgMove": "2.14%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -105",
-          "to": "-1 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-1 -107",
-          "to": "-1 -117"
-        },
-        {
-          "name": "Bet105",
-          "from": "-1 -105",
-          "to": "-1 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%",
-      "coreId": "ncaam|306501|game spread|harvard -1|harvard @ bryant|2.14%"
     }
   ]
 }
