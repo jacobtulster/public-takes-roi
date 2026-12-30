@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:59:49.600Z",
+  "updatedAt": "2026-12-30T23:01:21.435Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75830,8 +75830,8 @@
       "line": 3,
       "price": -101,
       "tixFav": 76,
-      "monFav": 80,
-      "reason": "Tix 76% + $ 80% on fav",
+      "monFav": 78,
+      "reason": "Tix 76% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-30T15:17:12.587Z"
     },
     {
@@ -75854,8 +75854,8 @@
       "line": 138,
       "price": 138,
       "tixFav": 76,
-      "monFav": 80,
-      "reason": "Tix 76% + $ 80% on fav",
+      "monFav": 78,
+      "reason": "Tix 76% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-30T15:17:12.590Z"
     },
     {
@@ -75878,8 +75878,8 @@
       "line": 7,
       "price": -110,
       "tixFav": 92,
-      "monFav": 81,
-      "reason": "Tix 92% + $ 81% on fav",
+      "monFav": 75,
+      "reason": "Tix 92% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T15:12:52.613Z"
     },
     {
@@ -75902,8 +75902,8 @@
       "line": 227,
       "price": 227,
       "tixFav": 92,
-      "monFav": 81,
-      "reason": "Tix 92% + $ 81% on fav",
+      "monFav": 75,
+      "reason": "Tix 92% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T15:12:52.616Z"
     },
     {
@@ -76021,9 +76021,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -101,
-      "tixFav": 70,
-      "monFav": 96,
-      "reason": "Tix 70% + $ 96% on fav",
+      "tixFav": 98,
+      "monFav": 95,
+      "reason": "Tix 98% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-30T17:18:44.715Z"
     },
     {
@@ -76045,9 +76045,9 @@
       "market": "ml",
       "line": 331,
       "price": 331,
-      "tixFav": 70,
-      "monFav": 96,
-      "reason": "Tix 70% + $ 96% on fav",
+      "tixFav": 98,
+      "monFav": 95,
+      "reason": "Tix 98% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-30T17:18:44.720Z"
     },
     {
@@ -76405,9 +76405,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -106,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 83,
-      "reason": "Tix 74% + $ 83% on fav",
+      "reason": "Tix 75% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:26.636Z"
     },
     {
@@ -76429,9 +76429,9 @@
       "market": "ml",
       "line": 434,
       "price": 434,
-      "tixFav": 74,
+      "tixFav": 75,
       "monFav": 83,
-      "reason": "Tix 74% + $ 83% on fav",
+      "reason": "Tix 75% + $ 83% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:26.639Z"
     },
     {
@@ -76499,9 +76499,9 @@
       "market": "spread",
       "line": 10,
       "price": -110,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 92,
-      "reason": "Tix 89% + $ 92% on fav",
+      "reason": "Tix 90% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-30T15:23:20.772Z"
     },
     {
@@ -76523,9 +76523,9 @@
       "market": "ml",
       "line": 434,
       "price": 434,
-      "tixFav": 89,
+      "tixFav": 90,
       "monFav": 92,
-      "reason": "Tix 89% + $ 92% on fav",
+      "reason": "Tix 90% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-30T15:23:20.776Z"
     },
     {
@@ -77833,6 +77833,52 @@
       "monFav": 3,
       "reason": "Tix 33% + $ 3% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T20:57:20.742Z"
+    },
+    {
+      "pickKey": "m|687|tennessee_tech_at_wofford|DOG|home|spread",
+      "matchupId": "687|tennessee_tech_at_wofford|DOG|home|spread",
+      "loggedAt": "2026-12-30T23:00:06.084Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Tennessee Tech",
+      "home": "Wofford",
+      "kick": "23:00",
+      "startAt": "2026-12-30T23:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "DOG",
+      "takeTeam": "Wofford",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 10,
+      "price": -116,
+      "tixFav": 97,
+      "monFav": 75,
+      "reason": "Tix 97% + $ 75% on fav"
+    },
+    {
+      "pickKey": "m|687|tennessee_tech_at_wofford|DOG|home|ml",
+      "matchupId": "687|tennessee_tech_at_wofford|DOG|home|ml",
+      "loggedAt": "2026-12-30T23:00:06.087Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Tennessee Tech",
+      "home": "Wofford",
+      "kick": "23:00",
+      "startAt": "2026-12-30T23:00:00.000Z",
+      "gameNumber": 687,
+      "takeRole": "DOG",
+      "takeTeam": "Wofford",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 391,
+      "price": 391,
+      "tixFav": 97,
+      "monFav": 75,
+      "reason": "Tix 97% + $ 75% on fav"
     }
   ],
   "sharpPlays": [
