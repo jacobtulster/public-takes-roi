@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:41:02.407Z",
+  "updatedAt": "2026-12-30T15:41:16.351Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76092,7 +76092,7 @@
       "tixFav": 14,
       "monFav": 30,
       "reason": "Tix 14% + $ 30% on fav (<50)",
-      "leanUpdatedAt": "2026-12-30T15:40:42.642Z"
+      "leanUpdatedAt": "2026-12-30T15:41:04.224Z"
     },
     {
       "pickKey": "m|707|green_bay_at_oakland|FAV|home|ml",
@@ -76116,7 +76116,7 @@
       "tixFav": 14,
       "monFav": 30,
       "reason": "Tix 14% + $ 30% on fav (<50)",
-      "leanUpdatedAt": "2026-12-30T15:40:42.644Z"
+      "leanUpdatedAt": "2026-12-30T15:41:04.227Z"
     },
     {
       "pickKey": "m|711|milwaukee_at_detroit_mercy|FAV|away|spread",
@@ -77197,6 +77197,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_708_1798645268292_85949_message_popup",
+      "capturedAt": "2026-12-30T15:41:08.329Z",
+      "alertTime": "3:41:08 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "708",
+      "market": "Game Spread",
+      "matchup": "Green Bay @ Oakland",
+      "away": "Green Bay",
+      "home": "Oakland",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Oakland -3",
+      "avgMove": "2.19%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3 -105",
+          "to": "-3 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3 -107",
+          "to": "-3 -117"
+        },
+        {
+          "name": "Bovada",
+          "from": "-3 -105",
+          "to": "-3 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|708|game spread|oakland -3|green bay @ oakland|2.19%",
+      "coreId": "ncaam|708|game spread|oakland -3|green bay @ oakland|2.19%"
+    },
     {
       "toastId": "sharp_play_live_660_732_1798645258882_44884_message_popup",
       "capturedAt": "2026-12-30T15:40:58.917Z",
@@ -80409,43 +80446,6 @@
       "source": "toast",
       "id": "nba|555|game total|under 232.5|miami @ dallas|1 pt",
       "coreId": "nba|555|game total|under 232.5|miami @ dallas|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_558_1798513812410_52384_message_popup",
-      "capturedAt": "2026-12-29T03:10:12.475Z",
-      "alertTime": "3:10:13 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "558",
-      "market": "Game Spread",
-      "matchup": "Milwaukee @ Oklahoma City",
-      "away": "Milwaukee",
-      "home": "Oklahoma City",
-      "startText": "Dec 29, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City -13",
-      "avgMove": "2.56%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-12 -109",
-          "to": "-13 -103"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-12 -113",
-          "to": "-12 -127"
-        },
-        {
-          "name": "Bet105",
-          "from": "-13 +107",
-          "to": "-13 -103"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|558|game spread|oklahoma city -13|milwaukee @ oklahoma city|2.56%",
-      "coreId": "nba|558|game spread|oklahoma city -13|milwaukee @ oklahoma city|2.56%"
     }
   ]
 }
