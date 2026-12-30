@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:15:42.060Z",
+  "updatedAt": "2026-12-30T02:21:17.682Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74636,6 +74636,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_563_1798597274318_48557_message_popup",
+      "capturedAt": "2026-12-30T02:21:14.352Z",
+      "alertTime": "2:21:14 AM",
+      "profile": "LINES",
+      "sport": "NBA",
+      "gameNum": "563",
+      "market": "Game Moneyline",
+      "matchup": "Philadelphia @ Sacramento",
+      "away": "Philadelphia",
+      "home": "Sacramento",
+      "startText": "Dec 29, 2026, 7:10 PM PT",
+      "selection": "Philadelphia -375",
+      "avgMove": "23¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-396",
+          "to": "-408"
+        },
+        {
+          "name": "Circa",
+          "from": "-350",
+          "to": "-380"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-373",
+          "to": "-397"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-375",
+          "to": "-400"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|563|game moneyline|philadelphia -375|philadelphia @ sacramento|23¢",
+      "coreId": "nba|563|game moneyline|philadelphia -375|philadelphia @ sacramento|23¢"
+    },
+    {
       "toastId": "sharp_play_live_660_566_1798595776316_50779_message_popup",
       "capturedAt": "2026-12-30T01:56:16.367Z",
       "alertTime": "1:56:16 AM",
@@ -77842,43 +77884,6 @@
       "source": "toast",
       "id": "ncaaf|246|game spread|virginia tech +5.5|army @ virginia tech|2.22%",
       "coreId": "ncaaf|246|game spread|virginia tech +5.5|army @ virginia tech|2.22%"
-    },
-    {
-      "toastId": "sharp_play_live_660_44_1798474240696_42792_message_popup",
-      "capturedAt": "2026-12-28T16:10:40.734Z",
-      "alertTime": "4:10:41 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "44",
-      "market": "Game Moneyline",
-      "matchup": "Edmonton @ Washington",
-      "away": "Edmonton",
-      "home": "Washington",
-      "startText": "Dec 28, 2026, 4:07 PM PT",
-      "selection": "Washington -168",
-      "avgMove": "2.05%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-153",
-          "to": "-168"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-160",
-          "to": "-176"
-        },
-        {
-          "name": "Bet105",
-          "from": "-154",
-          "to": "-169"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|44|game moneyline|washington -168|edmonton @ washington|2.05%",
-      "coreId": "nhl|44|game moneyline|washington -168|edmonton @ washington|2.05%"
     }
   ]
 }
