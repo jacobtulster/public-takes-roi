@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:01:08.244Z",
+  "updatedAt": "2026-12-30T02:03:18.181Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72869,7 +72869,16 @@
       "price": -111,
       "tixFav": 25,
       "monFav": 16,
-      "reason": "Tix 25% + $ 16% on fav (<50)"
+      "reason": "Tix 25% + $ 16% on fav (<50)",
+      "result": "W",
+      "profit": 0.9009,
+      "awayScore": 49,
+      "homeScore": 112,
+      "gradedAt": "2026-12-30T02:01:37.932Z",
+      "gradeSource": "espn",
+      "espnEventId": "401909758",
+      "espnAway": "Mississippi Valley State Delta Devils",
+      "espnHome": "Baylor Bears"
     },
     {
       "pickKey": "m|306527|north_florida_at_georgia|FAV|home|spread",
@@ -74255,7 +74264,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Illinois",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 18.5,
@@ -74279,7 +74288,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Illinois",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 1051,
