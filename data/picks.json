@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:08:19.976Z",
+  "updatedAt": "2026-12-30T17:13:48.004Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75709,9 +75709,9 @@
       "market": "spread",
       "line": -2.5,
       "price": -105,
-      "tixFav": 37,
+      "tixFav": 36,
       "monFav": 43,
-      "reason": "Tix 37% + $ 43% on fav (<50)",
+      "reason": "Tix 36% + $ 43% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:17:12.582Z"
     },
     {
@@ -75733,9 +75733,9 @@
       "market": "ml",
       "line": -138,
       "price": -138,
-      "tixFav": 37,
+      "tixFav": 36,
       "monFav": 43,
-      "reason": "Tix 37% + $ 43% on fav (<50)",
+      "reason": "Tix 36% + $ 43% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:17:12.584Z"
     },
     {
@@ -75757,9 +75757,9 @@
       "market": "spread",
       "line": 3,
       "price": -101,
-      "tixFav": 85,
-      "monFav": 99,
-      "reason": "Tix 85% + $ 99% on fav",
+      "tixFav": 84,
+      "monFav": 93,
+      "reason": "Tix 84% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-30T15:17:12.587Z"
     },
     {
@@ -75781,9 +75781,9 @@
       "market": "ml",
       "line": 138,
       "price": 138,
-      "tixFav": 85,
-      "monFav": 99,
-      "reason": "Tix 85% + $ 99% on fav",
+      "tixFav": 84,
+      "monFav": 93,
+      "reason": "Tix 84% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-30T15:17:12.590Z"
     },
     {
@@ -76043,9 +76043,9 @@
       "market": "spread",
       "line": 7,
       "price": -102,
-      "tixFav": 94,
+      "tixFav": 95,
       "monFav": 99,
-      "reason": "Tix 94% + $ 99% on fav",
+      "reason": "Tix 95% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:20.607Z"
     },
     {
@@ -76067,9 +76067,9 @@
       "market": "ml",
       "line": 259,
       "price": 259,
-      "tixFav": 94,
+      "tixFav": 95,
       "monFav": 99,
-      "reason": "Tix 94% + $ 99% on fav",
+      "reason": "Tix 95% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:20.609Z"
     },
     {
@@ -76778,8 +76778,8 @@
       "line": -5,
       "price": -106,
       "tixFav": 29,
-      "monFav": 28,
-      "reason": "Tix 29% + $ 28% on fav (<50)",
+      "monFav": 26,
+      "reason": "Tix 29% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:07:58.568Z"
     },
     {
@@ -76802,8 +76802,8 @@
       "line": -208,
       "price": -208,
       "tixFav": 29,
-      "monFav": 28,
-      "reason": "Tix 29% + $ 28% on fav (<50)",
+      "monFav": 26,
+      "reason": "Tix 29% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:07:58.571Z"
     },
     {
@@ -77395,9 +77395,69 @@
       "monFav": 88,
       "reason": "Tix 75% + $ 88% on fav",
       "leanUpdatedAt": "2026-12-30T16:55:16.652Z"
+    },
+    {
+      "pickKey": "m|81|toronto_at_los_angeles|DOG|away|ml",
+      "matchupId": "81|toronto_at_los_angeles|DOG|away|ml",
+      "loggedAt": "2026-12-30T17:11:18.746Z",
+      "sport": "NHL",
+      "league": "NHL - Wednesday, December 30th",
+      "away": "Toronto",
+      "home": "Los Angeles",
+      "kick": "3:07",
+      "startAt": "2026-12-31T03:07:00.000Z",
+      "gameNumber": 81,
+      "takeRole": "DOG",
+      "takeTeam": "Toronto",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 136,
+      "price": 136,
+      "tixFav": 77,
+      "monFav": 74,
+      "reason": "Tix 77% + $ 74% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_733_1798650502272_12236_message_popup",
+      "capturedAt": "2026-12-30T17:08:22.306Z",
+      "alertTime": "5:08:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "733",
+      "market": "Game Spread",
+      "matchup": "East Carolina @ Memphis",
+      "away": "East Carolina",
+      "home": "Memphis",
+      "startText": "Dec 30, 2026, 6:30 PM PT",
+      "selection": "East Carolina +17",
+      "avgMove": "2.61%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+17.5 -118",
+          "to": "+16.5 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+17 -109",
+          "to": "+16.5 -112"
+        },
+        {
+          "name": "WPH",
+          "from": "+17 -110",
+          "to": "+16.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|733|game spread|east carolina +17|east carolina @ memphis|2.61%",
+      "coreId": "ncaam|733|game spread|east carolina +17|east carolina @ memphis|2.61%"
+    },
     {
       "toastId": "sharp_play_live_660_306560_1798650162244_96138_message_popup",
       "capturedAt": "2026-12-30T17:02:42.277Z",
@@ -80620,43 +80680,6 @@
       "source": "toast",
       "id": "ncaam|659|game spread|pepperdine -2.5|pepperdine @ loyola marymount|2.65%",
       "coreId": "ncaam|659|game spread|pepperdine -2.5|pepperdine @ loyola marymount|2.65%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306502_1798560830767_81872_message_popup",
-      "capturedAt": "2026-12-29T16:13:50.807Z",
-      "alertTime": "4:13:52 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306502",
-      "market": "Game Moneyline",
-      "matchup": "Harvard @ Bryant",
-      "away": "Harvard",
-      "home": "Bryant",
-      "startText": "Dec 29, 2026, 11:00 AM PT",
-      "selection": "Bryant -107",
-      "avgMove": "2.3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+103",
-          "to": "-107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+101",
-          "to": "-109"
-        },
-        {
-          "name": "Bet105",
-          "from": "+103",
-          "to": "-107"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306502|game moneyline|bryant -107|harvard @ bryant|2.3%",
-      "coreId": "ncaam|306502|game moneyline|bryant -107|harvard @ bryant|2.3%"
     }
   ]
 }
