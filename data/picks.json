@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:53:36.203Z",
+  "updatedAt": "2026-12-30T00:59:24.125Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71982,9 +71982,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 76,
-      "reason": "Tix 70% + $ 76% on fav",
+      "reason": "Tix 71% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -72006,9 +72006,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 76,
-      "reason": "Tix 70% + $ 76% on fav",
+      "reason": "Tix 71% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -72688,7 +72688,16 @@
       "tixFav": 37,
       "monFav": 15,
       "reason": "Tix 37% + $ 15% on fav (<50)",
-      "leanUpdatedAt": "2026-12-29T15:41:50.698Z"
+      "leanUpdatedAt": "2026-12-29T15:41:50.698Z",
+      "result": "W",
+      "profit": 0.9615,
+      "awayScore": 46,
+      "homeScore": 62,
+      "gradedAt": "2026-12-30T00:57:18.792Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911318",
+      "espnAway": "Maine Black Bears",
+      "espnHome": "Brown Bears"
     },
     {
       "pickKey": "m|306517|maine_at_brown|FAV|home|ml",
@@ -72712,7 +72721,16 @@
       "tixFav": 37,
       "monFav": 15,
       "reason": "Tix 37% + $ 15% on fav (<50)",
-      "leanUpdatedAt": "2026-12-29T15:41:50.700Z"
+      "leanUpdatedAt": "2026-12-29T15:41:50.700Z",
+      "result": "W",
+      "profit": 0.2012,
+      "awayScore": 46,
+      "homeScore": 62,
+      "gradedAt": "2026-12-30T00:57:18.793Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911318",
+      "espnAway": "Maine Black Bears",
+      "espnHome": "Brown Bears"
     },
     {
       "pickKey": "m|306519|coppin_state_at_md_baltimore_county|DOG|away|spread",
@@ -72899,9 +72917,9 @@
       "market": "spread",
       "line": 38,
       "price": -113,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 97,
-      "reason": "Tix 79% + $ 97% on fav",
+      "reason": "Tix 80% + $ 97% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.728Z"
     },
     {
@@ -72923,9 +72941,9 @@
       "market": "spread",
       "line": 36,
       "price": -104,
-      "tixFav": 79,
+      "tixFav": 80,
       "monFav": 86,
-      "reason": "Tix 79% + $ 86% on fav",
+      "reason": "Tix 80% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
     },
     {
@@ -72995,9 +73013,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 20,
+      "tixFav": 40,
       "monFav": 24,
-      "reason": "Tix 20% + $ 24% on fav (<50)",
+      "reason": "Tix 40% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -73134,7 +73152,7 @@
       "takeRole": "DOG",
       "takeTeam": "Pacific",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 22.5,
@@ -73672,9 +73690,9 @@
       "market": "spread",
       "line": 25,
       "price": -108,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 80,
-      "reason": "Tix 78% + $ 80% on fav",
+      "reason": "Tix 79% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:58.490Z"
     },
     {
@@ -74151,6 +74169,29 @@
       "tixFav": 79,
       "monFav": 97,
       "reason": "Tix 79% + $ 97% on fav"
+    },
+    {
+      "pickKey": "m|67|st_louis_at_colorado|DOG|away|ml",
+      "matchupId": "67|st_louis_at_colorado|DOG|away|ml",
+      "loggedAt": "2026-12-30T00:56:21.247Z",
+      "sport": "NHL",
+      "league": "NHL - Tuesday, December 29th",
+      "away": "St. Louis",
+      "home": "Colorado",
+      "kick": "2:07",
+      "startAt": "2026-12-30T02:07:00.000Z",
+      "gameNumber": 67,
+      "takeRole": "DOG",
+      "takeTeam": "St. Louis",
+      "takeSide": "away",
+      "ocLean": "flat",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 179,
+      "price": 179,
+      "tixFav": 92,
+      "monFav": 94,
+      "reason": "Tix 92% + $ 94% on fav"
     }
   ],
   "sharpPlays": [
