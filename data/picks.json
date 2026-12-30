@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:28:48.927Z",
+  "updatedAt": "2026-12-30T21:32:04.876Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76695,8 +76695,8 @@
       "line": 145,
       "price": 145,
       "tixFav": 83,
-      "monFav": 80,
-      "reason": "Tix 83% + $ 80% on fav",
+      "monFav": 79,
+      "reason": "Tix 83% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.682Z"
     },
     {
@@ -76718,9 +76718,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 82,
-      "monFav": 75,
-      "reason": "Tix 82% + $ 75% on fav",
+      "tixFav": 81,
+      "monFav": 72,
+      "reason": "Tix 81% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -77662,8 +77662,8 @@
       "line": 8,
       "price": 101,
       "tixFav": 88,
-      "monFav": 70,
-      "reason": "Tix 88% + $ 70% on fav",
+      "monFav": 86,
+      "reason": "Tix 88% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.017Z"
     },
     {
@@ -77686,8 +77686,8 @@
       "line": 259,
       "price": 259,
       "tixFav": 88,
-      "monFav": 70,
-      "reason": "Tix 88% + $ 70% on fav",
+      "monFav": 86,
+      "reason": "Tix 88% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.019Z"
     },
     {
@@ -77836,6 +77836,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_578_1798666321522_72533_message_popup",
+      "capturedAt": "2026-12-30T21:32:01.549Z",
+      "alertTime": "9:32:02 PM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "578",
+      "market": "Game Spread",
+      "matchup": "Houston @ Golden State",
+      "away": "Houston",
+      "home": "Golden State",
+      "startText": "Dec 30, 2026, 7:10 PM PT",
+      "selection": "Golden State +5.5",
+      "avgMove": "2.32%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+4.5 -101",
+          "to": "+4.5 -110"
+        },
+        {
+          "name": "BetWar",
+          "from": "+4.5 +100",
+          "to": "+4.5 -110"
+        },
+        {
+          "name": "Polymarket",
+          "from": "+5.5 -122",
+          "to": "+5.5 -133"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|578|game spread|golden state +5.5|houston @ golden state|2.32%",
+      "coreId": "nba|578|game spread|golden state +5.5|houston @ golden state|2.32%"
+    },
     {
       "toastId": "sharp_play_live_660_691_1798665868916_33833_message_popup",
       "capturedAt": "2026-12-30T21:24:28.954Z",
@@ -81048,48 +81085,6 @@
       "source": "toast",
       "id": "ncaam|306504|game spread|dartmouth -6.5|stonehill @ dartmouth|2.47%",
       "coreId": "ncaam|306504|game spread|dartmouth -6.5|stonehill @ dartmouth|2.47%"
-    },
-    {
-      "toastId": "sharp_play_live_660_565_1798563812786_80727_message_popup",
-      "capturedAt": "2026-12-29T17:03:32.814Z",
-      "alertTime": "5:03:34 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "565",
-      "market": "Game Total",
-      "matchup": "Houston @ L.A. Lakers",
-      "away": "Houston",
-      "home": "L.A. Lakers",
-      "startText": "Dec 29, 2026, 7:40 PM PT",
-      "selection": "Under 226",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "226.5o +105",
-          "to": "225o -105"
-        },
-        {
-          "name": "Fanduel",
-          "from": "226.5o -108",
-          "to": "225.5o -110"
-        },
-        {
-          "name": "BetMGM",
-          "from": "226.5o -105",
-          "to": "225.5o -115"
-        },
-        {
-          "name": "Circa",
-          "from": "226o -110",
-          "to": "225o -110"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|565|game total|under 226|houston @ l.a. lakers|1 pt",
-      "coreId": "nba|565|game total|under 226|houston @ l.a. lakers|1 pt"
     }
   ]
 }
