@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:56:17.717Z",
+  "updatedAt": "2026-12-30T16:59:21.201Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75704,7 +75704,7 @@
       "takeRole": "FAV",
       "takeTeam": "Purdue",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -2.5,
@@ -75728,7 +75728,7 @@
       "takeRole": "FAV",
       "takeTeam": "Purdue",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -138,
@@ -77396,6 +77396,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_684_1798649958159_27465_message_popup",
+      "capturedAt": "2026-12-30T16:59:18.190Z",
+      "alertTime": "4:59:18 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "684",
+      "market": "Game Spread",
+      "matchup": "USC @ Purdue",
+      "away": "USC",
+      "home": "Purdue",
+      "startText": "Dec 30, 2026, 3:00 PM PT",
+      "selection": "Purdue -2.5",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 -105",
+          "to": "-2.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-2.5 -107",
+          "to": "-2.5 -117"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-2.5 -106",
+          "to": "-2.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|684|game spread|purdue -2.5|usc @ purdue|2.21%",
+      "coreId": "ncaam|684|game spread|purdue -2.5|usc @ purdue|2.21%"
+    },
     {
       "toastId": "sharp_play_live_660_418_1798649383831_91423_message_popup",
       "capturedAt": "2026-12-30T16:49:43.864Z",
@@ -80608,43 +80645,6 @@
       "source": "toast",
       "id": "ncaam|306501|game moneyline|harvard -110|harvard @ bryant|2.08%",
       "coreId": "ncaam|306501|game moneyline|harvard -110|harvard @ bryant|2.08%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306550_1798560267574_2484_message_popup",
-      "capturedAt": "2026-12-29T16:04:27.600Z",
-      "alertTime": "4:04:29 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306550",
-      "market": "Game Spread",
-      "matchup": "Morgan State @ Auburn",
-      "away": "Morgan State",
-      "home": "Auburn",
-      "startText": "Dec 29, 2026, 5:30 PM PT",
-      "selection": "Auburn -39",
-      "avgMove": "2.56%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-39 -101",
-          "to": "-39 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-38.5 -113",
-          "to": "-38.5 -126"
-        },
-        {
-          "name": "Bet105",
-          "from": "-39 -101",
-          "to": "-39 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%",
-      "coreId": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%"
     }
   ]
 }
