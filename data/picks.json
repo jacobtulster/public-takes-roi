@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:05:26.670Z",
+  "updatedAt": "2026-12-30T03:08:42.021Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73729,7 +73729,16 @@
       "price": -112,
       "tixFav": 70,
       "monFav": 95,
-      "reason": "Tix 70% + $ 95% on fav"
+      "reason": "Tix 70% + $ 95% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 70,
+      "homeScore": 120,
+      "gradedAt": "2026-12-30T03:07:40.012Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920815",
+      "espnAway": "Prairie View A&M Panthers",
+      "espnHome": "Texas A&M Aggies"
     },
     {
       "pickKey": "m|565|houston_at_l_a_lakers|FAV|away|spread",
@@ -74044,7 +74053,16 @@
       "tixFav": 79,
       "monFav": 80,
       "reason": "Tix 79% + $ 80% on fav",
-      "leanUpdatedAt": "2026-12-29T22:30:58.490Z"
+      "leanUpdatedAt": "2026-12-29T22:30:58.490Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 65,
+      "homeScore": 110,
+      "gradedAt": "2026-12-30T03:07:40.019Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921190",
+      "espnAway": "Pennsylvania Quakers",
+      "espnHome": "Michigan State Spartans"
     },
     {
       "pickKey": "m|637|south_dakota_at_iowa|DOG|away|spread",
@@ -74554,7 +74572,16 @@
       "tixFav": 82,
       "monFav": 98,
       "reason": "Tix 82% + $ 98% on fav",
-      "leanUpdatedAt": "2026-12-30T00:19:23.210Z"
+      "leanUpdatedAt": "2026-12-30T00:19:23.210Z",
+      "result": "W",
+      "profit": 0.9091,
+      "awayScore": 59,
+      "homeScore": 76,
+      "gradedAt": "2026-12-30T03:07:40.045Z",
+      "gradeSource": "espn",
+      "espnEventId": "401909806",
+      "espnAway": "Omaha Mavericks",
+      "espnHome": "Kansas State Wildcats"
     },
     {
       "pickKey": "m|641|southern_illinois_at_arizona_state|DOG|away|spread",
@@ -74837,9 +74864,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -100,
-      "tixFav": 73,
-      "monFav": 76,
-      "reason": "Tix 73% + $ 76% on fav",
+      "tixFav": 72,
+      "monFav": 75,
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.204Z"
     },
     {
@@ -74861,9 +74888,9 @@
       "market": "ml",
       "line": 284,
       "price": 284,
-      "tixFav": 73,
-      "monFav": 76,
-      "reason": "Tix 73% + $ 76% on fav",
+      "tixFav": 72,
+      "monFav": 75,
+      "reason": "Tix 72% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.207Z"
     }
   ],
