@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:18:29.490Z",
+  "updatedAt": "2026-12-30T21:24:32.860Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76718,9 +76718,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 75,
-      "reason": "Tix 81% + $ 75% on fav",
+      "reason": "Tix 82% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -76790,9 +76790,9 @@
       "market": "spread",
       "line": -11,
       "price": -106,
-      "tixFav": 40,
+      "tixFav": 37,
       "monFav": 19,
-      "reason": "Tix 40% + $ 19% on fav (<50)",
+      "reason": "Tix 37% + $ 19% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:12:52.608Z"
     },
     {
@@ -76814,9 +76814,9 @@
       "market": "ml",
       "line": -586,
       "price": -586,
-      "tixFav": 40,
+      "tixFav": 37,
       "monFav": 19,
-      "reason": "Tix 40% + $ 19% on fav (<50)",
+      "reason": "Tix 37% + $ 19% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T15:12:52.610Z"
     },
     {
@@ -77709,9 +77709,9 @@
       "market": "spread",
       "line": -1,
       "price": -111,
-      "tixFav": 34,
+      "tixFav": 36,
       "monFav": 1,
-      "reason": "Tix 34% + $ 1% on fav (<50)",
+      "reason": "Tix 36% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T21:10:46.024Z"
     },
     {
@@ -77733,9 +77733,9 @@
       "market": "ml",
       "line": -117,
       "price": -117,
-      "tixFav": 34,
+      "tixFav": 36,
       "monFav": 1,
-      "reason": "Tix 34% + $ 1% on fav (<50)",
+      "reason": "Tix 36% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T21:10:46.027Z"
     },
     {
@@ -77836,6 +77836,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_691_1798665868916_33833_message_popup",
+      "capturedAt": "2026-12-30T21:24:28.954Z",
+      "alertTime": "9:24:29 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "691",
+      "market": "Game Spread",
+      "matchup": "La Salle @ Dayton",
+      "away": "La Salle",
+      "home": "Dayton",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "La Salle +10.5",
+      "avgMove": "2.43%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -116",
+          "to": "+9.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+10.5 -118",
+          "to": "+9.5 -109"
+        },
+        {
+          "name": "WPH",
+          "from": "+10.5 -110",
+          "to": "+10 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|691|game spread|la salle +10.5|la salle @ dayton|2.43%",
+      "coreId": "ncaam|691|game spread|la salle +10.5|la salle @ dayton|2.43%"
+    },
     {
       "toastId": "sharp_play_live_660_673_1798663703608_15907_message_popup",
       "capturedAt": "2026-12-30T20:48:23.650Z",
@@ -81053,43 +81090,6 @@
       "source": "toast",
       "id": "nba|565|game total|under 226|houston @ l.a. lakers|1 pt",
       "coreId": "nba|565|game total|under 226|houston @ l.a. lakers|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_306507_1798563500386_58266_message_popup",
-      "capturedAt": "2026-12-29T16:58:20.414Z",
-      "alertTime": "4:58:22 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306507",
-      "market": "Game Spread",
-      "matchup": "Texas A&M CC @ Houston",
-      "away": "Texas A&M CC",
-      "home": "Houston",
-      "startText": "Dec 29, 2026, 11:00 AM PT",
-      "selection": "Texas A&M CC +34.5",
-      "avgMove": "2.13%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+34.5 -113",
-          "to": "+34 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+34.5 -115",
-          "to": "+34 -114"
-        },
-        {
-          "name": "Bet105",
-          "from": "+34.5 -113",
-          "to": "+34 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306507|game spread|texas a&m cc +34.5|texas a&m cc @ houston|2.13%",
-      "coreId": "ncaam|306507|game spread|texas a&m cc +34.5|texas a&m cc @ houston|2.13%"
     }
   ]
 }
