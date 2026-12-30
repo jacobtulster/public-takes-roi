@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:10:20.232Z",
+  "updatedAt": "2026-12-30T02:12:16.740Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72299,7 +72299,16 @@
       "tixFav": 42,
       "monFav": 21,
       "reason": "Tix 42% + $ 21% on fav (<50)",
-      "leanUpdatedAt": "2026-12-29T16:01:44.664Z"
+      "leanUpdatedAt": "2026-12-29T16:01:44.664Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 66,
+      "homeScore": 71,
+      "gradedAt": "2026-12-30T02:10:49.552Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920929",
+      "espnAway": "Marist Red Foxes",
+      "espnHome": "Mount St. Mary's Mountaineers"
     },
     {
       "pickKey": "m|613|marist_at_mount_st_mary_s|FAV|away|ml",
@@ -72323,7 +72332,16 @@
       "tixFav": 42,
       "monFav": 21,
       "reason": "Tix 42% + $ 21% on fav (<50)",
-      "leanUpdatedAt": "2026-12-29T16:01:44.667Z"
+      "leanUpdatedAt": "2026-12-29T16:01:44.667Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 66,
+      "homeScore": 71,
+      "gradedAt": "2026-12-30T02:10:49.552Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920929",
+      "espnAway": "Marist Red Foxes",
+      "espnHome": "Mount St. Mary's Mountaineers"
     },
     {
       "pickKey": "m|617|siena_at_fairfield|DOG|home|spread",
@@ -73910,8 +73928,8 @@
       "line": 6,
       "price": -112,
       "tixFav": 93,
-      "monFav": 93,
-      "reason": "Tix 93% + $ 93% on fav",
+      "monFav": 92,
+      "reason": "Tix 93% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.543Z"
     },
     {
@@ -73934,8 +73952,8 @@
       "line": 204,
       "price": 204,
       "tixFav": 93,
-      "monFav": 93,
-      "reason": "Tix 93% + $ 93% on fav",
+      "monFav": 92,
+      "reason": "Tix 93% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.545Z"
     },
     {
@@ -74238,9 +74256,9 @@
       "market": "spread",
       "line": -17.5,
       "price": -106,
-      "tixFav": 37,
+      "tixFav": 41,
       "monFav": 1,
-      "reason": "Tix 37% + $ 1% on fav (<50)",
+      "reason": "Tix 41% + $ 1% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T00:26:35.277Z"
     },
     {
@@ -74476,6 +74494,52 @@
       "tixFav": 98,
       "monFav": 72,
       "reason": "Tix 98% + $ 72% on fav"
+    },
+    {
+      "pickKey": "m|659|pepperdine_at_loyola_marymount|DOG|home|spread",
+      "matchupId": "659|pepperdine_at_loyola_marymount|DOG|home|spread",
+      "loggedAt": "2026-12-30T02:11:15.195Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Pepperdine",
+      "home": "Loyola Marymount",
+      "kick": "3:00",
+      "startAt": "2026-12-30T03:00:00.000Z",
+      "gameNumber": 659,
+      "takeRole": "DOG",
+      "takeTeam": "Loyola Marymount",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 2.5,
+      "price": -110,
+      "tixFav": 78,
+      "monFav": 98,
+      "reason": "Tix 78% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|659|pepperdine_at_loyola_marymount|DOG|home|ml",
+      "matchupId": "659|pepperdine_at_loyola_marymount|DOG|home|ml",
+      "loggedAt": "2026-12-30T02:11:15.197Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "Pepperdine",
+      "home": "Loyola Marymount",
+      "kick": "3:00",
+      "startAt": "2026-12-30T03:00:00.000Z",
+      "gameNumber": 659,
+      "takeRole": "DOG",
+      "takeTeam": "Loyola Marymount",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 119,
+      "price": 119,
+      "tixFav": 78,
+      "monFav": 98,
+      "reason": "Tix 78% + $ 98% on fav"
     }
   ],
   "sharpPlays": [
