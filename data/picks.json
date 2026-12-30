@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:55:11.496Z",
+  "updatedAt": "2026-12-30T22:59:49.600Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76069,9 +76069,9 @@
       "market": "spread",
       "line": 7,
       "price": -112,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 76,
-      "reason": "Tix 83% + $ 76% on fav",
+      "reason": "Tix 84% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T15:47:52.657Z"
     },
     {
@@ -76093,9 +76093,9 @@
       "market": "ml",
       "line": 242,
       "price": 242,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 76,
-      "reason": "Tix 83% + $ 76% on fav",
+      "reason": "Tix 84% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T15:47:52.660Z"
     },
     {
@@ -76694,9 +76694,9 @@
       "market": "ml",
       "line": 145,
       "price": 145,
-      "tixFav": 83,
+      "tixFav": 82,
       "monFav": 81,
-      "reason": "Tix 83% + $ 81% on fav",
+      "reason": "Tix 82% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.682Z"
     },
     {
@@ -76718,9 +76718,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 80,
+      "tixFav": 81,
       "monFav": 75,
-      "reason": "Tix 80% + $ 75% on fav",
+      "reason": "Tix 81% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -77614,8 +77614,8 @@
       "line": 10,
       "price": -111,
       "tixFav": 91,
-      "monFav": 72,
-      "reason": "Tix 91% + $ 72% on fav",
+      "monFav": 84,
+      "reason": "Tix 91% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.186Z"
     },
     {
@@ -77638,8 +77638,8 @@
       "line": 312,
       "price": 312,
       "tixFav": 91,
-      "monFav": 72,
-      "reason": "Tix 91% + $ 72% on fav",
+      "monFav": 84,
+      "reason": "Tix 91% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.190Z"
     },
     {
@@ -77662,8 +77662,8 @@
       "line": 8,
       "price": 101,
       "tixFav": 86,
-      "monFav": 88,
-      "reason": "Tix 86% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 86% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.017Z"
     },
     {
@@ -77686,8 +77686,8 @@
       "line": 259,
       "price": 259,
       "tixFav": 86,
-      "monFav": 88,
-      "reason": "Tix 86% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 86% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.019Z"
     },
     {
@@ -77704,7 +77704,7 @@
       "takeRole": "FAV",
       "takeTeam": "Mercer",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -1,
@@ -77728,7 +77728,7 @@
       "takeRole": "FAV",
       "takeTeam": "Mercer",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -117,
@@ -77836,6 +77836,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_679_1798671586280_8911_message_popup",
+      "capturedAt": "2026-12-30T22:59:46.312Z",
+      "alertTime": "10:59:47 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "679",
+      "market": "Game Spread",
+      "matchup": "Northern Illinois @ Youngstown State",
+      "away": "Northern Illinois",
+      "home": "Youngstown State",
+      "startText": "Dec 30, 2026, 3:00 PM PT",
+      "selection": "Northern Illinois -2.5",
+      "avgMove": "2.49%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 -116",
+          "to": "-3.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-2.5 -118",
+          "to": "-2.5 -133"
+        },
+        {
+          "name": "WPH",
+          "from": "-2.5 -110",
+          "to": "-3 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|679|game spread|northern illinois -2.5|northern illinois @ youngstown state|2.49%",
+      "coreId": "ncaam|679|game spread|northern illinois -2.5|northern illinois @ youngstown state|2.49%"
+    },
     {
       "toastId": "sharp_play_live_660_736_1798669284777_95008_message_popup",
       "capturedAt": "2026-12-30T22:21:24.809Z",
@@ -81148,43 +81185,6 @@
       "source": "toast",
       "id": "nba|552|game spread|indiana -8.5|l.a. clippers @ indiana|2.63%",
       "coreId": "nba|552|game spread|indiana -8.5|l.a. clippers @ indiana|2.63%"
-    },
-    {
-      "toastId": "sharp_play_live_660_565_1798565699387_99451_message_popup",
-      "capturedAt": "2026-12-29T17:34:59.412Z",
-      "alertTime": "5:35:01 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "565",
-      "market": "Game Spread",
-      "matchup": "Houston @ L.A. Lakers",
-      "away": "Houston",
-      "home": "L.A. Lakers",
-      "startText": "Dec 29, 2026, 7:40 PM PT",
-      "selection": "Houston -3",
-      "avgMove": "2.12%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-3 -106",
-          "to": "-3 -116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-3 -110",
-          "to": "-3 -120"
-        },
-        {
-          "name": "BetWar",
-          "from": "-3 -106",
-          "to": "-3 -116"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|565|game spread|houston -3|houston @ l.a. lakers|2.12%",
-      "coreId": "nba|565|game spread|houston -3|houston @ l.a. lakers|2.12%"
     }
   ]
 }
