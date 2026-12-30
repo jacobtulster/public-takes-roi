@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:55:03.175Z",
+  "updatedAt": "2026-12-30T23:59:09.909Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75523,9 +75523,9 @@
       "market": "spread",
       "line": -3.5,
       "price": -104,
-      "tixFav": 21,
+      "tixFav": 22,
       "monFav": 29,
-      "reason": "Tix 21% + $ 29% on fav (<50)",
+      "reason": "Tix 22% + $ 29% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.553Z"
     },
     {
@@ -75547,9 +75547,9 @@
       "market": "ml",
       "line": -143,
       "price": -143,
-      "tixFav": 21,
+      "tixFav": 22,
       "monFav": 29,
-      "reason": "Tix 21% + $ 29% on fav (<50)",
+      "reason": "Tix 22% + $ 29% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.555Z"
     },
     {
@@ -76750,9 +76750,9 @@
       "market": "ml",
       "line": 145,
       "price": 145,
-      "tixFav": 82,
+      "tixFav": 81,
       "monFav": 79,
-      "reason": "Tix 82% + $ 79% on fav",
+      "reason": "Tix 81% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.682Z"
     },
     {
@@ -77732,9 +77732,9 @@
       "market": "spread",
       "line": 10,
       "price": -111,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 79,
-      "reason": "Tix 90% + $ 79% on fav",
+      "reason": "Tix 89% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.186Z"
     },
     {
@@ -77756,9 +77756,9 @@
       "market": "ml",
       "line": 312,
       "price": 312,
-      "tixFav": 90,
+      "tixFav": 89,
       "monFav": 79,
-      "reason": "Tix 90% + $ 79% on fav",
+      "reason": "Tix 89% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.190Z"
     },
     {
@@ -77780,9 +77780,9 @@
       "market": "spread",
       "line": 8,
       "price": 101,
-      "tixFav": 86,
-      "monFav": 73,
-      "reason": "Tix 86% + $ 73% on fav",
+      "tixFav": 85,
+      "monFav": 74,
+      "reason": "Tix 85% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.017Z"
     },
     {
@@ -77804,9 +77804,9 @@
       "market": "ml",
       "line": 259,
       "price": 259,
-      "tixFav": 86,
-      "monFav": 73,
-      "reason": "Tix 86% + $ 73% on fav",
+      "tixFav": 85,
+      "monFav": 74,
+      "reason": "Tix 85% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.019Z"
     },
     {
@@ -78147,6 +78147,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_700_1798675146580_79390_message_popup",
+      "capturedAt": "2026-12-30T23:59:06.603Z",
+      "alertTime": "11:59:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "700",
+      "market": "Game Spread",
+      "matchup": "Rhode Island SC @ St. Joseph's",
+      "away": "Rhode Island SC",
+      "home": "St. Joseph's",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "St. Joseph's -6.5",
+      "avgMove": "2.4%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-6 -109",
+          "to": "-6.5 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6 -111",
+          "to": "-6 -123"
+        },
+        {
+          "name": "Bet105",
+          "from": "-6.5 +101",
+          "to": "-6.5 -109"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|700|game spread|st. joseph's -6.5|rhode island sc @ st. joseph's|2.4%",
+      "coreId": "ncaam|700|game spread|st. joseph's -6.5|rhode island sc @ st. joseph's|2.4%"
+    },
     {
       "toastId": "sharp_play_live_660_700_1798673584886_84695_message_popup",
       "capturedAt": "2026-12-30T23:33:04.911Z",
@@ -81459,43 +81496,6 @@
       "source": "toast",
       "id": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%",
       "coreId": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%"
-    },
-    {
-      "toastId": "sharp_play_live_660_648_1798567780749_27681_message_popup",
-      "capturedAt": "2026-12-29T18:09:40.784Z",
-      "alertTime": "6:09:42 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "648",
-      "market": "Game Spread",
-      "matchup": "South Dakota State @ Nevada",
-      "away": "South Dakota State",
-      "home": "Nevada",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "Nevada -17.5",
-      "avgMove": "2.98%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetRivers",
-          "from": "-16.5 -120",
-          "to": "-17.5 -118"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-17.5 -102",
-          "to": "-17.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-17.5 -104",
-          "to": "-17.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%",
-      "coreId": "ncaam|648|game spread|nevada -17.5|south dakota state @ nevada|2.98%"
     }
   ]
 }
