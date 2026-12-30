@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:40:02.928Z",
+  "updatedAt": "2026-12-30T15:41:02.407Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76084,14 +76084,15 @@
       "takeRole": "FAV",
       "takeTeam": "Oakland",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -3,
       "price": -106,
       "tixFav": 14,
       "monFav": 30,
-      "reason": "Tix 14% + $ 30% on fav (<50)"
+      "reason": "Tix 14% + $ 30% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:40:42.642Z"
     },
     {
       "pickKey": "m|707|green_bay_at_oakland|FAV|home|ml",
@@ -76107,14 +76108,15 @@
       "takeRole": "FAV",
       "takeTeam": "Oakland",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -151,
       "price": -151,
       "tixFav": 14,
       "monFav": 30,
-      "reason": "Tix 14% + $ 30% on fav (<50)"
+      "reason": "Tix 14% + $ 30% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:40:42.644Z"
     },
     {
       "pickKey": "m|711|milwaukee_at_detroit_mercy|FAV|away|spread",
@@ -77195,6 +77197,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_732_1798645258882_44884_message_popup",
+      "capturedAt": "2026-12-30T15:40:58.917Z",
+      "alertTime": "3:40:58 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "732",
+      "market": "Game Spread",
+      "matchup": "Lindenwood @ SIU Edwardsville",
+      "away": "Lindenwood",
+      "home": "SIU Edwardsville",
+      "startText": "Dec 30, 2026, 6:00 PM PT",
+      "selection": "SIU Edwardsville -6",
+      "avgMove": "2.18%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Wynn",
+          "from": "-5 -110",
+          "to": "-5.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-6 -105",
+          "to": "-6 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-6 -107",
+          "to": "-6 -117"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|732|game spread|siu edwardsville -6|lindenwood @ siu edwardsville|2.18%",
+      "coreId": "ncaam|732|game spread|siu edwardsville -6|lindenwood @ siu edwardsville|2.18%"
+    },
     {
       "toastId": "sharp_play_live_660_679_1798645199105_42630_message_popup",
       "capturedAt": "2026-12-30T15:39:59.144Z",
@@ -80407,98 +80446,6 @@
       "source": "toast",
       "id": "nba|558|game spread|oklahoma city -13|milwaukee @ oklahoma city|2.56%",
       "coreId": "nba|558|game spread|oklahoma city -13|milwaukee @ oklahoma city|2.56%"
-    },
-    {
-      "toastId": "sharp_play_live_660_642_1798512298319_20970_message_popup",
-      "capturedAt": "2026-12-29T02:44:58.356Z",
-      "alertTime": "2:44:58 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "642",
-      "market": "Game Spread",
-      "matchup": "Southern Illinois @ Arizona State",
-      "away": "Southern Illinois",
-      "home": "Arizona State",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "Arizona State -17",
-      "avgMove": "4.53%",
-      "booksHeading": "14 sportsbooks moved",
-      "books": [
-        {
-          "name": "Kalshi",
-          "from": "-16.5 -104",
-          "to": "-16.5 -113"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-16.5 -110",
-          "to": "-18 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-16.5 -106",
-          "to": "-18 -106"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-16.5 -110",
-          "to": "-16.5 -124"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-16.5 +100",
-          "to": "-16.5 -113"
-        },
-        {
-          "name": "BetAnything",
-          "from": "-16.5 -110",
-          "to": "-18 -110"
-        },
-        {
-          "name": "BetUS",
-          "from": "-16.5 -110",
-          "to": "-18 -110"
-        },
-        {
-          "name": "UCA",
-          "from": "-16.5 -110",
-          "to": "-18 -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "-16.5 -110",
-          "to": "-16.5 -123"
-        },
-        {
-          "name": "WPH",
-          "from": "-17 -110",
-          "to": "-17.5 -110"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-16.5 -113",
-          "to": "-17.5 -106"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-17 -112",
-          "to": "-18 -112"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-17 -112",
-          "to": "-18 -112"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-17 -117",
-          "to": "-17.5 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%",
-      "coreId": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%"
     }
   ]
 }
