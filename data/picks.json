@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:50:46.923Z",
+  "updatedAt": "2026-12-30T17:51:20.016Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77562,6 +77562,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_715_1798653076747_2972_message_popup",
+      "capturedAt": "2026-12-30T17:51:16.781Z",
+      "alertTime": "5:51:16 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "715",
+      "market": "Game Moneyline",
+      "matchup": "Tulane @ UAB",
+      "away": "Tulane",
+      "home": "UAB",
+      "startText": "Dec 30, 2026, 4:30 PM PT",
+      "selection": "Tulane +173",
+      "avgMove": "2.2%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+173",
+          "to": "+157"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+170",
+          "to": "+154"
+        },
+        {
+          "name": "BetWar",
+          "from": "+173",
+          "to": "+157"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|715|game moneyline|tulane +173|tulane @ uab|2.2%",
+      "coreId": "ncaam|715|game moneyline|tulane +173|tulane @ uab|2.2%"
+    },
+    {
       "toastId": "sharp_play_live_660_306558_1798653043613_78074_message_popup",
       "capturedAt": "2026-12-30T17:50:43.644Z",
       "alertTime": "5:50:43 PM",
@@ -80783,43 +80820,6 @@
       "source": "toast",
       "id": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.63%",
       "coreId": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.63%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306528_1798561076210_17426_message_popup",
-      "capturedAt": "2026-12-29T16:17:56.232Z",
-      "alertTime": "4:17:58 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306528",
-      "market": "Game Spread",
-      "matchup": "North Florida @ Georgia",
-      "away": "North Florida",
-      "home": "Georgia",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Georgia -25.5",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-25.5 -104",
-          "to": "-25.5 -114"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-25.5 -106",
-          "to": "-25.5 -116"
-        },
-        {
-          "name": "BetWar",
-          "from": "-25.5 -104",
-          "to": "-25.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%",
-      "coreId": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%"
     }
   ]
 }
