@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:01:21.435Z",
+  "updatedAt": "2026-12-30T23:03:39.382Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75736,7 +75736,16 @@
       "tixFav": 71,
       "monFav": 97,
       "reason": "Tix 71% + $ 97% on fav",
-      "leanUpdatedAt": "2026-12-30T15:30:16.582Z"
+      "leanUpdatedAt": "2026-12-30T15:30:16.582Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 76,
+      "homeScore": 94,
+      "gradedAt": "2026-12-30T23:02:38.471Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921891",
+      "espnAway": "Oregon Ducks",
+      "espnHome": "Ohio State Buckeyes"
     },
     {
       "pickKey": "m|675|oregon_at_ohio_state|DOG|away|ml",
@@ -75760,7 +75769,16 @@
       "tixFav": 71,
       "monFav": 97,
       "reason": "Tix 71% + $ 97% on fav",
-      "leanUpdatedAt": "2026-12-30T15:30:16.585Z"
+      "leanUpdatedAt": "2026-12-30T15:30:16.585Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 76,
+      "homeScore": 94,
+      "gradedAt": "2026-12-30T23:02:38.472Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921891",
+      "espnAway": "Oregon Ducks",
+      "espnHome": "Ohio State Buckeyes"
     },
     {
       "pickKey": "m|683|usc_at_purdue|FAV|home|spread",
@@ -77704,7 +77722,7 @@
       "takeRole": "FAV",
       "takeTeam": "Mercer",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -1,
@@ -77728,7 +77746,7 @@
       "takeRole": "FAV",
       "takeTeam": "Mercer",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -117,
@@ -77848,14 +77866,15 @@
       "takeRole": "DOG",
       "takeTeam": "Wofford",
       "takeSide": "home",
-      "ocLean": "none",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "spread",
       "line": 10,
       "price": -116,
       "tixFav": 97,
       "monFav": 75,
-      "reason": "Tix 97% + $ 75% on fav"
+      "reason": "Tix 97% + $ 75% on fav",
+      "leanUpdatedAt": "2026-12-30T23:02:08.051Z"
     },
     {
       "pickKey": "m|687|tennessee_tech_at_wofford|DOG|home|ml",
@@ -77871,14 +77890,15 @@
       "takeRole": "DOG",
       "takeTeam": "Wofford",
       "takeSide": "home",
-      "ocLean": "none",
-      "bucket": "dog_not_favorable",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
       "market": "ml",
       "line": 391,
       "price": 391,
       "tixFav": 97,
       "monFav": 75,
-      "reason": "Tix 97% + $ 75% on fav"
+      "reason": "Tix 97% + $ 75% on fav",
+      "leanUpdatedAt": "2026-12-30T23:02:08.053Z"
     }
   ],
   "sharpPlays": [
