@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:54:56.898Z",
+  "updatedAt": "2026-12-30T14:56:21.112Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76578,7 +76578,7 @@
       "tixFav": 79,
       "monFav": 78,
       "reason": "Tix 79% + $ 78% on fav",
-      "leanUpdatedAt": "2026-12-30T14:52:40.673Z"
+      "leanUpdatedAt": "2026-12-30T14:56:00.679Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|spread",
@@ -76602,7 +76602,7 @@
       "tixFav": 86,
       "monFav": 91,
       "reason": "Tix 86% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T14:54:52.692Z"
+      "leanUpdatedAt": "2026-12-30T14:56:00.662Z"
     },
     {
       "pickKey": "m|306563|lafayette_at_navy|FAV|away|ml",
@@ -76626,10 +76626,84 @@
       "tixFav": 86,
       "monFav": 91,
       "reason": "Tix 86% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T14:54:52.696Z"
+      "leanUpdatedAt": "2026-12-30T14:56:00.664Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306568_1798642577677_44801_message_popup",
+      "capturedAt": "2026-12-30T14:56:17.699Z",
+      "alertTime": "2:56:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306568",
+      "market": "Game Moneyline",
+      "matchup": "Colgate @ Bucknell",
+      "away": "Colgate",
+      "home": "Bucknell",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Bucknell +126",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+141",
+          "to": "+126"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+139",
+          "to": "+125"
+        },
+        {
+          "name": "Bet105",
+          "from": "+141",
+          "to": "+126"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%",
+      "coreId": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%"
+    },
+    {
+      "toastId": "sharp_play_live_660_306568_1798642577567_12043_message_popup",
+      "capturedAt": "2026-12-30T14:56:17.594Z",
+      "alertTime": "2:56:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306568",
+      "market": "Game Spread",
+      "matchup": "Colgate @ Bucknell",
+      "away": "Colgate",
+      "home": "Bucknell",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Bucknell +3.5",
+      "avgMove": "2.87%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+3.5 -109",
+          "to": "+3 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+3.5 -110",
+          "to": "+3 -113"
+        },
+        {
+          "name": "Bet105",
+          "from": "+3.5 -109",
+          "to": "+3 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306568|game spread|bucknell +3.5|colgate @ bucknell|2.87%",
+      "coreId": "ncaam|306568|game spread|bucknell +3.5|colgate @ bucknell|2.87%"
+    },
     {
       "toastId": "sharp_play_live_660_306564_1798642492944_74163_message_popup",
       "capturedAt": "2026-12-30T14:54:52.962Z",
@@ -79855,80 +79929,6 @@
       "source": "toast",
       "id": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%",
       "coreId": "ncaam|634|game spread|minnesota -21.5|utsa @ minnesota|2.07%"
-    },
-    {
-      "toastId": "sharp_play_live_660_633_1798506916547_41714_message_popup",
-      "capturedAt": "2026-12-29T01:15:16.575Z",
-      "alertTime": "1:15:17 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "633",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Minnesota",
-      "away": "UTSA",
-      "home": "Minnesota",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "UTSA +22.5",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -116",
-          "to": "+21.5 -106"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22 -106",
-          "to": "+21.5 -107"
-        },
-        {
-          "name": "Heritage",
-          "from": "+22.5 -110",
-          "to": "+22 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.31%",
-      "coreId": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_633_1798506581848_2455_message_popup",
-      "capturedAt": "2026-12-29T01:09:41.873Z",
-      "alertTime": "1:09:42 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "633",
-      "market": "Game Spread",
-      "matchup": "UTSA @ Minnesota",
-      "away": "UTSA",
-      "home": "Minnesota",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "UTSA +22.5",
-      "avgMove": "2.83%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+22.5 -106",
-          "to": "+22.5 -119"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+22.5 -107",
-          "to": "+22.5 -120"
-        },
-        {
-          "name": "Bet105",
-          "from": "+22.5 -106",
-          "to": "+22.5 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%",
-      "coreId": "ncaam|633|game spread|utsa +22.5|utsa @ minnesota|2.83%"
     }
   ]
 }
