@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:42:55.640Z",
+  "updatedAt": "2026-12-30T17:47:15.591Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75469,9 +75469,9 @@
       "market": "spread",
       "line": -3.5,
       "price": -104,
-      "tixFav": 22,
+      "tixFav": 21,
       "monFav": 35,
-      "reason": "Tix 22% + $ 35% on fav (<50)",
+      "reason": "Tix 21% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.553Z"
     },
     {
@@ -75493,9 +75493,9 @@
       "market": "ml",
       "line": -143,
       "price": -143,
-      "tixFav": 22,
+      "tixFav": 21,
       "monFav": 35,
-      "reason": "Tix 22% + $ 35% on fav (<50)",
+      "reason": "Tix 21% + $ 35% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.555Z"
     },
     {
@@ -77512,6 +77512,52 @@
       "tixFav": 90,
       "monFav": 80,
       "reason": "Tix 90% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|577|houston_at_golden_state|DOG|home|spread",
+      "matchupId": "577|houston_at_golden_state|DOG|home|spread",
+      "loggedAt": "2026-12-30T17:46:14.537Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "Houston",
+      "home": "Golden State",
+      "kick": "3:10",
+      "startAt": "2026-12-31T03:10:00.000Z",
+      "gameNumber": 577,
+      "takeRole": "DOG",
+      "takeTeam": "Golden State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 8,
+      "price": 101,
+      "tixFav": 87,
+      "monFav": 89,
+      "reason": "Tix 87% + $ 89% on fav"
+    },
+    {
+      "pickKey": "m|577|houston_at_golden_state|DOG|home|ml",
+      "matchupId": "577|houston_at_golden_state|DOG|home|ml",
+      "loggedAt": "2026-12-30T17:46:14.540Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "Houston",
+      "home": "Golden State",
+      "kick": "3:10",
+      "startAt": "2026-12-31T03:10:00.000Z",
+      "gameNumber": 577,
+      "takeRole": "DOG",
+      "takeTeam": "Golden State",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 259,
+      "price": 259,
+      "tixFav": 87,
+      "monFav": 89,
+      "reason": "Tix 87% + $ 89% on fav"
     }
   ],
   "sharpPlays": [
