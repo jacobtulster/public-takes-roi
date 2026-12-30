@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:12:02.178Z",
+  "updatedAt": "2026-12-30T16:14:31.255Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76607,9 +76607,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 74,
-      "reason": "Tix 78% + $ 74% on fav",
+      "reason": "Tix 79% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -77147,9 +77147,9 @@
       "market": "spread",
       "line": 5,
       "price": -106,
-      "tixFav": 91,
+      "tixFav": 90,
       "monFav": 96,
-      "reason": "Tix 91% + $ 96% on fav",
+      "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-30T15:21:28.570Z"
     },
     {
@@ -77171,9 +77171,9 @@
       "market": "ml",
       "line": 174,
       "price": 174,
-      "tixFav": 91,
+      "tixFav": 90,
       "monFav": 96,
-      "reason": "Tix 91% + $ 96% on fav",
+      "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-30T15:21:28.573Z"
     },
     {
@@ -77195,9 +77195,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 72,
+      "tixFav": 71,
       "monFav": 70,
-      "reason": "Tix 72% + $ 70% on fav",
+      "reason": "Tix 71% + $ 70% on fav",
       "leanUpdatedAt": "2026-12-30T15:57:34.707Z"
     },
     {
@@ -77346,6 +77346,48 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_665_1798647267682_18159_message_popup",
+      "capturedAt": "2026-12-30T16:14:27.714Z",
+      "alertTime": "4:14:27 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "665",
+      "market": "Game Total",
+      "matchup": "Toledo @ Michigan",
+      "away": "Toledo",
+      "home": "Michigan",
+      "startText": "Dec 30, 2026, 9:00 AM PT",
+      "selection": "Over 167",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "168o -109",
+          "to": "169o -110"
+        },
+        {
+          "name": "Fanduel",
+          "from": "166.5o -115",
+          "to": "167.5o -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "167.5o -113",
+          "to": "168.5o -107"
+        },
+        {
+          "name": "Circa",
+          "from": "167o -110",
+          "to": "169o -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|665|game total|over 167|toledo @ michigan|1.5 pts",
+      "coreId": "ncaam|665|game total|over 167|toledo @ michigan|1.5 pts"
+    },
     {
       "toastId": "sharp_play_live_660_734_1798646356907_85530_message_popup",
       "capturedAt": "2026-12-30T15:59:16.945Z",
@@ -80553,43 +80595,6 @@
       "source": "toast",
       "id": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%",
       "coreId": "nba|552|game spread|indiana -7|l.a. clippers @ indiana|4.33%"
-    },
-    {
-      "toastId": "sharp_play_live_660_623_1798559506853_54016_message_popup",
-      "capturedAt": "2026-12-29T15:51:46.874Z",
-      "alertTime": "3:51:49 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "623",
-      "market": "Game Spread",
-      "matchup": "Denver @ Colorado",
-      "away": "Denver",
-      "home": "Colorado",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Denver +14.5",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+14.5 -117",
-          "to": "+13.5 -107"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+14 -107",
-          "to": "+13.5 -109"
-        },
-        {
-          "name": "WPH",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.48%",
-      "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.48%"
     }
   ]
 }
