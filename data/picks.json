@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:06:00.136Z",
+  "updatedAt": "2026-12-30T15:09:59.558Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75373,9 +75373,9 @@
       "market": "spread",
       "line": -9,
       "price": -104,
-      "tixFav": 32,
-      "monFav": 11,
-      "reason": "Tix 32% + $ 11% on fav (<50)",
+      "tixFav": 34,
+      "monFav": 12,
+      "reason": "Tix 34% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.543Z"
     },
     {
@@ -75397,9 +75397,9 @@
       "market": "ml",
       "line": -344,
       "price": -344,
-      "tixFav": 32,
-      "monFav": 11,
-      "reason": "Tix 32% + $ 11% on fav (<50)",
+      "tixFav": 34,
+      "monFav": 12,
+      "reason": "Tix 34% + $ 12% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.546Z"
     },
     {
@@ -76750,14 +76750,15 @@
       "takeRole": "FAV",
       "takeTeam": "DePaul",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -5,
       "price": -106,
       "tixFav": 33,
       "monFav": 9,
-      "reason": "Tix 33% + $ 9% on fav (<50)"
+      "reason": "Tix 33% + $ 9% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:07:58.568Z"
     },
     {
       "pickKey": "m|677|seton_hall_at_depaul|FAV|home|ml",
@@ -76773,14 +76774,15 @@
       "takeRole": "FAV",
       "takeTeam": "DePaul",
       "takeSide": "home",
-      "ocLean": "flat",
+      "ocLean": "none",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -208,
       "price": -208,
       "tixFav": 33,
       "monFav": 9,
-      "reason": "Tix 33% + $ 9% on fav (<50)"
+      "reason": "Tix 33% + $ 9% on fav (<50)",
+      "leanUpdatedAt": "2026-12-30T15:07:58.571Z"
     }
   ],
   "sharpPlays": [
