@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:37:40.305Z",
+  "updatedAt": "2026-12-30T02:41:28.868Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72269,7 +72269,16 @@
       "tixFav": 77,
       "monFav": 86,
       "reason": "Tix 77% + $ 86% on fav",
-      "leanUpdatedAt": "2026-12-29T16:52:16.681Z"
+      "leanUpdatedAt": "2026-12-29T16:52:16.681Z",
+      "result": "W",
+      "profit": 0.9804,
+      "awayScore": 61,
+      "homeScore": 64,
+      "gradedAt": "2026-12-30T02:38:28.397Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921196",
+      "espnAway": "Iona Gaels",
+      "espnHome": "Merrimack Warriors"
     },
     {
       "pickKey": "m|609|iona_at_merrimack|DOG|away|ml",
@@ -72293,7 +72302,16 @@
       "tixFav": 77,
       "monFav": 86,
       "reason": "Tix 77% + $ 86% on fav",
-      "leanUpdatedAt": "2026-12-29T16:52:16.684Z"
+      "leanUpdatedAt": "2026-12-29T16:52:16.684Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 61,
+      "homeScore": 64,
+      "gradedAt": "2026-12-30T02:38:28.398Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921196",
+      "espnAway": "Iona Gaels",
+      "espnHome": "Merrimack Warriors"
     },
     {
       "pickKey": "m|613|marist_at_mount_st_mary_s|FAV|away|spread",
@@ -73145,7 +73163,16 @@
       "tixFav": 90,
       "monFav": 79,
       "reason": "Tix 90% + $ 79% on fav",
-      "leanUpdatedAt": "2026-12-29T15:30:22.776Z"
+      "leanUpdatedAt": "2026-12-29T15:30:22.776Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 7,
+      "homeScore": 4,
+      "gradedAt": "2026-12-30T02:40:02.089Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893023",
+      "espnAway": "Carolina Hurricanes",
+      "espnHome": "Pittsburgh Penguins"
     },
     {
       "pickKey": "m|61|san_jose_at_calgary|FAV|home|ml",
@@ -73982,8 +74009,8 @@
       "line": 6,
       "price": -112,
       "tixFav": 91,
-      "monFav": 92,
-      "reason": "Tix 91% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.543Z"
     },
     {
@@ -74006,8 +74033,8 @@
       "line": 204,
       "price": 204,
       "tixFav": 91,
-      "monFav": 92,
-      "reason": "Tix 91% + $ 92% on fav",
+      "monFav": 93,
+      "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:30.545Z"
     },
     {
@@ -74336,7 +74363,16 @@
       "price": -107,
       "tixFav": 48,
       "monFav": 39,
-      "reason": "Tix 48% + $ 39% on fav (<50)"
+      "reason": "Tix 48% + $ 39% on fav (<50)",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 61,
+      "homeScore": 64,
+      "gradedAt": "2026-12-30T02:38:29.997Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921196",
+      "espnAway": "Iona Gaels",
+      "espnHome": "Merrimack Warriors"
     },
     {
       "pickKey": "m|609|iona_at_merrimack|FAV|home|ml",
@@ -74359,7 +74395,16 @@
       "price": -178,
       "tixFav": 48,
       "monFav": 39,
-      "reason": "Tix 48% + $ 39% on fav (<50)"
+      "reason": "Tix 48% + $ 39% on fav (<50)",
+      "result": "W",
+      "profit": 0.5618,
+      "awayScore": 61,
+      "homeScore": 64,
+      "gradedAt": "2026-12-30T02:38:29.997Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921196",
+      "espnAway": "Iona Gaels",
+      "espnHome": "Merrimack Warriors"
     },
     {
       "pickKey": "m|627|nebraska_omaha_at_kansas_state|DOG|away|spread",
@@ -74617,8 +74662,8 @@
       "line": 9,
       "price": 100,
       "tixFav": 89,
-      "monFav": 80,
-      "reason": "Tix 89% + $ 80% on fav",
+      "monFav": 75,
+      "reason": "Tix 89% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.198Z"
     },
     {
@@ -74641,8 +74686,8 @@
       "line": 295,
       "price": 295,
       "tixFav": 89,
-      "monFav": 80,
-      "reason": "Tix 89% + $ 80% on fav",
+      "monFav": 75,
+      "reason": "Tix 89% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.201Z"
     },
     {
@@ -74664,9 +74709,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -100,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 76,
-      "reason": "Tix 73% + $ 76% on fav",
+      "reason": "Tix 74% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.204Z"
     },
     {
@@ -74688,13 +74733,80 @@
       "market": "ml",
       "line": 284,
       "price": 284,
-      "tixFav": 73,
+      "tixFav": 74,
       "monFav": 76,
-      "reason": "Tix 73% + $ 76% on fav",
+      "reason": "Tix 74% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.207Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_657_1798598485467_90021_message_popup",
+      "capturedAt": "2026-12-30T02:41:25.500Z",
+      "alertTime": "2:41:25 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "657",
+      "market": "Game Spread",
+      "matchup": "San Diego State @ UCLA",
+      "away": "San Diego State",
+      "home": "UCLA",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "San Diego State +9",
+      "avgMove": "2.24%",
+      "booksHeading": "9 sportsbooks moved",
+      "books": [
+        {
+          "name": "UCA",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "PlayCR",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "PerHead",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "Crypto",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "DS",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "Caesars",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "YouWager",
+          "from": "+9 -110",
+          "to": "+8.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+9 -118",
+          "to": "+8 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%",
+      "coreId": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%"
+    },
     {
       "toastId": "sharp_play_live_660_653_1798598256040_53215_message_popup",
       "capturedAt": "2026-12-30T02:37:36.070Z",
@@ -77917,53 +78029,6 @@
       "source": "toast",
       "id": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%",
       "coreId": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306575_1798503016378_33060_message_popup",
-      "capturedAt": "2026-12-29T00:10:16.398Z",
-      "alertTime": "12:10:17 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306575",
-      "market": "Game Spread",
-      "matchup": "Stetson @ Central Arkansas",
-      "away": "Stetson",
-      "home": "Central Arkansas",
-      "startText": "Dec 28, 2026, 4:30 PM PT",
-      "selection": "Stetson +13",
-      "avgMove": "2.39%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "Fanatics",
-          "from": "+13.5 -105",
-          "to": "+13.5 -120"
-        },
-        {
-          "name": "Bet105",
-          "from": "+13.5 -112",
-          "to": "+13.5 -125"
-        },
-        {
-          "name": "MyB",
-          "from": "+14 -110",
-          "to": "+13.5 -110"
-        },
-        {
-          "name": "Bovada",
-          "from": "+13.5 -120",
-          "to": "+13 -120"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+13 -106",
-          "to": "+13 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%",
-      "coreId": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%"
     }
   ]
 }
