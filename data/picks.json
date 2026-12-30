@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:41:28.868Z",
+  "updatedAt": "2026-12-30T02:41:49.990Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74741,6 +74741,90 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_657_1798598506080_38621_message_popup",
+      "capturedAt": "2026-12-30T02:41:46.110Z",
+      "alertTime": "2:41:45 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "657",
+      "market": "Game Moneyline",
+      "matchup": "San Diego State @ UCLA",
+      "away": "San Diego State",
+      "home": "UCLA",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "San Diego State +332",
+      "avgMove": "29¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-441",
+          "to": "-404"
+        },
+        {
+          "name": "Circa",
+          "from": "-440",
+          "to": "-420"
+        },
+        {
+          "name": "Sports411",
+          "from": "-459",
+          "to": "-440"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-450",
+          "to": "-410"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|657|game moneyline|san diego state +332|san diego state @ ucla|29¢",
+      "coreId": "ncaam|657|game moneyline|san diego state +332|san diego state @ ucla|29¢"
+    },
+    {
+      "toastId": "sharp_play_live_660_657_1798598505355_93053_message_popup",
+      "capturedAt": "2026-12-30T02:41:45.387Z",
+      "alertTime": "2:41:43 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "657",
+      "market": "Game Spread",
+      "matchup": "San Diego State @ UCLA",
+      "away": "San Diego State",
+      "home": "UCLA",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "San Diego State +9.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-9 +101",
+          "to": "-8 -105"
+        },
+        {
+          "name": "Circa",
+          "from": "-9 +100",
+          "to": "-8.5 +100"
+        },
+        {
+          "name": "Sports411",
+          "from": "-9 -102",
+          "to": "-8.5 -110"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-9.5 -105",
+          "to": "-8.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt",
+      "coreId": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_657_1798598485467_90021_message_popup",
       "capturedAt": "2026-12-30T02:41:25.500Z",
       "alertTime": "2:41:25 AM",
@@ -77955,80 +78039,6 @@
       "source": "toast",
       "id": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%",
       "coreId": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%"
-    },
-    {
-      "toastId": "sharp_play_live_660_618_1798503851571_91003_message_popup",
-      "capturedAt": "2026-12-29T00:24:11.594Z",
-      "alertTime": "12:24:12 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "618",
-      "market": "Game Moneyline",
-      "matchup": "Siena @ Fairfield",
-      "away": "Siena",
-      "home": "Fairfield",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Fairfield +138",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+153",
-          "to": "+138"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+150",
-          "to": "+137"
-        },
-        {
-          "name": "Bet105",
-          "from": "+153",
-          "to": "+138"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|618|game moneyline|fairfield +138|siena @ fairfield|2.21%",
-      "coreId": "ncaam|618|game moneyline|fairfield +138|siena @ fairfield|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_542_1798503186022_28435_message_popup",
-      "capturedAt": "2026-12-29T00:13:06.043Z",
-      "alertTime": "12:13:06 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "542",
-      "market": "Game Spread",
-      "matchup": "New Orleans @ Toronto",
-      "away": "New Orleans",
-      "home": "Toronto",
-      "startText": "Dec 28, 2026, 4:40 PM PT",
-      "selection": "Toronto -4.5",
-      "avgMove": "2.24%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-4.5 -102",
-          "to": "-4.5 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-4 -116",
-          "to": "-4 -128"
-        },
-        {
-          "name": "Bet105",
-          "from": "-4.5 -102",
-          "to": "-4.5 -112"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%",
-      "coreId": "nba|542|game spread|toronto -4.5|new orleans @ toronto|2.24%"
     }
   ]
 }
