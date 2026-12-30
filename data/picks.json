@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:36:39.988Z",
+  "updatedAt": "2026-12-30T02:37:40.305Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74696,6 +74696,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_653_1798598256040_53215_message_popup",
+      "capturedAt": "2026-12-30T02:37:36.070Z",
+      "alertTime": "2:37:35 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "653",
+      "market": "Game Spread",
+      "matchup": "Samford @ Alabama",
+      "away": "Samford",
+      "home": "Alabama",
+      "startText": "Dec 29, 2026, 7:00 PM PT",
+      "selection": "Samford +25",
+      "avgMove": "2.59%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "WPH",
+          "from": "+25 -110",
+          "to": "+24.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+25 -108",
+          "to": "+24.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+25 -110",
+          "to": "+24.5 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%",
+      "coreId": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%"
+    },
+    {
       "toastId": "sharp_play_live_660_655_1798598196230_50544_message_popup",
       "capturedAt": "2026-12-30T02:36:36.264Z",
       "alertTime": "2:36:34 AM",
@@ -77927,43 +77964,6 @@
       "source": "toast",
       "id": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%",
       "coreId": "ncaam|306575|game spread|stetson +13|stetson @ central arkansas|2.39%"
-    },
-    {
-      "toastId": "sharp_play_live_660_603_1798502987251_5444_message_popup",
-      "capturedAt": "2026-12-29T00:09:47.272Z",
-      "alertTime": "12:09:47 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "603",
-      "market": "Game Moneyline",
-      "matchup": "Syracuse @ Florida State",
-      "away": "Syracuse",
-      "home": "Florida State",
-      "startText": "Dec 29, 2026, 3:00 PM PT",
-      "selection": "Syracuse +105",
-      "avgMove": "2.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-104",
-          "to": "-114"
-        },
-        {
-          "name": "JConsensus",
-          "from": "-105",
-          "to": "-115"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "+105",
-          "to": "-104"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|603|game moneyline|syracuse +105|syracuse @ florida state|2.18%",
-      "coreId": "ncaam|603|game moneyline|syracuse +105|syracuse @ florida state|2.18%"
     }
   ]
 }
