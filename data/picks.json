@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:59:50.623Z",
+  "updatedAt": "2026-12-30T00:01:09.731Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72833,9 +72833,9 @@
       "market": "spread",
       "line": 30,
       "price": 101,
-      "tixFav": 70,
-      "monFav": 93,
-      "reason": "Tix 70% + $ 93% on fav",
+      "tixFav": 71,
+      "monFav": 95,
+      "reason": "Tix 71% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:12.721Z"
     },
     {
@@ -72881,9 +72881,9 @@
       "market": "spread",
       "line": 38,
       "price": -113,
-      "tixFav": 89,
-      "monFav": 95,
-      "reason": "Tix 89% + $ 95% on fav",
+      "tixFav": 90,
+      "monFav": 96,
+      "reason": "Tix 90% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.728Z"
     },
     {
@@ -72906,8 +72906,8 @@
       "line": 36,
       "price": -104,
       "tixFav": 88,
-      "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "monFav": 76,
+      "reason": "Tix 88% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
     },
     {
@@ -73645,9 +73645,9 @@
       "market": "spread",
       "line": 25,
       "price": -108,
-      "tixFav": 82,
-      "monFav": 77,
-      "reason": "Tix 82% + $ 77% on fav",
+      "tixFav": 83,
+      "monFav": 78,
+      "reason": "Tix 83% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-29T22:30:58.490Z"
     },
     {
@@ -73669,9 +73669,9 @@
       "market": "spread",
       "line": 22,
       "price": -115,
-      "tixFav": 83,
+      "tixFav": 86,
       "monFav": 81,
-      "reason": "Tix 83% + $ 81% on fav",
+      "reason": "Tix 86% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-29T22:43:12.506Z"
     },
     {
@@ -73765,9 +73765,9 @@
       "market": "spread",
       "line": 23,
       "price": -104,
-      "tixFav": 87,
+      "tixFav": 88,
       "monFav": 72,
-      "reason": "Tix 87% + $ 72% on fav",
+      "reason": "Tix 88% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-29T22:31:04.524Z"
     },
     {
@@ -73961,9 +73961,117 @@
       "monFav": 71,
       "reason": "Tix 83% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-29T23:54:51.227Z"
+    },
+    {
+      "pickKey": "m|306549|morgan_state_at_auburn|DOG|away|spread",
+      "matchupId": "306549|morgan_state_at_auburn|DOG|away|spread",
+      "loggedAt": "2026-12-30T00:00:39.314Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Tuesday, December 29th",
+      "away": "Morgan State",
+      "home": "Auburn",
+      "kick": "1:30",
+      "startAt": "2026-12-30T01:30:00.000Z",
+      "gameNumber": 306549,
+      "takeRole": "DOG",
+      "takeTeam": "Morgan State",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 40.5,
+      "price": 100,
+      "tixFav": 71,
+      "monFav": 99,
+      "reason": "Tix 71% + $ 99% on fav"
+    },
+    {
+      "pickKey": "m|647|south_dakota_state_at_nevada|FAV|home|spread",
+      "matchupId": "647|south_dakota_state_at_nevada|FAV|home|spread",
+      "loggedAt": "2026-12-30T00:00:45.253Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Tuesday, December 29th",
+      "away": "South Dakota State",
+      "home": "Nevada",
+      "kick": "3:00",
+      "startAt": "2026-12-30T03:00:00.000Z",
+      "gameNumber": 647,
+      "takeRole": "FAV",
+      "takeTeam": "Nevada",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -17.5,
+      "price": -106,
+      "tixFav": 30,
+      "monFav": 1,
+      "reason": "Tix 30% + $ 1% on fav (<50)"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_622_1798588866119_77773_message_popup",
+      "capturedAt": "2026-12-30T00:01:06.149Z",
+      "alertTime": "12:01:01 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "622",
+      "market": "Game Spread",
+      "matchup": "Illinois Chicago @ Murray State",
+      "away": "Illinois Chicago",
+      "home": "Murray State",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "Murray State -12",
+      "avgMove": "2.5%",
+      "booksHeading": "8 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-11.5 -110",
+          "to": "-12 -110"
+        },
+        {
+          "name": "Tico",
+          "from": "-12 -113",
+          "to": "-13 -114"
+        },
+        {
+          "name": "BetAnything",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "theScore",
+          "from": "-11.5 -105",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "BetWar",
+          "from": "-12 -111",
+          "to": "-12.5 -111"
+        },
+        {
+          "name": "WPH",
+          "from": "-12 -110",
+          "to": "-12.5 -110"
+        },
+        {
+          "name": "ISI Sports",
+          "from": "-12 -115",
+          "to": "-12 -125"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-12 -105",
+          "to": "-12.5 -107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|622|game spread|murray state -12|illinois chicago @ murray state|2.5%",
+      "coreId": "ncaam|622|game spread|murray state -12|illinois chicago @ murray state|2.5%"
+    },
     {
       "toastId": "sharp_play_live_660_610_1798588647351_62805_message_popup",
       "capturedAt": "2026-12-29T23:57:27.382Z",
@@ -77116,43 +77224,6 @@
       "source": "toast",
       "id": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts",
       "coreId": "ncaam|705|game total|under 163.5|new mexico @ boise state|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_567_1798047696641_2702_message_popup",
-      "capturedAt": "2026-12-23T17:41:36.677Z",
-      "alertTime": "5:41:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "567",
-      "market": "Game Moneyline",
-      "matchup": "Oklahoma City @ New Orleans",
-      "away": "Oklahoma City",
-      "home": "New Orleans",
-      "startText": "Dec 23, 2026, 5:10 PM PT",
-      "selection": "Oklahoma City +100",
-      "avgMove": "2.42%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-105",
-          "to": "-116"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-110",
-          "to": "-121"
-        },
-        {
-          "name": "4caster",
-          "from": "+100",
-          "to": "-113"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%",
-      "coreId": "nba|567|game moneyline|oklahoma city +100|oklahoma city @ new orleans|2.42%"
     }
   ]
 }
