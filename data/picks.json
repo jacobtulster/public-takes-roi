@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:32:54.150Z",
+  "updatedAt": "2026-12-30T01:35:30.041Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -72819,7 +72819,16 @@
       "price": -108,
       "tixFav": 33,
       "monFav": 41,
-      "reason": "Tix 33% + $ 41% on fav (<50)"
+      "reason": "Tix 33% + $ 41% on fav (<50)",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 53,
+      "homeScore": 70,
+      "gradedAt": "2026-12-30T01:34:02.182Z",
+      "gradeSource": "espn",
+      "espnEventId": "401916302",
+      "espnAway": "Radford Highlanders",
+      "espnHome": "Maryland Terrapins"
     },
     {
       "pickKey": "m|306525|mississippi_valley_st_at_baylor|FAV|home|spread",
@@ -73170,7 +73179,7 @@
       "takeRole": "DOG",
       "takeTeam": "Pacific",
       "takeSide": "away",
-      "ocLean": "flat",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 22.5,
@@ -73936,7 +73945,16 @@
       "tixFav": 90,
       "monFav": 97,
       "reason": "Tix 90% + $ 97% on fav",
-      "leanUpdatedAt": "2026-12-29T23:21:01.334Z"
+      "leanUpdatedAt": "2026-12-29T23:21:01.334Z",
+      "result": "W",
+      "profit": 0.8547,
+      "awayScore": 53,
+      "homeScore": 70,
+      "gradedAt": "2026-12-30T01:34:03.305Z",
+      "gradeSource": "espn",
+      "espnEventId": "401916302",
+      "espnAway": "Radford Highlanders",
+      "espnHome": "Maryland Terrapins"
     },
     {
       "pickKey": "m|631|illinois_state_at_evansville|FAV|away|spread",
