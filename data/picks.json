@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:39:45.220Z",
+  "updatedAt": "2026-12-30T15:40:02.928Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77196,6 +77196,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_679_1798645199105_42630_message_popup",
+      "capturedAt": "2026-12-30T15:39:59.144Z",
+      "alertTime": "3:39:59 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "679",
+      "market": "Game Moneyline",
+      "matchup": "Northern Illinois @ Youngstown State",
+      "away": "Northern Illinois",
+      "home": "Youngstown State",
+      "startText": "Dec 30, 2026, 3:00 PM PT",
+      "selection": "Northern Illinois -124",
+      "avgMove": "2.22%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-125",
+          "to": "-137"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-127",
+          "to": "-139"
+        },
+        {
+          "name": "BetWar",
+          "from": "-124",
+          "to": "-137"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|679|game moneyline|northern illinois -124|northern illinois @ youngstown state|2.22%",
+      "coreId": "ncaam|679|game moneyline|northern illinois -124|northern illinois @ youngstown state|2.22%"
+    },
+    {
       "toastId": "sharp_play_live_660_255_1798645181433_95402_message_popup",
       "capturedAt": "2026-12-30T15:39:41.472Z",
       "alertTime": "3:39:41 PM",
@@ -80462,43 +80499,6 @@
       "source": "toast",
       "id": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%",
       "coreId": "ncaam|642|game spread|arizona state -17|southern illinois @ arizona state|4.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_601_1798510488558_82321_message_popup",
-      "capturedAt": "2026-12-29T02:14:48.595Z",
-      "alertTime": "2:14:49 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "601",
-      "market": "Game Spread",
-      "matchup": "Virginia @ Clemson",
-      "away": "Virginia",
-      "home": "Clemson",
-      "startText": "Dec 29, 2026, 9:00 AM PT",
-      "selection": "Virginia -10.5",
-      "avgMove": "3.5%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-10 -103",
-          "to": "-10.5 -108"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-9.5 -117",
-          "to": "-9.5 -136"
-        },
-        {
-          "name": "Bet105",
-          "from": "-10.5 +107",
-          "to": "-10.5 -108"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%",
-      "coreId": "ncaam|601|game spread|virginia -10.5|virginia @ clemson|3.5%"
     }
   ]
 }
