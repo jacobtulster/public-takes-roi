@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:46:21.515Z",
+  "updatedAt": "2026-12-30T16:49:47.163Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77395,6 +77395,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_418_1798649383831_91423_message_popup",
+      "capturedAt": "2026-12-30T16:49:43.864Z",
+      "alertTime": "4:49:43 PM",
+      "profile": "LINES",
+      "sport": "NFL",
+      "gameNum": "418",
+      "market": "Game Moneyline",
+      "matchup": "Buffalo @ Miami",
+      "away": "Buffalo",
+      "home": "Miami",
+      "startText": "Jan 3, 2027, 10:00 AM PT",
+      "selection": "Miami +836",
+      "avgMove": "162¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1819",
+          "to": "-1750"
+        },
+        {
+          "name": "Sports411",
+          "from": "-1735",
+          "to": "-1395"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-1460",
+          "to": "-1320"
+        },
+        {
+          "name": "Circa",
+          "from": "-1700",
+          "to": "-1600"
+        }
+      ],
+      "league": "1",
+      "source": "toast",
+      "id": "nfl|418|game moneyline|miami +836|buffalo @ miami|162¢",
+      "coreId": "nfl|418|game moneyline|miami +836|buffalo @ miami|162¢"
+    },
+    {
       "toastId": "sharp_play_live_660_733_1798648503962_49392_message_popup",
       "capturedAt": "2026-12-30T16:35:03.995Z",
       "alertTime": "4:35:03 PM",
@@ -80601,48 +80643,6 @@
       "source": "toast",
       "id": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%",
       "coreId": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.56%"
-    },
-    {
-      "toastId": "sharp_play_live_660_552_1798559912314_9185_message_popup",
-      "capturedAt": "2026-12-29T15:58:32.338Z",
-      "alertTime": "3:58:34 PM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "552",
-      "market": "Game Moneyline",
-      "matchup": "L.A. Clippers @ Indiana",
-      "away": "L.A. Clippers",
-      "home": "Indiana",
-      "startText": "Dec 29, 2026, 4:10 PM PT",
-      "selection": "Indiana -289",
-      "avgMove": "22¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Sports411",
-          "from": "-317",
-          "to": "-352"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-297",
-          "to": "-308"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-300",
-          "to": "-325"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-289",
-          "to": "-306"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢",
-      "coreId": "nba|552|game moneyline|indiana -289|l.a. clippers @ indiana|22¢"
     }
   ]
 }
