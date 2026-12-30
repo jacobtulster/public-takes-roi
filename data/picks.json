@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:48:53.539Z",
+  "updatedAt": "2026-12-30T17:50:46.923Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77562,6 +77562,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306558_1798653043613_78074_message_popup",
+      "capturedAt": "2026-12-30T17:50:43.644Z",
+      "alertTime": "5:50:43 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306558",
+      "market": "Game Spread",
+      "matchup": "Boston U @ Loyola Maryland",
+      "away": "Boston U",
+      "home": "Loyola Maryland",
+      "startText": "Dec 30, 2026, 11:00 AM PT",
+      "selection": "Loyola Maryland +9.5",
+      "avgMove": "2.32%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+10 -106",
+          "to": "+10 -118"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+10 -110",
+          "to": "+10 -120"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+9.5 +102",
+          "to": "+9.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306558|game spread|loyola maryland +9.5|boston u @ loyola maryland|2.32%",
+      "coreId": "ncaam|306558|game spread|loyola maryland +9.5|boston u @ loyola maryland|2.32%"
+    },
+    {
       "toastId": "sharp_play_live_660_688_1798650843043_25423_message_popup",
       "capturedAt": "2026-12-30T17:14:03.075Z",
       "alertTime": "5:14:02 PM",
@@ -80783,43 +80820,6 @@
       "source": "toast",
       "id": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%",
       "coreId": "ncaam|306528|game spread|georgia -25.5|north florida @ georgia|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_641_1798561025371_33170_message_popup",
-      "capturedAt": "2026-12-29T16:17:05.394Z",
-      "alertTime": "4:17:07 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "641",
-      "market": "Game Spread",
-      "matchup": "Southern Illinois @ Arizona State",
-      "away": "Southern Illinois",
-      "home": "Arizona State",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "Southern Illinois +17.5",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+19 -112",
-          "to": "+18.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+18.5 -102",
-          "to": "+18.5 -113"
-        },
-        {
-          "name": "Bracco",
-          "from": "+17.5 +105",
-          "to": "+17.5 -104"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%",
-      "coreId": "ncaam|641|game spread|southern illinois +17.5|southern illinois @ arizona state|2.21%"
     }
   ]
 }
