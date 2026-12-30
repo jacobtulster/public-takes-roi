@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:13:24.097Z",
+  "updatedAt": "2026-12-30T00:18:44.301Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -71982,9 +71982,9 @@
       "market": "spread",
       "line": 4.5,
       "price": -106,
-      "tixFav": 73,
+      "tixFav": 71,
       "monFav": 79,
-      "reason": "Tix 73% + $ 79% on fav",
+      "reason": "Tix 71% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.632Z"
     },
     {
@@ -72006,9 +72006,9 @@
       "market": "ml",
       "line": 154,
       "price": 154,
-      "tixFav": 73,
+      "tixFav": 71,
       "monFav": 79,
-      "reason": "Tix 73% + $ 79% on fav",
+      "reason": "Tix 71% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-29T15:47:58.634Z"
     },
     {
@@ -72986,9 +72986,9 @@
       "market": "ml",
       "line": -122,
       "price": -122,
-      "tixFav": 20,
+      "tixFav": 40,
       "monFav": 24,
-      "reason": "Tix 20% + $ 24% on fav (<50)",
+      "reason": "Tix 40% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:39:20.731Z"
     },
     {
@@ -73034,9 +73034,9 @@
       "market": "ml",
       "line": -108,
       "price": -108,
-      "tixFav": 36,
+      "tixFav": 35,
       "monFav": 23,
-      "reason": "Tix 36% + $ 23% on fav (<50)",
+      "reason": "Tix 35% + $ 23% on fav (<50)",
       "leanUpdatedAt": "2026-12-29T15:58:50.720Z"
     },
     {
@@ -74097,6 +74097,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306537_1798589846691_15883_message_popup",
+      "capturedAt": "2026-12-30T00:17:26.722Z",
+      "alertTime": "12:17:26 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306537",
+      "market": "Game Spread",
+      "matchup": "New Hampshire @ Iowa State",
+      "away": "New Hampshire",
+      "home": "Iowa State",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "New Hampshire +36.5",
+      "avgMove": "2.82%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+36.5 -106",
+          "to": "+36 -109"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+36.5 -108",
+          "to": "+36 -111"
+        },
+        {
+          "name": "BetWar",
+          "from": "+36.5 -105",
+          "to": "+36 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%",
+      "coreId": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%"
+    },
     {
       "toastId": "sharp_play_live_660_657_1798589600639_23521_message_popup",
       "capturedAt": "2026-12-30T00:13:20.670Z",
@@ -77269,48 +77306,6 @@
       "source": "toast",
       "id": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt",
       "coreId": "nba|575|game spread|golden state -5.5|golden state @ l.a. clippers|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_575_1798080482037_75882_message_popup",
-      "capturedAt": "2026-12-24T02:48:02.083Z",
-      "alertTime": "2:48:02 AM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "575",
-      "market": "Game Moneyline",
-      "matchup": "Golden State @ L.A. Clippers",
-      "away": "Golden State",
-      "home": "L.A. Clippers",
-      "startText": "Dec 23, 2026, 7:40 PM PT",
-      "selection": "Golden State -175",
-      "avgMove": "22¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-165",
-          "to": "-190"
-        },
-        {
-          "name": "Sports411",
-          "from": "-187",
-          "to": "-206"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-200",
-          "to": "-210"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-175",
-          "to": "-210"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|575|game moneyline|golden state -175|golden state @ l.a. clippers|22¢",
-      "coreId": "nba|575|game moneyline|golden state -175|golden state @ l.a. clippers|22¢"
     }
   ]
 }
