@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:00:00.180Z",
+  "updatedAt": "2026-12-30T03:05:26.670Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -73142,7 +73142,16 @@
       "tixFav": 80,
       "monFav": 86,
       "reason": "Tix 80% + $ 86% on fav",
-      "leanUpdatedAt": "2026-12-29T15:33:22.732Z"
+      "leanUpdatedAt": "2026-12-29T15:33:22.732Z",
+      "result": "W",
+      "profit": 0.9615,
+      "awayScore": 66,
+      "homeScore": 97,
+      "gradedAt": "2026-12-30T03:03:03.307Z",
+      "gradeSource": "espn",
+      "espnEventId": "401906875",
+      "espnAway": "East Texas A&M Lions",
+      "espnHome": "Texas Longhorns"
     },
     {
       "pickKey": "m|57|columbus_at_montreal|DOG|away|ml",
@@ -73938,7 +73947,16 @@
       "price": 103,
       "tixFav": 80,
       "monFav": 71,
-      "reason": "Tix 80% + $ 71% on fav"
+      "reason": "Tix 80% + $ 71% on fav",
+      "result": "W",
+      "profit": 1.03,
+      "awayScore": 5,
+      "homeScore": 4,
+      "gradedAt": "2026-12-30T03:01:32.068Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893021",
+      "espnAway": "Nashville Predators",
+      "espnHome": "Tampa Bay Lightning"
     },
     {
       "pickKey": "m|623|denver_at_colorado|FAV|home|spread",
@@ -73961,7 +73979,16 @@
       "price": -112,
       "tixFav": 25,
       "monFav": 15,
-      "reason": "Tix 25% + $ 15% on fav (<50)"
+      "reason": "Tix 25% + $ 15% on fav (<50)",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 66,
+      "homeScore": 73,
+      "gradedAt": "2026-12-30T03:04:35.982Z",
+      "gradeSource": "espn",
+      "espnEventId": "401909770",
+      "espnAway": "Denver Pioneers",
+      "espnHome": "Colorado Buffaloes"
     },
     {
       "pickKey": "m|623|denver_at_colorado|FAV|home|ml",
@@ -73984,7 +74011,16 @@
       "price": -1316,
       "tixFav": 25,
       "monFav": 15,
-      "reason": "Tix 25% + $ 15% on fav (<50)"
+      "reason": "Tix 25% + $ 15% on fav (<50)",
+      "result": "W",
+      "profit": 0.076,
+      "awayScore": 66,
+      "homeScore": 73,
+      "gradedAt": "2026-12-30T03:04:35.984Z",
+      "gradeSource": "espn",
+      "espnEventId": "401909770",
+      "espnAway": "Denver Pioneers",
+      "espnHome": "Colorado Buffaloes"
     },
     {
       "pickKey": "m|635|pennsylvania_at_michigan_state|DOG|away|spread",
@@ -74137,7 +74173,16 @@
       "tixFav": 78,
       "monFav": 73,
       "reason": "Tix 78% + $ 73% on fav",
-      "leanUpdatedAt": "2026-12-29T22:31:04.524Z"
+      "leanUpdatedAt": "2026-12-29T22:31:04.524Z",
+      "result": "W",
+      "profit": 0.9615,
+      "awayScore": 67,
+      "homeScore": 84,
+      "gradedAt": "2026-12-30T03:03:04.320Z",
+      "gradeSource": "espn",
+      "espnEventId": "401925111",
+      "espnAway": "UT Rio Grande Valley Vaqueros",
+      "espnHome": "Arkansas Razorbacks"
     },
     {
       "pickKey": "m|306533|northwestern_state_at_stephen_f_austin|DOG|away|spread",
@@ -74643,14 +74688,15 @@
       "takeRole": "DOG",
       "takeTeam": "Air Force",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 11.5,
       "price": -101,
-      "tixFav": 98,
-      "monFav": 72,
-      "reason": "Tix 98% + $ 72% on fav"
+      "tixFav": 97,
+      "monFav": 89,
+      "reason": "Tix 97% + $ 89% on fav",
+      "leanUpdatedAt": "2026-12-30T03:03:59.200Z"
     },
     {
       "pickKey": "m|651|air_force_at_utah|DOG|away|ml",
@@ -74666,14 +74712,15 @@
       "takeRole": "DOG",
       "takeTeam": "Air Force",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 529,
       "price": 529,
-      "tixFav": 98,
-      "monFav": 72,
-      "reason": "Tix 98% + $ 72% on fav"
+      "tixFav": 97,
+      "monFav": 89,
+      "reason": "Tix 97% + $ 89% on fav",
+      "leanUpdatedAt": "2026-12-30T03:03:59.203Z"
     },
     {
       "pickKey": "m|659|pepperdine_at_loyola_marymount|DOG|home|spread",
@@ -74790,9 +74837,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -100,
-      "tixFav": 75,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 75% + $ 76% on fav",
+      "reason": "Tix 73% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.204Z"
     },
     {
@@ -74814,13 +74861,87 @@
       "market": "ml",
       "line": 284,
       "price": 284,
-      "tixFav": 75,
+      "tixFav": 73,
       "monFav": 76,
-      "reason": "Tix 75% + $ 76% on fav",
+      "reason": "Tix 73% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-30T02:25:35.207Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_704_1798599923239_7846_message_popup",
+      "capturedAt": "2026-12-30T03:05:23.275Z",
+      "alertTime": "3:05:23 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "704",
+      "market": "Game Spread",
+      "matchup": "IU Indianapolis @ Northern Kentucky",
+      "away": "IU Indianapolis",
+      "home": "Northern Kentucky",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Northern Kentucky -2.5",
+      "avgMove": "2.29%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-2.5 -104",
+          "to": "-2.5 -115"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-2.5 -105",
+          "to": "-2.5 -116"
+        },
+        {
+          "name": "Bet105",
+          "from": "-2.5 -104",
+          "to": "-2.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|704|game spread|northern kentucky -2.5|iu indianapolis @ northern kentucky|2.29%",
+      "coreId": "ncaam|704|game spread|northern kentucky -2.5|iu indianapolis @ northern kentucky|2.29%"
+    },
+    {
+      "toastId": "sharp_play_live_660_704_1798599921385_88772_message_popup",
+      "capturedAt": "2026-12-30T03:05:21.421Z",
+      "alertTime": "3:05:21 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "704",
+      "market": "Game Moneyline",
+      "matchup": "IU Indianapolis @ Northern Kentucky",
+      "away": "IU Indianapolis",
+      "home": "Northern Kentucky",
+      "startText": "Dec 30, 2026, 4:00 PM PT",
+      "selection": "Northern Kentucky -149",
+      "avgMove": "2.13%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-136",
+          "to": "-149"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-138",
+          "to": "-152"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-126",
+          "to": "-137"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|704|game moneyline|northern kentucky -149|iu indianapolis @ northern kentucky|2.13%",
+      "coreId": "ncaam|704|game moneyline|northern kentucky -149|iu indianapolis @ northern kentucky|2.13%"
+    },
     {
       "toastId": "sharp_play_live_660_657_1798598506080_38621_message_popup",
       "capturedAt": "2026-12-30T02:41:46.110Z",
@@ -78046,80 +78167,6 @@
       "source": "toast",
       "id": "ncaam|624|game spread|colorado -16.5|denver @ colorado|2.54%",
       "coreId": "ncaam|624|game spread|colorado -16.5|denver @ colorado|2.54%"
-    },
-    {
-      "toastId": "sharp_play_live_660_891_1798504912863_86998_message_popup",
-      "capturedAt": "2026-12-29T00:41:52.892Z",
-      "alertTime": "12:41:53 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "891",
-      "market": "Game Spread",
-      "matchup": "Washington State @ LSU",
-      "away": "Washington State",
-      "home": "LSU",
-      "startText": "Dec 28, 2026, 5:00 PM PT",
-      "selection": "Washington State +20",
-      "avgMove": "3.64%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+19.5 -111",
-          "to": "+19 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+19.5 -113",
-          "to": "+19 -113"
-        },
-        {
-          "name": "BetOnline",
-          "from": "+20 -113",
-          "to": "+18.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|891|game spread|washington state +20|washington state @ lsu|3.64%",
-      "coreId": "ncaam|891|game spread|washington state +20|washington state @ lsu|3.64%"
-    },
-    {
-      "toastId": "sharp_play_live_660_894_1798504294507_86563_message_popup",
-      "capturedAt": "2026-12-29T00:31:34.532Z",
-      "alertTime": "12:31:35 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "894",
-      "market": "Game Spread",
-      "matchup": "UL Monroe @ Oklahoma",
-      "away": "UL Monroe",
-      "home": "Oklahoma",
-      "startText": "Dec 28, 2026, 5:00 PM PT",
-      "selection": "Oklahoma -27.5",
-      "avgMove": "2.33%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "AcesHigh",
-          "from": "-27.5 -109",
-          "to": "-28 -111"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-27.5 -107",
-          "to": "-27.5 -117"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-27.5 -109",
-          "to": "-27.5 -119"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%",
-      "coreId": "ncaam|894|game spread|oklahoma -27.5|ul monroe @ oklahoma|2.33%"
     }
   ]
 }
