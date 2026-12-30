@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:12:30.858Z",
+  "updatedAt": "2026-12-30T22:13:46.633Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77837,6 +77837,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_724_1798668823524_27402_message_popup",
+      "capturedAt": "2026-12-30T22:13:43.558Z",
+      "alertTime": "10:13:44 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "724",
+      "market": "Game Spread",
+      "matchup": "Colorado State @ Wisconsin",
+      "away": "Colorado State",
+      "home": "Wisconsin",
+      "startText": "Dec 30, 2026, 5:00 PM PT",
+      "selection": "Wisconsin -10.5",
+      "avgMove": "3.27%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-10.5 -111",
+          "to": "-11.5 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-10.5 -113",
+          "to": "-10.5 -134"
+        },
+        {
+          "name": "Fanatics",
+          "from": "-10.5 -110",
+          "to": "-10.5 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|724|game spread|wisconsin -10.5|colorado state @ wisconsin|3.27%",
+      "coreId": "ncaam|724|game spread|wisconsin -10.5|colorado state @ wisconsin|3.27%"
+    },
+    {
       "toastId": "sharp_play_live_660_734_1798667222976_50242_message_popup",
       "capturedAt": "2026-12-30T21:47:03.011Z",
       "alertTime": "9:47:01 PM",
@@ -81148,48 +81185,6 @@
       "source": "toast",
       "id": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.21%",
       "coreId": "ncaam|306550|game spread|auburn -39|morgan state @ auburn|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306504_1798564559735_52143_message_popup",
-      "capturedAt": "2026-12-29T17:15:59.763Z",
-      "alertTime": "5:16:01 PM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "306504",
-      "market": "Game Moneyline",
-      "matchup": "Stonehill @ Dartmouth",
-      "away": "Stonehill",
-      "home": "Dartmouth",
-      "startText": "Dec 29, 2026, 11:00 AM PT",
-      "selection": "Dartmouth -285",
-      "avgMove": "17¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-278",
-          "to": "-302"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-279",
-          "to": "-292"
-        },
-        {
-          "name": "Sports411",
-          "from": "-278",
-          "to": "-300"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-285",
-          "to": "-295"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306504|game moneyline|dartmouth -285|stonehill @ dartmouth|17¢",
-      "coreId": "ncaam|306504|game moneyline|dartmouth -285|stonehill @ dartmouth|17¢"
     }
   ]
 }
