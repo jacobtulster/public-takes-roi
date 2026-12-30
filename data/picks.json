@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:16:40.396Z",
+  "updatedAt": "2026-12-30T23:17:23.127Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -78051,6 +78051,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306570_1798672639789_89917_message_popup",
+      "capturedAt": "2026-12-30T23:17:19.809Z",
+      "alertTime": "11:17:20 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306570",
+      "market": "Game Spread",
+      "matchup": "Stetson @ Little Rock",
+      "away": "Stetson",
+      "home": "Little Rock",
+      "startText": "Dec 30, 2026, 5:00 PM PT",
+      "selection": "Little Rock -8",
+      "avgMove": "3.62%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "YouWager",
+          "from": "-8 -110",
+          "to": "-9 -110"
+        },
+        {
+          "name": "UCA",
+          "from": "-8 -115",
+          "to": "-9 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-8 -102",
+          "to": "-8 -111"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306570|game spread|little rock -8|stetson @ little rock|3.62%",
+      "coreId": "ncaam|306570|game spread|little rock -8|stetson @ little rock|3.62%"
+    },
+    {
       "toastId": "sharp_play_live_660_567_1798672596996_23682_message_popup",
       "capturedAt": "2026-12-30T23:16:37.026Z",
       "alertTime": "11:16:37 PM",
@@ -81367,43 +81404,6 @@
       "source": "toast",
       "id": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt",
       "coreId": "nba|551|game total|under 223.5|l.a. clippers @ indiana|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_647_1798567234119_39952_message_popup",
-      "capturedAt": "2026-12-29T18:00:34.193Z",
-      "alertTime": "6:00:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "647",
-      "market": "Game Spread",
-      "matchup": "South Dakota State @ Nevada",
-      "away": "South Dakota State",
-      "home": "Nevada",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "South Dakota State +18",
-      "avgMove": "3.18%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetRivers",
-          "from": "+17.5 -105",
-          "to": "+16.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+18 -115",
-          "to": "+17.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+18 -117",
-          "to": "+17.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%",
-      "coreId": "ncaam|647|game spread|south dakota state +18|south dakota state @ nevada|3.18%"
     }
   ]
 }
