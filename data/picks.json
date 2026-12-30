@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:48:38.431Z",
+  "updatedAt": "2026-12-30T00:49:26.201Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74155,6 +74155,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_306537_1798591762827_40175_message_popup",
+      "capturedAt": "2026-12-30T00:49:22.859Z",
+      "alertTime": "12:49:22 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306537",
+      "market": "Game Spread",
+      "matchup": "New Hampshire @ Iowa State",
+      "away": "New Hampshire",
+      "home": "Iowa State",
+      "startText": "Dec 29, 2026, 5:00 PM PT",
+      "selection": "New Hampshire +35",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+35 -108",
+          "to": "+35 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+34.5 +100",
+          "to": "+34.5 -109"
+        },
+        {
+          "name": "Bet105",
+          "from": "+35 -108",
+          "to": "+35 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306537|game spread|new hampshire +35|new hampshire @ iowa state|2.09%",
+      "coreId": "ncaam|306537|game spread|new hampshire +35|new hampshire @ iowa state|2.09%"
+    },
+    {
       "toastId": "sharp_play_live_660_306545_1798590821320_44323_message_popup",
       "capturedAt": "2026-12-30T00:33:41.368Z",
       "alertTime": "12:33:41 AM",
@@ -77296,58 +77333,6 @@
       "source": "toast",
       "id": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%",
       "coreId": "nba|596|game spread|golden state +4.5|denver @ golden state|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_591_1798160717333_79869_message_popup",
-      "capturedAt": "2026-12-25T01:05:17.386Z",
-      "alertTime": "1:05:17 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "591",
-      "market": "Game Moneyline",
-      "matchup": "Philadelphia @ L.A. Lakers",
-      "away": "Philadelphia",
-      "home": "L.A. Lakers",
-      "startText": "Dec 25, 2026, 2:10 PM PT",
-      "selection": "Philadelphia +136",
-      "avgMove": "3.49%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "4caster",
-          "from": "+131",
-          "to": "+109"
-        },
-        {
-          "name": "BetWar",
-          "from": "+137",
-          "to": "+120"
-        },
-        {
-          "name": "SweatAG",
-          "from": "+115",
-          "to": "+103"
-        },
-        {
-          "name": "WPH",
-          "from": "+115",
-          "to": "+103"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+115",
-          "to": "+103"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+136",
-          "to": "+109"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%",
-      "coreId": "nba|591|game moneyline|philadelphia +136|philadelphia @ l.a. lakers|3.49%"
     }
   ]
 }
