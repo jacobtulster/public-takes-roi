@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:30:46.683Z",
+  "updatedAt": "2026-12-30T01:31:03.928Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -74226,6 +74226,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_646_1798594259932_8357_message_popup",
+      "capturedAt": "2026-12-30T01:30:59.964Z",
+      "alertTime": "1:30:59 AM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "646",
+      "market": "Game Spread",
+      "matchup": "Fresno State @ UC Irvine",
+      "away": "Fresno State",
+      "home": "UC Irvine",
+      "startText": "Dec 29, 2026, 6:00 PM PT",
+      "selection": "UC Irvine -10.5",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-11 -110",
+          "to": "-11.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -110",
+          "to": "-12.5 -105"
+        },
+        {
+          "name": "Circa",
+          "from": "-11.5 -110",
+          "to": "-12 -115"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-10.5 -120",
+          "to": "-11.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|646|game spread|uc irvine -10.5|fresno state @ uc irvine|1 pt",
+      "coreId": "ncaam|646|game spread|uc irvine -10.5|fresno state @ uc irvine|1 pt"
+    },
+    {
       "toastId": "sharp_play_live_660_646_1798594243684_14390_message_popup",
       "capturedAt": "2026-12-30T01:30:43.719Z",
       "alertTime": "1:30:43 AM",
@@ -77452,43 +77494,6 @@
       "source": "toast",
       "id": "nba|529|game total|under 221.5|atlanta @ san antonio|1.5 pts",
       "coreId": "nba|529|game total|under 221.5|atlanta @ san antonio|1.5 pts"
-    },
-    {
-      "toastId": "sharp_play_live_660_527_1798394020659_41965_message_popup",
-      "capturedAt": "2026-12-27T17:53:40.712Z",
-      "alertTime": "5:53:40 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "527",
-      "market": "Game Spread",
-      "matchup": "Brooklyn @ New York",
-      "away": "Brooklyn",
-      "home": "New York",
-      "startText": "Dec 27, 2026, 3:10 PM PT",
-      "selection": "Brooklyn +11.5",
-      "avgMove": "2.42%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+11.5 -112",
-          "to": "+10.5 -106"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+11 -107",
-          "to": "+10.5 -110"
-        },
-        {
-          "name": "BetWar",
-          "from": "+11.5 -110",
-          "to": "+10.5 -106"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%",
-      "coreId": "nba|527|game spread|brooklyn +11.5|brooklyn @ new york|2.42%"
     }
   ]
 }
