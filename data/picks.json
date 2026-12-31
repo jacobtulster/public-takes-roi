@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:08:55.725Z",
+  "updatedAt": "2026-12-31T19:10:27.971Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80819,14 +80819,15 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento State",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 1,
       "price": -106,
       "tixFav": 70,
       "monFav": 90,
-      "reason": "Tix 70% + $ 90% on fav"
+      "reason": "Tix 70% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-31T19:10:22.453Z"
     },
     {
       "pickKey": "m|773|csu_northridge_at_sacramento_state|DOG|home|ml",
@@ -80842,17 +80843,55 @@
       "takeRole": "DOG",
       "takeTeam": "Sacramento State",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": -101,
       "price": -101,
       "tixFav": 70,
       "monFav": 90,
-      "reason": "Tix 70% + $ 90% on fav"
+      "reason": "Tix 70% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-31T19:10:22.455Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_773_1798744224957_50275_message_popup",
+      "capturedAt": "2026-12-31T19:10:24.983Z",
+      "alertTime": "7:10:24 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "773",
+      "market": "Game Moneyline",
+      "matchup": "CSU Northridge @ Sacramento State",
+      "away": "CSU Northridge",
+      "home": "Sacramento State",
+      "startText": "Dec 31, 2026, 1:00 PM PT",
+      "selection": "CSU Northridge -116",
+      "avgMove": "2.26%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-116",
+          "to": "-127"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-118",
+          "to": "-130"
+        },
+        {
+          "name": "BetWar",
+          "from": "-116",
+          "to": "-127"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|773|game moneyline|csu northridge -116|csu northridge @ sacramento state|2.26%",
+      "coreId": "ncaam|773|game moneyline|csu northridge -116|csu northridge @ sacramento state|2.26%"
+    },
     {
       "toastId": "sharp_play_live_660_769_1798742616123_10680_message_popup",
       "capturedAt": "2026-12-31T18:43:36.150Z",
@@ -83985,48 +84024,6 @@
       "source": "toast",
       "id": "nba|565|game spread|houston -1.5|houston @ l.a. lakers|2.09%",
       "coreId": "nba|565|game spread|houston -1.5|houston @ l.a. lakers|2.09%"
-    },
-    {
-      "toastId": "sharp_play_live_660_563_1798597274318_48557_message_popup",
-      "capturedAt": "2026-12-30T02:21:14.352Z",
-      "alertTime": "2:21:14 AM",
-      "profile": "LINES",
-      "sport": "NBA",
-      "gameNum": "563",
-      "market": "Game Moneyline",
-      "matchup": "Philadelphia @ Sacramento",
-      "away": "Philadelphia",
-      "home": "Sacramento",
-      "startText": "Dec 29, 2026, 7:10 PM PT",
-      "selection": "Philadelphia -375",
-      "avgMove": "23¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-396",
-          "to": "-408"
-        },
-        {
-          "name": "Circa",
-          "from": "-350",
-          "to": "-380"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-373",
-          "to": "-397"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-375",
-          "to": "-400"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|563|game moneyline|philadelphia -375|philadelphia @ sacramento|23¢",
-      "coreId": "nba|563|game moneyline|philadelphia -375|philadelphia @ sacramento|23¢"
     }
   ]
 }
