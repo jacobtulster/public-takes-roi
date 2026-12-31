@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:59:08.874Z",
+  "updatedAt": "2026-12-31T22:00:14.866Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80137,9 +80137,9 @@
       "market": "ml",
       "line": 119,
       "price": 119,
-      "tixFav": 83,
+      "tixFav": 84,
       "monFav": 94,
-      "reason": "Tix 83% + $ 94% on fav",
+      "reason": "Tix 84% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.896Z"
     },
     {
@@ -80161,9 +80161,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 88,
+      "tixFav": 87,
       "monFav": 73,
-      "reason": "Tix 88% + $ 73% on fav",
+      "reason": "Tix 87% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.900Z"
     },
     {
@@ -81187,6 +81187,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_800_1798754411407_4684_message_popup",
+      "capturedAt": "2026-12-31T22:00:11.428Z",
+      "alertTime": "10:00:11 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "800",
+      "market": "Game Spread",
+      "matchup": "Cornell @ Gonzaga",
+      "away": "Cornell",
+      "home": "Gonzaga",
+      "startText": "Dec 31, 2026, 5:00 PM PT",
+      "selection": "Gonzaga -32.5",
+      "avgMove": "2.27%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-32.5 -108",
+          "to": "-33 -108"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-32.5 -110",
+          "to": "-32.5 -121"
+        },
+        {
+          "name": "BetWar",
+          "from": "-32.5 -113",
+          "to": "-33 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|800|game spread|gonzaga -32.5|cornell @ gonzaga|2.27%",
+      "coreId": "ncaam|800|game spread|gonzaga -32.5|cornell @ gonzaga|2.27%"
+    },
     {
       "toastId": "sharp_play_live_660_802_1798754345099_44773_message_popup",
       "capturedAt": "2026-12-31T21:59:05.134Z",
@@ -84309,43 +84346,6 @@
       "source": "toast",
       "id": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%",
       "coreId": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%"
-    },
-    {
-      "toastId": "sharp_play_live_660_653_1798598256040_53215_message_popup",
-      "capturedAt": "2026-12-30T02:37:36.070Z",
-      "alertTime": "2:37:35 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "653",
-      "market": "Game Spread",
-      "matchup": "Samford @ Alabama",
-      "away": "Samford",
-      "home": "Alabama",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "Samford +25",
-      "avgMove": "2.59%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "WPH",
-          "from": "+25 -110",
-          "to": "+24.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+25 -108",
-          "to": "+24.5 -111"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+25 -110",
-          "to": "+24.5 -113"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%",
-      "coreId": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%"
     }
   ]
 }
