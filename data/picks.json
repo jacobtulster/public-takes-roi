@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:21:31.038Z",
+  "updatedAt": "2026-12-31T17:21:51.599Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80193,7 +80193,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Miss",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 7,
@@ -80217,7 +80217,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Miss",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 256,
@@ -80465,6 +80465,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306575_1798737708174_7657_message_popup",
+      "capturedAt": "2026-12-31T17:21:48.201Z",
+      "alertTime": "5:21:48 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306575",
+      "market": "Game Spread",
+      "matchup": "North Alabama @ Bellarmine",
+      "away": "North Alabama",
+      "home": "Bellarmine",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "North Alabama +5",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+5 -108",
+          "to": "+5 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+5 -110",
+          "to": "+5 -120"
+        },
+        {
+          "name": "BetWar",
+          "from": "+5 -109",
+          "to": "+5 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306575|game spread|north alabama +5|north alabama @ bellarmine|2.09%",
+      "coreId": "ncaam|306575|game spread|north alabama +5|north alabama @ bellarmine|2.09%"
+    },
     {
       "toastId": "sharp_play_live_660_742_1798737687796_66915_message_popup",
       "capturedAt": "2026-12-31T17:21:27.830Z",
@@ -83702,43 +83739,6 @@
       "source": "toast",
       "id": "ncaam|306545|game spread|east texas a&m +37|east texas a&m @ texas|3.78%",
       "coreId": "ncaam|306545|game spread|east texas a&m +37|east texas a&m @ texas|3.78%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306543_1798590442501_88463_message_popup",
-      "capturedAt": "2026-12-30T00:27:22.554Z",
-      "alertTime": "12:27:22 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306543",
-      "market": "Game Spread",
-      "matchup": "Prairie View A&M @ Texas A&M",
-      "away": "Prairie View A&M",
-      "home": "Texas A&M",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Prairie View A&M +36.5",
-      "avgMove": "2.28%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "SweatAG",
-          "from": "+36.5 -115",
-          "to": "+35.5 -105"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+36.5 -115",
-          "to": "+35.5 -105"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+36.5 -117",
-          "to": "+35.5 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%",
-      "coreId": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%"
     }
   ]
 }
