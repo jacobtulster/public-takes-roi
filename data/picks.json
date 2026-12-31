@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:07:10.929Z",
+  "updatedAt": "2026-12-31T23:12:31.279Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79658,7 +79658,16 @@
       "price": -107,
       "tixFav": 71,
       "monFav": 97,
-      "reason": "Tix 71% + $ 97% on fav"
+      "reason": "Tix 71% + $ 97% on fav",
+      "result": "W",
+      "profit": 0.9346,
+      "awayScore": 74,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T23:10:46.523Z",
+      "gradeSource": "espn",
+      "espnEventId": "401913429",
+      "espnAway": "Portland State Vikings",
+      "espnHome": "Montana State Bobcats"
     },
     {
       "pickKey": "m|765|portland_state_at_montana_state|DOG|away|ml",
@@ -79681,7 +79690,16 @@
       "price": 264,
       "tixFav": 71,
       "monFav": 97,
-      "reason": "Tix 71% + $ 97% on fav"
+      "reason": "Tix 71% + $ 97% on fav",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 74,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T23:10:46.524Z",
+      "gradeSource": "espn",
+      "espnEventId": "401913429",
+      "espnAway": "Portland State Vikings",
+      "espnHome": "Montana State Bobcats"
     },
     {
       "pickKey": "m|779|marquette_at_creighton|DOG|away|spread",
@@ -79894,9 +79912,9 @@
       "market": "spread",
       "line": 9.5,
       "price": -110,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 99,
-      "reason": "Tix 81% + $ 99% on fav",
+      "reason": "Tix 82% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T16:13:30.803Z"
     },
     {
@@ -79918,9 +79936,9 @@
       "market": "ml",
       "line": 378,
       "price": 378,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 99,
-      "reason": "Tix 81% + $ 99% on fav",
+      "reason": "Tix 82% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T16:13:30.806Z"
     },
     {
@@ -79990,9 +80008,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -111,
-      "tixFav": 89,
+      "tixFav": 84,
       "monFav": 99,
-      "reason": "Tix 89% + $ 99% on fav",
+      "reason": "Tix 84% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:26.834Z"
     },
     {
@@ -80014,9 +80032,9 @@
       "market": "ml",
       "line": 215,
       "price": 215,
-      "tixFav": 89,
+      "tixFav": 84,
       "monFav": 99,
-      "reason": "Tix 89% + $ 99% on fav",
+      "reason": "Tix 84% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:26.837Z"
     },
     {
@@ -81385,6 +81403,29 @@
       "tixFav": 95,
       "monFav": 79,
       "reason": "Tix 95% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|799|cornell_at_gonzaga|FAV|home|spread",
+      "matchupId": "799|cornell_at_gonzaga|FAV|home|spread",
+      "loggedAt": "2026-12-31T23:11:30.459Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Cornell",
+      "home": "Gonzaga",
+      "kick": "1:00",
+      "startAt": "2027-01-01T01:00:00.000Z",
+      "gameNumber": 799,
+      "takeRole": "FAV",
+      "takeTeam": "Gonzaga",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "fav_favorable",
+      "market": "spread",
+      "line": -33,
+      "price": -102,
+      "tixFav": 48,
+      "monFav": 6,
+      "reason": "Tix 48% + $ 6% on fav (<50)"
     }
   ],
   "sharpPlays": [
