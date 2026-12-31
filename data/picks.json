@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:59:10.080Z",
+  "updatedAt": "2026-12-31T17:59:32.317Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80271,7 +80271,7 @@
       "takeRole": "DOG",
       "takeTeam": "Jacksonville",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 3.5,
@@ -80295,7 +80295,7 @@
       "takeRole": "DOG",
       "takeTeam": "Jacksonville",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 131,
@@ -80659,6 +80659,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306582_1798739969039_97770_message_popup",
+      "capturedAt": "2026-12-31T17:59:29.071Z",
+      "alertTime": "5:59:28 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306582",
+      "market": "Game Spread",
+      "matchup": "Jacksonville @ UT Arlington",
+      "away": "Jacksonville",
+      "home": "UT Arlington",
+      "startText": "Dec 31, 2026, 12:00 PM PT",
+      "selection": "UT Arlington -3",
+      "avgMove": "2.09%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-3.5 -104",
+          "to": "-3.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-3.5 -106",
+          "to": "-3.5 -116"
+        },
+        {
+          "name": "WPH",
+          "from": "-3 -110",
+          "to": "-3.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306582|game spread|ut arlington -3|jacksonville @ ut arlington|2.09%",
+      "coreId": "ncaam|306582|game spread|ut arlington -3|jacksonville @ ut arlington|2.09%"
+    },
     {
       "toastId": "sharp_play_live_660_793_1798738871556_72294_message_popup",
       "capturedAt": "2026-12-31T17:41:11.584Z",
@@ -83796,43 +83833,6 @@
       "source": "toast",
       "id": "nba|566|game spread|l.a. lakers +3|houston @ l.a. lakers|2.21%",
       "coreId": "nba|566|game spread|l.a. lakers +3|houston @ l.a. lakers|2.21%"
-    },
-    {
-      "toastId": "sharp_play_live_660_566_1798595190345_63230_message_popup",
-      "capturedAt": "2026-12-30T01:46:30.381Z",
-      "alertTime": "1:46:30 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "566",
-      "market": "Game Moneyline",
-      "matchup": "Houston @ L.A. Lakers",
-      "away": "Houston",
-      "home": "L.A. Lakers",
-      "startText": "Dec 29, 2026, 7:40 PM PT",
-      "selection": "L.A. Lakers +112",
-      "avgMove": "2.4%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+123",
-          "to": "+112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+118",
-          "to": "+108"
-        },
-        {
-          "name": "BetWar",
-          "from": "+126",
-          "to": "+112"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|566|game moneyline|l.a. lakers +112|houston @ l.a. lakers|2.4%",
-      "coreId": "nba|566|game moneyline|l.a. lakers +112|houston @ l.a. lakers|2.4%"
     }
   ]
 }
