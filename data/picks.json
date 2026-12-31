@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:01:45.526Z",
+  "updatedAt": "2026-12-31T22:04:41.867Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79625,7 +79625,7 @@
       "takeRole": "DOG",
       "takeTeam": "Marquette",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 2.5,
@@ -79649,7 +79649,7 @@
       "takeRole": "DOG",
       "takeTeam": "Marquette",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 117,
@@ -80425,7 +80425,16 @@
       "tixFav": 70,
       "monFav": 80,
       "reason": "Tix 70% + $ 80% on fav",
-      "leanUpdatedAt": "2026-12-31T17:46:08.856Z"
+      "leanUpdatedAt": "2026-12-31T17:46:08.856Z",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 76,
+      "homeScore": 65,
+      "gradedAt": "2026-12-31T22:03:15.042Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920885",
+      "espnAway": "Jacksonville Dolphins",
+      "espnHome": "UT Arlington Mavericks"
     },
     {
       "pickKey": "m|306581|jacksonville_at_ut_arlington|DOG|away|ml",
@@ -80449,7 +80458,16 @@
       "tixFav": 70,
       "monFav": 80,
       "reason": "Tix 70% + $ 80% on fav",
-      "leanUpdatedAt": "2026-12-31T17:46:08.862Z"
+      "leanUpdatedAt": "2026-12-31T17:46:08.862Z",
+      "result": "W",
+      "profit": 1.31,
+      "awayScore": 76,
+      "homeScore": 65,
+      "gradedAt": "2026-12-31T22:03:15.043Z",
+      "gradeSource": "espn",
+      "espnEventId": "401920885",
+      "espnAway": "Jacksonville Dolphins",
+      "espnHome": "UT Arlington Mavericks"
     },
     {
       "pickKey": "m|267|baylor_at_missouri|DOG|away|spread",
@@ -81105,7 +81123,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Utah",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 5,
@@ -81129,7 +81147,7 @@
       "takeRole": "DOG",
       "takeTeam": "Southern Utah",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 185,
