@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:07:00.486Z",
+  "updatedAt": "2026-12-31T16:08:22.109Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79879,7 +79879,7 @@
       "tixFav": 88,
       "monFav": 99,
       "reason": "Tix 88% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:05:16.843Z"
+      "leanUpdatedAt": "2026-12-31T16:08:04.868Z"
     },
     {
       "pickKey": "m|306583|west_georgia_at_lipscomb|DOG|away|ml",
@@ -79903,7 +79903,7 @@
       "tixFav": 88,
       "monFav": 99,
       "reason": "Tix 88% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:05:16.846Z"
+      "leanUpdatedAt": "2026-12-31T16:08:04.870Z"
     },
     {
       "pickKey": "m|1|pittsburgh_at_ottawa|DOG|away|spread",
@@ -80166,6 +80166,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_749_1798733299097_74625_message_popup",
+      "capturedAt": "2026-12-31T16:08:19.127Z",
+      "alertTime": "4:08:18 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "749",
+      "market": "Game Spread",
+      "matchup": "UL Monroe @ Old Dominion",
+      "away": "UL Monroe",
+      "home": "Old Dominion",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "UL Monroe +13.5",
+      "avgMove": "2.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "ParadiseWager",
+          "from": "+13.5 -102",
+          "to": "+13.5 -112"
+        },
+        {
+          "name": "SweatAG",
+          "from": "+13.5 -102",
+          "to": "+13.5 -112"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+13.5 -102",
+          "to": "+13.5 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|749|game spread|ul monroe +13.5|ul monroe @ old dominion|2.41%",
+      "coreId": "ncaam|749|game spread|ul monroe +13.5|ul monroe @ old dominion|2.41%"
+    },
     {
       "toastId": "sharp_play_live_660_746_1798732873299_64917_message_popup",
       "capturedAt": "2026-12-31T16:01:13.324Z",
@@ -83443,43 +83480,6 @@
       "source": "toast",
       "id": "nba|551|game spread|l.a. clippers +8.5|l.a. clippers @ indiana|2.69%",
       "coreId": "nba|551|game spread|l.a. clippers +8.5|l.a. clippers @ indiana|2.69%"
-    },
-    {
-      "toastId": "sharp_play_live_660_628_1798588380978_26930_message_popup",
-      "capturedAt": "2026-12-29T23:53:01.003Z",
-      "alertTime": "11:53:00 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "628",
-      "market": "Game Spread",
-      "matchup": "Nebraska Omaha @ Kansas State",
-      "away": "Nebraska Omaha",
-      "home": "Kansas State",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Kansas State -18.5",
-      "avgMove": "2.3%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "AcesHigh",
-          "from": "-18.5 -118",
-          "to": "-19.5 -109"
-        },
-        {
-          "name": "Bone",
-          "from": "-18.5 -110",
-          "to": "-18.5 -120"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-18.5 -112",
-          "to": "-19 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%",
-      "coreId": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%"
     }
   ]
 }
