@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:30:31.773Z",
+  "updatedAt": "2026-12-31T17:31:45.364Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80466,6 +80466,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_752_1798738301477_82444_message_popup",
+      "capturedAt": "2026-12-31T17:31:41.503Z",
+      "alertTime": "5:31:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "752",
+      "market": "Game Moneyline",
+      "matchup": "North Carolina A&T @ Elon University",
+      "away": "North Carolina A&T",
+      "home": "Elon University",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "Elon University -278",
+      "avgMove": "2.24%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-249",
+          "to": "-281"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-255",
+          "to": "-288"
+        },
+        {
+          "name": "BetWar",
+          "from": "-249",
+          "to": "-278"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|752|game moneyline|elon university -278|north carolina a&t @ elon university|2.24%",
+      "coreId": "ncaam|752|game moneyline|elon university -278|north carolina a&t @ elon university|2.24%"
+    },
+    {
+      "toastId": "sharp_play_live_660_752_1798738299259_57665_message_popup",
+      "capturedAt": "2026-12-31T17:31:39.291Z",
+      "alertTime": "5:31:39 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "752",
+      "market": "Game Spread",
+      "matchup": "North Carolina A&T @ Elon University",
+      "away": "North Carolina A&T",
+      "home": "Elon University",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "Elon University -5.5",
+      "avgMove": "2.23%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bone",
+          "from": "-6 +100",
+          "to": "-6 -110"
+        },
+        {
+          "name": "4caster",
+          "from": "-5.5 +100",
+          "to": "-5.5 -108"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-5.5 -118",
+          "to": "-6.5 -108"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|752|game spread|elon university -5.5|north carolina a&t @ elon university|2.23%",
+      "coreId": "ncaam|752|game spread|elon university -5.5|north carolina a&t @ elon university|2.23%"
+    },
+    {
       "toastId": "sharp_play_live_660_741_1798737728883_78081_message_popup",
       "capturedAt": "2026-12-31T17:22:08.915Z",
       "alertTime": "5:22:08 PM",
@@ -83665,80 +83739,6 @@
       "source": "toast",
       "id": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%",
       "coreId": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306548_1798591913499_67000_message_popup",
-      "capturedAt": "2026-12-30T00:51:53.529Z",
-      "alertTime": "12:51:53 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306548",
-      "market": "Game Spread",
-      "matchup": "Texas Rio Grande Valley @ Arkansas",
-      "away": "Texas Rio Grande Valley",
-      "home": "Arkansas",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Arkansas -24",
-      "avgMove": "2.67%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "EZStreet",
-          "from": "-24 -110",
-          "to": "-24.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-23.5 -117",
-          "to": "-24.5 -108"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-24 +100",
-          "to": "-24.5 +100"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306548|game spread|arkansas -24|texas rio grande valley @ arkansas|2.67%",
-      "coreId": "ncaam|306548|game spread|arkansas -24|texas rio grande valley @ arkansas|2.67%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306537_1798591762827_40175_message_popup",
-      "capturedAt": "2026-12-30T00:49:22.859Z",
-      "alertTime": "12:49:22 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306537",
-      "market": "Game Spread",
-      "matchup": "New Hampshire @ Iowa State",
-      "away": "New Hampshire",
-      "home": "Iowa State",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "New Hampshire +35",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+35 -108",
-          "to": "+35 -118"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+34.5 +100",
-          "to": "+34.5 -109"
-        },
-        {
-          "name": "Bet105",
-          "from": "+35 -108",
-          "to": "+35 -118"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306537|game spread|new hampshire +35|new hampshire @ iowa state|2.09%",
-      "coreId": "ncaam|306537|game spread|new hampshire +35|new hampshire @ iowa state|2.09%"
     }
   ]
 }
