@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:33:23.945Z",
+  "updatedAt": "2026-12-31T18:36:21.096Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79176,9 +79176,9 @@
       "market": "spread",
       "line": 5,
       "price": -108,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 93,
-      "reason": "Tix 78% + $ 93% on fav",
+      "reason": "Tix 79% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.763Z"
     },
     {
@@ -79200,9 +79200,9 @@
       "market": "ml",
       "line": 162,
       "price": 162,
-      "tixFav": 78,
+      "tixFav": 79,
       "monFav": 93,
-      "reason": "Tix 78% + $ 93% on fav",
+      "reason": "Tix 79% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.768Z"
     },
     {
@@ -79965,8 +79965,8 @@
       "line": 1.5,
       "price": -108,
       "tixFav": 93,
-      "monFav": 91,
-      "reason": "Tix 93% + $ 91% on fav",
+      "monFav": 92,
+      "reason": "Tix 93% + $ 92% on fav",
       "leanUpdatedAt": "2026-12-31T16:05:32.877Z"
     },
     {
@@ -79988,9 +79988,9 @@
       "market": "ml",
       "line": 102,
       "price": 102,
-      "tixFav": 42,
-      "monFav": 22,
-      "reason": "Tix 42% + $ 22% on fav (<50)",
+      "tixFav": 41,
+      "monFav": 14,
+      "reason": "Tix 41% + $ 14% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T15:54:26.989Z"
     },
     {
@@ -80372,9 +80372,9 @@
       "market": "ml",
       "line": 117,
       "price": 117,
-      "tixFav": 76,
+      "tixFav": 75,
       "monFav": 86,
-      "reason": "Tix 76% + $ 86% on fav",
+      "reason": "Tix 75% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-31T16:47:58.857Z"
     },
     {
@@ -80776,9 +80776,10 @@
       "market": "spread",
       "line": 10.5,
       "price": -103,
-      "tixFav": 96,
-      "monFav": 87,
-      "reason": "Tix 96% + $ 87% on fav"
+      "tixFav": 95,
+      "monFav": 86,
+      "reason": "Tix 95% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-31T18:35:54.451Z"
     },
     {
       "pickKey": "m|503|milwaukee_at_atlanta|DOG|away|ml",
@@ -80799,12 +80800,50 @@
       "market": "ml",
       "line": 357,
       "price": 357,
-      "tixFav": 96,
-      "monFav": 87,
-      "reason": "Tix 96% + $ 87% on fav"
+      "tixFav": 95,
+      "monFav": 86,
+      "reason": "Tix 95% + $ 86% on fav",
+      "leanUpdatedAt": "2026-12-31T18:35:54.456Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_746_1798742178019_45192_message_popup",
+      "capturedAt": "2026-12-31T18:36:18.050Z",
+      "alertTime": "6:36:17 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Spread",
+      "matchup": "Drexel @ William & Mary",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "William & Mary -10",
+      "avgMove": "3.41%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Wynn",
+          "from": "-10 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "Caesars",
+          "from": "-9.5 -110",
+          "to": "-10.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -110",
+          "to": "-11 -106"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game spread|william & mary -10|drexel @ william & mary|3.41%",
+      "coreId": "ncaam|746|game spread|william & mary -10|drexel @ william & mary|3.41%"
+    },
     {
       "toastId": "sharp_play_live_660_306582_1798739969039_97770_message_popup",
       "capturedAt": "2026-12-31T17:59:29.071Z",
@@ -83942,43 +83981,6 @@
       "source": "toast",
       "id": "nba|566|game moneyline|l.a. lakers +106|houston @ l.a. lakers|2.12%",
       "coreId": "nba|566|game moneyline|l.a. lakers +106|houston @ l.a. lakers|2.12%"
-    },
-    {
-      "toastId": "sharp_play_live_660_566_1798595190732_2669_message_popup",
-      "capturedAt": "2026-12-30T01:46:30.762Z",
-      "alertTime": "1:46:30 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "566",
-      "market": "Game Spread",
-      "matchup": "Houston @ L.A. Lakers",
-      "away": "Houston",
-      "home": "L.A. Lakers",
-      "startText": "Dec 29, 2026, 7:40 PM PT",
-      "selection": "L.A. Lakers +3",
-      "avgMove": "2.21%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3 -106",
-          "to": "+3 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3 -110",
-          "to": "+3 -120"
-        },
-        {
-          "name": "BetWar",
-          "from": "+3 -104",
-          "to": "+3 -115"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|566|game spread|l.a. lakers +3|houston @ l.a. lakers|2.21%",
-      "coreId": "nba|566|game spread|l.a. lakers +3|houston @ l.a. lakers|2.21%"
     }
   ]
 }
