@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:25:40.742Z",
+  "updatedAt": "2026-12-31T00:29:04.409Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -76774,9 +76774,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 80,
-      "reason": "Tix 81% + $ 80% on fav",
+      "reason": "Tix 82% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -77781,8 +77781,8 @@
       "line": 8,
       "price": 101,
       "tixFav": 84,
-      "monFav": 73,
-      "reason": "Tix 84% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 84% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.017Z"
     },
     {
@@ -77805,8 +77805,8 @@
       "line": 259,
       "price": 259,
       "tixFav": 84,
-      "monFav": 73,
-      "reason": "Tix 84% + $ 73% on fav",
+      "monFav": 74,
+      "reason": "Tix 84% + $ 74% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.019Z"
     },
     {
@@ -78190,6 +78190,52 @@
       "tixFav": 97,
       "monFav": 90,
       "reason": "Tix 97% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|571|boston_at_chicago|DOG|home|spread",
+      "matchupId": "571|boston_at_chicago|DOG|home|spread",
+      "loggedAt": "2026-12-31T00:27:51.621Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "Boston",
+      "home": "Chicago",
+      "kick": "1:10",
+      "startAt": "2026-12-31T01:10:00.000Z",
+      "gameNumber": 571,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 12.5,
+      "price": -110,
+      "tixFav": 89,
+      "monFav": 70,
+      "reason": "Tix 89% + $ 70% on fav"
+    },
+    {
+      "pickKey": "m|571|boston_at_chicago|DOG|home|ml",
+      "matchupId": "571|boston_at_chicago|DOG|home|ml",
+      "loggedAt": "2026-12-31T00:27:51.624Z",
+      "sport": "NBA",
+      "league": "NBA - Wednesday, December 30th",
+      "away": "Boston",
+      "home": "Chicago",
+      "kick": "1:10",
+      "startAt": "2026-12-31T01:10:00.000Z",
+      "gameNumber": 571,
+      "takeRole": "DOG",
+      "takeTeam": "Chicago",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 458,
+      "price": 458,
+      "tixFav": 89,
+      "monFav": 70,
+      "reason": "Tix 89% + $ 70% on fav"
     }
   ],
   "sharpPlays": [
