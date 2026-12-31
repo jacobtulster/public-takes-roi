@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:11:30.532Z",
+  "updatedAt": "2026-12-31T01:13:00.531Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75523,9 +75523,9 @@
       "market": "spread",
       "line": -3.5,
       "price": -104,
-      "tixFav": 25,
+      "tixFav": 26,
       "monFav": 24,
-      "reason": "Tix 25% + $ 24% on fav (<50)",
+      "reason": "Tix 26% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.553Z"
     },
     {
@@ -75547,9 +75547,9 @@
       "market": "ml",
       "line": -143,
       "price": -143,
-      "tixFav": 25,
+      "tixFav": 26,
       "monFav": 24,
-      "reason": "Tix 25% + $ 24% on fav (<50)",
+      "reason": "Tix 26% + $ 24% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.555Z"
     },
     {
@@ -76792,9 +76792,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 81,
-      "reason": "Tix 81% + $ 81% on fav",
+      "reason": "Tix 82% + $ 81% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -76885,7 +76885,16 @@
       "tixFav": 37,
       "monFav": 19,
       "reason": "Tix 37% + $ 19% on fav (<50)",
-      "leanUpdatedAt": "2026-12-30T15:12:52.608Z"
+      "leanUpdatedAt": "2026-12-30T15:12:52.608Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 81,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T01:11:58.810Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911838",
+      "espnAway": "Tennessee Tech Golden Eagles",
+      "espnHome": "Wofford Terriers"
     },
     {
       "pickKey": "m|687|tennessee_tech_at_wofford|FAV|away|ml",
@@ -76909,7 +76918,16 @@
       "tixFav": 37,
       "monFav": 19,
       "reason": "Tix 37% + $ 19% on fav (<50)",
-      "leanUpdatedAt": "2026-12-30T15:12:52.610Z"
+      "leanUpdatedAt": "2026-12-30T15:12:52.610Z",
+      "result": "W",
+      "profit": 0.1706,
+      "awayScore": 81,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T01:11:58.810Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911838",
+      "espnAway": "Tennessee Tech Golden Eagles",
+      "espnHome": "Wofford Terriers"
     },
     {
       "pickKey": "m|693|saint_louis_at_fordham|FAV|away|spread",
@@ -78029,7 +78047,16 @@
       "tixFav": 97,
       "monFav": 75,
       "reason": "Tix 97% + $ 75% on fav",
-      "leanUpdatedAt": "2026-12-30T23:02:08.051Z"
+      "leanUpdatedAt": "2026-12-30T23:02:08.051Z",
+      "result": "W",
+      "profit": 0.8621,
+      "awayScore": 81,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T01:11:58.855Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911838",
+      "espnAway": "Tennessee Tech Golden Eagles",
+      "espnHome": "Wofford Terriers"
     },
     {
       "pickKey": "m|687|tennessee_tech_at_wofford|DOG|home|ml",
@@ -78053,7 +78080,16 @@
       "tixFav": 97,
       "monFav": 75,
       "reason": "Tix 97% + $ 75% on fav",
-      "leanUpdatedAt": "2026-12-30T23:02:08.053Z"
+      "leanUpdatedAt": "2026-12-30T23:02:08.053Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 81,
+      "homeScore": 79,
+      "gradedAt": "2026-12-31T01:11:58.855Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911838",
+      "espnAway": "Tennessee Tech Golden Eagles",
+      "espnHome": "Wofford Terriers"
     },
     {
       "pickKey": "m|705|robert_morris_at_ipfw|FAV|home|spread",
