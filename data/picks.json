@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:18:48.331Z",
+  "updatedAt": "2026-12-31T16:19:57.680Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79642,9 +79642,10 @@
       "market": "spread",
       "line": -2,
       "price": -118,
-      "tixFav": 30,
-      "monFav": 7,
-      "reason": "Tix 30% + $ 7% on fav (<50)"
+      "tixFav": 36,
+      "monFav": 8,
+      "reason": "Tix 36% + $ 8% on fav (<50)",
+      "leanUpdatedAt": "2026-12-31T16:18:50.784Z"
     },
     {
       "pickKey": "m|789|western_kentucky_at_kennesaw_state|FAV|away|ml",
@@ -79665,9 +79666,10 @@
       "market": "ml",
       "line": -145,
       "price": -145,
-      "tixFav": 30,
-      "monFav": 7,
-      "reason": "Tix 30% + $ 7% on fav (<50)"
+      "tixFav": 36,
+      "monFav": 8,
+      "reason": "Tix 36% + $ 8% on fav (<50)",
+      "leanUpdatedAt": "2026-12-31T16:18:50.787Z"
     },
     {
       "pickKey": "m|795|connecticut_at_butler|DOG|home|spread",
@@ -79785,8 +79787,8 @@
       "line": 8.5,
       "price": -105,
       "tixFav": 93,
-      "monFav": 88,
-      "reason": "Tix 93% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 93% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.795Z"
     },
     {
@@ -79809,8 +79811,8 @@
       "line": 330,
       "price": 330,
       "tixFav": 93,
-      "monFav": 88,
-      "reason": "Tix 93% + $ 88% on fav",
+      "monFav": 89,
+      "reason": "Tix 93% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.800Z"
     },
     {
@@ -80165,6 +80167,52 @@
       "tixFav": 71,
       "monFav": 86,
       "reason": "Tix 71% + $ 86% on fav"
+    },
+    {
+      "pickKey": "m|741|southern_miss_at_georgia_state|DOG|away|spread",
+      "matchupId": "741|southern_miss_at_georgia_state|DOG|away|spread",
+      "loggedAt": "2026-12-31T16:18:56.756Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Southern Miss",
+      "home": "Georgia State",
+      "kick": "18:00",
+      "startAt": "2026-12-31T18:00:00.000Z",
+      "gameNumber": 741,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Miss",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 7,
+      "price": -106,
+      "tixFav": 95,
+      "monFav": 98,
+      "reason": "Tix 95% + $ 98% on fav"
+    },
+    {
+      "pickKey": "m|741|southern_miss_at_georgia_state|DOG|away|ml",
+      "matchupId": "741|southern_miss_at_georgia_state|DOG|away|ml",
+      "loggedAt": "2026-12-31T16:18:56.759Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Southern Miss",
+      "home": "Georgia State",
+      "kick": "18:00",
+      "startAt": "2026-12-31T18:00:00.000Z",
+      "gameNumber": 741,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Miss",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 256,
+      "price": 256,
+      "tixFav": 95,
+      "monFav": 98,
+      "reason": "Tix 95% + $ 98% on fav"
     }
   ],
   "sharpPlays": [
