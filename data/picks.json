@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:56:54.350Z",
+  "updatedAt": "2026-12-31T15:57:40.162Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80109,6 +80109,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_755_1798732656623_90193_message_popup",
+      "capturedAt": "2026-12-31T15:57:36.641Z",
+      "alertTime": "3:57:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "755",
+      "market": "Game Moneyline",
+      "matchup": "UL Lafayette @ Georgia Southern",
+      "away": "UL Lafayette",
+      "home": "Georgia Southern",
+      "startText": "Dec 31, 2026, 12:00 PM PT",
+      "selection": "UL Lafayette +109",
+      "avgMove": "2.86%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+109",
+          "to": "-103"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+107",
+          "to": "-105"
+        },
+        {
+          "name": "Bet105",
+          "from": "+109",
+          "to": "-103"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|755|game moneyline|ul lafayette +109|ul lafayette @ georgia southern|2.86%",
+      "coreId": "ncaam|755|game moneyline|ul lafayette +109|ul lafayette @ georgia southern|2.86%"
+    },
+    {
+      "toastId": "sharp_play_live_660_755_1798732656531_28791_message_popup",
+      "capturedAt": "2026-12-31T15:57:36.554Z",
+      "alertTime": "3:57:36 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "755",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ Georgia Southern",
+      "away": "UL Lafayette",
+      "home": "Georgia Southern",
+      "startText": "Dec 31, 2026, 12:00 PM PT",
+      "selection": "UL Lafayette +1.5",
+      "avgMove": "2.87%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1.5 -101",
+          "to": "+1.5 -114"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+1.5 -103",
+          "to": "+1.5 -116"
+        },
+        {
+          "name": "Bet105",
+          "from": "+1.5 -101",
+          "to": "+1.5 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|755|game spread|ul lafayette +1.5|ul lafayette @ georgia southern|2.87%",
+      "coreId": "ncaam|755|game spread|ul lafayette +1.5|ul lafayette @ georgia southern|2.87%"
+    },
+    {
       "toastId": "sharp_play_live_660_751_1798732413583_93092_message_popup",
       "capturedAt": "2026-12-31T15:53:33.650Z",
       "alertTime": "3:53:33 PM",
@@ -83338,110 +83412,6 @@
       "source": "toast",
       "id": "ncaam|615|game spread|quinnipiac -7|quinnipiac @ rider|2.25%",
       "coreId": "ncaam|615|game spread|quinnipiac -7|quinnipiac @ rider|2.25%"
-    },
-    {
-      "toastId": "sharp_play_live_660_623_1798586496734_91324_message_popup",
-      "capturedAt": "2026-12-29T23:21:36.767Z",
-      "alertTime": "11:21:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "623",
-      "market": "Game Spread",
-      "matchup": "Denver @ Colorado",
-      "away": "Denver",
-      "home": "Colorado",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Denver +14.5",
-      "avgMove": "2.46%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+14.5 -114",
-          "to": "+13.5 -104"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+14 -104",
-          "to": "+13.5 -106"
-        },
-        {
-          "name": "Bovada",
-          "from": "+14.5 -115",
-          "to": "+13.5 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.46%",
-      "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.46%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306552_1798585440719_72536_message_popup",
-      "capturedAt": "2026-12-29T23:04:00.752Z",
-      "alertTime": "11:04:03 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306552",
-      "market": "Game Spread",
-      "matchup": "Lamar @ Boise State",
-      "away": "Lamar",
-      "home": "Boise State",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "Boise State -19.5",
-      "avgMove": "3.32%",
-      "booksHeading": "9 sportsbooks moved",
-      "books": [
-        {
-          "name": "Circa",
-          "from": "-19 -110",
-          "to": "-20 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-19.5 -110",
-          "to": "-20 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-19.5 -110",
-          "to": "-20 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "-19.5 -110",
-          "to": "-20 -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "-19 -107",
-          "to": "-19 -117"
-        },
-        {
-          "name": "BetOnline",
-          "from": "-19 -115",
-          "to": "-20.5 -115"
-        },
-        {
-          "name": "LowVig",
-          "from": "-19 -111",
-          "to": "-20.5 -111"
-        },
-        {
-          "name": "Heritage",
-          "from": "-19 -110",
-          "to": "-19.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-19.5 -100",
-          "to": "-19.5 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%",
-      "coreId": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%"
     }
   ]
 }
