@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:00:45.750Z",
+  "updatedAt": "2026-12-31T16:01:16.556Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79262,9 +79262,10 @@
       "market": "spread",
       "line": 7.5,
       "price": -109,
-      "tixFav": 76,
-      "monFav": 91,
-      "reason": "Tix 76% + $ 91% on fav"
+      "tixFav": 74,
+      "monFav": 90,
+      "reason": "Tix 74% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-31T16:01:02.759Z"
     },
     {
       "pickKey": "m|739|monmouth_at_stony_brook|DOG|away|ml",
@@ -79285,9 +79286,10 @@
       "market": "ml",
       "line": 271,
       "price": 271,
-      "tixFav": 76,
-      "monFav": 91,
-      "reason": "Tix 76% + $ 91% on fav"
+      "tixFav": 74,
+      "monFav": 90,
+      "reason": "Tix 74% + $ 90% on fav",
+      "leanUpdatedAt": "2026-12-31T16:01:02.762Z"
     },
     {
       "pickKey": "m|745|drexel_at_william_mary|DOG|away|spread",
@@ -80108,9 +80110,139 @@
       "monFav": 84,
       "reason": "Tix 75% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-31T15:55:52.819Z"
+    },
+    {
+      "pickKey": "m|791|northern_colorado_at_montana|DOG|away|spread",
+      "matchupId": "791|northern_colorado_at_montana|DOG|away|spread",
+      "loggedAt": "2026-12-31T16:00:56.796Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Northern Colorado",
+      "home": "Montana",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 791,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Colorado",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 5.5,
+      "price": -108,
+      "tixFav": 71,
+      "monFav": 86,
+      "reason": "Tix 71% + $ 86% on fav"
+    },
+    {
+      "pickKey": "m|791|northern_colorado_at_montana|DOG|away|ml",
+      "matchupId": "791|northern_colorado_at_montana|DOG|away|ml",
+      "loggedAt": "2026-12-31T16:00:56.798Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Northern Colorado",
+      "home": "Montana",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 791,
+      "takeRole": "DOG",
+      "takeTeam": "Northern Colorado",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 194,
+      "price": 194,
+      "tixFav": 71,
+      "monFav": 86,
+      "reason": "Tix 71% + $ 86% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_746_1798732873299_64917_message_popup",
+      "capturedAt": "2026-12-31T16:01:13.324Z",
+      "alertTime": "4:01:11 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Spread",
+      "matchup": "Drexel @ William & Mary",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "William & Mary -10",
+      "avgMove": "1.5 pts",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "-9.5 -121",
+          "to": "-10.5 -121"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "-9.5 -114",
+          "to": "-10.5 -103"
+        },
+        {
+          "name": "Fanduel",
+          "from": "-10.5 -104",
+          "to": "-12.5 -112"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -112",
+          "to": "-11 -105"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game spread|william & mary -10|drexel @ william & mary|1.5 pts",
+      "coreId": "ncaam|746|game spread|william & mary -10|drexel @ william & mary|1.5 pts"
+    },
+    {
+      "toastId": "sharp_play_live_660_746_1798732857235_56431_message_popup",
+      "capturedAt": "2026-12-31T16:00:57.259Z",
+      "alertTime": "4:00:57 PM",
+      "profile": "LINES",
+      "sport": "NCAAM",
+      "gameNum": "746",
+      "market": "Game Moneyline",
+      "matchup": "Drexel @ William & Mary",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "William & Mary -515",
+      "avgMove": "20¢",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Draft Kings",
+          "from": "-482",
+          "to": "-511"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-536",
+          "to": "-548"
+        },
+        {
+          "name": "BetMGM",
+          "from": "-475",
+          "to": "-500"
+        },
+        {
+          "name": "Sports411",
+          "from": "-515",
+          "to": "-527"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|746|game moneyline|william & mary -515|drexel @ william & mary|20¢",
+      "coreId": "ncaam|746|game moneyline|william & mary -515|drexel @ william & mary|20¢"
+    },
     {
       "toastId": "sharp_play_live_660_745_1798732842398_7371_message_popup",
       "capturedAt": "2026-12-31T16:00:42.421Z",
@@ -83341,80 +83473,6 @@
       "source": "toast",
       "id": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%",
       "coreId": "ncaam|628|game spread|kansas state -18.5|nebraska omaha @ kansas state|2.3%"
-    },
-    {
-      "toastId": "sharp_play_live_660_618_1798588350637_78013_message_popup",
-      "capturedAt": "2026-12-29T23:52:30.661Z",
-      "alertTime": "11:52:29 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "618",
-      "market": "Game Moneyline",
-      "matchup": "Siena @ Fairfield",
-      "away": "Siena",
-      "home": "Fairfield",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Fairfield +143",
-      "avgMove": "2.03%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+156",
-          "to": "+143"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+153",
-          "to": "+140"
-        },
-        {
-          "name": "Bet105",
-          "from": "+156",
-          "to": "+143"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|618|game moneyline|fairfield +143|siena @ fairfield|2.03%",
-      "coreId": "ncaam|618|game moneyline|fairfield +143|siena @ fairfield|2.03%"
-    },
-    {
-      "toastId": "sharp_play_live_660_617_1798588345351_7359_message_popup",
-      "capturedAt": "2026-12-29T23:52:25.376Z",
-      "alertTime": "11:52:25 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "617",
-      "market": "Game Spread",
-      "matchup": "Siena @ Fairfield",
-      "away": "Siena",
-      "home": "Fairfield",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Siena -3.5",
-      "avgMove": "2.14%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetAnything",
-          "from": "-3.5 -115",
-          "to": "-4 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-3.5 -121",
-          "to": "-4.5 -110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-3.5 -123",
-          "to": "-4 -123"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%",
-      "coreId": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%"
     }
   ]
 }
