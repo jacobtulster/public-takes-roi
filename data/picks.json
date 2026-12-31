@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:28:55.832Z",
+  "updatedAt": "2026-12-31T16:33:11.048Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79220,9 +79220,9 @@
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 81,
-      "monFav": 91,
-      "reason": "Tix 81% + $ 91% on fav",
+      "tixFav": 79,
+      "monFav": 86,
+      "reason": "Tix 79% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-31T15:59:24.763Z"
     },
     {
@@ -79244,9 +79244,9 @@
       "market": "ml",
       "line": 120,
       "price": 120,
-      "tixFav": 81,
-      "monFav": 91,
-      "reason": "Tix 81% + $ 91% on fav",
+      "tixFav": 79,
+      "monFav": 86,
+      "reason": "Tix 79% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-31T15:59:24.765Z"
     },
     {
@@ -80001,9 +80001,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 92,
-      "monFav": 94,
-      "reason": "Tix 92% + $ 94% on fav",
+      "tixFav": 90,
+      "monFav": 89,
+      "reason": "Tix 90% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-31T15:59:40.852Z"
     },
     {
@@ -80025,9 +80025,9 @@
       "market": "ml",
       "line": 119,
       "price": 119,
-      "tixFav": 86,
-      "monFav": 96,
-      "reason": "Tix 86% + $ 96% on fav",
+      "tixFav": 85,
+      "monFav": 95,
+      "reason": "Tix 85% + $ 95% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.896Z"
     },
     {
@@ -80239,9 +80239,10 @@
       "market": "ml",
       "line": 169,
       "price": 169,
-      "tixFav": 92,
+      "tixFav": 93,
       "monFav": 99,
-      "reason": "Tix 92% + $ 99% on fav"
+      "reason": "Tix 93% + $ 99% on fav",
+      "leanUpdatedAt": "2026-12-31T16:32:30.836Z"
     },
     {
       "pickKey": "m|306581|jacksonville_at_ut_arlington|DOG|away|spread",
@@ -80288,9 +80289,92 @@
       "tixFav": 70,
       "monFav": 77,
       "reason": "Tix 70% + $ 77% on fav"
+    },
+    {
+      "pickKey": "m|267|baylor_at_missouri|DOG|away|spread",
+      "matchupId": "267|baylor_at_missouri|DOG|away|spread",
+      "loggedAt": "2026-12-31T16:33:02.746Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - TEXAS BOWL - Thursday, December 31st",
+      "away": "Baylor",
+      "home": "Missouri",
+      "kick": "0:30",
+      "startAt": "2027-01-01T00:30:00.000Z",
+      "gameNumber": 267,
+      "takeRole": "DOG",
+      "takeTeam": "Baylor",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 2.5,
+      "price": 103,
+      "tixFav": 73,
+      "monFav": 76,
+      "reason": "Tix 73% + $ 76% on fav"
+    },
+    {
+      "pickKey": "m|267|baylor_at_missouri|DOG|away|ml",
+      "matchupId": "267|baylor_at_missouri|DOG|away|ml",
+      "loggedAt": "2026-12-31T16:33:02.749Z",
+      "sport": "NCAAF",
+      "league": "COLLEGE FOOTBALL - TEXAS BOWL - Thursday, December 31st",
+      "away": "Baylor",
+      "home": "Missouri",
+      "kick": "0:30",
+      "startAt": "2027-01-01T00:30:00.000Z",
+      "gameNumber": 267,
+      "takeRole": "DOG",
+      "takeTeam": "Baylor",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 128,
+      "price": 128,
+      "tixFav": 73,
+      "monFav": 76,
+      "reason": "Tix 73% + $ 76% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_744_1798734787459_33254_message_popup",
+      "capturedAt": "2026-12-31T16:33:07.482Z",
+      "alertTime": "4:33:07 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "744",
+      "market": "Game Spread",
+      "matchup": "Troy @ Appalachian State",
+      "away": "Troy",
+      "home": "Appalachian State",
+      "startText": "Dec 31, 2026, 10:00 AM PT",
+      "selection": "Appalachian State -8",
+      "avgMove": "2.42%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7.5 -115",
+          "to": "-8.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7.5 -117",
+          "to": "-8 -119"
+        },
+        {
+          "name": "UCA",
+          "from": "-8 -105",
+          "to": "-8 -115"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|744|game spread|appalachian state -8|troy @ appalachian state|2.42%",
+      "coreId": "ncaam|744|game spread|appalachian state -8|troy @ appalachian state|2.42%"
+    },
     {
       "toastId": "sharp_play_live_660_780_1798734532064_24357_message_popup",
       "capturedAt": "2026-12-31T16:28:52.080Z",
@@ -83533,43 +83617,6 @@
       "source": "toast",
       "id": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|3.98%",
       "coreId": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|3.98%"
-    },
-    {
-      "toastId": "sharp_play_live_660_559_1798588988365_80948_message_popup",
-      "capturedAt": "2026-12-30T00:03:08.393Z",
-      "alertTime": "12:03:08 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "559",
-      "market": "Game Moneyline",
-      "matchup": "San Antonio @ Memphis",
-      "away": "San Antonio",
-      "home": "Memphis",
-      "startText": "Dec 29, 2026, 5:10 PM PT",
-      "selection": "San Antonio -174",
-      "avgMove": "2.4%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-174",
-          "to": "-195"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-181",
-          "to": "-202"
-        },
-        {
-          "name": "WPH",
-          "from": "-174",
-          "to": "-195"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|559|game moneyline|san antonio -174|san antonio @ memphis|2.4%",
-      "coreId": "nba|559|game moneyline|san antonio -174|san antonio @ memphis|2.4%"
     }
   ]
 }
