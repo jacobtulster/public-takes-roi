@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:20:27.311Z",
+  "updatedAt": "2026-12-31T22:25:47.845Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79101,7 +79101,16 @@
       "tixFav": 96,
       "monFav": 73,
       "reason": "Tix 96% + $ 73% on fav",
-      "leanUpdatedAt": "2026-12-31T16:27:16.745Z"
+      "leanUpdatedAt": "2026-12-31T16:27:16.745Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 123,
+      "homeScore": 135,
+      "gradedAt": "2026-12-31T22:24:45.968Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910228",
+      "espnAway": "LA Clippers",
+      "espnHome": "Cleveland Cavaliers"
     },
     {
       "pickKey": "m|505|l_a_clippers_at_cleveland|DOG|away|ml",
@@ -79125,7 +79134,16 @@
       "tixFav": 96,
       "monFav": 73,
       "reason": "Tix 96% + $ 73% on fav",
-      "leanUpdatedAt": "2026-12-31T16:27:16.747Z"
+      "leanUpdatedAt": "2026-12-31T16:27:16.747Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 123,
+      "homeScore": 135,
+      "gradedAt": "2026-12-31T22:24:45.968Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910228",
+      "espnAway": "LA Clippers",
+      "espnHome": "Cleveland Cavaliers"
     },
     {
       "pickKey": "m|507|orlando_at_indiana|DOG|away|spread",
@@ -79149,7 +79167,16 @@
       "tixFav": 70,
       "monFav": 82,
       "reason": "Tix 70% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-31T16:05:14.757Z"
+      "leanUpdatedAt": "2026-12-31T16:05:14.757Z",
+      "result": "W",
+      "profit": 0.9804,
+      "awayScore": 135,
+      "homeScore": 110,
+      "gradedAt": "2026-12-31T22:24:45.968Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910229",
+      "espnAway": "Orlando Magic",
+      "espnHome": "Indiana Pacers"
     },
     {
       "pickKey": "m|507|orlando_at_indiana|DOG|away|ml",
@@ -79173,7 +79200,16 @@
       "tixFav": 70,
       "monFav": 82,
       "reason": "Tix 70% + $ 82% on fav",
-      "leanUpdatedAt": "2026-12-31T16:05:14.760Z"
+      "leanUpdatedAt": "2026-12-31T16:05:14.760Z",
+      "result": "W",
+      "profit": 1.16,
+      "awayScore": 135,
+      "homeScore": 110,
+      "gradedAt": "2026-12-31T22:24:45.968Z",
+      "gradeSource": "espn",
+      "espnEventId": "401910229",
+      "espnAway": "Orlando Magic",
+      "espnHome": "Indiana Pacers"
     },
     {
       "pickKey": "m|511|brooklyn_at_sacramento|DOG|home|spread",
@@ -79744,9 +79780,9 @@
       "market": "spread",
       "line": -2,
       "price": -118,
-      "tixFav": 37,
+      "tixFav": 36,
       "monFav": 33,
-      "reason": "Tix 37% + $ 33% on fav (<50)",
+      "reason": "Tix 36% + $ 33% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.784Z"
     },
     {
@@ -79768,9 +79804,9 @@
       "market": "ml",
       "line": -145,
       "price": -145,
-      "tixFav": 37,
+      "tixFav": 36,
       "monFav": 33,
-      "reason": "Tix 37% + $ 33% on fav (<50)",
+      "reason": "Tix 36% + $ 33% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.787Z"
     },
     {
@@ -79792,9 +79828,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -105,
-      "tixFav": 70,
-      "monFav": 70,
-      "reason": "Tix 70% + $ 70% on fav",
+      "tixFav": 71,
+      "monFav": 71,
+      "reason": "Tix 71% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-31T15:50:00.816Z"
     },
     {
@@ -79816,9 +79852,9 @@
       "market": "ml",
       "line": 337,
       "price": 337,
-      "tixFav": 70,
-      "monFav": 70,
-      "reason": "Tix 70% + $ 70% on fav",
+      "tixFav": 71,
+      "monFav": 71,
+      "reason": "Tix 71% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-31T15:50:00.818Z"
     },
     {
@@ -80312,8 +80348,8 @@
       "line": 5.5,
       "price": -108,
       "tixFav": 83,
-      "monFav": 70,
-      "reason": "Tix 83% + $ 70% on fav",
+      "monFav": 77,
+      "reason": "Tix 83% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.802Z"
     },
     {
@@ -80336,8 +80372,8 @@
       "line": 194,
       "price": 194,
       "tixFav": 83,
-      "monFav": 70,
-      "reason": "Tix 83% + $ 70% on fav",
+      "monFav": 77,
+      "reason": "Tix 83% + $ 77% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.804Z"
     },
     {
