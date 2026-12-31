@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:20:18.363Z",
+  "updatedAt": "2026-12-31T17:21:31.038Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80466,6 +80466,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_742_1798737687796_66915_message_popup",
+      "capturedAt": "2026-12-31T17:21:27.830Z",
+      "alertTime": "5:21:27 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "742",
+      "market": "Game Moneyline",
+      "matchup": "Southern Miss @ Georgia State",
+      "away": "Southern Miss",
+      "home": "Georgia State",
+      "startText": "Dec 31, 2026, 10:00 AM PT",
+      "selection": "Georgia State -329",
+      "avgMove": "2.07%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-292",
+          "to": "-329"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-299",
+          "to": "-337"
+        },
+        {
+          "name": "BetWar",
+          "from": "-292",
+          "to": "-329"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|742|game moneyline|georgia state -329|southern miss @ georgia state|2.07%",
+      "coreId": "ncaam|742|game moneyline|georgia state -329|southern miss @ georgia state|2.07%"
+    },
+    {
       "toastId": "sharp_play_live_660_745_1798736854913_68226_message_popup",
       "capturedAt": "2026-12-31T17:07:34.939Z",
       "alertTime": "5:07:34 PM",
@@ -83702,43 +83739,6 @@
       "source": "toast",
       "id": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%",
       "coreId": "ncaam|306543|game spread|prairie view a&m +36.5|prairie view a&m @ texas a&m|2.28%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306537_1798589846691_15883_message_popup",
-      "capturedAt": "2026-12-30T00:17:26.722Z",
-      "alertTime": "12:17:26 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306537",
-      "market": "Game Spread",
-      "matchup": "New Hampshire @ Iowa State",
-      "away": "New Hampshire",
-      "home": "Iowa State",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "New Hampshire +36.5",
-      "avgMove": "2.82%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+36.5 -106",
-          "to": "+36 -109"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+36.5 -108",
-          "to": "+36 -111"
-        },
-        {
-          "name": "BetWar",
-          "from": "+36.5 -105",
-          "to": "+36 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%",
-      "coreId": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%"
     }
   ]
 }
