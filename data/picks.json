@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:53:57.279Z",
+  "updatedAt": "2026-12-31T22:55:11.357Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79780,9 +79780,9 @@
       "market": "spread",
       "line": -2,
       "price": -118,
-      "tixFav": 36,
-      "monFav": 32,
-      "reason": "Tix 36% + $ 32% on fav (<50)",
+      "tixFav": 37,
+      "monFav": 38,
+      "reason": "Tix 37% + $ 38% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.784Z"
     },
     {
@@ -79804,9 +79804,9 @@
       "market": "ml",
       "line": -145,
       "price": -145,
-      "tixFav": 36,
-      "monFav": 32,
-      "reason": "Tix 36% + $ 32% on fav (<50)",
+      "tixFav": 37,
+      "monFav": 38,
+      "reason": "Tix 37% + $ 38% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.787Z"
     },
     {
@@ -79924,9 +79924,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -105,
-      "tixFav": 93,
+      "tixFav": 92,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav",
+      "reason": "Tix 92% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.795Z"
     },
     {
@@ -79948,9 +79948,9 @@
       "market": "ml",
       "line": 330,
       "price": 330,
-      "tixFav": 93,
+      "tixFav": 92,
       "monFav": 96,
-      "reason": "Tix 93% + $ 96% on fav",
+      "reason": "Tix 92% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.800Z"
     },
     {
@@ -80357,8 +80357,8 @@
       "line": 5.5,
       "price": -108,
       "tixFav": 87,
-      "monFav": 78,
-      "reason": "Tix 87% + $ 78% on fav",
+      "monFav": 80,
+      "reason": "Tix 87% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.802Z"
     },
     {
@@ -80381,8 +80381,8 @@
       "line": 194,
       "price": 194,
       "tixFav": 87,
-      "monFav": 78,
-      "reason": "Tix 87% + $ 78% on fav",
+      "monFav": 80,
+      "reason": "Tix 87% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.804Z"
     },
     {
@@ -81303,6 +81303,52 @@
       "monFav": 39,
       "reason": "Tix 36% + $ 39% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T22:00:44.637Z"
+    },
+    {
+      "pickKey": "m|793|uc_irvine_at_long_beach_state|DOG|home|spread",
+      "matchupId": "793|uc_irvine_at_long_beach_state|DOG|home|spread",
+      "loggedAt": "2026-12-31T22:54:10.469Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "UC Irvine",
+      "home": "Long Beach State",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 793,
+      "takeRole": "DOG",
+      "takeTeam": "Long Beach State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 10,
+      "price": -116,
+      "tixFav": 95,
+      "monFav": 79,
+      "reason": "Tix 95% + $ 79% on fav"
+    },
+    {
+      "pickKey": "m|793|uc_irvine_at_long_beach_state|DOG|home|ml",
+      "matchupId": "793|uc_irvine_at_long_beach_state|DOG|home|ml",
+      "loggedAt": "2026-12-31T22:54:10.472Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "UC Irvine",
+      "home": "Long Beach State",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 793,
+      "takeRole": "DOG",
+      "takeTeam": "Long Beach State",
+      "takeSide": "home",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 402,
+      "price": 402,
+      "tixFav": 95,
+      "monFav": 79,
+      "reason": "Tix 95% + $ 79% on fav"
     }
   ],
   "sharpPlays": [
