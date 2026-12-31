@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:27:51.853Z",
+  "updatedAt": "2026-12-31T18:31:47.358Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79081,8 +79081,8 @@
       "line": 11.5,
       "price": -104,
       "tixFav": 97,
-      "monFav": 85,
-      "reason": "Tix 97% + $ 85% on fav",
+      "monFav": 82,
+      "reason": "Tix 97% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-31T16:27:16.745Z"
     },
     {
@@ -79105,8 +79105,8 @@
       "line": 391,
       "price": 391,
       "tixFav": 97,
-      "monFav": 85,
-      "reason": "Tix 97% + $ 85% on fav",
+      "monFav": 82,
+      "reason": "Tix 97% + $ 82% on fav",
       "leanUpdatedAt": "2026-12-31T16:27:16.747Z"
     },
     {
@@ -79177,8 +79177,8 @@
       "line": 5,
       "price": -108,
       "tixFav": 78,
-      "monFav": 89,
-      "reason": "Tix 78% + $ 89% on fav",
+      "monFav": 93,
+      "reason": "Tix 78% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.763Z"
     },
     {
@@ -79201,8 +79201,8 @@
       "line": 162,
       "price": 162,
       "tixFav": 78,
-      "monFav": 89,
-      "reason": "Tix 78% + $ 89% on fav",
+      "monFav": 93,
+      "reason": "Tix 78% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.768Z"
     },
     {
@@ -79988,9 +79988,9 @@
       "market": "ml",
       "line": 102,
       "price": 102,
-      "tixFav": 70,
-      "monFav": 81,
-      "reason": "Tix 70% + $ 81% on fav",
+      "tixFav": 42,
+      "monFav": 22,
+      "reason": "Tix 42% + $ 22% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T15:54:26.989Z"
     },
     {
@@ -80012,9 +80012,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 90,
+      "tixFav": 91,
       "monFav": 89,
-      "reason": "Tix 90% + $ 89% on fav",
+      "reason": "Tix 91% + $ 89% on fav",
       "leanUpdatedAt": "2026-12-31T15:59:40.852Z"
     },
     {
@@ -80036,9 +80036,9 @@
       "market": "ml",
       "line": 119,
       "price": 119,
-      "tixFav": 86,
-      "monFav": 95,
-      "reason": "Tix 86% + $ 95% on fav",
+      "tixFav": 84,
+      "monFav": 94,
+      "reason": "Tix 84% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.896Z"
     },
     {
@@ -80756,6 +80756,52 @@
       "tixFav": 40,
       "monFav": 6,
       "reason": "Tix 40% + $ 6% on fav (<50)"
+    },
+    {
+      "pickKey": "m|503|milwaukee_at_atlanta|DOG|away|spread",
+      "matchupId": "503|milwaukee_at_atlanta|DOG|away|spread",
+      "loggedAt": "2026-12-31T18:30:34.434Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 31st",
+      "away": "Milwaukee",
+      "home": "Atlanta",
+      "kick": "20:10",
+      "startAt": "2026-12-31T20:10:00.000Z",
+      "gameNumber": 503,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 10.5,
+      "price": -103,
+      "tixFav": 96,
+      "monFav": 87,
+      "reason": "Tix 96% + $ 87% on fav"
+    },
+    {
+      "pickKey": "m|503|milwaukee_at_atlanta|DOG|away|ml",
+      "matchupId": "503|milwaukee_at_atlanta|DOG|away|ml",
+      "loggedAt": "2026-12-31T18:30:34.437Z",
+      "sport": "NBA",
+      "league": "NBA - Thursday, December 31st",
+      "away": "Milwaukee",
+      "home": "Atlanta",
+      "kick": "20:10",
+      "startAt": "2026-12-31T20:10:00.000Z",
+      "gameNumber": 503,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 357,
+      "price": 357,
+      "tixFav": 96,
+      "monFav": 87,
+      "reason": "Tix 96% + $ 87% on fav"
     }
   ],
   "sharpPlays": [
