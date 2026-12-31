@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:00:07.076Z",
+  "updatedAt": "2026-12-31T16:00:45.750Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79357,8 +79357,9 @@
       "line": 2.5,
       "price": -109,
       "tixFav": 71,
-      "monFav": 80,
-      "reason": "Tix 71% + $ 80% on fav"
+      "monFav": 82,
+      "reason": "Tix 71% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-31T16:00:38.783Z"
     },
     {
       "pickKey": "m|753|arkansas_state_at_james_madison|DOG|away|ml",
@@ -79380,8 +79381,9 @@
       "line": 118,
       "price": 118,
       "tixFav": 71,
-      "monFav": 80,
-      "reason": "Tix 71% + $ 80% on fav"
+      "monFav": 82,
+      "reason": "Tix 71% + $ 82% on fav",
+      "leanUpdatedAt": "2026-12-31T16:00:38.785Z"
     },
     {
       "pickKey": "m|757|louisiana_tech_at_coastal_carolina|FAV|away|spread",
@@ -80109,6 +80111,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_745_1798732842398_7371_message_popup",
+      "capturedAt": "2026-12-31T16:00:42.421Z",
+      "alertTime": "4:00:42 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "745",
+      "market": "Game Spread",
+      "matchup": "Drexel @ William & Mary",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "Drexel +9.5",
+      "avgMove": "2.93%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "WPH",
+          "from": "+10 -110",
+          "to": "+9.5 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+11 -113",
+          "to": "+10 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+9.5 +115",
+          "to": "+9.5 +100"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|745|game spread|drexel +9.5|drexel @ william & mary|2.93%",
+      "coreId": "ncaam|745|game spread|drexel +9.5|drexel @ william & mary|2.93%"
+    },
     {
       "toastId": "sharp_play_live_660_747_1798732803503_4360_message_popup",
       "capturedAt": "2026-12-31T16:00:03.526Z",
@@ -83376,43 +83415,6 @@
       "source": "toast",
       "id": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%",
       "coreId": "ncaam|617|game spread|siena -3.5|siena @ fairfield|2.14%"
-    },
-    {
-      "toastId": "sharp_play_live_660_72_1798588304200_97582_message_popup",
-      "capturedAt": "2026-12-29T23:51:44.225Z",
-      "alertTime": "11:51:44 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "72",
-      "market": "Game Spread",
-      "matchup": "Toronto @ Anaheim",
-      "away": "Toronto",
-      "home": "Anaheim",
-      "startText": "Dec 29, 2026, 7:07 PM PT",
-      "selection": "Anaheim +1.5",
-      "avgMove": "2.55%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -257",
-          "to": "-1.5 +217"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1.5 -266",
-          "to": "-1.5 +210"
-        },
-        {
-          "name": "Sharp",
-          "from": "+1.5 -264",
-          "to": "-1.5 +205"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%",
-      "coreId": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%"
     }
   ]
 }
