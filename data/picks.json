@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:59:08.344Z",
+  "updatedAt": "2026-12-31T16:00:07.076Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79214,10 +79214,10 @@
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 81,
+      "tixFav": 80,
       "monFav": 87,
-      "reason": "Tix 81% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-31T15:54:04.762Z"
+      "reason": "Tix 80% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-31T15:59:24.763Z"
     },
     {
       "pickKey": "m|517|new_york_at_phoenix|DOG|home|ml",
@@ -79238,10 +79238,10 @@
       "market": "ml",
       "line": 120,
       "price": 120,
-      "tixFav": 81,
+      "tixFav": 80,
       "monFav": 87,
-      "reason": "Tix 81% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-31T15:54:04.765Z"
+      "reason": "Tix 80% + $ 87% on fav",
+      "leanUpdatedAt": "2026-12-31T15:59:24.765Z"
     },
     {
       "pickKey": "m|739|monmouth_at_stony_brook|DOG|away|spread",
@@ -79984,9 +79984,10 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 93,
+      "tixFav": 92,
       "monFav": 94,
-      "reason": "Tix 93% + $ 94% on fav"
+      "reason": "Tix 92% + $ 94% on fav",
+      "leanUpdatedAt": "2026-12-31T15:59:40.852Z"
     },
     {
       "pickKey": "m|13|winnipeg_at_calgary|DOG|home|ml",
@@ -80108,6 +80109,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_747_1798732803503_4360_message_popup",
+      "capturedAt": "2026-12-31T16:00:03.526Z",
+      "alertTime": "4:00:03 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "747",
+      "market": "Game Spread",
+      "matchup": "Campbell @ NC Wilmington",
+      "away": "Campbell",
+      "home": "NC Wilmington",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "Campbell +7.5",
+      "avgMove": "2.47%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+8 -107",
+          "to": "+7.5 -110"
+        },
+        {
+          "name": "JConsensus",
+          "from": "+7.5 +100",
+          "to": "+7.5 -110"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "+7.5 +110",
+          "to": "+7.5 +100"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|747|game spread|campbell +7.5|campbell @ nc wilmington|2.47%",
+      "coreId": "ncaam|747|game spread|campbell +7.5|campbell @ nc wilmington|2.47%"
+    },
     {
       "toastId": "sharp_play_live_660_759_1798732744966_75925_message_popup",
       "capturedAt": "2026-12-31T15:59:04.990Z",
@@ -83375,43 +83413,6 @@
       "source": "toast",
       "id": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%",
       "coreId": "nhl|72|game spread|anaheim +1.5|toronto @ anaheim|2.55%"
-    },
-    {
-      "toastId": "sharp_play_live_660_640_1798588186143_50529_message_popup",
-      "capturedAt": "2026-12-29T23:49:46.169Z",
-      "alertTime": "11:49:46 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "640",
-      "market": "Game Moneyline",
-      "matchup": "Valparaiso @ Bradley",
-      "away": "Valparaiso",
-      "home": "Bradley",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "Bradley +194",
-      "avgMove": "2.28%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+216",
-          "to": "+194"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+212",
-          "to": "+190"
-        },
-        {
-          "name": "BetWar",
-          "from": "+216",
-          "to": "+194"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%",
-      "coreId": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%"
     }
   ]
 }
