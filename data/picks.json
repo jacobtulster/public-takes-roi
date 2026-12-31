@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:22:34.418Z",
+  "updatedAt": "2026-12-31T00:22:54.530Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -78148,6 +78148,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_730_1798676571293_47939_message_popup",
+      "capturedAt": "2026-12-31T00:22:51.334Z",
+      "alertTime": "12:22:52 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "730",
+      "market": "Game Spread",
+      "matchup": "Morehead State @ UT Martin",
+      "away": "Morehead State",
+      "home": "UT Martin",
+      "startText": "Dec 30, 2026, 6:00 PM PT",
+      "selection": "UT Martin -10",
+      "avgMove": "2.16%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "AcesHigh",
+          "from": "-9.5 -107",
+          "to": "-10 -106"
+        },
+        {
+          "name": "Bone",
+          "from": "-10 -105",
+          "to": "-10 -115"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "-10 -104",
+          "to": "-10 -114"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|730|game spread|ut martin -10|morehead state @ ut martin|2.16%",
+      "coreId": "ncaam|730|game spread|ut martin -10|morehead state @ ut martin|2.16%"
+    },
+    {
       "toastId": "sharp_play_live_660_700_1798675146580_79390_message_popup",
       "capturedAt": "2026-12-30T23:59:06.603Z",
       "alertTime": "11:59:07 PM",
@@ -81459,43 +81496,6 @@
       "source": "toast",
       "id": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%",
       "coreId": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%"
-    },
-    {
-      "toastId": "sharp_play_live_660_252_1798567909647_95149_message_popup",
-      "capturedAt": "2026-12-29T18:11:49.674Z",
-      "alertTime": "6:11:51 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAF",
-      "gameNum": "252",
-      "market": "Game Moneyline",
-      "matchup": "Oklahoma State @ Clemson",
-      "away": "Oklahoma State",
-      "home": "Clemson",
-      "startText": "Dec 29, 2026, 2:30 PM PT",
-      "selection": "Clemson -177",
-      "avgMove": "2.48%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-163",
-          "to": "-179"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-169",
-          "to": "-186"
-        },
-        {
-          "name": "Sharp",
-          "from": "-158",
-          "to": "-180"
-        }
-      ],
-      "league": "2",
-      "source": "toast",
-      "id": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%",
-      "coreId": "ncaaf|252|game moneyline|clemson -177|oklahoma state @ clemson|2.48%"
     }
   ]
 }
