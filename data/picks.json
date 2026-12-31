@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:24:50.329Z",
+  "updatedAt": "2026-12-31T16:26:45.240Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80215,9 +80215,69 @@
       "monFav": 91,
       "reason": "Tix 95% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-31T16:23:48.772Z"
+    },
+    {
+      "pickKey": "m|1|pittsburgh_at_ottawa|DOG|away|ml",
+      "matchupId": "1|pittsburgh_at_ottawa|DOG|away|ml",
+      "loggedAt": "2026-12-31T16:25:50.853Z",
+      "sport": "NHL",
+      "league": "NHL - Thursday, December 31st",
+      "away": "Pittsburgh",
+      "home": "Ottawa",
+      "kick": "19:07",
+      "startAt": "2026-12-31T19:07:00.000Z",
+      "gameNumber": 1,
+      "takeRole": "DOG",
+      "takeTeam": "Pittsburgh",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 169,
+      "price": 169,
+      "tixFav": 92,
+      "monFav": 99,
+      "reason": "Tix 92% + $ 99% on fav"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_743_1798734401689_20642_message_popup",
+      "capturedAt": "2026-12-31T16:26:41.714Z",
+      "alertTime": "4:26:41 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "743",
+      "market": "Game Spread",
+      "matchup": "Troy @ Appalachian State",
+      "away": "Troy",
+      "home": "Appalachian State",
+      "startText": "Dec 31, 2026, 10:00 AM PT",
+      "selection": "Troy +8",
+      "avgMove": "2.23%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+8 -107",
+          "to": "+8 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+8 -109",
+          "to": "+8 -120"
+        },
+        {
+          "name": "WPH",
+          "from": "+8 -110",
+          "to": "+7.5 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|743|game spread|troy +8|troy @ appalachian state|2.23%",
+      "coreId": "ncaam|743|game spread|troy +8|troy @ appalachian state|2.23%"
+    },
     {
       "toastId": "sharp_play_live_660_306588_1798733454934_84912_message_popup",
       "capturedAt": "2026-12-31T16:10:54.958Z",
@@ -83485,43 +83545,6 @@
       "source": "toast",
       "id": "ncaam|622|game spread|murray state -12|illinois chicago @ murray state|2.5%",
       "coreId": "ncaam|622|game spread|murray state -12|illinois chicago @ murray state|2.5%"
-    },
-    {
-      "toastId": "sharp_play_live_660_610_1798588647351_62805_message_popup",
-      "capturedAt": "2026-12-29T23:57:27.382Z",
-      "alertTime": "11:57:27 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "610",
-      "market": "Game Moneyline",
-      "matchup": "Iona @ Merrimack",
-      "away": "Iona",
-      "home": "Merrimack",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Merrimack -188",
-      "avgMove": "2.9%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-167",
-          "to": "-190"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-170",
-          "to": "-194"
-        },
-        {
-          "name": "Bet105",
-          "from": "-167",
-          "to": "-190"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%",
-      "coreId": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%"
     }
   ]
 }
