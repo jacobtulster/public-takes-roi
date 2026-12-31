@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:22:54.530Z",
+  "updatedAt": "2026-12-31T00:25:40.742Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68386,8 +68386,8 @@
       "line": -1.5,
       "price": -105,
       "tixFav": 39,
-      "monFav": 42,
-      "reason": "Tix 39% + $ 42% on fav (<50)",
+      "monFav": 40,
+      "reason": "Tix 39% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.532Z"
     },
     {
@@ -68410,8 +68410,8 @@
       "line": -116,
       "price": -116,
       "tixFav": 39,
-      "monFav": 42,
-      "reason": "Tix 39% + $ 42% on fav (<50)",
+      "monFav": 40,
+      "reason": "Tix 39% + $ 40% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:48:36.534Z"
     },
     {
@@ -75524,8 +75524,8 @@
       "line": -3.5,
       "price": -104,
       "tixFav": 27,
-      "monFav": 27,
-      "reason": "Tix 27% + $ 27% on fav (<50)",
+      "monFav": 26,
+      "reason": "Tix 27% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.553Z"
     },
     {
@@ -75548,8 +75548,8 @@
       "line": -143,
       "price": -143,
       "tixFav": 27,
-      "monFav": 27,
-      "reason": "Tix 27% + $ 27% on fav (<50)",
+      "monFav": 26,
+      "reason": "Tix 27% + $ 26% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.555Z"
     },
     {
@@ -76459,9 +76459,9 @@
       "market": "spread",
       "line": 10.5,
       "price": -106,
-      "tixFav": 72,
-      "monFav": 80,
-      "reason": "Tix 72% + $ 80% on fav",
+      "tixFav": 70,
+      "monFav": 91,
+      "reason": "Tix 70% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:26.636Z"
     },
     {
@@ -76483,9 +76483,9 @@
       "market": "ml",
       "line": 434,
       "price": 434,
-      "tixFav": 72,
-      "monFav": 80,
-      "reason": "Tix 72% + $ 80% on fav",
+      "tixFav": 70,
+      "monFav": 91,
+      "reason": "Tix 70% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-30T14:59:26.639Z"
     },
     {
@@ -76555,9 +76555,9 @@
       "market": "spread",
       "line": 10,
       "price": -110,
-      "tixFav": 83,
+      "tixFav": 86,
       "monFav": 98,
-      "reason": "Tix 83% + $ 98% on fav",
+      "reason": "Tix 86% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-30T15:23:20.772Z"
     },
     {
@@ -76579,9 +76579,9 @@
       "market": "ml",
       "line": 434,
       "price": 434,
-      "tixFav": 83,
+      "tixFav": 86,
       "monFav": 98,
-      "reason": "Tix 83% + $ 98% on fav",
+      "reason": "Tix 86% + $ 98% on fav",
       "leanUpdatedAt": "2026-12-30T15:23:20.776Z"
     },
     {
@@ -76775,8 +76775,8 @@
       "line": -103,
       "price": -103,
       "tixFav": 81,
-      "monFav": 79,
-      "reason": "Tix 81% + $ 79% on fav",
+      "monFav": 80,
+      "reason": "Tix 81% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -78144,6 +78144,52 @@
       "monFav": 75,
       "reason": "Tix 76% + $ 75% on fav",
       "leanUpdatedAt": "2026-12-30T23:42:40.020Z"
+    },
+    {
+      "pickKey": "m|731|lindenwood_at_siu_edwardsville|DOG|away|spread",
+      "matchupId": "731|lindenwood_at_siu_edwardsville|DOG|away|spread",
+      "loggedAt": "2026-12-31T00:24:39.628Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Lindenwood",
+      "home": "SIU Edwardsville",
+      "kick": "2:00",
+      "startAt": "2026-12-31T02:00:00.000Z",
+      "gameNumber": 731,
+      "takeRole": "DOG",
+      "takeTeam": "Lindenwood",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 6,
+      "price": -107,
+      "tixFav": 97,
+      "monFav": 90,
+      "reason": "Tix 97% + $ 90% on fav"
+    },
+    {
+      "pickKey": "m|731|lindenwood_at_siu_edwardsville|DOG|away|ml",
+      "matchupId": "731|lindenwood_at_siu_edwardsville|DOG|away|ml",
+      "loggedAt": "2026-12-31T00:24:39.630Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Wednesday, December 30th",
+      "away": "Lindenwood",
+      "home": "SIU Edwardsville",
+      "kick": "2:00",
+      "startAt": "2026-12-31T02:00:00.000Z",
+      "gameNumber": 731,
+      "takeRole": "DOG",
+      "takeTeam": "Lindenwood",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 214,
+      "price": 214,
+      "tixFav": 97,
+      "monFav": 90,
+      "reason": "Tix 97% + $ 90% on fav"
     }
   ],
   "sharpPlays": [
