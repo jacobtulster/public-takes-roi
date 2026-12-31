@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:10:27.971Z",
+  "updatedAt": "2026-12-31T19:12:21.563Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79176,9 +79176,9 @@
       "market": "spread",
       "line": 5,
       "price": -108,
-      "tixFav": 79,
+      "tixFav": 78,
       "monFav": 93,
-      "reason": "Tix 79% + $ 93% on fav",
+      "reason": "Tix 78% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.763Z"
     },
     {
@@ -79200,9 +79200,9 @@
       "market": "ml",
       "line": 162,
       "price": 162,
-      "tixFav": 79,
+      "tixFav": 78,
       "monFav": 93,
-      "reason": "Tix 79% + $ 93% on fav",
+      "reason": "Tix 78% + $ 93% on fav",
       "leanUpdatedAt": "2026-12-31T17:50:20.768Z"
     },
     {
@@ -80012,9 +80012,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 90,
-      "monFav": 88,
-      "reason": "Tix 90% + $ 88% on fav",
+      "tixFav": 89,
+      "monFav": 72,
+      "reason": "Tix 89% + $ 72% on fav",
       "leanUpdatedAt": "2026-12-31T15:59:40.852Z"
     },
     {
@@ -80037,8 +80037,8 @@
       "line": 119,
       "price": 119,
       "tixFav": 82,
-      "monFav": 94,
-      "reason": "Tix 82% + $ 94% on fav",
+      "monFav": 96,
+      "reason": "Tix 82% + $ 96% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.896Z"
     },
     {
@@ -80060,9 +80060,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 89,
-      "monFav": 80,
-      "reason": "Tix 89% + $ 80% on fav",
+      "tixFav": 87,
+      "monFav": 73,
+      "reason": "Tix 87% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.900Z"
     },
     {
@@ -80276,9 +80276,9 @@
       "market": "spread",
       "line": 3.5,
       "price": -115,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 84,
-      "reason": "Tix 70% + $ 84% on fav",
+      "reason": "Tix 71% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:08.856Z"
     },
     {
@@ -80300,9 +80300,9 @@
       "market": "ml",
       "line": 131,
       "price": 131,
-      "tixFav": 70,
+      "tixFav": 71,
       "monFav": 84,
-      "reason": "Tix 70% + $ 84% on fav",
+      "reason": "Tix 71% + $ 84% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:08.862Z"
     },
     {
@@ -80373,8 +80373,8 @@
       "line": 117,
       "price": 117,
       "tixFav": 75,
-      "monFav": 85,
-      "reason": "Tix 75% + $ 85% on fav",
+      "monFav": 86,
+      "reason": "Tix 75% + $ 86% on fav",
       "leanUpdatedAt": "2026-12-31T16:47:58.857Z"
     },
     {
@@ -80827,7 +80827,7 @@
       "tixFav": 70,
       "monFav": 90,
       "reason": "Tix 70% + $ 90% on fav",
-      "leanUpdatedAt": "2026-12-31T19:10:22.453Z"
+      "leanUpdatedAt": "2026-12-31T19:10:29.929Z"
     },
     {
       "pickKey": "m|773|csu_northridge_at_sacramento_state|DOG|home|ml",
@@ -80851,10 +80851,52 @@
       "tixFav": 70,
       "monFav": 90,
       "reason": "Tix 70% + $ 90% on fav",
-      "leanUpdatedAt": "2026-12-31T19:10:22.455Z"
+      "leanUpdatedAt": "2026-12-31T19:10:29.932Z"
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_267_1798744338175_4777_message_popup",
+      "capturedAt": "2026-12-31T19:12:18.201Z",
+      "alertTime": "7:12:16 PM",
+      "profile": "LINES",
+      "sport": "NCAAF",
+      "gameNum": "267",
+      "market": "Game Total",
+      "matchup": "Baylor @ Missouri",
+      "away": "Baylor",
+      "home": "Missouri",
+      "startText": "Dec 31, 2026, 4:30 PM PT",
+      "selection": "Over 45",
+      "avgMove": "1 pt",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "Sports411",
+          "from": "44.5o -122",
+          "to": "46o -122"
+        },
+        {
+          "name": "Circa",
+          "from": "45o -110",
+          "to": "46o -110"
+        },
+        {
+          "name": "Draft Kings",
+          "from": "44.5o -115",
+          "to": "45.5o -105"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "45o -120",
+          "to": "46o -106"
+        }
+      ],
+      "league": "2",
+      "source": "toast",
+      "id": "ncaaf|267|game total|over 45|baylor @ missouri|1 pt",
+      "coreId": "ncaaf|267|game total|over 45|baylor @ missouri|1 pt"
+    },
     {
       "toastId": "sharp_play_live_660_773_1798744224957_50275_message_popup",
       "capturedAt": "2026-12-31T19:10:24.983Z",
@@ -83987,43 +84029,6 @@
       "source": "toast",
       "id": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%",
       "coreId": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%"
-    },
-    {
-      "toastId": "sharp_play_live_660_565_1798597931480_5576_message_popup",
-      "capturedAt": "2026-12-30T02:32:11.512Z",
-      "alertTime": "2:32:11 AM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "565",
-      "market": "Game Spread",
-      "matchup": "Houston @ L.A. Lakers",
-      "away": "Houston",
-      "home": "L.A. Lakers",
-      "startText": "Dec 29, 2026, 7:40 PM PT",
-      "selection": "Houston -1.5",
-      "avgMove": "2.09%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-1 -100",
-          "to": "-1 -109"
-        },
-        {
-          "name": "Consensus0c",
-          "from": "-1 +106",
-          "to": "-1 -103"
-        },
-        {
-          "name": "Polymarket",
-          "from": "-1.5 +113",
-          "to": "-1.5 +104"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|565|game spread|houston -1.5|houston @ l.a. lakers|2.09%",
-      "coreId": "nba|565|game spread|houston -1.5|houston @ l.a. lakers|2.09%"
     }
   ]
 }
