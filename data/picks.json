@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:51:24.532Z",
+  "updatedAt": "2026-12-31T01:52:30.546Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -78424,6 +78424,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_509_1798681947127_72721_message_popup",
+      "capturedAt": "2026-12-31T01:52:27.153Z",
+      "alertTime": "1:52:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "509",
+      "market": "Game Spread",
+      "matchup": "Denver @ Minnesota",
+      "away": "Denver",
+      "home": "Minnesota",
+      "startText": "Dec 31, 2026, 1:10 PM PT",
+      "selection": "Denver -1.5",
+      "avgMove": "2.35%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1.5 -105",
+          "to": "-1.5 -116"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1.5 -109",
+          "to": "-1.5 -120"
+        },
+        {
+          "name": "Bet105",
+          "from": "-1.5 -105",
+          "to": "-1.5 -116"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|509|game spread|denver -1.5|denver @ minnesota|2.35%",
+      "coreId": "nba|509|game spread|denver -1.5|denver @ minnesota|2.35%"
+    },
+    {
+      "toastId": "sharp_play_live_660_509_1798681946362_71942_message_popup",
+      "capturedAt": "2026-12-31T01:52:26.392Z",
+      "alertTime": "1:52:27 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "509",
+      "market": "Game Moneyline",
+      "matchup": "Denver @ Minnesota",
+      "away": "Denver",
+      "home": "Minnesota",
+      "startText": "Dec 31, 2026, 1:10 PM PT",
+      "selection": "Denver -107",
+      "avgMove": "2.33%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-114",
+          "to": "-125"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-118",
+          "to": "-130"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-107",
+          "to": "-118"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|509|game moneyline|denver -107|denver @ minnesota|2.33%",
+      "coreId": "nba|509|game moneyline|denver -107|denver @ minnesota|2.33%"
+    },
+    {
       "toastId": "sharp_play_live_660_730_1798676571293_47939_message_popup",
       "capturedAt": "2026-12-31T00:22:51.334Z",
       "alertTime": "12:22:52 AM",
@@ -81698,80 +81772,6 @@
       "source": "toast",
       "id": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%",
       "coreId": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306515_1798584274588_33519_message_popup",
-      "capturedAt": "2026-12-29T22:44:34.621Z",
-      "alertTime": "10:44:36 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306515",
-      "market": "Game Spread",
-      "matchup": "Delaware State @ Rutgers",
-      "away": "Delaware State",
-      "home": "Rutgers",
-      "startText": "Dec 29, 2026, 3:00 PM PT",
-      "selection": "Delaware State +28.5",
-      "avgMove": "2.45%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+28.5 -105",
-          "to": "+28.5 -114"
-        },
-        {
-          "name": "Fanatics",
-          "from": "+29.5 -115",
-          "to": "+28.5 -110"
-        },
-        {
-          "name": "Bovada",
-          "from": "+28.5 -105",
-          "to": "+28 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306515|game spread|delaware state +28.5|delaware state @ rutgers|2.45%",
-      "coreId": "ncaam|306515|game spread|delaware state +28.5|delaware state @ rutgers|2.45%"
-    },
-    {
-      "toastId": "sharp_play_live_660_71_1798584151785_853_message_popup",
-      "capturedAt": "2026-12-29T22:42:31.828Z",
-      "alertTime": "10:42:34 PM",
-      "profile": "DEFAULT",
-      "sport": "NHL",
-      "gameNum": "71",
-      "market": "Game Spread",
-      "matchup": "Toronto @ Anaheim",
-      "away": "Toronto",
-      "home": "Anaheim",
-      "startText": "Dec 29, 2026, 7:07 PM PT",
-      "selection": "Toronto +1.5",
-      "avgMove": "2.63%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+1.5 -252",
-          "to": "-1.5 +221"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+1.5 -262",
-          "to": "-1.5 +213"
-        },
-        {
-          "name": "Bracco",
-          "from": "+1.5 -256",
-          "to": "-1.5 +207"
-        }
-      ],
-      "league": "7",
-      "source": "toast",
-      "id": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%",
-      "coreId": "nhl|71|game spread|toronto +1.5|toronto @ anaheim|2.63%"
     }
   ]
 }
