@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:05:12.763Z",
+  "updatedAt": "2026-12-31T01:08:19.020Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -77634,7 +77634,16 @@
       "tixFav": 73,
       "monFav": 91,
       "reason": "Tix 73% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T16:55:16.650Z"
+      "leanUpdatedAt": "2026-12-30T16:55:16.650Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 81,
+      "homeScore": 70,
+      "gradedAt": "2026-12-31T01:07:15.771Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911067",
+      "espnAway": "Akron Zips",
+      "espnHome": "Massachusetts Minutemen"
     },
     {
       "pickKey": "m|735|akron_at_massachusetts|DOG|home|ml",
@@ -77658,7 +77667,16 @@
       "tixFav": 73,
       "monFav": 91,
       "reason": "Tix 73% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-30T16:55:16.652Z"
+      "leanUpdatedAt": "2026-12-30T16:55:16.652Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 81,
+      "homeScore": 70,
+      "gradedAt": "2026-12-31T01:07:15.771Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911067",
+      "espnAway": "Akron Zips",
+      "espnHome": "Massachusetts Minutemen"
     },
     {
       "pickKey": "m|81|toronto_at_los_angeles|DOG|away|ml",
@@ -78177,7 +78195,7 @@
       "takeRole": "DOG",
       "takeTeam": "Lindenwood",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 6,
@@ -78201,7 +78219,7 @@
       "takeRole": "DOG",
       "takeTeam": "Lindenwood",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 214,
