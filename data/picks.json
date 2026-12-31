@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:07:20.033Z",
+  "updatedAt": "2026-12-31T17:07:38.144Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80372,6 +80372,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_745_1798736854913_68226_message_popup",
+      "capturedAt": "2026-12-31T17:07:34.939Z",
+      "alertTime": "5:07:34 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "745",
+      "market": "Game Spread",
+      "matchup": "Drexel @ William & Mary",
+      "away": "Drexel",
+      "home": "William & Mary",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "Drexel +10.5",
+      "avgMove": "2.08%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "Bone",
+          "from": "+10.5 -107",
+          "to": "+10.5 -117"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+10.5 -112",
+          "to": "+10 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+10.5 -114",
+          "to": "+10 -113"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|745|game spread|drexel +10.5|drexel @ william & mary|2.08%",
+      "coreId": "ncaam|745|game spread|drexel +10.5|drexel @ william & mary|2.08%"
+    },
+    {
       "toastId": "sharp_play_live_660_763_1798736469831_34501_message_popup",
       "capturedAt": "2026-12-31T17:01:09.859Z",
       "alertTime": "5:01:09 PM",
@@ -83608,48 +83645,6 @@
       "source": "toast",
       "id": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%",
       "coreId": "ncaam|306537|game spread|new hampshire +36.5|new hampshire @ iowa state|2.82%"
-    },
-    {
-      "toastId": "sharp_play_live_660_657_1798589600639_23521_message_popup",
-      "capturedAt": "2026-12-30T00:13:20.670Z",
-      "alertTime": "12:13:20 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "657",
-      "market": "Game Moneyline",
-      "matchup": "San Diego State @ UCLA",
-      "away": "San Diego State",
-      "home": "UCLA",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "San Diego State +364",
-      "avgMove": "32¢",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-518",
-          "to": "-465"
-        },
-        {
-          "name": "Circa",
-          "from": "-460",
-          "to": "-435"
-        },
-        {
-          "name": "BetMGM",
-          "from": "-500",
-          "to": "-475"
-        },
-        {
-          "name": "Draft Kings",
-          "from": "-481",
-          "to": "-457"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|657|game moneyline|san diego state +364|san diego state @ ucla|32¢",
-      "coreId": "ncaam|657|game moneyline|san diego state +364|san diego state @ ucla|32¢"
     }
   ]
 }
