@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:28:13.776Z",
+  "updatedAt": "2026-12-31T21:55:03.633Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -68456,7 +68456,16 @@
       "tixFav": 41,
       "monFav": 42,
       "reason": "Tix 41% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-12-31T17:00:30.740Z"
+      "leanUpdatedAt": "2026-12-31T17:00:30.740Z",
+      "result": "W",
+      "profit": 0.8772,
+      "awayScore": 18,
+      "homeScore": 22,
+      "gradedAt": "2026-12-31T21:54:00.072Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874429",
+      "espnAway": "Florida Gators",
+      "espnHome": "Nebraska Cornhuskers"
     },
     {
       "pickKey": "m|261|florida_at_nebraska|DOG|home|ml",
@@ -68480,7 +68489,16 @@
       "tixFav": 41,
       "monFav": 42,
       "reason": "Tix 41% + $ 42% on fav (<50)",
-      "leanUpdatedAt": "2026-12-31T17:00:30.743Z"
+      "leanUpdatedAt": "2026-12-31T17:00:30.743Z",
+      "result": "W",
+      "profit": 1.27,
+      "awayScore": 18,
+      "homeScore": 22,
+      "gradedAt": "2026-12-31T21:54:00.072Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874429",
+      "espnAway": "Florida Gators",
+      "espnHome": "Nebraska Cornhuskers"
     },
     {
       "pickKey": "m|273|iowa_at_notre_dame|DOG|away|spread",
@@ -79219,14 +79237,14 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 2.5,
       "price": -106,
-      "tixFav": 79,
-      "monFav": 91,
-      "reason": "Tix 79% + $ 91% on fav",
+      "tixFav": 28,
+      "monFav": 37,
+      "reason": "Tix 28% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T15:59:24.763Z"
     },
     {
@@ -79243,14 +79261,14 @@
       "takeRole": "DOG",
       "takeTeam": "Phoenix",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 120,
       "price": 120,
-      "tixFav": 79,
-      "monFav": 91,
-      "reason": "Tix 79% + $ 91% on fav",
+      "tixFav": 28,
+      "monFav": 37,
+      "reason": "Tix 28% + $ 37% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T15:59:24.765Z"
     },
     {
@@ -79275,7 +79293,16 @@
       "tixFav": 71,
       "monFav": 90,
       "reason": "Tix 71% + $ 90% on fav",
-      "leanUpdatedAt": "2026-12-31T16:01:02.759Z"
+      "leanUpdatedAt": "2026-12-31T16:01:02.759Z",
+      "result": "W",
+      "profit": 0.9174,
+      "awayScore": 54,
+      "homeScore": 56,
+      "gradedAt": "2026-12-31T21:54:02.195Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905212",
+      "espnAway": "Monmouth Hawks",
+      "espnHome": "Stony Brook Seawolves"
     },
     {
       "pickKey": "m|739|monmouth_at_stony_brook|DOG|away|ml",
@@ -79299,7 +79326,16 @@
       "tixFav": 71,
       "monFav": 90,
       "reason": "Tix 71% + $ 90% on fav",
-      "leanUpdatedAt": "2026-12-31T16:01:02.762Z"
+      "leanUpdatedAt": "2026-12-31T16:01:02.762Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 54,
+      "homeScore": 56,
+      "gradedAt": "2026-12-31T21:54:02.195Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905212",
+      "espnAway": "Monmouth Hawks",
+      "espnHome": "Stony Brook Seawolves"
     },
     {
       "pickKey": "m|745|drexel_at_william_mary|DOG|away|spread",
@@ -79323,7 +79359,16 @@
       "tixFav": 96,
       "monFav": 95,
       "reason": "Tix 96% + $ 95% on fav",
-      "leanUpdatedAt": "2026-12-31T15:55:14.773Z"
+      "leanUpdatedAt": "2026-12-31T15:55:14.773Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 76,
+      "homeScore": 90,
+      "gradedAt": "2026-12-31T21:54:02.196Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905213",
+      "espnAway": "Drexel Dragons",
+      "espnHome": "William & Mary Tribe"
     },
     {
       "pickKey": "m|745|drexel_at_william_mary|DOG|away|ml",
@@ -79347,7 +79392,16 @@
       "tixFav": 96,
       "monFav": 95,
       "reason": "Tix 96% + $ 95% on fav",
-      "leanUpdatedAt": "2026-12-31T15:55:14.776Z"
+      "leanUpdatedAt": "2026-12-31T15:55:14.776Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 76,
+      "homeScore": 90,
+      "gradedAt": "2026-12-31T21:54:02.197Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905213",
+      "espnAway": "Drexel Dragons",
+      "espnHome": "William & Mary Tribe"
     },
     {
       "pickKey": "m|753|arkansas_state_at_james_madison|DOG|away|spread",
@@ -79371,7 +79425,16 @@
       "tixFav": 73,
       "monFav": 98,
       "reason": "Tix 73% + $ 98% on fav",
-      "leanUpdatedAt": "2026-12-31T16:00:38.783Z"
+      "leanUpdatedAt": "2026-12-31T16:00:38.783Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 93,
+      "homeScore": 96,
+      "gradedAt": "2026-12-31T21:54:02.197Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911961",
+      "espnAway": "Arkansas State Red Wolves",
+      "espnHome": "James Madison Dukes"
     },
     {
       "pickKey": "m|753|arkansas_state_at_james_madison|DOG|away|ml",
@@ -79395,7 +79458,16 @@
       "tixFav": 73,
       "monFav": 98,
       "reason": "Tix 73% + $ 98% on fav",
-      "leanUpdatedAt": "2026-12-31T16:00:38.785Z"
+      "leanUpdatedAt": "2026-12-31T16:00:38.785Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 93,
+      "homeScore": 96,
+      "gradedAt": "2026-12-31T21:54:02.198Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911961",
+      "espnAway": "Arkansas State Red Wolves",
+      "espnHome": "James Madison Dukes"
     },
     {
       "pickKey": "m|757|louisiana_tech_at_coastal_carolina|FAV|away|spread",
@@ -79553,14 +79625,14 @@
       "takeRole": "DOG",
       "takeTeam": "Marquette",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 2.5,
       "price": -116,
-      "tixFav": 72,
-      "monFav": 87,
-      "reason": "Tix 72% + $ 87% on fav",
+      "tixFav": 80,
+      "monFav": 80,
+      "reason": "Tix 80% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:54.799Z"
     },
     {
@@ -79577,14 +79649,14 @@
       "takeRole": "DOG",
       "takeTeam": "Marquette",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "favorable",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 117,
       "price": 117,
-      "tixFav": 72,
-      "monFav": 87,
-      "reason": "Tix 72% + $ 87% on fav",
+      "tixFav": 80,
+      "monFav": 80,
+      "reason": "Tix 80% + $ 80% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:54.802Z"
     },
     {
@@ -79649,14 +79721,14 @@
       "takeRole": "FAV",
       "takeTeam": "Western Kentucky",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "spread",
       "line": -2,
       "price": -118,
-      "tixFav": 22,
-      "monFav": 16,
-      "reason": "Tix 22% + $ 16% on fav (<50)",
+      "tixFav": 36,
+      "monFav": 32,
+      "reason": "Tix 36% + $ 32% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.784Z"
     },
     {
@@ -79673,14 +79745,14 @@
       "takeRole": "FAV",
       "takeTeam": "Western Kentucky",
       "takeSide": "away",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "fav_favorable",
       "market": "ml",
       "line": -145,
       "price": -145,
-      "tixFav": 22,
-      "monFav": 16,
-      "reason": "Tix 22% + $ 16% on fav (<50)",
+      "tixFav": 36,
+      "monFav": 32,
+      "reason": "Tix 36% + $ 32% on fav (<50)",
       "leanUpdatedAt": "2026-12-31T16:18:50.787Z"
     },
     {
@@ -79750,9 +79822,9 @@
       "market": "spread",
       "line": 9.5,
       "price": -110,
-      "tixFav": 83,
+      "tixFav": 79,
       "monFav": 99,
-      "reason": "Tix 83% + $ 99% on fav",
+      "reason": "Tix 79% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T16:13:30.803Z"
     },
     {
@@ -79774,9 +79846,9 @@
       "market": "ml",
       "line": 378,
       "price": 378,
-      "tixFav": 83,
+      "tixFav": 79,
       "monFav": 99,
-      "reason": "Tix 83% + $ 99% on fav",
+      "reason": "Tix 79% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T16:13:30.806Z"
     },
     {
@@ -79798,9 +79870,9 @@
       "market": "spread",
       "line": 8.5,
       "price": -105,
-      "tixFav": 93,
-      "monFav": 92,
-      "reason": "Tix 93% + $ 92% on fav",
+      "tixFav": 92,
+      "monFav": 91,
+      "reason": "Tix 92% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.795Z"
     },
     {
@@ -79822,9 +79894,9 @@
       "market": "ml",
       "line": 330,
       "price": 330,
-      "tixFav": 93,
-      "monFav": 92,
-      "reason": "Tix 93% + $ 92% on fav",
+      "tixFav": 92,
+      "monFav": 91,
+      "reason": "Tix 92% + $ 91% on fav",
       "leanUpdatedAt": "2026-12-31T15:49:36.800Z"
     },
     {
@@ -79846,9 +79918,9 @@
       "market": "spread",
       "line": 6.5,
       "price": -111,
-      "tixFav": 86,
+      "tixFav": 88,
       "monFav": 99,
-      "reason": "Tix 86% + $ 99% on fav",
+      "reason": "Tix 88% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:26.834Z"
     },
     {
@@ -79870,9 +79942,9 @@
       "market": "ml",
       "line": 215,
       "price": 215,
-      "tixFav": 86,
+      "tixFav": 88,
       "monFav": 99,
-      "reason": "Tix 86% + $ 99% on fav",
+      "reason": "Tix 88% + $ 99% on fav",
       "leanUpdatedAt": "2026-12-31T17:46:26.837Z"
     },
     {
@@ -79945,7 +80017,16 @@
       "tixFav": 94,
       "monFav": 99,
       "reason": "Tix 94% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:39:36.838Z"
+      "leanUpdatedAt": "2026-12-31T16:39:36.838Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 3,
+      "homeScore": 6,
+      "gradedAt": "2026-12-31T21:54:02.517Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893035",
+      "espnAway": "Pittsburgh Penguins",
+      "espnHome": "Ottawa Senators"
     },
     {
       "pickKey": "m|3|carolina_at_detroit|DOG|home|spread",
@@ -79969,7 +80050,16 @@
       "tixFav": 93,
       "monFav": 91,
       "reason": "Tix 93% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-31T16:05:32.877Z"
+      "leanUpdatedAt": "2026-12-31T16:05:32.877Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 5,
+      "homeScore": 3,
+      "gradedAt": "2026-12-31T21:54:02.518Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893036",
+      "espnAway": "Carolina Hurricanes",
+      "espnHome": "Detroit Red Wings"
     },
     {
       "pickKey": "m|7|montreal_at_tampa_bay|DOG|home|ml",
@@ -79993,7 +80083,16 @@
       "tixFav": 39,
       "monFav": 9,
       "reason": "Tix 39% + $ 9% on fav (<50)",
-      "leanUpdatedAt": "2026-12-31T15:54:26.989Z"
+      "leanUpdatedAt": "2026-12-31T15:54:26.989Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 4,
+      "homeScore": 1,
+      "gradedAt": "2026-12-31T21:54:02.518Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893037",
+      "espnAway": "Montreal Canadiens",
+      "espnHome": "Tampa Bay Lightning"
     },
     {
       "pickKey": "m|9|st_louis_at_vegas|DOG|away|ml",
@@ -80038,9 +80137,9 @@
       "market": "ml",
       "line": 119,
       "price": 119,
-      "tixFav": 83,
-      "monFav": 96,
-      "reason": "Tix 83% + $ 96% on fav",
+      "tixFav": 84,
+      "monFav": 94,
+      "reason": "Tix 84% + $ 94% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.896Z"
     },
     {
@@ -80062,9 +80161,9 @@
       "market": "ml",
       "line": 129,
       "price": 129,
-      "tixFav": 87,
-      "monFav": 72,
-      "reason": "Tix 87% + $ 72% on fav",
+      "tixFav": 88,
+      "monFav": 76,
+      "reason": "Tix 88% + $ 76% on fav",
       "leanUpdatedAt": "2026-12-31T15:54:20.900Z"
     },
     {
@@ -80089,7 +80188,16 @@
       "tixFav": 81,
       "monFav": 74,
       "reason": "Tix 81% + $ 74% on fav",
-      "leanUpdatedAt": "2026-12-31T16:28:22.819Z"
+      "leanUpdatedAt": "2026-12-31T16:28:22.819Z",
+      "result": "W",
+      "profit": 0.9346,
+      "awayScore": 73,
+      "homeScore": 63,
+      "gradedAt": "2026-12-31T21:54:02.843Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921113",
+      "espnAway": "North Alabama Lions",
+      "espnHome": "Bellarmine Knights"
     },
     {
       "pickKey": "m|306575|north_alabama_at_bellarmine|DOG|away|ml",
@@ -80113,7 +80221,16 @@
       "tixFav": 81,
       "monFav": 74,
       "reason": "Tix 81% + $ 74% on fav",
-      "leanUpdatedAt": "2026-12-31T16:28:22.822Z"
+      "leanUpdatedAt": "2026-12-31T16:28:22.822Z",
+      "result": "W",
+      "profit": 1.84,
+      "awayScore": 73,
+      "homeScore": 63,
+      "gradedAt": "2026-12-31T21:54:02.843Z",
+      "gradeSource": "espn",
+      "espnEventId": "401921113",
+      "espnAway": "North Alabama Lions",
+      "espnHome": "Bellarmine Knights"
     },
     {
       "pickKey": "m|799|cornell_at_gonzaga|DOG|away|spread",
@@ -80158,9 +80275,9 @@
       "market": "spread",
       "line": 5.5,
       "price": -108,
-      "tixFav": 78,
-      "monFav": 86,
-      "reason": "Tix 78% + $ 86% on fav",
+      "tixFav": 80,
+      "monFav": 71,
+      "reason": "Tix 80% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.802Z"
     },
     {
@@ -80182,9 +80299,9 @@
       "market": "ml",
       "line": 194,
       "price": 194,
-      "tixFav": 78,
-      "monFav": 86,
-      "reason": "Tix 78% + $ 86% on fav",
+      "tixFav": 80,
+      "monFav": 71,
+      "reason": "Tix 80% + $ 71% on fav",
       "leanUpdatedAt": "2026-12-31T17:40:42.804Z"
     },
     {
@@ -80209,7 +80326,16 @@
       "tixFav": 93,
       "monFav": 91,
       "reason": "Tix 93% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-31T16:28:22.757Z"
+      "leanUpdatedAt": "2026-12-31T16:28:22.757Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 64,
+      "homeScore": 82,
+      "gradedAt": "2026-12-31T21:54:02.843Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911960",
+      "espnAway": "Southern Miss Golden Eagles",
+      "espnHome": "Georgia State Panthers"
     },
     {
       "pickKey": "m|741|southern_miss_at_georgia_state|DOG|away|ml",
@@ -80233,7 +80359,16 @@
       "tixFav": 93,
       "monFav": 91,
       "reason": "Tix 93% + $ 91% on fav",
-      "leanUpdatedAt": "2026-12-31T16:28:22.759Z"
+      "leanUpdatedAt": "2026-12-31T16:28:22.759Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 64,
+      "homeScore": 82,
+      "gradedAt": "2026-12-31T21:54:02.843Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911960",
+      "espnAway": "Southern Miss Golden Eagles",
+      "espnHome": "Georgia State Panthers"
     },
     {
       "pickKey": "m|1|pittsburgh_at_ottawa|DOG|away|ml",
@@ -80257,7 +80392,16 @@
       "tixFav": 93,
       "monFav": 99,
       "reason": "Tix 93% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:32:30.836Z"
+      "leanUpdatedAt": "2026-12-31T16:32:30.836Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 3,
+      "homeScore": 6,
+      "gradedAt": "2026-12-31T21:54:02.844Z",
+      "gradeSource": "espn",
+      "espnEventId": "401893035",
+      "espnAway": "Pittsburgh Penguins",
+      "espnHome": "Ottawa Senators"
     },
     {
       "pickKey": "m|306581|jacksonville_at_ut_arlington|DOG|away|spread",
@@ -80449,7 +80593,16 @@
       "tixFav": 98,
       "monFav": 87,
       "reason": "Tix 98% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-31T18:26:30.524Z"
+      "leanUpdatedAt": "2026-12-31T18:26:30.524Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 70,
+      "homeScore": 86,
+      "gradedAt": "2026-12-31T21:54:02.849Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917960",
+      "espnAway": "Austin Peay Governors",
+      "espnHome": "Queens University Royals"
     },
     {
       "pickKey": "m|306579|austin_peay_at_queens_nc|DOG|away|ml",
@@ -80473,7 +80626,16 @@
       "tixFav": 98,
       "monFav": 87,
       "reason": "Tix 98% + $ 87% on fav",
-      "leanUpdatedAt": "2026-12-31T18:26:30.527Z"
+      "leanUpdatedAt": "2026-12-31T18:26:30.527Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 70,
+      "homeScore": 86,
+      "gradedAt": "2026-12-31T21:54:02.850Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917960",
+      "espnAway": "Austin Peay Governors",
+      "espnHome": "Queens University Royals"
     },
     {
       "pickKey": "m|306577|florida_gulf_coast_at_central_arkansas|DOG|away|spread",
@@ -80497,7 +80659,16 @@
       "tixFav": 83,
       "monFav": 85,
       "reason": "Tix 83% + $ 85% on fav",
-      "leanUpdatedAt": "2026-12-31T18:05:04.886Z"
+      "leanUpdatedAt": "2026-12-31T18:05:04.886Z",
+      "result": "W",
+      "profit": 0.9434,
+      "awayScore": 67,
+      "homeScore": 64,
+      "gradedAt": "2026-12-31T21:54:02.850Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917947",
+      "espnAway": "Florida Gulf Coast Eagles",
+      "espnHome": "Central Arkansas Bears"
     },
     {
       "pickKey": "m|306577|florida_gulf_coast_at_central_arkansas|DOG|away|ml",
@@ -80521,7 +80692,16 @@
       "tixFav": 83,
       "monFav": 85,
       "reason": "Tix 83% + $ 85% on fav",
-      "leanUpdatedAt": "2026-12-31T18:05:04.891Z"
+      "leanUpdatedAt": "2026-12-31T18:05:04.891Z",
+      "result": "W",
+      "profit": 2.43,
+      "awayScore": 67,
+      "homeScore": 64,
+      "gradedAt": "2026-12-31T21:54:02.851Z",
+      "gradeSource": "espn",
+      "espnEventId": "401917947",
+      "espnAway": "Florida Gulf Coast Eagles",
+      "espnHome": "Central Arkansas Bears"
     },
     {
       "pickKey": "m|747|campbell_at_nc_wilmington|DOG|away|spread",
@@ -80545,7 +80725,16 @@
       "tixFav": 98,
       "monFav": 79,
       "reason": "Tix 98% + $ 79% on fav",
-      "leanUpdatedAt": "2026-12-31T18:04:38.782Z"
+      "leanUpdatedAt": "2026-12-31T18:04:38.782Z",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 78,
+      "homeScore": 85,
+      "gradedAt": "2026-12-31T21:54:02.851Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905215",
+      "espnAway": "Campbell Fighting Camels",
+      "espnHome": "UNC Wilmington Seahawks"
     },
     {
       "pickKey": "m|747|campbell_at_nc_wilmington|DOG|away|ml",
@@ -80569,7 +80758,16 @@
       "tixFav": 98,
       "monFav": 79,
       "reason": "Tix 98% + $ 79% on fav",
-      "leanUpdatedAt": "2026-12-31T18:04:38.785Z"
+      "leanUpdatedAt": "2026-12-31T18:04:38.785Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 78,
+      "homeScore": 85,
+      "gradedAt": "2026-12-31T21:54:02.852Z",
+      "gradeSource": "espn",
+      "espnEventId": "401905215",
+      "espnAway": "Campbell Fighting Camels",
+      "espnHome": "UNC Wilmington Seahawks"
     },
     {
       "pickKey": "m|805|uc_santa_barbara_at_california_baptist|DOG|home|spread",
@@ -80591,8 +80789,9 @@
       "line": 9.5,
       "price": -113,
       "tixFav": 75,
-      "monFav": 95,
-      "reason": "Tix 75% + $ 95% on fav"
+      "monFav": 92,
+      "reason": "Tix 75% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-31T21:53:58.117Z"
     },
     {
       "pickKey": "m|805|uc_santa_barbara_at_california_baptist|DOG|home|ml",
@@ -80614,8 +80813,9 @@
       "line": 352,
       "price": 352,
       "tixFav": 75,
-      "monFav": 95,
-      "reason": "Tix 75% + $ 95% on fav"
+      "monFav": 92,
+      "reason": "Tix 75% + $ 92% on fav",
+      "leanUpdatedAt": "2026-12-31T21:53:58.120Z"
     },
     {
       "pickKey": "m|743|troy_at_appalachian_state|DOG|away|spread",
@@ -80639,7 +80839,16 @@
       "tixFav": 97,
       "monFav": 94,
       "reason": "Tix 97% + $ 94% on fav",
-      "leanUpdatedAt": "2026-12-31T17:52:44.778Z"
+      "leanUpdatedAt": "2026-12-31T17:52:44.778Z",
+      "result": "W",
+      "profit": 0.8696,
+      "awayScore": 85,
+      "homeScore": 75,
+      "gradedAt": "2026-12-31T21:54:02.852Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911957",
+      "espnAway": "Troy Trojans",
+      "espnHome": "App State Mountaineers"
     },
     {
       "pickKey": "m|743|troy_at_appalachian_state|DOG|away|ml",
@@ -80663,7 +80872,16 @@
       "tixFav": 97,
       "monFav": 94,
       "reason": "Tix 97% + $ 94% on fav",
-      "leanUpdatedAt": "2026-12-31T17:52:44.781Z"
+      "leanUpdatedAt": "2026-12-31T17:52:44.781Z",
+      "result": "W",
+      "profit": 3.31,
+      "awayScore": 85,
+      "homeScore": 75,
+      "gradedAt": "2026-12-31T21:54:02.852Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911957",
+      "espnAway": "Troy Trojans",
+      "espnHome": "App State Mountaineers"
     },
     {
       "pickKey": "m|509|denver_at_minnesota|FAV|away|spread",
@@ -80734,7 +80952,16 @@
       "price": -118,
       "tixFav": 40,
       "monFav": 6,
-      "reason": "Tix 40% + $ 6% on fav (<50)"
+      "reason": "Tix 40% + $ 6% on fav (<50)",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 61,
+      "homeScore": 68,
+      "gradedAt": "2026-12-31T21:54:02.854Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911963",
+      "espnAway": "UL Monroe Warhawks",
+      "espnHome": "Old Dominion Monarchs"
     },
     {
       "pickKey": "m|749|ul_monroe_at_old_dominion|FAV|home|ml",
@@ -80757,7 +80984,16 @@
       "price": -1263,
       "tixFav": 40,
       "monFav": 6,
-      "reason": "Tix 40% + $ 6% on fav (<50)"
+      "reason": "Tix 40% + $ 6% on fav (<50)",
+      "result": "W",
+      "profit": 0.0792,
+      "awayScore": 61,
+      "homeScore": 68,
+      "gradedAt": "2026-12-31T21:54:02.854Z",
+      "gradeSource": "espn",
+      "espnEventId": "401911963",
+      "espnAway": "UL Monroe Warhawks",
+      "espnHome": "Old Dominion Monarchs"
     },
     {
       "pickKey": "m|503|milwaukee_at_atlanta|DOG|away|spread",
@@ -80854,6 +81090,98 @@
       "monFav": 90,
       "reason": "Tix 70% + $ 90% on fav",
       "leanUpdatedAt": "2026-12-31T19:10:29.932Z"
+    },
+    {
+      "pickKey": "m|785|southern_utah_at_eastern_washington|DOG|away|spread",
+      "matchupId": "785|southern_utah_at_eastern_washington|DOG|away|spread",
+      "loggedAt": "2026-12-31T21:53:58.078Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Southern Utah",
+      "home": "Eastern Washington",
+      "kick": "22:00",
+      "startAt": "2026-12-31T22:00:00.000Z",
+      "gameNumber": 785,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "spread",
+      "line": 5,
+      "price": -109,
+      "tixFav": 89,
+      "monFav": 89,
+      "reason": "Tix 89% + $ 89% on fav"
+    },
+    {
+      "pickKey": "m|785|southern_utah_at_eastern_washington|DOG|away|ml",
+      "matchupId": "785|southern_utah_at_eastern_washington|DOG|away|ml",
+      "loggedAt": "2026-12-31T21:53:58.082Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "Southern Utah",
+      "home": "Eastern Washington",
+      "kick": "22:00",
+      "startAt": "2026-12-31T22:00:00.000Z",
+      "gameNumber": 785,
+      "takeRole": "DOG",
+      "takeTeam": "Southern Utah",
+      "takeSide": "away",
+      "ocLean": "favorable",
+      "bucket": "dog_favorable",
+      "market": "ml",
+      "line": 185,
+      "price": 185,
+      "tixFav": 89,
+      "monFav": 89,
+      "reason": "Tix 89% + $ 89% on fav"
+    },
+    {
+      "pickKey": "m|793|uc_irvine_at_long_beach_state|FAV|away|spread",
+      "matchupId": "793|uc_irvine_at_long_beach_state|FAV|away|spread",
+      "loggedAt": "2026-12-31T21:53:58.095Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "UC Irvine",
+      "home": "Long Beach State",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 793,
+      "takeRole": "FAV",
+      "takeTeam": "UC Irvine",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "spread",
+      "line": -10,
+      "price": -106,
+      "tixFav": 25,
+      "monFav": 20,
+      "reason": "Tix 25% + $ 20% on fav (<50)"
+    },
+    {
+      "pickKey": "m|793|uc_irvine_at_long_beach_state|FAV|away|ml",
+      "matchupId": "793|uc_irvine_at_long_beach_state|FAV|away|ml",
+      "loggedAt": "2026-12-31T21:53:58.098Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL - Thursday, December 31st",
+      "away": "UC Irvine",
+      "home": "Long Beach State",
+      "kick": "23:00",
+      "startAt": "2026-12-31T23:00:00.000Z",
+      "gameNumber": 793,
+      "takeRole": "FAV",
+      "takeTeam": "UC Irvine",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "fav_not_favorable",
+      "market": "ml",
+      "line": -540,
+      "price": -540,
+      "tixFav": 25,
+      "monFav": 20,
+      "reason": "Tix 25% + $ 20% on fav (<50)"
     }
   ],
   "sharpPlays": [
