@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:08:22.109Z",
+  "updatedAt": "2026-12-31T16:10:57.930Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -79879,7 +79879,7 @@
       "tixFav": 88,
       "monFav": 99,
       "reason": "Tix 88% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:08:04.868Z"
+      "leanUpdatedAt": "2026-12-31T16:10:28.835Z"
     },
     {
       "pickKey": "m|306583|west_georgia_at_lipscomb|DOG|away|ml",
@@ -79903,7 +79903,7 @@
       "tixFav": 88,
       "monFav": 99,
       "reason": "Tix 88% + $ 99% on fav",
-      "leanUpdatedAt": "2026-12-31T16:08:04.870Z"
+      "leanUpdatedAt": "2026-12-31T16:10:28.837Z"
     },
     {
       "pickKey": "m|1|pittsburgh_at_ottawa|DOG|away|spread",
@@ -80166,6 +80166,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_306588_1798733454934_84912_message_popup",
+      "capturedAt": "2026-12-31T16:10:54.958Z",
+      "alertTime": "4:10:54 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306588",
+      "market": "Game Spread",
+      "matchup": "Eastern Kentucky @ West Florida",
+      "away": "Eastern Kentucky",
+      "home": "West Florida",
+      "startText": "Dec 31, 2026, 2:00 PM PT",
+      "selection": "West Florida -1",
+      "avgMove": "2.53%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-1 -106",
+          "to": "-1 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 -108",
+          "to": "-1 -120"
+        },
+        {
+          "name": "Bet105",
+          "from": "-1 -106",
+          "to": "-1 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306588|game spread|west florida -1|eastern kentucky @ west florida|2.53%",
+      "coreId": "ncaam|306588|game spread|west florida -1|eastern kentucky @ west florida|2.53%"
+    },
+    {
+      "toastId": "sharp_play_live_660_306588_1798733453588_27760_message_popup",
+      "capturedAt": "2026-12-31T16:10:53.614Z",
+      "alertTime": "4:10:53 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "306588",
+      "market": "Game Moneyline",
+      "matchup": "Eastern Kentucky @ West Florida",
+      "away": "Eastern Kentucky",
+      "home": "West Florida",
+      "startText": "Dec 31, 2026, 2:00 PM PT",
+      "selection": "West Florida -121",
+      "avgMove": "2.74%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-111",
+          "to": "-124"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-113",
+          "to": "-127"
+        },
+        {
+          "name": "BetWar",
+          "from": "-111",
+          "to": "-124"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|306588|game moneyline|west florida -121|eastern kentucky @ west florida|2.74%",
+      "coreId": "ncaam|306588|game moneyline|west florida -121|eastern kentucky @ west florida|2.74%"
+    },
     {
       "toastId": "sharp_play_live_660_749_1798733299097_74625_message_popup",
       "capturedAt": "2026-12-31T16:08:19.127Z",
@@ -83396,90 +83470,6 @@
       "source": "toast",
       "id": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%",
       "coreId": "ncaam|610|game moneyline|merrimack -188|iona @ merrimack|2.9%"
-    },
-    {
-      "toastId": "sharp_play_live_660_624_1798588512479_52624_message_popup",
-      "capturedAt": "2026-12-29T23:55:12.508Z",
-      "alertTime": "11:55:12 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "624",
-      "market": "Game Spread",
-      "matchup": "Denver @ Colorado",
-      "away": "Denver",
-      "home": "Colorado",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Colorado -13.5",
-      "avgMove": "2.31%",
-      "booksHeading": "5 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bone",
-          "from": "-14 -117",
-          "to": "-14 -127"
-        },
-        {
-          "name": "BetUS",
-          "from": "-14 -110",
-          "to": "-14.5 -110"
-        },
-        {
-          "name": "BetSTS",
-          "from": "-14 -110",
-          "to": "-14.5 -110"
-        },
-        {
-          "name": "4caster",
-          "from": "-14.5 +112",
-          "to": "-14 -109"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-13.5 -116",
-          "to": "-14.5 -106"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|624|game spread|colorado -13.5|denver @ colorado|2.31%",
-      "coreId": "ncaam|624|game spread|colorado -13.5|denver @ colorado|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_551_1798588501322_66834_message_popup",
-      "capturedAt": "2026-12-29T23:55:01.350Z",
-      "alertTime": "11:55:01 PM",
-      "profile": "DEFAULT",
-      "sport": "NBA",
-      "gameNum": "551",
-      "market": "Game Spread",
-      "matchup": "L.A. Clippers @ Indiana",
-      "away": "L.A. Clippers",
-      "home": "Indiana",
-      "startText": "Dec 29, 2026, 4:10 PM PT",
-      "selection": "L.A. Clippers +8.5",
-      "avgMove": "2.69%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+8.5 -102",
-          "to": "+8.5 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+8.5 -107",
-          "to": "+8.5 -117"
-        },
-        {
-          "name": "Sharp",
-          "from": "+8.5 -102",
-          "to": "+8.5 -119"
-        }
-      ],
-      "league": "3",
-      "source": "toast",
-      "id": "nba|551|game spread|l.a. clippers +8.5|l.a. clippers @ indiana|2.69%",
-      "coreId": "nba|551|game spread|l.a. clippers +8.5|l.a. clippers @ indiana|2.69%"
     }
   ]
 }
