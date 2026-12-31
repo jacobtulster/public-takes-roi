@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:05:00.414Z",
+  "updatedAt": "2026-12-31T02:05:36.751Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -78568,6 +78568,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_749_1798682733145_49884_message_popup",
+      "capturedAt": "2026-12-31T02:05:33.177Z",
+      "alertTime": "2:05:33 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "749",
+      "market": "Game Spread",
+      "matchup": "UL Monroe @ Old Dominion",
+      "away": "UL Monroe",
+      "home": "Old Dominion",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "UL Monroe +15.5",
+      "avgMove": "3.15%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+15 -103",
+          "to": "+15 -120"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+15 -104",
+          "to": "+15 -121"
+        },
+        {
+          "name": "Caesars",
+          "from": "+15.5 -110",
+          "to": "+15 -110"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|749|game spread|ul monroe +15.5|ul monroe @ old dominion|3.15%",
+      "coreId": "ncaam|749|game spread|ul monroe +15.5|ul monroe @ old dominion|3.15%"
+    },
+    {
       "toastId": "sharp_play_live_660_509_1798681947127_72721_message_popup",
       "capturedAt": "2026-12-31T01:52:27.153Z",
       "alertTime": "1:52:27 AM",
@@ -81864,58 +81901,6 @@
       "source": "toast",
       "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%",
       "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%"
-    },
-    {
-      "toastId": "sharp_play_live_660_622_1798584371831_12210_message_popup",
-      "capturedAt": "2026-12-29T22:46:11.854Z",
-      "alertTime": "10:46:14 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "622",
-      "market": "Game Spread",
-      "matchup": "Illinois Chicago @ Murray State",
-      "away": "Illinois Chicago",
-      "home": "Murray State",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Murray State -11.5",
-      "avgMove": "3.11%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetOnline",
-          "from": "-11.5 -105",
-          "to": "-12 -110"
-        },
-        {
-          "name": "LowVig",
-          "from": "-11.5 -101",
-          "to": "-12 -106"
-        },
-        {
-          "name": "Circa",
-          "from": "-11 -105",
-          "to": "-11 -115"
-        },
-        {
-          "name": "Tico",
-          "from": "-11.5 -105",
-          "to": "-12 -110"
-        },
-        {
-          "name": "EZStreet",
-          "from": "-11.5 -105",
-          "to": "-12 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -104",
-          "to": "-12 -108"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%",
-      "coreId": "ncaam|622|game spread|murray state -11.5|illinois chicago @ murray state|3.11%"
     }
   ]
 }
