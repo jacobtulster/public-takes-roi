@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:57:40.162Z",
+  "updatedAt": "2026-12-31T15:59:08.344Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80109,6 +80109,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_759_1798732744966_75925_message_popup",
+      "capturedAt": "2026-12-31T15:59:04.990Z",
+      "alertTime": "3:59:04 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "759",
+      "market": "Game Spread",
+      "matchup": "Missouri State @ Sam Houston St.",
+      "away": "Missouri State",
+      "home": "Sam Houston St.",
+      "startText": "Dec 31, 2026, 12:30 PM PT",
+      "selection": "Missouri State +15",
+      "avgMove": "2.47%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "4caster",
+          "from": "+15 +100",
+          "to": "+15.5 -120"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+15 -106",
+          "to": "+15 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+15 -108",
+          "to": "+15 -120"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|759|game spread|missouri state +15|missouri state @ sam houston st.|2.47%",
+      "coreId": "ncaam|759|game spread|missouri state +15|missouri state @ sam houston st.|2.47%"
+    },
+    {
       "toastId": "sharp_play_live_660_755_1798732656623_90193_message_popup",
       "capturedAt": "2026-12-31T15:57:36.641Z",
       "alertTime": "3:57:36 PM",
@@ -83375,43 +83412,6 @@
       "source": "toast",
       "id": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%",
       "coreId": "ncaam|640|game moneyline|bradley +194|valparaiso @ bradley|2.28%"
-    },
-    {
-      "toastId": "sharp_play_live_660_615_1798587311497_63190_message_popup",
-      "capturedAt": "2026-12-29T23:35:11.517Z",
-      "alertTime": "11:35:11 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "615",
-      "market": "Game Spread",
-      "matchup": "Quinnipiac @ Rider",
-      "away": "Quinnipiac",
-      "home": "Rider",
-      "startText": "Dec 29, 2026, 4:00 PM PT",
-      "selection": "Quinnipiac -7",
-      "avgMove": "2.25%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "Bone",
-          "from": "-7 -103",
-          "to": "-7 -113"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-7 -104",
-          "to": "-7 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-7 -106",
-          "to": "-7 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|615|game spread|quinnipiac -7|quinnipiac @ rider|2.25%",
-      "coreId": "ncaam|615|game spread|quinnipiac -7|quinnipiac @ rider|2.25%"
     }
   ]
 }
