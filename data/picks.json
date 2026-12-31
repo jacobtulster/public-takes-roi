@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:51:01.741Z",
+  "updatedAt": "2026-12-31T15:53:37.263Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80101,6 +80101,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_751_1798732413583_93092_message_popup",
+      "capturedAt": "2026-12-31T15:53:33.650Z",
+      "alertTime": "3:53:33 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "751",
+      "market": "Game Spread",
+      "matchup": "North Carolina A&T @ Elon University",
+      "away": "North Carolina A&T",
+      "home": "Elon University",
+      "startText": "Dec 31, 2026, 11:00 AM PT",
+      "selection": "North Carolina A&T +6.5",
+      "avgMove": "3.69%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+6.5 -110",
+          "to": "+5.5 -107"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+6.5 -112",
+          "to": "+5.5 -109"
+        },
+        {
+          "name": "BetWar",
+          "from": "+6.5 -110",
+          "to": "+5.5 -107"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|751|game spread|north carolina a&t +6.5|north carolina a&t @ elon university|3.69%",
+      "coreId": "ncaam|751|game spread|north carolina a&t +6.5|north carolina a&t @ elon university|3.69%"
+    },
+    {
       "toastId": "sharp_play_live_660_749_1798682733145_49884_message_popup",
       "capturedAt": "2026-12-31T02:05:33.177Z",
       "alertTime": "2:05:33 AM",
@@ -83397,43 +83434,6 @@
       "source": "toast",
       "id": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%",
       "coreId": "ncaam|306552|game spread|boise state -19.5|lamar @ boise state|3.32%"
-    },
-    {
-      "toastId": "sharp_play_live_660_623_1798585134715_59370_message_popup",
-      "capturedAt": "2026-12-29T22:58:54.746Z",
-      "alertTime": "10:58:57 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "623",
-      "market": "Game Spread",
-      "matchup": "Denver @ Colorado",
-      "away": "Denver",
-      "home": "Colorado",
-      "startText": "Dec 29, 2026, 5:00 PM PT",
-      "selection": "Denver +14.5",
-      "avgMove": "2.31%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+14.5 -106",
-          "to": "+14.5 -117"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+13.5 +113",
-          "to": "+13.5 +103"
-        },
-        {
-          "name": "Bet105",
-          "from": "+14.5 -106",
-          "to": "+14.5 -117"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%",
-      "coreId": "ncaam|623|game spread|denver +14.5|denver @ colorado|2.31%"
     }
   ]
 }
