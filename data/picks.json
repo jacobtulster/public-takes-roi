@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:34:35.772Z",
+  "updatedAt": "2026-12-31T17:34:55.828Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -80389,8 +80389,8 @@
       "line": 7,
       "price": -112,
       "tixFav": 80,
-      "monFav": 72,
-      "reason": "Tix 80% + $ 72% on fav",
+      "monFav": 73,
+      "reason": "Tix 80% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-31T17:14:02.775Z"
     },
     {
@@ -80413,8 +80413,8 @@
       "line": 235,
       "price": 235,
       "tixFav": 80,
-      "monFav": 72,
-      "reason": "Tix 80% + $ 72% on fav",
+      "monFav": 73,
+      "reason": "Tix 80% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-31T17:14:02.777Z"
     },
     {
@@ -80465,6 +80465,80 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_756_1798738492118_66170_message_popup",
+      "capturedAt": "2026-12-31T17:34:52.145Z",
+      "alertTime": "5:34:51 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "756",
+      "market": "Game Spread",
+      "matchup": "UL Lafayette @ Georgia Southern",
+      "away": "UL Lafayette",
+      "home": "Georgia Southern",
+      "startText": "Dec 31, 2026, 12:00 PM PT",
+      "selection": "Georgia Southern -1.5",
+      "avgMove": "2.45%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+1 -112",
+          "to": "-1 -110"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-1 +100",
+          "to": "-1 -112"
+        },
+        {
+          "name": "Bet105",
+          "from": "-1.5 +107",
+          "to": "-1.5 -102"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|756|game spread|georgia southern -1.5|ul lafayette @ georgia southern|2.45%",
+      "coreId": "ncaam|756|game spread|georgia southern -1.5|ul lafayette @ georgia southern|2.45%"
+    },
+    {
+      "toastId": "sharp_play_live_660_759_1798738492004_71025_message_popup",
+      "capturedAt": "2026-12-31T17:34:52.030Z",
+      "alertTime": "5:34:51 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "759",
+      "market": "Game Spread",
+      "matchup": "Missouri State @ Sam Houston St.",
+      "away": "Missouri State",
+      "home": "Sam Houston St.",
+      "startText": "Dec 31, 2026, 12:30 PM PT",
+      "selection": "Missouri State +13.5",
+      "avgMove": "2.82%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+14.5 -112",
+          "to": "+13.5 -104"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+14 -103",
+          "to": "+13.5 -106"
+        },
+        {
+          "name": "Bet105",
+          "from": "+13.5 +108",
+          "to": "+13.5 -104"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|759|game spread|missouri state +13.5|missouri state @ sam houston st.|2.82%",
+      "coreId": "ncaam|759|game spread|missouri state +13.5|missouri state @ sam houston st.|2.82%"
+    },
     {
       "toastId": "sharp_play_live_660_752_1798738301477_82444_message_popup",
       "capturedAt": "2026-12-31T17:31:41.503Z",
@@ -83570,175 +83644,6 @@
       "source": "toast",
       "id": "ncaam|646|game spread|uc irvine -10.5|fresno state @ uc irvine|1 pt",
       "coreId": "ncaam|646|game spread|uc irvine -10.5|fresno state @ uc irvine|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_646_1798594243684_14390_message_popup",
-      "capturedAt": "2026-12-30T01:30:43.719Z",
-      "alertTime": "1:30:43 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "646",
-      "market": "Game Spread",
-      "matchup": "Fresno State @ UC Irvine",
-      "away": "Fresno State",
-      "home": "UC Irvine",
-      "startText": "Dec 29, 2026, 6:00 PM PT",
-      "selection": "UC Irvine -11.5",
-      "avgMove": "3.07%",
-      "booksHeading": "6 sportsbooks moved",
-      "books": [
-        {
-          "name": "Caesars",
-          "from": "-11 -110",
-          "to": "-11.5 -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "-11 -110",
-          "to": "-11.5 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "-12 -104",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "-12 -104",
-          "to": "-12.5 -110"
-        },
-        {
-          "name": "HardRock",
-          "from": "-10.5 -115",
-          "to": "-11.5 -115"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "-11.5 -110",
-          "to": "-12.5 -105"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|646|game spread|uc irvine -11.5|fresno state @ uc irvine|3.07%",
-      "coreId": "ncaam|646|game spread|uc irvine -11.5|fresno state @ uc irvine|3.07%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306549_1798593207353_93977_message_popup",
-      "capturedAt": "2026-12-30T01:13:27.397Z",
-      "alertTime": "1:13:26 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306549",
-      "market": "Game Spread",
-      "matchup": "Morgan State @ Auburn",
-      "away": "Morgan State",
-      "home": "Auburn",
-      "startText": "Dec 29, 2026, 5:30 PM PT",
-      "selection": "Morgan State +40.5",
-      "avgMove": "2.62%",
-      "booksHeading": "19 sportsbooks moved",
-      "books": [
-        {
-          "name": "BetSTS",
-          "from": "+41 -115",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "VSO247",
-          "from": "+41 -115",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "IAS",
-          "from": "+41 -115",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "UCA",
-          "from": "+41 -115",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "Crypto",
-          "from": "+41 -110",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "BetWar",
-          "from": "+40.5 +100",
-          "to": "+40.5 -110"
-        },
-        {
-          "name": "SweatAG",
-          "from": "+40.5 -110",
-          "to": "+40 -110"
-        },
-        {
-          "name": "ParadiseWager",
-          "from": "+40.5 -110",
-          "to": "+40 -110"
-        },
-        {
-          "name": "YouWager",
-          "from": "+41 -110",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "DS",
-          "from": "+41 -110",
-          "to": "+40.5 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "+41 -110",
-          "to": "+40.5 -110"
-        },
-        {
-          "name": "EZStreet",
-          "from": "+41 -110",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "LP PH",
-          "from": "+41 -112",
-          "to": "+40.5 -111"
-        },
-        {
-          "name": "Jazz",
-          "from": "+41 -112",
-          "to": "+40.5 -111"
-        },
-        {
-          "name": "Tico",
-          "from": "+41 -115",
-          "to": "+40.5 -115"
-        },
-        {
-          "name": "Circa",
-          "from": "+40.5 -110",
-          "to": "+39.5 -110"
-        },
-        {
-          "name": "Sports411",
-          "from": "+40.5 -112",
-          "to": "+40.5 -124"
-        },
-        {
-          "name": "WPH",
-          "from": "+40.5 -110",
-          "to": "+40 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+40.5 -107",
-          "to": "+40 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%",
-      "coreId": "ncaam|306549|game spread|morgan state +40.5|morgan state @ auburn|2.62%"
     }
   ]
 }
