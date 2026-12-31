@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:57:27.360Z",
+  "updatedAt": "2026-12-31T21:59:08.874Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -81188,6 +81188,48 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_802_1798754345099_44773_message_popup",
+      "capturedAt": "2026-12-31T21:59:05.134Z",
+      "alertTime": "9:59:04 PM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "802",
+      "market": "Game Spread",
+      "matchup": "Tennessee State @ Southern Indiana",
+      "away": "Tennessee State",
+      "home": "Southern Indiana",
+      "startText": "Dec 31, 2026, 5:30 PM PT",
+      "selection": "Southern Indiana +9.5",
+      "avgMove": "2.3%",
+      "booksHeading": "4 sportsbooks moved",
+      "books": [
+        {
+          "name": "BetSTS",
+          "from": "+9.5 -110",
+          "to": "+9 -110"
+        },
+        {
+          "name": "DS",
+          "from": "+9.5 -110",
+          "to": "+9 -110"
+        },
+        {
+          "name": "DSS",
+          "from": "+9.5 -110",
+          "to": "+9 -110"
+        },
+        {
+          "name": "PrimaryMkt",
+          "from": "+9.5 -111",
+          "to": "+9 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|802|game spread|southern indiana +9.5|tennessee state @ southern indiana|2.3%",
+      "coreId": "ncaam|802|game spread|southern indiana +9.5|tennessee state @ southern indiana|2.3%"
+    },
+    {
       "toastId": "sharp_play_live_660_267_1798744338175_4777_message_popup",
       "capturedAt": "2026-12-31T19:12:18.201Z",
       "alertTime": "7:12:16 PM",
@@ -84304,63 +84346,6 @@
       "source": "toast",
       "id": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%",
       "coreId": "ncaam|653|game spread|samford +25|samford @ alabama|2.59%"
-    },
-    {
-      "toastId": "sharp_play_live_660_655_1798598196230_50544_message_popup",
-      "capturedAt": "2026-12-30T02:36:36.264Z",
-      "alertTime": "2:36:34 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "655",
-      "market": "Game Spread",
-      "matchup": "Princeton @ Saint Mary's CA",
-      "away": "Princeton",
-      "home": "Saint Mary's CA",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "Princeton +14",
-      "avgMove": "2.72%",
-      "booksHeading": "7 sportsbooks moved",
-      "books": [
-        {
-          "name": "Draft Kings",
-          "from": "+14.5 -115",
-          "to": "+13.5 -107"
-        },
-        {
-          "name": "DS",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        },
-        {
-          "name": "UCA",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        },
-        {
-          "name": "YouWager",
-          "from": "+14.5 -110",
-          "to": "+14 -110"
-        },
-        {
-          "name": "WPH",
-          "from": "+14 -110",
-          "to": "+13.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+14 -110",
-          "to": "+13 -110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%",
-      "coreId": "ncaam|655|game spread|princeton +14|princeton @ saint mary's ca|2.72%"
     }
   ]
 }
