@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:01:35.258Z",
+  "updatedAt": "2026-12-31T00:05:14.874Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -75523,9 +75523,9 @@
       "market": "spread",
       "line": -3.5,
       "price": -104,
-      "tixFav": 22,
-      "monFav": 29,
-      "reason": "Tix 22% + $ 29% on fav (<50)",
+      "tixFav": 23,
+      "monFav": 28,
+      "reason": "Tix 23% + $ 28% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.553Z"
     },
     {
@@ -75547,9 +75547,9 @@
       "market": "ml",
       "line": -143,
       "price": -143,
-      "tixFav": 22,
-      "monFav": 29,
-      "reason": "Tix 22% + $ 29% on fav (<50)",
+      "tixFav": 23,
+      "monFav": 28,
+      "reason": "Tix 23% + $ 28% on fav (<50)",
       "leanUpdatedAt": "2026-12-30T14:58:02.555Z"
     },
     {
@@ -76070,7 +76070,7 @@
       "takeRole": "DOG",
       "takeTeam": "Richmond",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 8.5,
@@ -76094,7 +76094,7 @@
       "takeRole": "DOG",
       "takeTeam": "Richmond",
       "takeSide": "away",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 331,
@@ -76750,9 +76750,9 @@
       "market": "ml",
       "line": 145,
       "price": 145,
-      "tixFav": 81,
+      "tixFav": 82,
       "monFav": 79,
-      "reason": "Tix 81% + $ 79% on fav",
+      "reason": "Tix 82% + $ 79% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.682Z"
     },
     {
@@ -76774,9 +76774,9 @@
       "market": "ml",
       "line": -103,
       "price": -103,
-      "tixFav": 81,
-      "monFav": 73,
-      "reason": "Tix 81% + $ 73% on fav",
+      "tixFav": 82,
+      "monFav": 78,
+      "reason": "Tix 82% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-30T14:58:10.685Z"
     },
     {
@@ -77733,8 +77733,8 @@
       "line": 10,
       "price": -111,
       "tixFav": 89,
-      "monFav": 79,
-      "reason": "Tix 89% + $ 79% on fav",
+      "monFav": 78,
+      "reason": "Tix 89% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.186Z"
     },
     {
@@ -77757,8 +77757,8 @@
       "line": 312,
       "price": 312,
       "tixFav": 89,
-      "monFav": 79,
-      "reason": "Tix 89% + $ 79% on fav",
+      "monFav": 78,
+      "reason": "Tix 89% + $ 78% on fav",
       "leanUpdatedAt": "2026-12-30T20:47:37.190Z"
     },
     {
@@ -77780,9 +77780,9 @@
       "market": "spread",
       "line": 8,
       "price": 101,
-      "tixFav": 85,
-      "monFav": 74,
-      "reason": "Tix 85% + $ 74% on fav",
+      "tixFav": 84,
+      "monFav": 73,
+      "reason": "Tix 84% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.017Z"
     },
     {
@@ -77804,9 +77804,9 @@
       "market": "ml",
       "line": 259,
       "price": 259,
-      "tixFav": 85,
-      "monFav": 74,
-      "reason": "Tix 85% + $ 74% on fav",
+      "tixFav": 84,
+      "monFav": 73,
+      "reason": "Tix 84% + $ 73% on fav",
       "leanUpdatedAt": "2026-12-30T20:57:30.019Z"
     },
     {
@@ -78015,7 +78015,7 @@
       "takeRole": "FAV",
       "takeTeam": "IPFW",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_not_favorable",
       "market": "spread",
       "line": -1.5,
@@ -78039,7 +78039,7 @@
       "takeRole": "FAV",
       "takeTeam": "IPFW",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "fav_not_favorable",
       "market": "ml",
       "line": -119,
@@ -78111,7 +78111,7 @@
       "takeRole": "DOG",
       "takeTeam": "Fordham",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "spread",
       "line": 5.5,
@@ -78135,7 +78135,7 @@
       "takeRole": "DOG",
       "takeTeam": "Fordham",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "flat",
       "bucket": "dog_favorable",
       "market": "ml",
       "line": 185,
