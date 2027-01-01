@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:49:51.694Z",
+  "updatedAt": "2027-01-01T23:54:31.033Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -82080,6 +82080,52 @@
       "tixFav": 70,
       "monFav": 92,
       "reason": "Tix 70% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|521|l_a_clippers_at_toronto|DOG|away|spread",
+      "matchupId": "521|l_a_clippers_at_toronto|DOG|away|spread",
+      "loggedAt": "2027-01-01T23:53:30.225Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, January 1st",
+      "away": "L.A. Clippers",
+      "home": "Toronto",
+      "kick": "0:40",
+      "startAt": "2027-01-02T00:40:00.000Z",
+      "gameNumber": 521,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 9.5,
+      "price": -107,
+      "tixFav": 90,
+      "monFav": 85,
+      "reason": "Tix 90% + $ 85% on fav"
+    },
+    {
+      "pickKey": "m|521|l_a_clippers_at_toronto|DOG|away|ml",
+      "matchupId": "521|l_a_clippers_at_toronto|DOG|away|ml",
+      "loggedAt": "2027-01-01T23:53:30.228Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, January 1st",
+      "away": "L.A. Clippers",
+      "home": "Toronto",
+      "kick": "0:40",
+      "startAt": "2027-01-02T00:40:00.000Z",
+      "gameNumber": 521,
+      "takeRole": "DOG",
+      "takeTeam": "L.A. Clippers",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 314,
+      "price": 314,
+      "tixFav": 90,
+      "monFav": 85,
+      "reason": "Tix 90% + $ 85% on fav"
     }
   ],
   "sharpPlays": [
