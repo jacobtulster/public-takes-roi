@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:54:29.407Z",
+  "updatedAt": "2027-01-01T21:59:02.089Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -81982,9 +81982,9 @@
       "market": "spread",
       "line": -2,
       "price": -102,
-      "tixFav": 30,
-      "monFav": 11,
-      "reason": "Tix 30% + $ 11% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 14,
+      "reason": "Tix 33% + $ 14% on fav (<50)",
       "leanUpdatedAt": "2027-01-01T21:53:28.257Z"
     },
     {
@@ -82006,9 +82006,9 @@
       "market": "ml",
       "line": -125,
       "price": -125,
-      "tixFav": 30,
-      "monFav": 11,
-      "reason": "Tix 30% + $ 11% on fav (<50)",
+      "tixFav": 33,
+      "monFav": 14,
+      "reason": "Tix 33% + $ 14% on fav (<50)",
       "leanUpdatedAt": "2027-01-01T21:53:28.260Z"
     },
     {
@@ -82034,6 +82034,52 @@
       "monFav": 93,
       "reason": "Tix 91% + $ 93% on fav",
       "leanUpdatedAt": "2027-01-01T21:52:24.289Z"
+    },
+    {
+      "pickKey": "m|306599|charleston_southern_at_longwood|DOG|away|spread",
+      "matchupId": "306599|charleston_southern_at_longwood|DOG|away|spread",
+      "loggedAt": "2027-01-01T21:58:00.245Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Friday, January 1st",
+      "away": "Charleston Southern",
+      "home": "Longwood",
+      "kick": "22:00",
+      "startAt": "2027-01-01T22:00:00.000Z",
+      "gameNumber": 306599,
+      "takeRole": "DOG",
+      "takeTeam": "Charleston Southern",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 4.5,
+      "price": -101,
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav"
+    },
+    {
+      "pickKey": "m|306599|charleston_southern_at_longwood|DOG|away|ml",
+      "matchupId": "306599|charleston_southern_at_longwood|DOG|away|ml",
+      "loggedAt": "2027-01-01T21:58:00.248Z",
+      "sport": "NCAAB",
+      "league": "COLLEGE BASKETBALL EXTRA GAME - Friday, January 1st",
+      "away": "Charleston Southern",
+      "home": "Longwood",
+      "kick": "22:00",
+      "startAt": "2027-01-01T22:00:00.000Z",
+      "gameNumber": 306599,
+      "takeRole": "DOG",
+      "takeTeam": "Charleston Southern",
+      "takeSide": "away",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 168,
+      "price": 168,
+      "tixFav": 70,
+      "monFav": 92,
+      "reason": "Tix 70% + $ 92% on fav"
     }
   ],
   "sharpPlays": [
