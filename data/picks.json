@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:19:42.933Z",
+  "updatedAt": "2027-01-01T02:27:30.054Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -81657,6 +81657,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_527_1798770446132_92848_message_popup",
+      "capturedAt": "2027-01-01T02:27:26.178Z",
+      "alertTime": "2:27:26 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "527",
+      "market": "Game Spread",
+      "matchup": "Dallas @ Houston",
+      "away": "Dallas",
+      "home": "Houston",
+      "startText": "Jan 1, 2027, 5:40 PM PT",
+      "selection": "Dallas +16",
+      "avgMove": "2.62%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "+16 -109",
+          "to": "+15 -104"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "+16 -113",
+          "to": "+15 -108"
+        },
+        {
+          "name": "Bet105",
+          "from": "+16 -109",
+          "to": "+15 -104"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|527|game spread|dallas +16|dallas @ houston|2.62%",
+      "coreId": "nba|527|game spread|dallas +16|dallas @ houston|2.62%"
+    },
+    {
       "toastId": "sharp_play_live_660_800_1798754411407_4684_message_popup",
       "capturedAt": "2026-12-31T22:00:11.428Z",
       "alertTime": "10:00:11 PM",
@@ -84748,73 +84785,6 @@
       "source": "toast",
       "id": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt",
       "coreId": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt"
-    },
-    {
-      "toastId": "sharp_play_live_660_657_1798598485467_90021_message_popup",
-      "capturedAt": "2026-12-30T02:41:25.500Z",
-      "alertTime": "2:41:25 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "657",
-      "market": "Game Spread",
-      "matchup": "San Diego State @ UCLA",
-      "away": "San Diego State",
-      "home": "UCLA",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "San Diego State +9",
-      "avgMove": "2.24%",
-      "booksHeading": "9 sportsbooks moved",
-      "books": [
-        {
-          "name": "UCA",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "PlayCR",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "PerHead",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "Crypto",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "DSS",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "DS",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "Caesars",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "YouWager",
-          "from": "+9 -110",
-          "to": "+8.5 -110"
-        },
-        {
-          "name": "PrimaryMkt",
-          "from": "+9 -118",
-          "to": "+8 -111"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%",
-      "coreId": "ncaam|657|game spread|san diego state +9|san diego state @ ucla|2.24%"
     }
   ]
 }
