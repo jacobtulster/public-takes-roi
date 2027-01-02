@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:29:21.941Z",
+  "updatedAt": "2027-01-02T01:31:53.946Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -82252,6 +82252,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_752_1798853510599_29999_message_popup",
+      "capturedAt": "2027-01-02T01:31:50.625Z",
+      "alertTime": "1:31:53 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "752",
+      "market": "Game Moneyline",
+      "matchup": "Florida @ Texas",
+      "away": "Florida",
+      "home": "Texas",
+      "startText": "Jan 2, 2027, 3:00 PM PT",
+      "selection": "Texas -127",
+      "avgMove": "2.68%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-113",
+          "to": "-127"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-114",
+          "to": "-128"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-104",
+          "to": "-116"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|752|game moneyline|texas -127|florida @ texas|2.68%",
+      "coreId": "ncaam|752|game moneyline|texas -127|florida @ texas|2.68%"
+    },
+    {
       "toastId": "sharp_play_live_660_751_1798853358537_59449_message_popup",
       "capturedAt": "2027-01-02T01:29:18.567Z",
       "alertTime": "1:29:21 AM",
@@ -85333,43 +85370,6 @@
       "source": "toast",
       "id": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%",
       "coreId": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306568_1798642577567_12043_message_popup",
-      "capturedAt": "2026-12-30T14:56:17.594Z",
-      "alertTime": "2:56:17 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306568",
-      "market": "Game Spread",
-      "matchup": "Colgate @ Bucknell",
-      "away": "Colgate",
-      "home": "Bucknell",
-      "startText": "Dec 30, 2026, 4:00 PM PT",
-      "selection": "Bucknell +3.5",
-      "avgMove": "2.87%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+3.5 -109",
-          "to": "+3 -112"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+3.5 -110",
-          "to": "+3 -113"
-        },
-        {
-          "name": "Bet105",
-          "from": "+3.5 -109",
-          "to": "+3 -112"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306568|game spread|bucknell +3.5|colgate @ bucknell|2.87%",
-      "coreId": "ncaam|306568|game spread|bucknell +3.5|colgate @ bucknell|2.87%"
     }
   ]
 }
