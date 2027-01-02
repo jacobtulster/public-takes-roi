@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:22:42.410Z",
+  "updatedAt": "2027-01-02T00:28:05.575Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -62450,7 +62450,16 @@
       "tixFav": 31,
       "monFav": 46,
       "reason": "Tix 31% + $ 46% on fav (<50)",
-      "leanUpdatedAt": "2026-12-24T11:09:48.616Z"
+      "leanUpdatedAt": "2026-12-24T11:09:48.616Z",
+      "result": "L",
+      "profit": -1,
+      "awayScore": 15,
+      "homeScore": 31,
+      "gradedAt": "2027-01-02T00:26:13.688Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874342",
+      "espnAway": "BYU Cougars",
+      "espnHome": "Georgia Bulldogs"
     },
     {
       "pickKey": "m|269|byu_at_georgia|FAV|home|ml",
@@ -62474,7 +62483,16 @@
       "tixFav": 31,
       "monFav": 46,
       "reason": "Tix 31% + $ 46% on fav (<50)",
-      "leanUpdatedAt": "2026-12-24T11:09:48.618Z"
+      "leanUpdatedAt": "2026-12-24T11:09:48.618Z",
+      "result": "W",
+      "profit": 0.1156,
+      "awayScore": 15,
+      "homeScore": 31,
+      "gradedAt": "2027-01-02T00:26:13.688Z",
+      "gradeSource": "espn",
+      "espnEventId": "401874342",
+      "espnAway": "BYU Cougars",
+      "espnHome": "Georgia Bulldogs"
     },
     {
       "pickKey": "m|847|tulsa_at_san_francisco|DOG|home|spread",
@@ -81953,8 +81971,8 @@
       "line": 8,
       "price": 101,
       "tixFav": 85,
-      "monFav": 84,
-      "reason": "Tix 85% + $ 84% on fav",
+      "monFav": 85,
+      "reason": "Tix 85% + $ 85% on fav",
       "leanUpdatedAt": "2027-01-01T21:52:12.238Z"
     },
     {
@@ -81977,8 +81995,8 @@
       "line": 266,
       "price": 266,
       "tixFav": 85,
-      "monFav": 84,
-      "reason": "Tix 85% + $ 84% on fav",
+      "monFav": 85,
+      "reason": "Tix 85% + $ 85% on fav",
       "leanUpdatedAt": "2027-01-01T21:52:12.242Z"
     },
     {
@@ -82197,14 +82215,15 @@
       "takeRole": "DOG",
       "takeTeam": "Milwaukee",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 11.5,
       "price": -100,
       "tixFav": 70,
-      "monFav": 80,
-      "reason": "Tix 70% + $ 80% on fav"
+      "monFav": 81,
+      "reason": "Tix 70% + $ 81% on fav",
+      "leanUpdatedAt": "2027-01-02T00:27:04.239Z"
     },
     {
       "pickKey": "m|525|philadelphia_at_milwaukee|DOG|home|ml",
@@ -82220,14 +82239,15 @@
       "takeRole": "DOG",
       "takeTeam": "Milwaukee",
       "takeSide": "home",
-      "ocLean": "none",
+      "ocLean": "flat",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 423,
       "price": 423,
       "tixFav": 70,
-      "monFav": 80,
-      "reason": "Tix 70% + $ 80% on fav"
+      "monFav": 81,
+      "reason": "Tix 70% + $ 81% on fav",
+      "leanUpdatedAt": "2027-01-02T00:27:04.242Z"
     }
   ],
   "sharpPlays": [
