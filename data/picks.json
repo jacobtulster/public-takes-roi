@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:01:01.510Z",
+  "updatedAt": "2027-01-02T02:03:37.567Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -82261,6 +82261,80 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_676_1798855413960_82717_message_popup",
+      "capturedAt": "2027-01-02T02:03:33.987Z",
+      "alertTime": "2:03:36 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "676",
+      "market": "Game Spread",
+      "matchup": "Dayton @ Davidson",
+      "away": "Dayton",
+      "home": "Davidson",
+      "startText": "Jan 2, 2027, 11:30 AM PT",
+      "selection": "Davidson -5",
+      "avgMove": "2.4%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-5 -108",
+          "to": "-5 -118"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-5 -109",
+          "to": "-5 -119"
+        },
+        {
+          "name": "AcesHigh",
+          "from": "-5 -104",
+          "to": "-5 -118"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|676|game spread|davidson -5|dayton @ davidson|2.4%",
+      "coreId": "ncaam|676|game spread|davidson -5|dayton @ davidson|2.4%"
+    },
+    {
+      "toastId": "sharp_play_live_660_676_1798855413467_78983_message_popup",
+      "capturedAt": "2027-01-02T02:03:33.499Z",
+      "alertTime": "2:03:36 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "676",
+      "market": "Game Moneyline",
+      "matchup": "Dayton @ Davidson",
+      "away": "Dayton",
+      "home": "Davidson",
+      "startText": "Jan 2, 2027, 11:30 AM PT",
+      "selection": "Davidson -234",
+      "avgMove": "2.21%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-211",
+          "to": "-234"
+        },
+        {
+          "name": "JConsensus",
+          "from": "-213",
+          "to": "-237"
+        },
+        {
+          "name": "Consensus0c",
+          "from": "-191",
+          "to": "-212"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|676|game moneyline|davidson -234|dayton @ davidson|2.21%",
+      "coreId": "ncaam|676|game moneyline|davidson -234|dayton @ davidson|2.21%"
+    },
+    {
       "toastId": "sharp_play_live_660_752_1798853510599_29999_message_popup",
       "capturedAt": "2027-01-02T01:31:50.625Z",
       "alertTime": "1:31:53 AM",
@@ -85305,80 +85379,6 @@
       "source": "toast",
       "id": "ncaam|690|game spread|vmi +6.5|furman @ vmi|2.27%",
       "coreId": "ncaam|690|game spread|vmi +6.5|furman @ vmi|2.27%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306560_1798642609093_52414_message_popup",
-      "capturedAt": "2026-12-30T14:56:49.117Z",
-      "alertTime": "2:56:48 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306560",
-      "market": "Game Moneyline",
-      "matchup": "Army @ Holy Cross",
-      "away": "Army",
-      "home": "Holy Cross",
-      "startText": "Dec 30, 2026, 11:00 AM PT",
-      "selection": "Holy Cross +110",
-      "avgMove": "2.06%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+120",
-          "to": "+110"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+119",
-          "to": "+109"
-        },
-        {
-          "name": "Bet105",
-          "from": "+120",
-          "to": "+110"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306560|game moneyline|holy cross +110|army @ holy cross|2.06%",
-      "coreId": "ncaam|306560|game moneyline|holy cross +110|army @ holy cross|2.06%"
-    },
-    {
-      "toastId": "sharp_play_live_660_306568_1798642577677_44801_message_popup",
-      "capturedAt": "2026-12-30T14:56:17.699Z",
-      "alertTime": "2:56:17 PM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "306568",
-      "market": "Game Moneyline",
-      "matchup": "Colgate @ Bucknell",
-      "away": "Colgate",
-      "home": "Bucknell",
-      "startText": "Dec 30, 2026, 4:00 PM PT",
-      "selection": "Bucknell +126",
-      "avgMove": "2.53%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "+141",
-          "to": "+126"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "+139",
-          "to": "+125"
-        },
-        {
-          "name": "Bet105",
-          "from": "+141",
-          "to": "+126"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%",
-      "coreId": "ncaam|306568|game moneyline|bucknell +126|colgate @ bucknell|2.53%"
     }
   ]
 }
