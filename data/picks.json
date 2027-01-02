@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:51:53.531Z",
+  "updatedAt": "2027-01-02T00:56:42.029Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -81970,9 +81970,9 @@
       "market": "spread",
       "line": 8,
       "price": 101,
-      "tixFav": 84,
-      "monFav": 82,
-      "reason": "Tix 84% + $ 82% on fav",
+      "tixFav": 83,
+      "monFav": 80,
+      "reason": "Tix 83% + $ 80% on fav",
       "leanUpdatedAt": "2027-01-01T21:52:12.238Z"
     },
     {
@@ -81994,9 +81994,9 @@
       "market": "ml",
       "line": 266,
       "price": 266,
-      "tixFav": 84,
-      "monFav": 82,
-      "reason": "Tix 84% + $ 82% on fav",
+      "tixFav": 83,
+      "monFav": 80,
+      "reason": "Tix 83% + $ 80% on fav",
       "leanUpdatedAt": "2027-01-01T21:52:12.242Z"
     },
     {
@@ -82215,7 +82215,7 @@
       "takeRole": "DOG",
       "takeTeam": "Milwaukee",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "spread",
       "line": 11.5,
@@ -82239,7 +82239,7 @@
       "takeRole": "DOG",
       "takeTeam": "Milwaukee",
       "takeSide": "home",
-      "ocLean": "favorable",
+      "ocLean": "none",
       "bucket": "dog_not_favorable",
       "market": "ml",
       "line": 423,
@@ -82251,6 +82251,43 @@
     }
   ],
   "sharpPlays": [
+    {
+      "toastId": "sharp_play_live_660_525_1798851398683_82940_message_popup",
+      "capturedAt": "2027-01-02T00:56:38.721Z",
+      "alertTime": "12:56:41 AM",
+      "profile": "DEFAULT",
+      "sport": "NBA",
+      "gameNum": "525",
+      "market": "Game Spread",
+      "matchup": "Philadelphia @ Milwaukee",
+      "away": "Philadelphia",
+      "home": "Milwaukee",
+      "startText": "Jan 1, 2027, 5:10 PM PT",
+      "selection": "Philadelphia -11.5",
+      "avgMove": "2.17%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-11.5 -101",
+          "to": "-11.5 -111"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-11.5 -105",
+          "to": "-11.5 -115"
+        },
+        {
+          "name": "Bet105",
+          "from": "-11.5 -101",
+          "to": "-11.5 -111"
+        }
+      ],
+      "league": "3",
+      "source": "toast",
+      "id": "nba|525|game spread|philadelphia -11.5|philadelphia @ milwaukee|2.17%",
+      "coreId": "nba|525|game spread|philadelphia -11.5|philadelphia @ milwaukee|2.17%"
+    },
     {
       "toastId": "sharp_play_live_660_527_1798770446132_92848_message_popup",
       "capturedAt": "2027-01-01T02:27:26.178Z",
@@ -85338,48 +85375,6 @@
       "source": "toast",
       "id": "ncaam|657|game moneyline|san diego state +332|san diego state @ ucla|29¢",
       "coreId": "ncaam|657|game moneyline|san diego state +332|san diego state @ ucla|29¢"
-    },
-    {
-      "toastId": "sharp_play_live_660_657_1798598505355_93053_message_popup",
-      "capturedAt": "2026-12-30T02:41:45.387Z",
-      "alertTime": "2:41:43 AM",
-      "profile": "LINES",
-      "sport": "NCAAM",
-      "gameNum": "657",
-      "market": "Game Spread",
-      "matchup": "San Diego State @ UCLA",
-      "away": "San Diego State",
-      "home": "UCLA",
-      "startText": "Dec 29, 2026, 7:00 PM PT",
-      "selection": "San Diego State +9.5",
-      "avgMove": "1 pt",
-      "booksHeading": "4 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-9 +101",
-          "to": "-8 -105"
-        },
-        {
-          "name": "Circa",
-          "from": "-9 +100",
-          "to": "-8.5 +100"
-        },
-        {
-          "name": "Sports411",
-          "from": "-9 -102",
-          "to": "-8.5 -110"
-        },
-        {
-          "name": "Fanduel",
-          "from": "-9.5 -105",
-          "to": "-8.5 -114"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt",
-      "coreId": "ncaam|657|game spread|san diego state +9.5|san diego state @ ucla|1 pt"
     }
   ]
 }
