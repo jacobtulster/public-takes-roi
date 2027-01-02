@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:09:47.419Z",
+  "updatedAt": "2027-01-02T00:14:53.663Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -82146,6 +82146,52 @@
       "monFav": 85,
       "reason": "Tix 89% + $ 85% on fav",
       "leanUpdatedAt": "2027-01-01T23:58:14.241Z"
+    },
+    {
+      "pickKey": "m|525|philadelphia_at_milwaukee|DOG|home|spread",
+      "matchupId": "525|philadelphia_at_milwaukee|DOG|home|spread",
+      "loggedAt": "2027-01-02T00:13:52.339Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, January 1st",
+      "away": "Philadelphia",
+      "home": "Milwaukee",
+      "kick": "1:10",
+      "startAt": "2027-01-02T01:10:00.000Z",
+      "gameNumber": 525,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "spread",
+      "line": 11.5,
+      "price": -100,
+      "tixFav": 70,
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav"
+    },
+    {
+      "pickKey": "m|525|philadelphia_at_milwaukee|DOG|home|ml",
+      "matchupId": "525|philadelphia_at_milwaukee|DOG|home|ml",
+      "loggedAt": "2027-01-02T00:13:52.342Z",
+      "sport": "NBA",
+      "league": "NBA - Friday, January 1st",
+      "away": "Philadelphia",
+      "home": "Milwaukee",
+      "kick": "1:10",
+      "startAt": "2027-01-02T01:10:00.000Z",
+      "gameNumber": 525,
+      "takeRole": "DOG",
+      "takeTeam": "Milwaukee",
+      "takeSide": "home",
+      "ocLean": "none",
+      "bucket": "dog_not_favorable",
+      "market": "ml",
+      "line": 423,
+      "price": 423,
+      "tixFav": 70,
+      "monFav": 80,
+      "reason": "Tix 70% + $ 80% on fav"
     }
   ],
   "sharpPlays": [
