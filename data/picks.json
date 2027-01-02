@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:22:22.381Z",
+  "updatedAt": "2027-01-02T01:27:31.860Z",
   "picks": [
     {
       "pickKey": "m|431|san_diego_state_at_boise_state|DOG|away|spread",
@@ -82252,6 +82252,43 @@
   ],
   "sharpPlays": [
     {
+      "toastId": "sharp_play_live_660_741_1798853248254_12487_message_popup",
+      "capturedAt": "2027-01-02T01:27:28.280Z",
+      "alertTime": "1:27:31 AM",
+      "profile": "DEFAULT",
+      "sport": "NCAAM",
+      "gameNum": "741",
+      "market": "Game Spread",
+      "matchup": "Western Kentucky @ Jacksonville State",
+      "away": "Western Kentucky",
+      "home": "Jacksonville State",
+      "startText": "Jan 2, 2027, 2:00 PM PT",
+      "selection": "Western Kentucky -7",
+      "avgMove": "2.51%",
+      "booksHeading": "3 sportsbooks moved",
+      "books": [
+        {
+          "name": "PrimaryMkt",
+          "from": "-7 -101",
+          "to": "-7 -112"
+        },
+        {
+          "name": "JConsensusEU",
+          "from": "-7 -102",
+          "to": "-7 -113"
+        },
+        {
+          "name": "Bet105",
+          "from": "-7 -101",
+          "to": "-7 -112"
+        }
+      ],
+      "league": "4",
+      "source": "toast",
+      "id": "ncaam|741|game spread|western kentucky -7|western kentucky @ jacksonville state|2.51%",
+      "coreId": "ncaam|741|game spread|western kentucky -7|western kentucky @ jacksonville state|2.51%"
+    },
+    {
       "toastId": "sharp_play_live_660_713_1798852938389_40217_message_popup",
       "capturedAt": "2027-01-02T01:22:18.414Z",
       "alertTime": "1:22:21 AM",
@@ -85333,43 +85370,6 @@
       "source": "toast",
       "id": "ncaam|306564|game spread|navy +1.5|lafayette @ navy|3.42%",
       "coreId": "ncaam|306564|game spread|navy +1.5|lafayette @ navy|3.42%"
-    },
-    {
-      "toastId": "sharp_play_live_660_704_1798599923239_7846_message_popup",
-      "capturedAt": "2026-12-30T03:05:23.275Z",
-      "alertTime": "3:05:23 AM",
-      "profile": "DEFAULT",
-      "sport": "NCAAM",
-      "gameNum": "704",
-      "market": "Game Spread",
-      "matchup": "IU Indianapolis @ Northern Kentucky",
-      "away": "IU Indianapolis",
-      "home": "Northern Kentucky",
-      "startText": "Dec 30, 2026, 4:00 PM PT",
-      "selection": "Northern Kentucky -2.5",
-      "avgMove": "2.29%",
-      "booksHeading": "3 sportsbooks moved",
-      "books": [
-        {
-          "name": "PrimaryMkt",
-          "from": "-2.5 -104",
-          "to": "-2.5 -115"
-        },
-        {
-          "name": "JConsensusEU",
-          "from": "-2.5 -105",
-          "to": "-2.5 -116"
-        },
-        {
-          "name": "Bet105",
-          "from": "-2.5 -104",
-          "to": "-2.5 -115"
-        }
-      ],
-      "league": "4",
-      "source": "toast",
-      "id": "ncaam|704|game spread|northern kentucky -2.5|iu indianapolis @ northern kentucky|2.29%",
-      "coreId": "ncaam|704|game spread|northern kentucky -2.5|iu indianapolis @ northern kentucky|2.29%"
     }
   ]
 }
